@@ -1,0 +1,22 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\成片\\发布版_V5.mp4",
+  "video": {
+    "codec": "h264",
+    "w": 1920,
+    "h": 1080,
+    "fps": "30/1",
+    "nb_frames": 8722,
+    "duration": "290.733333"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "bitrate": "196932"
+  },
+  "duration": "290.733333",
+  "expected_frames": 8722,
+  "frames_match": true,
+  "ass_events": 88,
+  "size": 258809742
+}

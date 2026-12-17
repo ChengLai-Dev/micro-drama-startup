@@ -1,0 +1,478 @@
+{
+  "ver": "V4",
+  "voice": "zh-CN-YunxiNeural",
+  "rate": "+10%",
+  "loudnorm": "loudnorm=I=-13:TP=-2:LRA=11",
+  "count": 52,
+  "total_dur_s": 211.97,
+  "sentences": [
+    {
+      "id": "N001",
+      "num": 1,
+      "text": "相亲男刚说出月薪八千",
+      "chars": 10,
+      "mp3": "N001.mp3",
+      "norm_wav": "N001_norm.wav",
+      "dur_s": 3.024
+    },
+    {
+      "id": "N002",
+      "num": 2,
+      "text": "对面的姑娘当场拉下脸 拎起包就走",
+      "chars": 15,
+      "mp3": "N002.mp3",
+      "norm_wav": "N002_norm.wav",
+      "dur_s": 3.528
+    },
+    {
+      "id": "N003",
+      "num": 3,
+      "text": "走就走吧 她连自己那杯咖啡都没付",
+      "chars": 15,
+      "mp3": "N003.mp3",
+      "norm_wav": "N003_norm.wav",
+      "dur_s": 3.696
+    },
+    {
+      "id": "N004",
+      "num": 4,
+      "text": "男人没计较 两杯一百五十八块全结了",
+      "chars": 16,
+      "mp3": "N004.mp3",
+      "norm_wav": "N004_norm.wav",
+      "dur_s": 3.72
+    },
+    {
+      "id": "N005",
+      "num": 5,
+      "text": "可姑娘刚出门 就发了条朋友圈",
+      "chars": 13,
+      "mp3": "N005.mp3",
+      "norm_wav": "N005_norm.wav",
+      "dur_s": 3.12
+    },
+    {
+      "id": "N006",
+      "num": 6,
+      "text": "说相亲遇到个奇葩普信男 月薪才八千",
+      "chars": 16,
+      "mp3": "N006.mp3",
+      "norm_wav": "N006_norm.wav",
+      "dur_s": 4.08
+    },
+    {
+      "id": "N007",
+      "num": 7,
+      "text": "两杯咖啡一百五十八 还是她付的钱",
+      "chars": 15,
+      "mp3": "N007.mp3",
+      "norm_wav": "N007_norm.wav",
+      "dur_s": 3.6
+    },
+    {
+      "id": "N008",
+      "num": 8,
+      "text": "这条朋友圈 转眼传进五百人的相亲群",
+      "chars": 16,
+      "mp3": "N008.mp3",
+      "norm_wav": "N008_norm.wav",
+      "dur_s": 3.696
+    },
+    {
+      "id": "N009",
+      "num": 9,
+      "text": "二百多人跟着骂他穷酸",
+      "chars": 10,
+      "mp3": "N009.mp3",
+      "norm_wav": "N009_norm.wav",
+      "dur_s": 2.448
+    },
+    {
+      "id": "N010",
+      "num": 10,
+      "text": "而他们骂的这个人 刚走出咖啡店 电话就响了",
+      "chars": 19,
+      "mp3": "N010.mp3",
+      "norm_wav": "N010_norm.wav",
+      "dur_s": 4.32
+    },
+    {
+      "id": "N011",
+      "num": 11,
+      "text": "转眼到了公司 兄弟把那条朋友圈递到他面前",
+      "chars": 19,
+      "mp3": "N011.mp3",
+      "norm_wav": "N011_norm.wav",
+      "dur_s": 4.536
+    },
+    {
+      "id": "N012",
+      "num": 12,
+      "text": "男人只淡淡说了句",
+      "chars": 8,
+      "mp3": "N012.mp3",
+      "norm_wav": "N012_norm.wav",
+      "dur_s": 2.016
+    },
+    {
+      "id": "N013",
+      "num": 13,
+      "text": "他拿付款截图找她对质 她非但不删那条朋友圈",
+      "chars": 20,
+      "mp3": "N013.mp3",
+      "norm_wav": "N013_norm.wav",
+      "dur_s": 4.464
+    },
+    {
+      "id": "N014",
+      "num": 14,
+      "text": "还反咬截图是他事后伪造的",
+      "chars": 12,
+      "mp3": "N014.mp3",
+      "norm_wav": "N014_norm.wav",
+      "dur_s": 3.048
+    },
+    {
+      "id": "N015",
+      "num": 15,
+      "text": "直到咖啡店的店员亲自站出来",
+      "chars": 13,
+      "mp3": "N015.mp3",
+      "norm_wav": "N015_norm.wav",
+      "dur_s": 3.24
+    },
+    {
+      "id": "N016",
+      "num": 16,
+      "text": "她反笑他八千块养不活自己 出来相亲就是耽误人",
+      "chars": 21,
+      "mp3": "N016.mp3",
+      "norm_wav": "N016_norm.wav",
+      "dur_s": 5.112
+    },
+    {
+      "id": "N017",
+      "num": 17,
+      "text": "可她简历真就过了北辰的初筛",
+      "chars": 13,
+      "mp3": "N017.mp3",
+      "norm_wav": "N017_norm.wav",
+      "dur_s": 3.096
+    },
+    {
+      "id": "N018",
+      "num": 18,
+      "text": "按流程 由他这位产品线负责人主面 他提前向人事报备 三名考官独立评分 标准不改",
+      "chars": 35,
+      "mp3": "N018.mp3",
+      "norm_wav": "N018_norm.wav",
+      "dur_s": 7.992
+    },
+    {
+      "id": "N019",
+      "num": 19,
+      "text": "她转头还放话 月薪八千的底层员工影响不了她",
+      "chars": 20,
+      "mp3": "N019.mp3",
+      "norm_wav": "N019_norm.wav",
+      "dur_s": 4.608
+    },
+    {
+      "id": "N020",
+      "num": 20,
+      "text": "面试当天 她撞见男人 还笑他靠运气混进总部",
+      "chars": 19,
+      "mp3": "N020.mp3",
+      "norm_wav": "N020_norm.wav",
+      "dur_s": 5.664
+    },
+    {
+      "id": "N021",
+      "num": 21,
+      "text": "可推门坐下 主位上正是那个她瞧不起的人",
+      "chars": 18,
+      "mp3": "N021.mp3",
+      "norm_wav": "N021_norm.wav",
+      "dur_s": 3.936
+    },
+    {
+      "id": "N022",
+      "num": 22,
+      "text": "前面几题 她答得确实漂亮",
+      "chars": 11,
+      "mp3": "N022.mp3",
+      "norm_wav": "N022_norm.wav",
+      "dur_s": 3.168
+    },
+    {
+      "id": "N023",
+      "num": 23,
+      "text": "最后一道情景题 男人问她",
+      "chars": 11,
+      "mp3": "N023.mp3",
+      "norm_wav": "N023_norm.wav",
+      "dur_s": 3.168
+    },
+    {
+      "id": "N024",
+      "num": 24,
+      "text": "一个公关未经核实 在群里说别人逃单 证据出来还不认错 怎么处理",
+      "chars": 28,
+      "mp3": "N024.mp3",
+      "norm_wav": "N024_norm.wav",
+      "dur_s": 6.216
+    },
+    {
+      "id": "N025",
+      "num": 25,
+      "text": "她想都没想 脱口而出",
+      "chars": 9,
+      "mp3": "N025.mp3",
+      "norm_wav": "N025_norm.wav",
+      "dur_s": 2.616
+    },
+    {
+      "id": "N026",
+      "num": 26,
+      "text": "每个字都掷地有声 可惜说的正是她自己",
+      "chars": 17,
+      "mp3": "N026.mp3",
+      "norm_wav": "N026_norm.wav",
+      "dur_s": 3.984
+    },
+    {
+      "id": "N027",
+      "num": 27,
+      "text": "男人追问 换成你呢",
+      "chars": 8,
+      "mp3": "N027.mp3",
+      "norm_wav": "N027_norm.wav",
+      "dur_s": 2.592
+    },
+    {
+      "id": "N028",
+      "num": 28,
+      "text": "她慌忙改口 说是误会",
+      "chars": 9,
+      "mp3": "N028.mp3",
+      "norm_wav": "N028_norm.wav",
+      "dur_s": 2.952
+    },
+    {
+      "id": "N029",
+      "num": 29,
+      "text": "男人亮出付款截图 十四点三十七分 一百五十八元",
+      "chars": 21,
+      "mp3": "N029.mp3",
+      "norm_wav": "N029_norm.wav",
+      "dur_s": 4.896
+    },
+    {
+      "id": "N030",
+      "num": 30,
+      "text": "截图都发你了 为什么还不删",
+      "chars": 12,
+      "mp3": "N030.mp3",
+      "norm_wav": "N030_norm.wav",
+      "dur_s": 3.0
+    },
+    {
+      "id": "N031",
+      "num": 31,
+      "text": "她还嘴硬 谁发朋友圈还逐字较真",
+      "chars": 14,
+      "mp3": "N031.mp3",
+      "norm_wav": "N031_norm.wav",
+      "dur_s": 3.84
+    },
+    {
+      "id": "N032",
+      "num": 32,
+      "text": "三名考官当场独立评分",
+      "chars": 10,
+      "mp3": "N032.mp3",
+      "norm_wav": "N032_norm.wav",
+      "dur_s": 3.0
+    },
+    {
+      "id": "N033",
+      "num": 33,
+      "text": "她当场炸了 说你就是因为我没看上你 合伙整我",
+      "chars": 20,
+      "mp3": "N033.mp3",
+      "norm_wav": "N033_norm.wav",
+      "dur_s": 4.584
+    },
+    {
+      "id": "N034",
+      "num": 34,
+      "text": "一位叼着棒棒糖的高管过来",
+      "chars": 12,
+      "mp3": "N034.mp3",
+      "norm_wav": "N034_norm.wav",
+      "dur_s": 2.64
+    },
+    {
+      "id": "N035",
+      "num": 35,
+      "text": "听完只问了两句 题目改过没有 评分谁打的",
+      "chars": 18,
+      "mp3": "N035.mp3",
+      "norm_wav": "N035_norm.wav",
+      "dur_s": 4.344
+    },
+    {
+      "id": "N036",
+      "num": 36,
+      "text": "然后一句 流程没问题 结果不用重开",
+      "chars": 15,
+      "mp3": "N036.mp3",
+      "norm_wav": "N036_norm.wav",
+      "dur_s": 4.128
+    },
+    {
+      "id": "N037",
+      "num": 37,
+      "text": "她还不服",
+      "chars": 4,
+      "mp3": "N037.mp3",
+      "norm_wav": "N037_norm.wav",
+      "dur_s": 1.728
+    },
+    {
+      "id": "N038",
+      "num": 38,
+      "text": "转头新公司录用她 品牌策划经理 年薪三十六万",
+      "chars": 20,
+      "mp3": "N038.mp3",
+      "norm_wav": "N038_norm.wav",
+      "dur_s": 5.04
+    },
+    {
+      "id": "N039",
+      "num": 39,
+      "text": "她扬眉吐气 这公司不要我 有的是公司抢着要我",
+      "chars": 20,
+      "mp3": "N039.mp3",
+      "norm_wav": "N039_norm.wav",
+      "dur_s": 4.584
+    },
+    {
+      "id": "N040",
+      "num": 40,
+      "text": "入职第一单 就是帮AI修图公司拿北辰两千万投资",
+      "chars": 22,
+      "mp3": "N040.mp3",
+      "norm_wav": "N040_norm.wav",
+      "dur_s": 5.064
+    },
+    {
+      "id": "N041",
+      "num": 41,
+      "text": "项目老板方总当场许诺 晚上带她去云上餐厅 见一位真正的重量级人物",
+      "chars": 30,
+      "mp3": "N041.mp3",
+      "norm_wav": "N041_norm.wav",
+      "dur_s": 6.36
+    },
+    {
+      "id": "N042",
+      "num": 42,
+      "text": "这人平时很少露面 连北辰的赵总都得听他的意见",
+      "chars": 21,
+      "mp3": "N042.mp3",
+      "norm_wav": "N042_norm.wav",
+      "dur_s": 4.536
+    },
+    {
+      "id": "N043",
+      "num": 43,
+      "text": "她进了新公司还不忘发朋友圈嘲讽",
+      "chars": 15,
+      "mp3": "N043.mp3",
+      "norm_wav": "N043_norm.wav",
+      "dur_s": 3.192
+    },
+    {
+      "id": "N044",
+      "num": 44,
+      "text": "男人的兄弟刷到后拿来打趣他 说那姑娘找到工作 庆功宴都开到你头上了",
+      "chars": 31,
+      "mp3": "N044.mp3",
+      "norm_wav": "N044_norm.wav",
+      "dur_s": 5.64
+    },
+    {
+      "id": "N045",
+      "num": 45,
+      "text": "当天下午 电话来了 两千万的项目等他晚上去把关",
+      "chars": 21,
+      "mp3": "N045.mp3",
+      "norm_wav": "N045_norm.wav",
+      "dur_s": 4.944
+    },
+    {
+      "id": "N046",
+      "num": 46,
+      "text": "到了晚上 云上餐厅 她盛装迎向赵总",
+      "chars": 15,
+      "mp3": "N046.mp3",
+      "norm_wav": "N046_norm.wav",
+      "dur_s": 4.152
+    },
+    {
+      "id": "N047",
+      "num": 47,
+      "text": "转头看见男人 只当他是跟来的随行人员",
+      "chars": 17,
+      "mp3": "N047.mp3",
+      "norm_wav": "N047_norm.wav",
+      "dur_s": 3.816
+    },
+    {
+      "id": "N048",
+      "num": 48,
+      "text": "可赵总一开口 却朝他恭恭敬敬喊了一声北总",
+      "chars": 19,
+      "mp3": "N048.mp3",
+      "norm_wav": "N048_norm.wav",
+      "dur_s": 3.888
+    },
+    {
+      "id": "N049",
+      "num": 49,
+      "text": "旁边有人补了一句 这位林总今晚来审项目 是北辰核心高层",
+      "chars": 25,
+      "mp3": "N049.mp3",
+      "norm_wav": "N049_norm.wav",
+      "dur_s": 5.736
+    },
+    {
+      "id": "N050",
+      "num": 50,
+      "text": "姑娘僵在原地 血色一点点褪干净",
+      "chars": 14,
+      "mp3": "N050.mp3",
+      "norm_wav": "N050_norm.wav",
+      "dur_s": 3.504
+    },
+    {
+      "id": "N051",
+      "num": 51,
+      "text": "她拼命巴结的大人物 就是被她嫌月薪八千 骂底层 造谣白嫖的那个男人",
+      "chars": 30,
+      "mp3": "N051.mp3",
+      "norm_wav": "N051_norm.wav",
+      "dur_s": 6.984
+    },
+    {
+      "id": "N052",
+      "num": 52,
+      "text": "更讽刺的是 她今晚要的两千万 偏偏得过他那关",
+      "chars": 20,
+      "mp3": "N052.mp3",
+      "norm_wav": "N052_norm.wav",
+      "dur_s": 4.728
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "sample": {
+    "source": "ep02 10.0-30.0s",
+    "fps": 25,
+    "frames": 500,
+    "duration_s": 20.0,
+    "filtergraph": "decode→subtitles(CPU)"
+  },
+  "params": {
+    "x264": [
+      "-c:v",
+      "libx264",
+      "-crf",
+      "17",
+      "-preset",
+      "fast",
+      "-pix_fmt",
+      "yuv420p"
+    ],
+    "nvenc": [
+      "-c:v",
+      "h264_nvenc",
+      "-preset",
+      "p1",
+      "-cq",
+      "26",
+      "-pix_fmt",
+      "yuv420p"
+    ]
+  },
+  "timing_s": {
+    "x264": [
+      3.233,
+      3.033,
+      3.026
+    ],
+    "nvenc": [
+      0.87,
+      0.83,
+      0.823
+    ],
+    "x264_median": 3.033,
+    "nvenc_median": 0.83
+  },
+  "speedup": 3.654,
+  "psnr_nvenc_vs_x264": {
+    "y": 47.842557,
+    "u": 54.109362,
+    "v": 52.573147,
+    "average": 49.022354,
+    "min": 46.084665
+  },
+  "size_bytes": {
+    "x264": 9624968,
+    "nvenc": 9407595
+  },
+  "size_ratio": 0.9774,
+  "decode_probe": {
+    "sample": "ep02 10-30s decode→null",
+    "cpu_runs": [
+      0.253,
+      0.257
+    ],
+    "hwaccel_cuda_runs": [
+      0.742,
+      0.765
+    ],
+    "cpu_median_s": 0.255,
+    "hwaccel_cuda_median_s": 0.754,
+    "hwaccel_nvenc_fullchain_s": 1.278
+  },
+  "checks": {
+    "speedup_ge_3x": true,
+    "psnr_avg_ge_40": true,
+    "size_ratio_le_1.15": true,
+    "frames_match": true
+  },
+  "passed": true,
+  "note": "本机（RTX 5060 8GB + 20 核 CPU）实测 -hwaccel cuda 解码比 CPU 软解慢（CUDA 初始化/回传开销），合成与抽帧解码保持 CPU 软解，GPU 只用于 NVENC 编码（验收通过）。",
+  "time": "2026-12-16 12:54:33"
+}

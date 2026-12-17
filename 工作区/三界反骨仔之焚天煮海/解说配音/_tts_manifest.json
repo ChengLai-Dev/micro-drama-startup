@@ -1,0 +1,362 @@
+{
+  "N004": {
+    "text": "老头低头一看 脸都白了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N003": {
+    "text": "先生写了首诗说他的命全在里头",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N001": {
+    "text": "有个老头 眼看要带兵出远门 心里老不踏实",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N005": {
+    "text": "这哪是什么好诗",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N002": {
+    "text": "出发前 他找算命先生 想算算这趟出门顺不顺",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N006": {
+    "text": "分明是一首给死人唱的挽歌",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N007": {
+    "text": "整首诗就一个意思 这一走就再也回不了家",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N009": {
+    "text": "可老头看完 反倒把那张纸放回桌上 装得跟没事人一样",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N008": {
+    "text": "更要命的是 这位先生算命从没失过手",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N010": {
+    "text": "他没敢告诉身边那个白头发年轻人",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N011": {
+    "text": "大军还没出发 他干了件谁都想不到的事",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N013": {
+    "text": "仗还没打 营里全在哼送葬的歌",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N012": {
+    "text": "他让人把这首挽歌 传遍了整座军营",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N015": {
+    "text": "谁知老头端着茶碗 慢悠悠认了 是我散的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N014": {
+    "text": "白头发年轻人当场恼了 抓到是谁传的 就让他自己抹脖子",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N017": {
+    "text": "老头却笑了 是啊 所以我不敢算自己",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N018": {
+    "text": "先让先生替你算了一卦",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N019": {
+    "text": "原来这首送葬的歌 写的不是他 是这白头发年轻人",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N020": {
+    "text": "他怕这年轻人死在外头 宁可搅乱军心 也不想让他出远门",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N016": {
+    "text": "年轻人急了 你写这种歌 让上头知道 你就没命了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N021": {
+    "text": "可军心乱归乱 大军在外头却一路打胜仗",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N023": {
+    "text": "他说 对面败得太安静了 安静得反常",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N025": {
+    "text": "这话才说完 老家就来了急报",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N026": {
+    "text": "卷轴一展开 上面几个字 大本营失守",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N027": {
+    "text": "老头看完脸都变了 当场就要回军",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N024": {
+    "text": "真正难缠的对手 不会一上来就跟你拼命",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N028": {
+    "text": "可老家到底怎么丢的 这事得从头说",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N029": {
+    "text": "老头是苇原国的国主 可这国主当得憋屈",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N030": {
+    "text": "这趟出门打仗 不是他自己自愿的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N032": {
+    "text": "他要打的对面 是管着三界的天庭",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N033": {
+    "text": "偏偏就在这时候 天庭换了当家的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N031": {
+    "text": "老家的天神 硬逼着他带兵出门",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N034": {
+    "text": "老天帝退了位 新上台的天帝 年轻得很",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N035": {
+    "text": "谁都觉得 一个年轻人能有多大本事",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N022": {
+    "text": "可这仗赢得越顺 白头发年轻人心里越不踏实",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N036": {
+    "text": "可这位新天帝 一出手就跟前任完全不一样",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N037": {
+    "text": "他不急着跟老头硬碰硬",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N038": {
+    "text": "他先断的 是当地神仙的香火钱",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N039": {
+    "text": "一道天旨下去 神仙再不许拿香火当名头",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N040": {
+    "text": "谁再敢向老百姓收钱就收拾谁",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N041": {
+    "text": "神仙靠的就是香火 没了香火 法力就散",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N044": {
+    "text": "蓝脸神仙把葫芦一举 闹事的全被收了进去",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N042": {
+    "text": "有那不服气的 当场就闹了起来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N043": {
+    "text": "新天帝身边 站着个蓝脸神仙 手里托着个紫金葫芦",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N045": {
+    "text": "新天帝冷冷丢下一句话",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N047": {
+    "text": "收拾完神仙 他又冲老百姓出了一招",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N048": {
+    "text": "他让人把天上才有的好稻种 撒进焦黑的地里",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N046": {
+    "text": "意思就是 省得他一个个去揪 谁自己跳出来 正好一起收拾",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N049": {
+    "text": "头一天还是焦土 一夜过去 地里全长出金黄的稻子",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N053": {
+    "text": "一个兵都没动 老百姓的心 先让他收走了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N051": {
+    "text": "饿了不知多少年的老百姓 头一回吃上饱饭",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N052": {
+    "text": "吃饱了饭 谁还去拜那些只知道收钱的神仙",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N050": {
+    "text": "收上来的稻谷 他下令全分给老百姓 不许神仙克扣",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N054": {
+    "text": "人心刚到手 他又下了第二刀",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N055": {
+    "text": "老头把能打的兵全带在了外头 老窝正空着",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N057": {
+    "text": "他站在地图前 轻飘飘一句话",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N056": {
+    "text": "新天帝等的就是这个空当",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N058": {
+    "text": "老头在军帐里看到的那封急报 说的就是这件事",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N059": {
+    "text": "老家都让人占了 按说该赶尽杀绝吧",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N061": {
+    "text": "使者站在云头 当着两军的面 传下天帝的旨意",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N060": {
+    "text": "人家偏不 转头派来个使者 不是来打仗的 是来传话的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N062": {
+    "text": "只要老头肯跪下低头 王位照样让他坐",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N063": {
+    "text": "老头一把摘下头盔 当场砸在地上",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N064": {
+    "text": "他意思很明白 我的地盘我做主 用不着你封",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N065": {
+    "text": "还放狠话 要出兵把人家东南沿海的人全杀光",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N066": {
+    "text": "劝他的不是别人 是他亲儿子",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N068": {
+    "text": "话音刚落 一座大山从天而降 当头压下",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N067": {
+    "text": "谁劝都没用 他这口气咽不下去 就是不肯低头",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N071": {
+    "text": "他没说投降 也没说不投降",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N070": {
+    "text": "老头站着没动 儿子还跪在身后",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N072": {
+    "text": "只求再看一眼那首挽歌",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  },
+  "N069": {
+    "text": "儿子扑通跪下 劝他收手 我们不是大仙人的对手",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+10%"
+  }
+}

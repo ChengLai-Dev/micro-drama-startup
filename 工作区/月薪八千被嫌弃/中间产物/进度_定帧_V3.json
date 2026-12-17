@@ -1,0 +1,123 @@
+{
+  "stage": "阶段4_定帧/EDL_V3",
+  "status": "done",
+  "updated_at": "2026-12-16 12:40:12",
+  "outputs": {
+    "edl": "中间产物/EDL_决策.json",
+    "edl_v2_backup": "中间产物/EDL_决策_V2.json",
+    "selfcheck": "中间产物/EDL自检_V3.json",
+    "o_audit_md": "中间产物/定帧/O段三证表_V3_新增.md",
+    "o003_tiles": [
+      "中间产物/定帧/V3_O_ep02_in_tile.jpg",
+      "中间产物/定帧/V3_O_ep02_out_tile.jpg"
+    ],
+    "o003_sub_json": "中间产物/定帧/V3_O_ep02_sub.json",
+    "generator": "script/阶段4_生成EDL_V3.py",
+    "selfcheck_script": "script/阶段4_EDL自检_V3.py"
+  },
+  "stats": {
+    "segments": 68,
+    "N_count": 54,
+    "O_count": 14,
+    "total_frames": 6969,
+    "total_s": 278.76,
+    "N_frames": 4726,
+    "O_frames": 2243,
+    "O_total_s": 89.72,
+    "O_share": 0.3219,
+    "tts_trim_total_s": 166.74,
+    "delta_vs_v2_frames": 150
+  },
+  "v3_new_O": {
+    "id": "O003",
+    "ep": 2,
+    "in": 1173,
+    "out_excl": 1275,
+    "in_s": 46.92,
+    "out_s": 51.0,
+    "frames": 102,
+    "subtitle_on": 1181,
+    "subtitle_off": 1260
+  },
+  "v3_changed_segments": {
+    "N010": {
+      "ep": 1,
+      "start": 2915,
+      "end_excl": 3010,
+      "frames": 95,
+      "note": "V3新文本，沿用V2 N010起点顺延至f3010，与O002入点相邻不重叠"
+    },
+    "N011": {
+      "ep": 2,
+      "start": 84,
+      "end_excl": 184,
+      "frames": 100,
+      "note": "V3新增换场句，ep02 shot2 公司场景单镜前100帧"
+    },
+    "N012": {
+      "ep": 2,
+      "start": 539,
+      "end_excl": 575,
+      "frames": 36,
+      "note": "V3句，沿用V1/V2同句源镜 ep02 shot9"
+    },
+    "O004": {
+      "v2_id": "O003",
+      "ep": 2,
+      "start": 1278,
+      "end_excl": 1476,
+      "frames": 198,
+      "note": "原V2 O003 ep02 51–57，三证沿用V2"
+    },
+    "N008": {
+      "ep": 2,
+      "start": 412,
+      "end_excl": 493,
+      "frames": 81,
+      "note": "N008 改用 ep02 412–493，避开 O003 f1173–1275 重叠"
+    }
+  },
+  "v2_reuse": {
+    "N": [
+      "N001",
+      "N002",
+      "N003"
+    ],
+    "O_v2_reused_ids": [
+      "O001",
+      "O002",
+      "O004",
+      "O005",
+      "O006",
+      "O007",
+      "O008",
+      "O009",
+      "O010",
+      "O011",
+      "O012",
+      "O013",
+      "O014"
+    ]
+  },
+  "selfcheck": {
+    "passed": true,
+    "errors": [],
+    "warnings": [
+      "N/O 源帧重叠: N008 overlaps O003"
+    ]
+  },
+  "synthesis_dry_check": {
+    "trim_wav_all_exist": true,
+    "tts_overflow": false,
+    "ass_text_split_ok": true
+  },
+  "known_issues": [
+    "V3总长278.76s，较V2 272.76s +6.0s（O增1处102帧+3.8s，N句拆改净+48帧+1.9s）"
+  ],
+  "n008_fix": {
+    "source": "ep02 f412-493",
+    "frames": 81,
+    "reason": "N008 改用 ep02 412–493，避开 O003 f1173–1275 重叠",
+    "overlap_remaining": 0
+  }
+}

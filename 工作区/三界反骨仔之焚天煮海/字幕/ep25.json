@@ -1,0 +1,1071 @@
+{
+  "ep": 25,
+  "source": "第25集.mp4",
+  "duration": 63.112,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.34,
+      "text": "我自承尊起",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.4,
+          "word": "我"
+        },
+        {
+          "start": 0.4,
+          "end": 0.64,
+          "word": "自"
+        },
+        {
+          "start": 0.64,
+          "end": 0.74,
+          "word": "承"
+        },
+        {
+          "start": 0.74,
+          "end": 1.0,
+          "word": "尊"
+        },
+        {
+          "start": 1.0,
+          "end": 1.34,
+          "word": "起"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.34,
+      "end": 4.54,
+      "text": "就一直向万寿山发出邀请。",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 1.34,
+          "end": 1.68,
+          "word": "就"
+        },
+        {
+          "start": 1.68,
+          "end": 1.9,
+          "word": "一直"
+        },
+        {
+          "start": 1.9,
+          "end": 2.08,
+          "word": "向"
+        },
+        {
+          "start": 2.08,
+          "end": 2.36,
+          "word": "万"
+        },
+        {
+          "start": 2.36,
+          "end": 2.48,
+          "word": "寿"
+        },
+        {
+          "start": 2.48,
+          "end": 2.68,
+          "word": "山"
+        },
+        {
+          "start": 2.68,
+          "end": 2.94,
+          "word": "发"
+        },
+        {
+          "start": 2.94,
+          "end": 3.12,
+          "word": "出"
+        },
+        {
+          "start": 3.12,
+          "end": 3.42,
+          "word": "邀"
+        },
+        {
+          "start": 3.42,
+          "end": 4.54,
+          "word": "请。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.94,
+      "end": 6.14,
+      "text": "大仙终于肯来了。",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 4.94,
+          "end": 5.06,
+          "word": "大"
+        },
+        {
+          "start": 5.06,
+          "end": 5.16,
+          "word": "仙"
+        },
+        {
+          "start": 5.16,
+          "end": 5.44,
+          "word": "终"
+        },
+        {
+          "start": 5.44,
+          "end": 5.52,
+          "word": "于"
+        },
+        {
+          "start": 5.52,
+          "end": 5.76,
+          "word": "肯"
+        },
+        {
+          "start": 5.76,
+          "end": 6.14,
+          "word": "来了。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.0,
+      "end": 11.64,
+      "text": "我与西方佛老论道",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 10.0,
+          "end": 10.22,
+          "word": "我"
+        },
+        {
+          "start": 10.22,
+          "end": 10.38,
+          "word": "与"
+        },
+        {
+          "start": 10.38,
+          "end": 10.68,
+          "word": "西"
+        },
+        {
+          "start": 10.68,
+          "end": 10.82,
+          "word": "方"
+        },
+        {
+          "start": 10.82,
+          "end": 11.06,
+          "word": "佛"
+        },
+        {
+          "start": 11.06,
+          "end": 11.18,
+          "word": "老"
+        },
+        {
+          "start": 11.18,
+          "end": 11.44,
+          "word": "论"
+        },
+        {
+          "start": 11.44,
+          "end": 11.7,
+          "word": "道"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.86,
+      "end": 14.64,
+      "text": "期间并未回山。",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 12.86,
+          "end": 13.32,
+          "word": "期"
+        },
+        {
+          "start": 13.32,
+          "end": 13.76,
+          "word": "间"
+        },
+        {
+          "start": 13.76,
+          "end": 14.1,
+          "word": "并"
+        },
+        {
+          "start": 14.1,
+          "end": 14.28,
+          "word": "未"
+        },
+        {
+          "start": 14.28,
+          "end": 14.54,
+          "word": "回"
+        },
+        {
+          "start": 14.54,
+          "end": 14.8,
+          "word": "山。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 16.7,
+      "end": 18.58,
+      "text": "自然不知小天尊有请。",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 16.7,
+          "end": 16.92,
+          "word": "自"
+        },
+        {
+          "start": 16.92,
+          "end": 17.04,
+          "word": "然"
+        },
+        {
+          "start": 17.04,
+          "end": 17.24,
+          "word": "不"
+        },
+        {
+          "start": 17.24,
+          "end": 17.34,
+          "word": "知"
+        },
+        {
+          "start": 17.34,
+          "end": 17.66,
+          "word": "小"
+        },
+        {
+          "start": 17.66,
+          "end": 17.8,
+          "word": "天"
+        },
+        {
+          "start": 17.8,
+          "end": 17.98,
+          "word": "尊"
+        },
+        {
+          "start": 17.98,
+          "end": 18.32,
+          "word": "有"
+        },
+        {
+          "start": 18.32,
+          "end": 18.58,
+          "word": "请。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 19.68,
+      "end": 20.54,
+      "text": "那大仙怎么?",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 19.68,
+          "end": 19.88,
+          "word": "那"
+        },
+        {
+          "start": 19.88,
+          "end": 20.12,
+          "word": "大"
+        },
+        {
+          "start": 20.12,
+          "end": 20.22,
+          "word": "仙"
+        },
+        {
+          "start": 20.22,
+          "end": 20.54,
+          "word": "怎么?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 21.42,
+      "end": 22.72,
+      "text": "一位故友提及",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 21.42,
+          "end": 21.68,
+          "word": "一"
+        },
+        {
+          "start": 21.68,
+          "end": 21.8,
+          "word": "位"
+        },
+        {
+          "start": 21.8,
+          "end": 22.12,
+          "word": "故"
+        },
+        {
+          "start": 22.12,
+          "end": 22.24,
+          "word": "友"
+        },
+        {
+          "start": 22.24,
+          "end": 22.64,
+          "word": "提"
+        },
+        {
+          "start": 22.64,
+          "end": 22.9,
+          "word": "及"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 23.42,
+      "end": 26.8,
+      "text": "说是想为小天尊排忧解难",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 23.42,
+          "end": 23.76,
+          "word": "说"
+        },
+        {
+          "start": 23.76,
+          "end": 24.42,
+          "word": "是"
+        },
+        {
+          "start": 24.42,
+          "end": 24.6,
+          "word": "想"
+        },
+        {
+          "start": 24.6,
+          "end": 24.8,
+          "word": "为"
+        },
+        {
+          "start": 24.8,
+          "end": 25.12,
+          "word": "小"
+        },
+        {
+          "start": 25.12,
+          "end": 25.34,
+          "word": "天"
+        },
+        {
+          "start": 25.34,
+          "end": 25.54,
+          "word": "尊"
+        },
+        {
+          "start": 25.54,
+          "end": 25.92,
+          "word": "排"
+        },
+        {
+          "start": 25.92,
+          "end": 26.1,
+          "word": "忧"
+        },
+        {
+          "start": 26.1,
+          "end": 26.4,
+          "word": "解"
+        },
+        {
+          "start": 26.4,
+          "end": 26.8,
+          "word": "难"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 26.8,
+      "end": 29.2,
+      "text": "却苦于分身乏术。",
+      "avg_logprob": -0.255,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 26.8,
+          "end": 27.18,
+          "word": "却"
+        },
+        {
+          "start": 27.18,
+          "end": 27.42,
+          "word": "苦"
+        },
+        {
+          "start": 27.42,
+          "end": 27.9,
+          "word": "于"
+        },
+        {
+          "start": 27.9,
+          "end": 28.38,
+          "word": "分"
+        },
+        {
+          "start": 28.38,
+          "end": 28.56,
+          "word": "身"
+        },
+        {
+          "start": 28.56,
+          "end": 28.92,
+          "word": "乏"
+        },
+        {
+          "start": 28.92,
+          "end": 29.2,
+          "word": "术。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 30.9,
+      "end": 33.14,
+      "text": "我正有拜见之意,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 30.9,
+          "end": 31.3,
+          "word": "我"
+        },
+        {
+          "start": 31.3,
+          "end": 31.48,
+          "word": "正"
+        },
+        {
+          "start": 31.48,
+          "end": 31.72,
+          "word": "有"
+        },
+        {
+          "start": 31.72,
+          "end": 32.04,
+          "word": "拜"
+        },
+        {
+          "start": 32.04,
+          "end": 32.22,
+          "word": "见"
+        },
+        {
+          "start": 32.22,
+          "end": 32.52,
+          "word": "之"
+        },
+        {
+          "start": 32.52,
+          "end": 33.14,
+          "word": "意,"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 33.32,
+      "end": 35.54,
+      "text": "顺道来解故友之难。",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 33.32,
+          "end": 33.6,
+          "word": "顺"
+        },
+        {
+          "start": 33.6,
+          "end": 33.9,
+          "word": "道"
+        },
+        {
+          "start": 33.9,
+          "end": 34.18,
+          "word": "来"
+        },
+        {
+          "start": 34.18,
+          "end": 34.36,
+          "word": "解"
+        },
+        {
+          "start": 34.36,
+          "end": 34.72,
+          "word": "故"
+        },
+        {
+          "start": 34.72,
+          "end": 34.88,
+          "word": "友"
+        },
+        {
+          "start": 34.88,
+          "end": 35.14,
+          "word": "之"
+        },
+        {
+          "start": 35.14,
+          "end": 35.54,
+          "word": "难。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 36.34,
+      "end": 37.48,
+      "text": "那可太及时了。",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 36.34,
+          "end": 36.52,
+          "word": "那"
+        },
+        {
+          "start": 36.52,
+          "end": 36.66,
+          "word": "可"
+        },
+        {
+          "start": 36.66,
+          "end": 36.86,
+          "word": "太"
+        },
+        {
+          "start": 36.86,
+          "end": 37.12,
+          "word": "及"
+        },
+        {
+          "start": 37.12,
+          "end": 37.22,
+          "word": "时"
+        },
+        {
+          "start": 37.22,
+          "end": 37.48,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 38.84,
+      "end": 39.14,
+      "text": "去,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 38.84,
+          "end": 39.14,
+          "word": "去,"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 39.96,
+      "end": 41.0,
+      "text": "把那家伙带过来。",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 39.96,
+          "end": 40.18,
+          "word": "把"
+        },
+        {
+          "start": 40.18,
+          "end": 40.38,
+          "word": "那"
+        },
+        {
+          "start": 40.38,
+          "end": 40.48,
+          "word": "家"
+        },
+        {
+          "start": 40.48,
+          "end": 40.54,
+          "word": "伙"
+        },
+        {
+          "start": 40.54,
+          "end": 40.72,
+          "word": "带"
+        },
+        {
+          "start": 40.72,
+          "end": 40.88,
+          "word": "过"
+        },
+        {
+          "start": 40.88,
+          "end": 41.08,
+          "word": "来。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 46.76,
+      "end": 48.04,
+      "text": "营州萧晓入侵,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 46.76,
+          "end": 46.98,
+          "word": "营"
+        },
+        {
+          "start": 46.98,
+          "end": 47.1,
+          "word": "州"
+        },
+        {
+          "start": 47.1,
+          "end": 47.32,
+          "word": "萧"
+        },
+        {
+          "start": 47.32,
+          "end": 47.42,
+          "word": "晓"
+        },
+        {
+          "start": 47.42,
+          "end": 47.66,
+          "word": "入"
+        },
+        {
+          "start": 47.66,
+          "end": 48.04,
+          "word": "侵,"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 48.36,
+      "end": 49.02,
+      "text": "占据四海,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 48.36,
+          "end": 48.44,
+          "word": "占"
+        },
+        {
+          "start": 48.44,
+          "end": 48.62,
+          "word": "据"
+        },
+        {
+          "start": 48.62,
+          "end": 48.84,
+          "word": "四"
+        },
+        {
+          "start": 48.84,
+          "end": 49.02,
+          "word": "海,"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 49.78,
+      "end": 51.04,
+      "text": "已攻入凡间陆地。",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 49.78,
+          "end": 49.86,
+          "word": "已"
+        },
+        {
+          "start": 49.86,
+          "end": 50.02,
+          "word": "攻"
+        },
+        {
+          "start": 50.02,
+          "end": 50.16,
+          "word": "入"
+        },
+        {
+          "start": 50.16,
+          "end": 50.4,
+          "word": "凡"
+        },
+        {
+          "start": 50.4,
+          "end": 50.5,
+          "word": "间"
+        },
+        {
+          "start": 50.5,
+          "end": 50.68,
+          "word": "陆"
+        },
+        {
+          "start": 50.68,
+          "end": 51.04,
+          "word": "地。"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 51.6,
+      "end": 53.34,
+      "text": "而据王左使调查得知,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 51.6,
+          "end": 51.72,
+          "word": "而"
+        },
+        {
+          "start": 51.72,
+          "end": 51.86,
+          "word": "据"
+        },
+        {
+          "start": 51.86,
+          "end": 52.06,
+          "word": "王"
+        },
+        {
+          "start": 52.06,
+          "end": 52.26,
+          "word": "左"
+        },
+        {
+          "start": 52.26,
+          "end": 52.4,
+          "word": "使"
+        },
+        {
+          "start": 52.4,
+          "end": 52.62,
+          "word": "调"
+        },
+        {
+          "start": 52.62,
+          "end": 52.72,
+          "word": "查"
+        },
+        {
+          "start": 52.72,
+          "end": 52.96,
+          "word": "得"
+        },
+        {
+          "start": 52.96,
+          "end": 53.34,
+          "word": "知,"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 53.68,
+      "end": 55.26,
+      "text": "敌方神庭清朝而出,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 53.68,
+          "end": 53.88,
+          "word": "敌"
+        },
+        {
+          "start": 53.88,
+          "end": 54.0,
+          "word": "方"
+        },
+        {
+          "start": 54.0,
+          "end": 54.24,
+          "word": "神"
+        },
+        {
+          "start": 54.24,
+          "end": 54.34,
+          "word": "庭"
+        },
+        {
+          "start": 54.34,
+          "end": 54.66,
+          "word": "清"
+        },
+        {
+          "start": 54.66,
+          "end": 54.78,
+          "word": "朝"
+        },
+        {
+          "start": 54.78,
+          "end": 55.08,
+          "word": "而"
+        },
+        {
+          "start": 55.08,
+          "end": 55.26,
+          "word": "出,"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 55.52,
+      "end": 56.16,
+      "text": "疏于防范。",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 55.52,
+          "end": 55.6,
+          "word": "疏"
+        },
+        {
+          "start": 55.6,
+          "end": 55.72,
+          "word": "于"
+        },
+        {
+          "start": 55.72,
+          "end": 56.04,
+          "word": "防"
+        },
+        {
+          "start": 56.04,
+          "end": 56.16,
+          "word": "范。"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 56.64,
+      "end": 58.44,
+      "text": "我派出神将突入敌阵,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 56.64,
+          "end": 56.78,
+          "word": "我"
+        },
+        {
+          "start": 56.78,
+          "end": 56.94,
+          "word": "派"
+        },
+        {
+          "start": 56.94,
+          "end": 57.12,
+          "word": "出"
+        },
+        {
+          "start": 57.12,
+          "end": 57.36,
+          "word": "神"
+        },
+        {
+          "start": 57.36,
+          "end": 57.5,
+          "word": "将"
+        },
+        {
+          "start": 57.5,
+          "end": 57.76,
+          "word": "突"
+        },
+        {
+          "start": 57.76,
+          "end": 57.9,
+          "word": "入"
+        },
+        {
+          "start": 57.9,
+          "end": 58.12,
+          "word": "敌"
+        },
+        {
+          "start": 58.12,
+          "end": 58.44,
+          "word": "阵,"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 58.78,
+      "end": 59.82,
+      "text": "现已占其都城,",
+      "avg_logprob": -0.269,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 58.78,
+          "end": 58.94,
+          "word": "现"
+        },
+        {
+          "start": 58.94,
+          "end": 59.06,
+          "word": "已"
+        },
+        {
+          "start": 59.06,
+          "end": 59.22,
+          "word": "占"
+        },
+        {
+          "start": 59.22,
+          "end": 59.36,
+          "word": "其"
+        },
+        {
+          "start": 59.36,
+          "end": 59.62,
+          "word": "都"
+        },
+        {
+          "start": 59.62,
+          "end": 59.82,
+          "word": "城,"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 61.42,
+      "end": 62.82,
+      "text": "而我派出神将攻入敌阵。",
+      "avg_logprob": -1.356,
+      "no_speech_prob": 0.597,
+      "words": [
+        {
+          "start": 61.42,
+          "end": 62.82,
+          "word": "而"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "我"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "派"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "出"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "神"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "将"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "攻"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "入"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "敌"
+        },
+        {
+          "start": 62.82,
+          "end": 62.82,
+          "word": "阵。"
+        }
+      ]
+    }
+  ]
+}

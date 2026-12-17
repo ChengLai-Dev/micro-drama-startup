@@ -1,0 +1,701 @@
+{
+  "ep": 23,
+  "source": "第23集.mp4",
+  "duration": 61.46,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.76,
+      "end": 4.4,
+      "text": "哎,北总,所有的数据都在这儿,请您公布。",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.012,
+      "words": [
+        {
+          "start": 0.76,
+          "end": 1.12,
+          "word": "哎,"
+        },
+        {
+          "start": 1.74,
+          "end": 1.78,
+          "word": "北"
+        },
+        {
+          "start": 1.78,
+          "end": 2.16,
+          "word": "总,"
+        },
+        {
+          "start": 2.4,
+          "end": 2.58,
+          "word": "所有"
+        },
+        {
+          "start": 2.58,
+          "end": 2.74,
+          "word": "的"
+        },
+        {
+          "start": 2.74,
+          "end": 2.82,
+          "word": "数"
+        },
+        {
+          "start": 2.82,
+          "end": 2.84,
+          "word": "据"
+        },
+        {
+          "start": 2.84,
+          "end": 2.98,
+          "word": "都"
+        },
+        {
+          "start": 2.98,
+          "end": 3.1,
+          "word": "在"
+        },
+        {
+          "start": 3.1,
+          "end": 3.28,
+          "word": "这"
+        },
+        {
+          "start": 3.28,
+          "end": 3.4,
+          "word": "儿,"
+        },
+        {
+          "start": 3.62,
+          "end": 3.74,
+          "word": "请"
+        },
+        {
+          "start": 3.74,
+          "end": 3.88,
+          "word": "您"
+        },
+        {
+          "start": 3.88,
+          "end": 4.02,
+          "word": "公"
+        },
+        {
+          "start": 4.02,
+          "end": 4.4,
+          "word": "布。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.56,
+      "end": 6.28,
+      "text": "我姓林,叫我林北吧。",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.012,
+      "words": [
+        {
+          "start": 4.56,
+          "end": 4.7,
+          "word": "我"
+        },
+        {
+          "start": 4.7,
+          "end": 4.82,
+          "word": "姓"
+        },
+        {
+          "start": 4.82,
+          "end": 5.16,
+          "word": "林,"
+        },
+        {
+          "start": 5.46,
+          "end": 5.56,
+          "word": "叫"
+        },
+        {
+          "start": 5.56,
+          "end": 5.64,
+          "word": "我"
+        },
+        {
+          "start": 5.64,
+          "end": 5.76,
+          "word": "林"
+        },
+        {
+          "start": 5.76,
+          "end": 5.88,
+          "word": "北"
+        },
+        {
+          "start": 5.88,
+          "end": 6.28,
+          "word": "吧。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.5,
+      "end": 9.74,
+      "text": "哦,那就是林总,二位坐。",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.012,
+      "words": [
+        {
+          "start": 7.5,
+          "end": 7.86,
+          "word": "哦,"
+        },
+        {
+          "start": 8.32,
+          "end": 8.5,
+          "word": "那"
+        },
+        {
+          "start": 8.5,
+          "end": 8.62,
+          "word": "就是"
+        },
+        {
+          "start": 8.62,
+          "end": 8.8,
+          "word": "林"
+        },
+        {
+          "start": 8.8,
+          "end": 9.06,
+          "word": "总,"
+        },
+        {
+          "start": 9.24,
+          "end": 9.36,
+          "word": "二"
+        },
+        {
+          "start": 9.36,
+          "end": 9.44,
+          "word": "位"
+        },
+        {
+          "start": 9.44,
+          "end": 9.74,
+          "word": "坐。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.14,
+      "end": 11.0,
+      "text": "来,请。",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.012,
+      "words": [
+        {
+          "start": 10.14,
+          "end": 10.28,
+          "word": "来,"
+        },
+        {
+          "start": 10.36,
+          "end": 11.0,
+          "word": "请。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 16.98,
+      "end": 18.4,
+      "text": "主﹔主位。",
+      "avg_logprob": -0.335,
+      "no_speech_prob": 0.012,
+      "words": [
+        {
+          "start": 16.98,
+          "end": 17.34,
+          "word": "主"
+        },
+        {
+          "start": 17.34,
+          "end": 17.7,
+          "word": "﹔"
+        },
+        {
+          "start": 17.7,
+          "end": 17.98,
+          "word": "主"
+        },
+        {
+          "start": 17.98,
+          "end": 18.4,
+          "word": "位。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 31.14,
+      "end": 33.6,
+      "text": "哎,先谈项目。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 31.14,
+          "end": 31.56,
+          "word": "哎,"
+        },
+        {
+          "start": 32.7,
+          "end": 32.76,
+          "word": "先"
+        },
+        {
+          "start": 32.76,
+          "end": 32.86,
+          "word": "谈"
+        },
+        {
+          "start": 32.86,
+          "end": 33.08,
+          "word": "项"
+        },
+        {
+          "start": 33.08,
+          "end": 33.6,
+          "word": "目。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 33.74,
+      "end": 34.72,
+      "text": "就一会儿再改。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 33.74,
+          "end": 33.92,
+          "word": "就"
+        },
+        {
+          "start": 33.92,
+          "end": 34.04,
+          "word": "一"
+        },
+        {
+          "start": 34.04,
+          "end": 34.14,
+          "word": "会"
+        },
+        {
+          "start": 34.14,
+          "end": 34.14,
+          "word": "儿"
+        },
+        {
+          "start": 34.14,
+          "end": 34.34,
+          "word": "再"
+        },
+        {
+          "start": 34.34,
+          "end": 34.72,
+          "word": "改。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 39.92,
+      "end": 41.0,
+      "text": "先谈项目吧。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 39.92,
+          "end": 40.06,
+          "word": "先"
+        },
+        {
+          "start": 40.06,
+          "end": 40.16,
+          "word": "谈"
+        },
+        {
+          "start": 40.16,
+          "end": 40.42,
+          "word": "项"
+        },
+        {
+          "start": 40.42,
+          "end": 40.5,
+          "word": "目"
+        },
+        {
+          "start": 40.5,
+          "end": 41.0,
+          "word": "吧。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 41.54,
+      "end": 42.2,
+      "text": "好好好。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 41.54,
+          "end": 41.56,
+          "word": "好好"
+        },
+        {
+          "start": 41.56,
+          "end": 42.2,
+          "word": "好。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 42.84,
+      "end": 44.02,
+      "text": "呃,苏经理,别站着。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 42.84,
+          "end": 42.96,
+          "word": "呃,"
+        },
+        {
+          "start": 42.96,
+          "end": 43.02,
+          "word": "苏"
+        },
+        {
+          "start": 43.02,
+          "end": 43.18,
+          "word": "经"
+        },
+        {
+          "start": 43.18,
+          "end": 43.34,
+          "word": "理,"
+        },
+        {
+          "start": 43.58,
+          "end": 43.64,
+          "word": "别"
+        },
+        {
+          "start": 43.64,
+          "end": 43.86,
+          "word": "站"
+        },
+        {
+          "start": 43.86,
+          "end": 44.02,
+          "word": "着。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 44.22,
+      "end": 46.02,
+      "text": "你不是准备了品牌项目吗?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 44.22,
+          "end": 44.38,
+          "word": "你"
+        },
+        {
+          "start": 44.38,
+          "end": 44.76,
+          "word": "不是"
+        },
+        {
+          "start": 44.76,
+          "end": 45.0,
+          "word": "准"
+        },
+        {
+          "start": 45.0,
+          "end": 45.08,
+          "word": "备"
+        },
+        {
+          "start": 45.08,
+          "end": 45.18,
+          "word": "了"
+        },
+        {
+          "start": 45.18,
+          "end": 45.36,
+          "word": "品"
+        },
+        {
+          "start": 45.36,
+          "end": 45.44,
+          "word": "牌"
+        },
+        {
+          "start": 45.44,
+          "end": 45.7,
+          "word": "项"
+        },
+        {
+          "start": 45.7,
+          "end": 45.9,
+          "word": "目"
+        },
+        {
+          "start": 45.9,
+          "end": 46.02,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 46.06,
+      "end": 48.0,
+      "text": "林总今晚就是来审项目的。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 46.06,
+          "end": 46.28,
+          "word": "林"
+        },
+        {
+          "start": 46.28,
+          "end": 46.46,
+          "word": "总"
+        },
+        {
+          "start": 46.46,
+          "end": 46.72,
+          "word": "今"
+        },
+        {
+          "start": 46.72,
+          "end": 46.98,
+          "word": "晚"
+        },
+        {
+          "start": 46.98,
+          "end": 47.26,
+          "word": "就是"
+        },
+        {
+          "start": 47.26,
+          "end": 47.42,
+          "word": "来"
+        },
+        {
+          "start": 47.42,
+          "end": 47.54,
+          "word": "审"
+        },
+        {
+          "start": 47.54,
+          "end": 47.76,
+          "word": "项"
+        },
+        {
+          "start": 47.76,
+          "end": 47.84,
+          "word": "目"
+        },
+        {
+          "start": 47.84,
+          "end": 48.0,
+          "word": "的。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 48.0,
+      "end": 49.86,
+      "text": "北城的核心高层。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 48.0,
+          "end": 48.42,
+          "word": "北"
+        },
+        {
+          "start": 48.42,
+          "end": 48.58,
+          "word": "城"
+        },
+        {
+          "start": 48.58,
+          "end": 48.88,
+          "word": "的"
+        },
+        {
+          "start": 48.88,
+          "end": 49.12,
+          "word": "核"
+        },
+        {
+          "start": 49.12,
+          "end": 49.28,
+          "word": "心"
+        },
+        {
+          "start": 49.28,
+          "end": 49.66,
+          "word": "高"
+        },
+        {
+          "start": 49.66,
+          "end": 49.86,
+          "word": "层。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 51.06,
+      "end": 51.9,
+      "text": "是﹔",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 51.06,
+          "end": 51.48,
+          "word": "是"
+        },
+        {
+          "start": 51.48,
+          "end": 51.9,
+          "word": "﹔"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 51.9,
+      "end": 54.06,
+      "text": "林﹔林北?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 51.9,
+          "end": 52.4,
+          "word": "林"
+        },
+        {
+          "start": 52.4,
+          "end": 53.3,
+          "word": "﹔"
+        },
+        {
+          "start": 53.3,
+          "end": 53.76,
+          "word": "林"
+        },
+        {
+          "start": 53.76,
+          "end": 54.06,
+          "word": "北?"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 55.22,
+      "end": 56.18,
+      "text": "怎么会是你?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 55.22,
+          "end": 55.46,
+          "word": "怎么"
+        },
+        {
+          "start": 55.46,
+          "end": 55.62,
+          "word": "会"
+        },
+        {
+          "start": 55.62,
+          "end": 55.78,
+          "word": "是"
+        },
+        {
+          "start": 55.78,
+          "end": 56.18,
+          "word": "你?"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 60.74,
+      "end": 61.08,
+      "text": "中文字幕组",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.949,
+      "words": [
+        {
+          "start": 60.74,
+          "end": 60.88,
+          "word": "中"
+        },
+        {
+          "start": 60.88,
+          "end": 61.02,
+          "word": "文"
+        },
+        {
+          "start": 61.02,
+          "end": 61.02,
+          "word": "字"
+        },
+        {
+          "start": 61.02,
+          "end": 61.04,
+          "word": "幕"
+        },
+        {
+          "start": 61.04,
+          "end": 61.08,
+          "word": "组"
+        }
+      ]
+    }
+  ]
+}

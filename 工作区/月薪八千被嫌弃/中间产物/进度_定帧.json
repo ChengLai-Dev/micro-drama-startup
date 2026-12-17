@@ -1,0 +1,83 @@
+{
+  "stage": "阶段4 定帧与EDL",
+  "done": true,
+  "updated": "2026-12-16 02:30:18",
+  "edl": "中间产物/EDL_决策.json",
+  "segment_count": 68,
+  "total_frames": 6734,
+  "total_s": 269.36,
+  "N_count": 60,
+  "O_count": 8,
+  "self_check": "中间产物/EDL自检.json",
+  "self_check_passed": true,
+  "O_frames": {
+    "O001": {
+      "ep": 1,
+      "start": 1330,
+      "end_excl": 1513,
+      "frames": 183
+    },
+    "O002": {
+      "ep": 1,
+      "start": 3010,
+      "end_excl": 3154,
+      "frames": 144
+    },
+    "O003": {
+      "ep": 2,
+      "start": 1278,
+      "end_excl": 1476,
+      "frames": 198
+    },
+    "O004": {
+      "ep": 7,
+      "start": 151,
+      "end_excl": 359,
+      "frames": 208
+    },
+    "O005": {
+      "ep": 10,
+      "start": 1967,
+      "end_excl": 2134,
+      "frames": 167
+    },
+    "O006": {
+      "ep": 12,
+      "start": 1313,
+      "end_excl": 1508,
+      "frames": 195
+    },
+    "O007": {
+      "ep": 22,
+      "start": 1200,
+      "end_excl": 1467,
+      "frames": 267
+    },
+    "O008": {
+      "ep": 23,
+      "start": 1324,
+      "end_excl": 1413,
+      "frames": 89
+    }
+  },
+  "tiles": [
+    "中间产物/定帧/O001_in_tile.jpg",
+    "中间产物/定帧/O001_out_tile.jpg",
+    "中间产物/定帧/O002_in_tile.jpg",
+    "中间产物/定帧/O002_out_tile.jpg",
+    "中间产物/定帧/O003_in_tile.jpg",
+    "中间产物/定帧/O003_out_tile.jpg",
+    "中间产物/定帧/O004_in_tile.jpg",
+    "中间产物/定帧/O004_out_tile.jpg",
+    "中间产物/定帧/O005_in_tile.jpg",
+    "中间产物/定帧/O005_out_tile.jpg",
+    "中间产物/定帧/O006_in_tile.jpg",
+    "中间产物/定帧/O006_out_tile.jpg",
+    "中间产物/定帧/O007_in_tile.jpg",
+    "中间产物/定帧/O007_out_tile.jpg",
+    "中间产物/定帧/O008_in_tile.jpg",
+    "中间产物/定帧/O008_out_tile.jpg"
+  ],
+  "tri_proof_table": "中间产物/定帧/O段三证表.md",
+  "pending": "阶段5 合成审核片（python script\\阶段5_合成.py --encoder x264）；阶段7 全帧机检待用户明确放行后执行"
+}

@@ -1,0 +1,551 @@
+{
+  "ep": 28,
+  "source": "第28集.mp4",
+  "duration": 60.223,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 9.34,
+      "end": 10.06,
+      "text": "【 】",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.026,
+      "words": [
+        {
+          "start": 9.34,
+          "end": 9.7,
+          "word": "【"
+        },
+        {
+          "start": 9.7,
+          "end": 10.06,
+          "word": " 】"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 17.22,
+      "end": 18.68,
+      "text": "苏婉 删帖了?",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.026,
+      "words": [
+        {
+          "start": 17.22,
+          "end": 17.58,
+          "word": "苏"
+        },
+        {
+          "start": 17.58,
+          "end": 17.86,
+          "word": "婉"
+        },
+        {
+          "start": 18.08,
+          "end": 18.16,
+          "word": " 删"
+        },
+        {
+          "start": 18.16,
+          "end": 18.3,
+          "word": "帖"
+        },
+        {
+          "start": 18.3,
+          "end": 18.68,
+          "word": "了?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 18.92,
+      "end": 20.56,
+      "text": "是不是那个月薪八千的有什么来头?",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.026,
+      "words": [
+        {
+          "start": 18.92,
+          "end": 19.06,
+          "word": "是不是"
+        },
+        {
+          "start": 19.06,
+          "end": 19.28,
+          "word": "那个"
+        },
+        {
+          "start": 19.28,
+          "end": 19.46,
+          "word": "月"
+        },
+        {
+          "start": 19.46,
+          "end": 19.58,
+          "word": "薪"
+        },
+        {
+          "start": 19.58,
+          "end": 19.76,
+          "word": "八"
+        },
+        {
+          "start": 19.76,
+          "end": 19.8,
+          "word": "千"
+        },
+        {
+          "start": 19.8,
+          "end": 19.96,
+          "word": "的"
+        },
+        {
+          "start": 19.96,
+          "end": 20.04,
+          "word": "有"
+        },
+        {
+          "start": 20.04,
+          "end": 20.14,
+          "word": "什么"
+        },
+        {
+          "start": 20.14,
+          "end": 20.38,
+          "word": "来"
+        },
+        {
+          "start": 20.38,
+          "end": 20.56,
+          "word": "头?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 20.84,
+      "end": 21.9,
+      "text": "付款记录都出来了",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.026,
+      "words": [
+        {
+          "start": 20.84,
+          "end": 21.02,
+          "word": "付"
+        },
+        {
+          "start": 21.02,
+          "end": 21.12,
+          "word": "款"
+        },
+        {
+          "start": 21.12,
+          "end": 21.3,
+          "word": "记"
+        },
+        {
+          "start": 21.3,
+          "end": 21.34,
+          "word": "录"
+        },
+        {
+          "start": 21.34,
+          "end": 21.54,
+          "word": "都"
+        },
+        {
+          "start": 21.54,
+          "end": 21.7,
+          "word": "出"
+        },
+        {
+          "start": 21.7,
+          "end": 21.9,
+          "word": "来了"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 21.9,
+      "end": 24.0,
+      "text": "你现在才删 真有反转啊",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.026,
+      "words": [
+        {
+          "start": 21.9,
+          "end": 22.12,
+          "word": "你"
+        },
+        {
+          "start": 22.12,
+          "end": 22.38,
+          "word": "现在"
+        },
+        {
+          "start": 22.38,
+          "end": 22.6,
+          "word": "才"
+        },
+        {
+          "start": 22.6,
+          "end": 22.78,
+          "word": "删"
+        },
+        {
+          "start": 23.06,
+          "end": 23.16,
+          "word": " 真"
+        },
+        {
+          "start": 23.16,
+          "end": 23.3,
+          "word": "有"
+        },
+        {
+          "start": 23.3,
+          "end": 23.5,
+          "word": "反"
+        },
+        {
+          "start": 23.5,
+          "end": 23.58,
+          "word": "转"
+        },
+        {
+          "start": 23.58,
+          "end": 24.0,
+          "word": "啊"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 29.56,
+      "end": 36.32,
+      "text": "【 】",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 29.56,
+          "end": 30.0,
+          "word": "【"
+        },
+        {
+          "start": 36.24,
+          "end": 36.32,
+          "word": " 】"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 39.94,
+      "end": 42.22,
+      "text": "林北 今晚人多",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 39.94,
+          "end": 40.38,
+          "word": "林"
+        },
+        {
+          "start": 40.38,
+          "end": 40.78,
+          "word": "北"
+        },
+        {
+          "start": 41.24,
+          "end": 41.46,
+          "word": " 今"
+        },
+        {
+          "start": 41.46,
+          "end": 41.54,
+          "word": "晚"
+        },
+        {
+          "start": 41.54,
+          "end": 41.72,
+          "word": "人"
+        },
+        {
+          "start": 41.72,
+          "end": 42.22,
+          "word": "多"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 42.22,
+      "end": 44.0,
+      "text": "有些话不方便说",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 42.22,
+          "end": 42.62,
+          "word": "有"
+        },
+        {
+          "start": 42.62,
+          "end": 42.74,
+          "word": "些"
+        },
+        {
+          "start": 42.74,
+          "end": 42.86,
+          "word": "话"
+        },
+        {
+          "start": 42.86,
+          "end": 43.08,
+          "word": "不"
+        },
+        {
+          "start": 43.08,
+          "end": 43.24,
+          "word": "方"
+        },
+        {
+          "start": 43.24,
+          "end": 43.34,
+          "word": "便"
+        },
+        {
+          "start": 43.34,
+          "end": 44.0,
+          "word": "说"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 44.0,
+      "end": 45.68,
+      "text": "以前的事都过去了",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 44.0,
+          "end": 44.62,
+          "word": "以前"
+        },
+        {
+          "start": 44.62,
+          "end": 44.8,
+          "word": "的"
+        },
+        {
+          "start": 44.8,
+          "end": 44.86,
+          "word": "事"
+        },
+        {
+          "start": 44.86,
+          "end": 45.08,
+          "word": "都"
+        },
+        {
+          "start": 45.08,
+          "end": 45.28,
+          "word": "过"
+        },
+        {
+          "start": 45.28,
+          "end": 45.68,
+          "word": "去了"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 45.68,
+      "end": 47.9,
+      "text": "我们单独聊聊吧",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 45.68,
+          "end": 46.34,
+          "word": "我们"
+        },
+        {
+          "start": 46.34,
+          "end": 46.54,
+          "word": "单"
+        },
+        {
+          "start": 46.54,
+          "end": 46.62,
+          "word": "独"
+        },
+        {
+          "start": 46.62,
+          "end": 46.74,
+          "word": "聊"
+        },
+        {
+          "start": 46.74,
+          "end": 46.92,
+          "word": "聊"
+        },
+        {
+          "start": 46.92,
+          "end": 47.9,
+          "word": "吧"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 49.88,
+      "end": 51.82,
+      "text": "他把我拉黑了",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 49.88,
+          "end": 50.32,
+          "word": "他"
+        },
+        {
+          "start": 50.32,
+          "end": 50.46,
+          "word": "把"
+        },
+        {
+          "start": 50.46,
+          "end": 50.62,
+          "word": "我"
+        },
+        {
+          "start": 50.62,
+          "end": 50.84,
+          "word": "拉"
+        },
+        {
+          "start": 50.84,
+          "end": 51.08,
+          "word": "黑"
+        },
+        {
+          "start": 51.08,
+          "end": 51.82,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 51.82,
+      "end": 53.32,
+      "text": "你 你 你 你",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 51.82,
+          "end": 52.44,
+          "word": "你"
+        },
+        {
+          "start": 52.44,
+          "end": 52.5,
+          "word": " 你"
+        },
+        {
+          "start": 52.5,
+          "end": 53.32,
+          "word": " 你"
+        },
+        {
+          "start": 53.32,
+          "end": 53.32,
+          "word": " 你"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 56.98,
+      "end": 58.5,
+      "text": "联系上林总了吗?",
+      "avg_logprob": -0.291,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 56.98,
+          "end": 57.42,
+          "word": "联"
+        },
+        {
+          "start": 57.42,
+          "end": 57.6,
+          "word": "系"
+        },
+        {
+          "start": 57.6,
+          "end": 57.72,
+          "word": "上"
+        },
+        {
+          "start": 57.72,
+          "end": 57.92,
+          "word": "林"
+        },
+        {
+          "start": 57.92,
+          "end": 58.0,
+          "word": "总"
+        },
+        {
+          "start": 58.0,
+          "end": 58.18,
+          "word": "了"
+        },
+        {
+          "start": 58.18,
+          "end": 58.5,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 59.94,
+      "end": 60.2,
+      "text": "【 】",
+      "avg_logprob": -0.298,
+      "no_speech_prob": 0.842,
+      "words": [
+        {
+          "start": 59.94,
+          "end": 60.02,
+          "word": "【"
+        },
+        {
+          "start": 60.16,
+          "end": 60.2,
+          "word": " 】"
+        }
+      ]
+    }
+  ]
+}

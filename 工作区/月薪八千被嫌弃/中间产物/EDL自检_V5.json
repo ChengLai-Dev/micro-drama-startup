@@ -1,0 +1,49 @@
+{
+  "passed": true,
+  "version": "V5",
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "segment_count": 66,
+    "N_count": 52,
+    "O_count": 14,
+    "out_start_contiguous": true,
+    "sum_frames": 6887,
+    "total_frames": 6887,
+    "total_s": 275.48,
+    "N_frames": 4644,
+    "O_frames": 2243,
+    "O_total_s": 89.72,
+    "O_share": 0.3257,
+    "last_segment": "O014 ep23",
+    "N_frames_all_ge_need": true,
+    "trim_wav_all_exist": true,
+    "O_entry_le_subtitle": true,
+    "O_all_same_as_V3": true,
+    "sources_in_ep_range": true,
+    "zero_source_overlap_all": true,
+    "overlaps": [],
+    "N002_source": "ep01 f1513–1588 (75fr)",
+    "N002_contiguous_after_O001_end_1513": true,
+    "other_65_segments_identical_to_V4": true,
+    "changed_segments": [],
+    "delta_frames_vs_V4": 0,
+    "N002_old_source": {
+      "ep": 1,
+      "start_frame": 1523,
+      "end_frame_excl": 1598
+    },
+    "N002_shot_frames": [
+      [
+        38,
+        1513,
+        1559
+      ],
+      [
+        39,
+        1559,
+        1588
+      ]
+    ]
+  }
+}

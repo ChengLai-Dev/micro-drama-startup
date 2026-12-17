@@ -1,0 +1,241 @@
+{
+  "start": "2026-12-16 01:36:20",
+  "refs_done": "2026-12-16 01:36:55",
+  "stage2a_start": "2026-12-16 01:38:00",
+  "stages": {
+    "读references+环境检查": {
+      "start": "01:36:20",
+      "end": "01:36:55"
+    },
+    "阶段2a观片笔记": {
+      "start": "01:38:00",
+      "budget_min": 10,
+      "status": "done",
+      "end": "01:49:49",
+      "elapsed_min": 11.8,
+      "notes": "6份均<=120行，已核对"
+    },
+    "阶段2b全局理解": {
+      "start": "01:50:00",
+      "budget_min": 6,
+      "status": "done",
+      "end": "01:54:04",
+      "elapsed_min": 4.1,
+      "lines": 107
+    },
+    "阶段3.5方向稿": {
+      "start": "01:54:15",
+      "budget_min": 3,
+      "status": "waiting_user",
+      "end": "01:56:37",
+      "elapsed_min": 2.4,
+      "lines": 26,
+      "user_approval": {
+        "time": "01:59:20",
+        "quote": "按你觉得好的来就行"
+      }
+    },
+    "阶段3全篇解说词": {
+      "start": "01:59:20",
+      "budget_min": 9,
+      "status": "done",
+      "end": "02:09:48",
+      "elapsed_min": 10.5,
+      "sentences": 60,
+      "o_points": 8
+    },
+    "阶段5_TTS生成+裁剪": {
+      "start": "02:09:48",
+      "end": "02:10:21",
+      "elapsed_min": 0.6,
+      "status": "done",
+      "trim_total_s": 186.5,
+      "cps": 5.3
+    },
+    "阶段4定帧+EDL": {
+      "start": "02:10:35",
+      "budget_min": 4,
+      "status": "done",
+      "end": "02:32:14",
+      "elapsed_min": 20.9,
+      "note": "EDL 68段/6734帧/269.36s，三证表已落盘"
+    },
+    "阶段5_合成+自检": {
+      "start": "02:32:20",
+      "end": "02:36:01",
+      "elapsed_min": 2.8,
+      "status": "done",
+      "note": "x264首次合成发现长字幕裁切，已改自适应拆行并重合成；最大字幕宽936px；自检通过",
+      "user_gate": "waiting_user_review"
+    },
+    "二轮改词V2": {
+      "start": "03:00:20",
+      "budget_min": 20,
+      "status": "done",
+      "feedback": "原声偏少调高比例；删除二百多人跟骂到电话响之间的伪悬念衔接",
+      "word_end": "03:03:39",
+      "n": 53,
+      "o": 13,
+      "end": "03:03:39",
+      "elapsed_min": 3.3
+    },
+    "二轮TTS_V2": {
+      "start": "03:03:39",
+      "end": "03:04:04",
+      "elapsed_min": 0.4,
+      "status": "done",
+      "trim_total_s": 165.2
+    },
+    "二轮定帧EDL_V2": {
+      "start": "03:04:10",
+      "status": "done",
+      "end": "03:24:45",
+      "elapsed_min": 20.6,
+      "note": "66段/6819帧/272.76s；O 13处85.64s占31.4%；EDL自检passed"
+    },
+    "二轮合成V2": {
+      "start": "03:25:06",
+      "end": "03:25:47",
+      "elapsed_min": 0.7,
+      "status": "done",
+      "note": "审核片_V2.mp4；自检frames_match=true；总长272.76s"
+    },
+    "二轮审核说明V2": {
+      "end": "03:27:14",
+      "status": "done"
+    },
+    "三轮改词V3": {
+      "start": "12:20:44",
+      "status": "done",
+      "feedback": "保留电话段但只用四亿合同做身份反差；9-10改直白对照；兄弟段换场到公司并交代兄弟看朋友圈，拟用ep02 47-50原声让她当场社死",
+      "end": "12:23:21",
+      "n": 54,
+      "o": 14,
+      "note": "电话段仅作身份反差；9-10改直白对照；兄弟段换场+赵刚原声ep02 47-50"
+    },
+    "三轮定帧EDL_V3": {
+      "start": "12:23:21",
+      "end": "12:42:10",
+      "status": "done",
+      "note": "68段/6969帧/278.76s；O 14处89.72s占32.2%；N008与O003重叠已改N008 ep02 412-493，零重叠；自检passed"
+    },
+    "三轮合成V3": {
+      "start": "12:42:10",
+      "end": "12:43:03",
+      "elapsed_min": 0.9,
+      "status": "done",
+      "note": "审核片_V3.mp4，自检frames_match=true"
+    },
+    "阶段7审核": {
+      "start": "2026-12-16 13:02:28",
+      "status": "done",
+      "note": "两份审核FAIL（3+6条must_fix）",
+      "detail": {
+        "bug_review": "FAIL/3 must_fix",
+        "fresh_review": "FAIL/6 must_fix",
+        "qc_v3_test": "exit=0(111s) 脚本已建"
+      },
+      "end": "13:08:10"
+    },
+    "阶段7回改V4": {
+      "start": "13:05:02",
+      "end": "13:08:10",
+      "status": "done",
+      "note": "52句+14O；两份must_fix全改，加用户13–14句；批检人名0"
+    },
+    "阶段7_TTS_V4": {
+      "start": "13:08:10",
+      "end": "13:08:45",
+      "status": "done",
+      "trim_total_s": 164.2
+    },
+    "阶段7_EDL_V4": {
+      "start": "13:08:45",
+      "end": "13:14:00",
+      "status": "done",
+      "note": "66段(52N+14O) 6887帧 275.48s；O 2243帧占32.6%；EDL自检passed"
+    },
+    "阶段7_合成看片版V4": {
+      "start": "13:14:10",
+      "end": "13:14:56",
+      "status": "done",
+      "note": "看片版_V4.mp4 frames_match=true"
+    },
+    "阶段7_全帧机检": {
+      "start": "13:15:00",
+      "end": "13:20:03",
+      "status": "done",
+      "note": "脚本步骤8_机检关卡.py exit=0，115.0s；首轮N045静态镜头判据误报已修窗口argmin复核"
+    },
+    "阶段7_审核复核": {
+      "end": "13:17:15",
+      "status": "done",
+      "note": "基本漏洞审复核PASS 3/3；fresh评审复核PASS 6/6+13-14 fixed"
+    },
+    "阶段7_验收报告": {
+      "end": "2026-12-16 13:22:13",
+      "status": "done",
+      "note": "验收报告_看片版_V4.md、已知弱点清单_V4.md、短镜头人工裁定_V4.json"
+    },
+    "阶段7后_用户9s反馈_V5": {
+      "start": "13:35:00",
+      "end": "2026-12-16 13:39:21",
+      "status": "done",
+      "note": "N002改ep01 f1513-1588接O001尾f1512连续；看片版_V5.mp4 6887帧/275.48s；机检看片版_V5.json exit=0(124.5s)；9s抽帧目视连续"
+    },
+    "阶段8_去字幕STTNdet": {
+      "start": "14:11:17",
+      "end": "14:34:27",
+      "elapsed_min": 23.2,
+      "status": "done",
+      "note": "CUDA/NVENC；15x15x2宽掩码固定窗y1260-1560；6887帧；输出中间产物/发布版_去字幕_视频.mp4"
+    },
+    "阶段8_发布版合成TimeBack": {
+      "start": "14:35:00",
+      "end": "14:55:37",
+      "status": "done",
+      "note": "发布版_V5_TimeBack.mp4；单轨ASS 140事件；TimeBack剪映缓存；BGM -28.09dBFS(加O duck -29.76)；O013停乐/O014收乐数字静音；clip0"
+    },
+    "阶段8_发布版复检": {
+      "end": "14:55:37",
+      "status": "done",
+      "note": "审核/发布版复检_V5.json passed exit=0；残留0帧；单轨/宽度/O覆盖/响度差2.11dB/转写fail0"
+    },
+    "发布版V6_修正": {
+      "start": "15:00:00",
+      "end": "2026-12-16 17:46:00",
+      "status": "done",
+      "note": "STTN掩码v4(threshold225+行bbox)最终去字幕+3段残字补丁；发布版_V6_TimeBack；BGM仅O013停乐其余全开；发布版复检V6 PASS exit0"
+    },
+    "用户退回V6残影_V7重制": {
+      "start": "18:50:00",
+      "end": "2026-12-16 19:27:50",
+      "status": "done",
+      "note": "子Agent先硬样本小样后全片重制V7母带(约35min)；主Agent重封装合成79.2s+复检78.5s exit0；发布版_V7_TimeBack.mp4 6887帧/275.48s"
+    },
+    "V8片尾CTA字卡": {
+      "end": "2026-12-16 22:10:12",
+      "status": "done",
+      "note": "按用户改：去顶部金线；片尾字卡1.4s→5.0s(125帧)；V8共7012帧/280.48s；CTA时长规则已写入AGENTS规则21/阶段8与ref06",
+      "bgm_trim": {
+        "end": "2026-12-16 22:22:01",
+        "note": "按用户删Time Back前12s近无声前奏，从原曲12.0s开始；重混V7+V8并重跑复检exit0；V8 7012帧/280.48s"
+      }
+    },
+    "去字幕_STTN_通用版": {
+      "end": "2026-12-16 22:50:16",
+      "status": "done",
+      "note": "tools\\去字幕_STTN_通用.py + 配置模板 + 字幕带标定.py + 使用说明.md；掩码与原V5在7张硬样本diff=0px；小样模式GPU推理通过；标定工具ep01结果band1347-1444/h66px，接近手工标定"
+    },
+    "片尾CTA字卡模板": {
+      "end": "2026-12-16 23:48:17",
+      "status": "done",
+      "note": "tools\\工具_片尾CTA字卡.py（默认红果短剧搜/别名/观看完整版，5s，自适应分辨率帧率，自动追帧自检）；V7→模板输出 card 与原V8逐像素一致(max_diff=0)、7012帧/280.48s、frames_match=true；720x1280/30fps无音轨合成clip测试通过；已写入AGENTS规则21/24/阶段8/通用工具清单与ref06"
+    }
+  },
+  "user_gate": "release_v8_cta_ready",
+  "user_approval_stage6": {
+    "time": "2026-12-16 12:44 左右",
+    "quote": "好吧这一版我先过了，接下来你用审核agent去审核一下硬性缺陷和文案的问题吧"
+  }
+}

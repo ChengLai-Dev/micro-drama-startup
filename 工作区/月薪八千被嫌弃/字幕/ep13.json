@@ -1,0 +1,1436 @@
+{
+  "ep": 13,
+  "source": "第13集.mp4",
+  "duration": 69.14,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.52,
+      "end": 6.64,
+      "text": "《相亲》",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 4.52,
+          "end": 4.96,
+          "word": "《"
+        },
+        {
+          "start": 4.96,
+          "end": 5.4,
+          "word": "相"
+        },
+        {
+          "start": 5.4,
+          "end": 6.64,
+          "word": "亲"
+        },
+        {
+          "start": 6.64,
+          "end": 6.64,
+          "word": "》"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 6.64,
+      "end": 9.0,
+      "text": "音效发动",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 6.64,
+          "end": 6.64,
+          "word": "音"
+        },
+        {
+          "start": 6.64,
+          "end": 8.46,
+          "word": "效"
+        },
+        {
+          "start": 8.46,
+          "end": 8.72,
+          "word": "发"
+        },
+        {
+          "start": 8.72,
+          "end": 9.0,
+          "word": "动"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 10.26,
+      "end": 11.14,
+      "text": "林北",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 10.26,
+          "end": 10.7,
+          "word": "林"
+        },
+        {
+          "start": 10.7,
+          "end": 11.14,
+          "word": "北"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.14,
+      "end": 12.86,
+      "text": "真够卑鄙的",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 11.14,
+          "end": 11.72,
+          "word": "真"
+        },
+        {
+          "start": 11.72,
+          "end": 11.94,
+          "word": "够"
+        },
+        {
+          "start": 11.94,
+          "end": 12.22,
+          "word": "卑"
+        },
+        {
+          "start": 12.22,
+          "end": 12.3,
+          "word": "鄙"
+        },
+        {
+          "start": 12.3,
+          "end": 12.86,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.86,
+      "end": 14.06,
+      "text": "手里有点面世权",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 12.86,
+          "end": 13.04,
+          "word": "手"
+        },
+        {
+          "start": 13.04,
+          "end": 13.12,
+          "word": "里"
+        },
+        {
+          "start": 13.12,
+          "end": 13.3,
+          "word": "有"
+        },
+        {
+          "start": 13.3,
+          "end": 13.42,
+          "word": "点"
+        },
+        {
+          "start": 13.42,
+          "end": 13.64,
+          "word": "面"
+        },
+        {
+          "start": 13.64,
+          "end": 13.82,
+          "word": "世"
+        },
+        {
+          "start": 13.82,
+          "end": 14.06,
+          "word": "权"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 14.06,
+      "end": 15.36,
+      "text": "你就敢公报私仇",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 14.06,
+          "end": 14.38,
+          "word": "你就"
+        },
+        {
+          "start": 14.38,
+          "end": 14.46,
+          "word": "敢"
+        },
+        {
+          "start": 14.46,
+          "end": 14.66,
+          "word": "公"
+        },
+        {
+          "start": 14.66,
+          "end": 14.78,
+          "word": "报"
+        },
+        {
+          "start": 14.78,
+          "end": 15.02,
+          "word": "私"
+        },
+        {
+          "start": 15.02,
+          "end": 15.36,
+          "word": "仇"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 15.36,
+      "end": 17.28,
+      "text": "三个人独立平分",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 15.36,
+          "end": 15.74,
+          "word": "三"
+        },
+        {
+          "start": 15.74,
+          "end": 15.92,
+          "word": "个"
+        },
+        {
+          "start": 15.92,
+          "end": 16.04,
+          "word": "人"
+        },
+        {
+          "start": 16.04,
+          "end": 16.28,
+          "word": "独"
+        },
+        {
+          "start": 16.28,
+          "end": 16.4,
+          "word": "立"
+        },
+        {
+          "start": 16.4,
+          "end": 16.72,
+          "word": "平"
+        },
+        {
+          "start": 16.72,
+          "end": 17.28,
+          "word": "分"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.28,
+      "end": 19.14,
+      "text": "两个和你没有私人关系",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 17.28,
+          "end": 17.84,
+          "word": "两"
+        },
+        {
+          "start": 17.84,
+          "end": 17.94,
+          "word": "个"
+        },
+        {
+          "start": 17.94,
+          "end": 18.08,
+          "word": "和"
+        },
+        {
+          "start": 18.08,
+          "end": 18.26,
+          "word": "你"
+        },
+        {
+          "start": 18.26,
+          "end": 18.42,
+          "word": "没有"
+        },
+        {
+          "start": 18.42,
+          "end": 18.64,
+          "word": "私"
+        },
+        {
+          "start": 18.64,
+          "end": 18.8,
+          "word": "人"
+        },
+        {
+          "start": 18.8,
+          "end": 19.04,
+          "word": "关"
+        },
+        {
+          "start": 19.04,
+          "end": 19.14,
+          "word": "系"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 19.14,
+      "end": 20.04,
+      "text": "他们是你同事",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 19.14,
+          "end": 19.44,
+          "word": "他们"
+        },
+        {
+          "start": 19.44,
+          "end": 19.62,
+          "word": "是"
+        },
+        {
+          "start": 19.62,
+          "end": 19.78,
+          "word": "你"
+        },
+        {
+          "start": 19.78,
+          "end": 19.98,
+          "word": "同"
+        },
+        {
+          "start": 19.98,
+          "end": 20.04,
+          "word": "事"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 20.04,
+      "end": 21.14,
+      "text": "当然替你说话",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 20.04,
+          "end": 20.26,
+          "word": "当然"
+        },
+        {
+          "start": 20.26,
+          "end": 20.4,
+          "word": "替"
+        },
+        {
+          "start": 20.4,
+          "end": 20.66,
+          "word": "你说"
+        },
+        {
+          "start": 20.66,
+          "end": 21.14,
+          "word": "话"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 21.14,
+      "end": 22.44,
+      "text": "我相亲没看上你",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 21.14,
+          "end": 21.4,
+          "word": "我"
+        },
+        {
+          "start": 21.4,
+          "end": 21.5,
+          "word": "相"
+        },
+        {
+          "start": 21.5,
+          "end": 21.64,
+          "word": "亲"
+        },
+        {
+          "start": 21.64,
+          "end": 21.82,
+          "word": "没"
+        },
+        {
+          "start": 21.82,
+          "end": 22.08,
+          "word": "看"
+        },
+        {
+          "start": 22.08,
+          "end": 22.14,
+          "word": "上"
+        },
+        {
+          "start": 22.14,
+          "end": 22.44,
+          "word": "你"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 22.44,
+      "end": 23.52,
+      "text": "你就断我前途",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 22.44,
+          "end": 22.74,
+          "word": "你就"
+        },
+        {
+          "start": 22.74,
+          "end": 22.84,
+          "word": "断"
+        },
+        {
+          "start": 22.84,
+          "end": 23.02,
+          "word": "我"
+        },
+        {
+          "start": 23.02,
+          "end": 23.28,
+          "word": "前"
+        },
+        {
+          "start": 23.28,
+          "end": 23.52,
+          "word": "途"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 23.52,
+      "end": 25.36,
+      "text": "你这不是人家丑八是什么",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 23.52,
+          "end": 24.04,
+          "word": "你"
+        },
+        {
+          "start": 24.04,
+          "end": 24.14,
+          "word": "这"
+        },
+        {
+          "start": 24.14,
+          "end": 24.3,
+          "word": "不是"
+        },
+        {
+          "start": 24.3,
+          "end": 24.44,
+          "word": "人"
+        },
+        {
+          "start": 24.44,
+          "end": 24.52,
+          "word": "家"
+        },
+        {
+          "start": 24.52,
+          "end": 24.72,
+          "word": "丑"
+        },
+        {
+          "start": 24.72,
+          "end": 24.76,
+          "word": "八"
+        },
+        {
+          "start": 24.76,
+          "end": 24.94,
+          "word": "是"
+        },
+        {
+          "start": 24.94,
+          "end": 25.36,
+          "word": "什么"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 25.36,
+      "end": 27.7,
+      "text": "把我挂进五百人的相亲局",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 25.36,
+          "end": 25.64,
+          "word": "把"
+        },
+        {
+          "start": 25.64,
+          "end": 25.9,
+          "word": "我"
+        },
+        {
+          "start": 25.9,
+          "end": 26.08,
+          "word": "挂"
+        },
+        {
+          "start": 26.08,
+          "end": 26.22,
+          "word": "进"
+        },
+        {
+          "start": 26.22,
+          "end": 26.44,
+          "word": "五"
+        },
+        {
+          "start": 26.44,
+          "end": 26.58,
+          "word": "百"
+        },
+        {
+          "start": 26.58,
+          "end": 26.76,
+          "word": "人"
+        },
+        {
+          "start": 26.76,
+          "end": 26.92,
+          "word": "的"
+        },
+        {
+          "start": 26.92,
+          "end": 27.04,
+          "word": "相"
+        },
+        {
+          "start": 27.04,
+          "end": 27.28,
+          "word": "亲"
+        },
+        {
+          "start": 27.28,
+          "end": 27.7,
+          "word": "局"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 27.7,
+      "end": 28.94,
+      "text": "叫对我有恩",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.327,
+      "words": [
+        {
+          "start": 27.7,
+          "end": 28.04,
+          "word": "叫"
+        },
+        {
+          "start": 28.04,
+          "end": 28.22,
+          "word": "对"
+        },
+        {
+          "start": 28.22,
+          "end": 28.54,
+          "word": "我有"
+        },
+        {
+          "start": 28.54,
+          "end": 28.94,
+          "word": "恩"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 28.94,
+      "end": 30.5,
+      "text": "林老师做了报备",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 28.94,
+          "end": 29.5,
+          "word": "林"
+        },
+        {
+          "start": 29.5,
+          "end": 29.7,
+          "word": "老"
+        },
+        {
+          "start": 29.7,
+          "end": 29.78,
+          "word": "师"
+        },
+        {
+          "start": 29.78,
+          "end": 29.94,
+          "word": "做"
+        },
+        {
+          "start": 29.94,
+          "end": 30.08,
+          "word": "了"
+        },
+        {
+          "start": 30.08,
+          "end": 30.24,
+          "word": "报"
+        },
+        {
+          "start": 30.24,
+          "end": 30.5,
+          "word": "备"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 30.5,
+      "end": 31.58,
+      "text": "题目也没动过",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 30.5,
+          "end": 30.8,
+          "word": "题"
+        },
+        {
+          "start": 30.8,
+          "end": 30.88,
+          "word": "目"
+        },
+        {
+          "start": 30.88,
+          "end": 31.02,
+          "word": "也"
+        },
+        {
+          "start": 31.02,
+          "end": 31.14,
+          "word": "没"
+        },
+        {
+          "start": 31.14,
+          "end": 31.3,
+          "word": "动"
+        },
+        {
+          "start": 31.3,
+          "end": 31.58,
+          "word": "过"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 31.58,
+      "end": 32.68,
+      "text": "你的淘汰结果",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 31.58,
+          "end": 31.88,
+          "word": "你的"
+        },
+        {
+          "start": 31.88,
+          "end": 32.1,
+          "word": "淘"
+        },
+        {
+          "start": 32.1,
+          "end": 32.2,
+          "word": "汰"
+        },
+        {
+          "start": 32.2,
+          "end": 32.44,
+          "word": "结"
+        },
+        {
+          "start": 32.44,
+          "end": 32.68,
+          "word": "果"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 32.68,
+      "end": 37.68,
+      "text": "是用三名考官共同签字的",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 32.68,
+          "end": 32.9,
+          "word": "是"
+        },
+        {
+          "start": 32.9,
+          "end": 33.06,
+          "word": "用"
+        },
+        {
+          "start": 33.06,
+          "end": 33.32,
+          "word": "三"
+        },
+        {
+          "start": 33.32,
+          "end": 33.4,
+          "word": "名"
+        },
+        {
+          "start": 33.4,
+          "end": 33.6,
+          "word": "考"
+        },
+        {
+          "start": 33.6,
+          "end": 33.7,
+          "word": "官"
+        },
+        {
+          "start": 33.7,
+          "end": 33.94,
+          "word": "共"
+        },
+        {
+          "start": 33.94,
+          "end": 34.08,
+          "word": "同"
+        },
+        {
+          "start": 34.08,
+          "end": 34.3,
+          "word": "签"
+        },
+        {
+          "start": 34.3,
+          "end": 34.42,
+          "word": "字"
+        },
+        {
+          "start": 34.42,
+          "end": 37.68,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 37.68,
+      "end": 38.98,
+      "text": "你少装公正",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 37.68,
+          "end": 37.96,
+          "word": "你"
+        },
+        {
+          "start": 37.96,
+          "end": 38.16,
+          "word": "少"
+        },
+        {
+          "start": 38.16,
+          "end": 38.32,
+          "word": "装"
+        },
+        {
+          "start": 38.32,
+          "end": 38.58,
+          "word": "公"
+        },
+        {
+          "start": 38.58,
+          "end": 38.98,
+          "word": "正"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 40.0,
+      "end": 41.68,
+      "text": "你不就是个靠关系",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 40.0,
+          "end": 40.42,
+          "word": "你"
+        },
+        {
+          "start": 40.42,
+          "end": 40.58,
+          "word": "不"
+        },
+        {
+          "start": 40.58,
+          "end": 40.76,
+          "word": "就是"
+        },
+        {
+          "start": 40.76,
+          "end": 40.92,
+          "word": "个"
+        },
+        {
+          "start": 40.92,
+          "end": 41.12,
+          "word": "靠"
+        },
+        {
+          "start": 41.12,
+          "end": 41.28,
+          "word": "关"
+        },
+        {
+          "start": 41.28,
+          "end": 41.68,
+          "word": "系"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 41.68,
+      "end": 43.62,
+      "text": "才混进总部的阴险小民",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 41.68,
+          "end": 41.96,
+          "word": "才"
+        },
+        {
+          "start": 41.96,
+          "end": 42.16,
+          "word": "混"
+        },
+        {
+          "start": 42.16,
+          "end": 42.28,
+          "word": "进"
+        },
+        {
+          "start": 42.28,
+          "end": 42.5,
+          "word": "总"
+        },
+        {
+          "start": 42.5,
+          "end": 42.56,
+          "word": "部"
+        },
+        {
+          "start": 42.56,
+          "end": 42.72,
+          "word": "的"
+        },
+        {
+          "start": 42.72,
+          "end": 42.88,
+          "word": "阴"
+        },
+        {
+          "start": 42.88,
+          "end": 42.98,
+          "word": "险"
+        },
+        {
+          "start": 42.98,
+          "end": 43.3,
+          "word": "小"
+        },
+        {
+          "start": 43.3,
+          "end": 43.62,
+          "word": "民"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 43.62,
+      "end": 44.66,
+      "text": "公私不分",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 43.62,
+          "end": 43.96,
+          "word": "公"
+        },
+        {
+          "start": 43.96,
+          "end": 44.28,
+          "word": "私"
+        },
+        {
+          "start": 44.28,
+          "end": 44.54,
+          "word": "不"
+        },
+        {
+          "start": 44.54,
+          "end": 44.66,
+          "word": "分"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 44.66,
+      "end": 45.36,
+      "text": "衙资必报",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 44.66,
+          "end": 44.9,
+          "word": "衙"
+        },
+        {
+          "start": 44.9,
+          "end": 45.02,
+          "word": "资"
+        },
+        {
+          "start": 45.02,
+          "end": 45.24,
+          "word": "必"
+        },
+        {
+          "start": 45.24,
+          "end": 45.36,
+          "word": "报"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 45.36,
+      "end": 46.42,
+      "text": "我告诉你",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 45.36,
+          "end": 45.62,
+          "word": "我"
+        },
+        {
+          "start": 45.62,
+          "end": 45.88,
+          "word": "告诉"
+        },
+        {
+          "start": 45.88,
+          "end": 46.42,
+          "word": "你"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 46.42,
+      "end": 47.82,
+      "text": "像你这种心胸狭隘的",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 46.42,
+          "end": 46.74,
+          "word": "像"
+        },
+        {
+          "start": 46.74,
+          "end": 46.94,
+          "word": "你"
+        },
+        {
+          "start": 46.94,
+          "end": 47.02,
+          "word": "这"
+        },
+        {
+          "start": 47.02,
+          "end": 47.1,
+          "word": "种"
+        },
+        {
+          "start": 47.1,
+          "end": 47.32,
+          "word": "心"
+        },
+        {
+          "start": 47.32,
+          "end": 47.4,
+          "word": "胸"
+        },
+        {
+          "start": 47.4,
+          "end": 47.58,
+          "word": "狭"
+        },
+        {
+          "start": 47.58,
+          "end": 47.6,
+          "word": "隘"
+        },
+        {
+          "start": 47.6,
+          "end": 47.82,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 47.82,
+      "end": 48.82,
+      "text": "底层技术员",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 47.82,
+          "end": 47.96,
+          "word": "底"
+        },
+        {
+          "start": 47.96,
+          "end": 48.04,
+          "word": "层"
+        },
+        {
+          "start": 48.04,
+          "end": 48.3,
+          "word": "技"
+        },
+        {
+          "start": 48.3,
+          "end": 48.42,
+          "word": "术"
+        },
+        {
+          "start": 48.42,
+          "end": 48.82,
+          "word": "员"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 48.82,
+      "end": 50.8,
+      "text": "一辈子也吃不上四个菜",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 48.82,
+          "end": 49.14,
+          "word": "一"
+        },
+        {
+          "start": 49.14,
+          "end": 49.36,
+          "word": "辈"
+        },
+        {
+          "start": 49.36,
+          "end": 49.52,
+          "word": "子"
+        },
+        {
+          "start": 49.52,
+          "end": 49.64,
+          "word": "也"
+        },
+        {
+          "start": 49.64,
+          "end": 49.74,
+          "word": "吃"
+        },
+        {
+          "start": 49.74,
+          "end": 49.84,
+          "word": "不"
+        },
+        {
+          "start": 49.84,
+          "end": 49.94,
+          "word": "上"
+        },
+        {
+          "start": 49.94,
+          "end": 50.2,
+          "word": "四"
+        },
+        {
+          "start": 50.2,
+          "end": 50.32,
+          "word": "个"
+        },
+        {
+          "start": 50.32,
+          "end": 50.8,
+          "word": "菜"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 50.8,
+      "end": 52.82,
+      "text": "也永远当不了真正的高层",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 50.8,
+          "end": 51.14,
+          "word": "也"
+        },
+        {
+          "start": 51.14,
+          "end": 51.38,
+          "word": "永"
+        },
+        {
+          "start": 51.38,
+          "end": 51.5,
+          "word": "远"
+        },
+        {
+          "start": 51.5,
+          "end": 51.66,
+          "word": "当"
+        },
+        {
+          "start": 51.66,
+          "end": 51.84,
+          "word": "不了"
+        },
+        {
+          "start": 51.84,
+          "end": 52.1,
+          "word": "真"
+        },
+        {
+          "start": 52.1,
+          "end": 52.2,
+          "word": "正"
+        },
+        {
+          "start": 52.2,
+          "end": 52.32,
+          "word": "的"
+        },
+        {
+          "start": 52.32,
+          "end": 52.52,
+          "word": "高"
+        },
+        {
+          "start": 52.52,
+          "end": 52.82,
+          "word": "层"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 52.82,
+      "end": 54.6,
+      "text": "我吃几道菜",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 52.82,
+          "end": 53.34,
+          "word": "我"
+        },
+        {
+          "start": 53.34,
+          "end": 53.52,
+          "word": "吃"
+        },
+        {
+          "start": 53.52,
+          "end": 53.74,
+          "word": "几"
+        },
+        {
+          "start": 53.74,
+          "end": 53.96,
+          "word": "道"
+        },
+        {
+          "start": 53.96,
+          "end": 54.6,
+          "word": "菜"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 54.6,
+      "end": 56.62,
+      "text": "和你今天面试不通过",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 54.6,
+          "end": 54.9,
+          "word": "和"
+        },
+        {
+          "start": 54.9,
+          "end": 55.12,
+          "word": "你"
+        },
+        {
+          "start": 55.12,
+          "end": 55.4,
+          "word": "今天"
+        },
+        {
+          "start": 55.4,
+          "end": 55.7,
+          "word": "面"
+        },
+        {
+          "start": 55.7,
+          "end": 55.82,
+          "word": "试"
+        },
+        {
+          "start": 55.82,
+          "end": 56.1,
+          "word": "不"
+        },
+        {
+          "start": 56.1,
+          "end": 56.3,
+          "word": "通"
+        },
+        {
+          "start": 56.3,
+          "end": 56.62,
+          "word": "过"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 56.62,
+      "end": 57.56,
+      "text": "没关系",
+      "avg_logprob": -0.096,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 56.62,
+          "end": 56.94,
+          "word": "没"
+        },
+        {
+          "start": 56.94,
+          "end": 57.22,
+          "word": "关"
+        },
+        {
+          "start": 57.22,
+          "end": 57.56,
+          "word": "系"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 60.88,
+      "end": 62.0,
+      "text": "赵总",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "start": 60.88,
+          "end": 61.44,
+          "word": "赵"
+        },
+        {
+          "start": 61.44,
+          "end": 62.0,
+          "word": "总"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 62.0,
+      "end": 64.42,
+      "text": "您来得正好",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "start": 62.0,
+          "end": 62.38,
+          "word": "您"
+        },
+        {
+          "start": 62.38,
+          "end": 62.6,
+          "word": "来"
+        },
+        {
+          "start": 62.6,
+          "end": 62.7,
+          "word": "得"
+        },
+        {
+          "start": 62.7,
+          "end": 62.98,
+          "word": "正"
+        },
+        {
+          "start": 62.98,
+          "end": 64.42,
+          "word": "好"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 65.04,
+      "end": 66.96,
+      "text": "我要实名投诉林北",
+      "avg_logprob": -0.081,
+      "no_speech_prob": 0.009,
+      "words": [
+        {
+          "start": 65.04,
+          "end": 65.6,
+          "word": "我要"
+        },
+        {
+          "start": 65.6,
+          "end": 65.88,
+          "word": "实"
+        },
+        {
+          "start": 65.88,
+          "end": 66.02,
+          "word": "名"
+        },
+        {
+          "start": 66.02,
+          "end": 66.26,
+          "word": "投"
+        },
+        {
+          "start": 66.26,
+          "end": 66.38,
+          "word": "诉"
+        },
+        {
+          "start": 66.38,
+          "end": 66.68,
+          "word": "林"
+        },
+        {
+          "start": 66.68,
+          "end": 66.96,
+          "word": "北"
+        }
+      ]
+    }
+  ]
+}

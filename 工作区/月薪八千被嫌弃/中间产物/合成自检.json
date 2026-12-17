@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\成片\\看片版_V5.mp4",
+  "encoder": "x264",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "25/1",
+    "nb_frames": 6887,
+    "duration": "275.480000"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate": "181340"
+  },
+  "container_duration": 275.48,
+  "expected_frames": 6887,
+  "frames_match": true,
+  "duration_diff_s": 0.0,
+  "audible": true
+}

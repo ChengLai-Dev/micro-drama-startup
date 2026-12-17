@@ -1,0 +1,103 @@
+{
+  "stage": "阶段4_定帧/EDL_V2",
+  "status": "done",
+  "updated_at": "2026-12-16 03:24:12",
+  "outputs": {
+    "edl": "中间产物/EDL_决策.json",
+    "edl_v1_backup": "中间产物/EDL_决策_V1.json",
+    "selfcheck": "中间产物/EDL自检_V2.json",
+    "selfcheck_copy": "中间产物/EDL自检.json",
+    "o_audit_md": "中间产物/定帧/O段三证表_V2_新增.md",
+    "new_o_tiles": [
+      "V2_O_ep07_in/out_tile.jpg",
+      "V2_O_ep09_in/out_tile.jpg",
+      "V2_O_ep14_in/out_tile.jpg",
+      "V2_O_ep20_in/out_tile.jpg",
+      "V2_O_ep17_in/out_tile.jpg"
+    ],
+    "generator": "script/阶段4_生成EDL_V2.py",
+    "selfcheck_script": "script/阶段4_EDL自检_V2.py"
+  },
+  "stats": {
+    "segments": 66,
+    "N_count": 53,
+    "O_count": 13,
+    "total_frames": 6819,
+    "total_s": 272.76,
+    "N_frames": 4678,
+    "O_frames": 2141,
+    "O_total_s": 85.64,
+    "O_share": 0.314,
+    "tts_trim_total_s": 165.19
+  },
+  "new_O": [
+    {
+      "id": "O005",
+      "ep": 7,
+      "in": 1387,
+      "out_excl": 1729,
+      "in_s": 55.48,
+      "out_s": 69.16
+    },
+    {
+      "id": "O006",
+      "ep": 9,
+      "in": 2483,
+      "out_excl": 2534,
+      "in_s": 99.32,
+      "out_s": 101.36
+    },
+    {
+      "id": "O009",
+      "ep": 14,
+      "in": 1382,
+      "out_excl": 1454,
+      "in_s": 55.28,
+      "out_s": 58.16
+    },
+    {
+      "id": "O010",
+      "ep": 20,
+      "in": 1414,
+      "out_excl": 1584,
+      "in_s": 56.56,
+      "out_s": 63.36
+    },
+    {
+      "id": "O011",
+      "ep": 17,
+      "in": 632,
+      "out_excl": 687,
+      "in_s": 25.28,
+      "out_s": 27.48
+    }
+  ],
+  "reused_v1_O": [
+    "O001<-O001",
+    "O002<-O002",
+    "O003<-O003",
+    "O004<-O004",
+    "O007<-O005",
+    "O008<-O006",
+    "O012<-O007",
+    "O013<-O008"
+  ],
+  "selfcheck": {
+    "passed": true,
+    "errors": [],
+    "warnings": []
+  },
+  "synthesis_dry_check": {
+    "trim_wav_all_exist": true,
+    "tts_overflow": false,
+    "ass_text_split_ok": true
+  },
+  "notes": [
+    "原8个O逐字段沿用V1精确入出帧与entry_audit/exit_audit，仅重排新id并加note=沿用V1三证",
+    "新增5个O均实测三证并生成±12帧tile；ep09/ep14/ep20尾段含原片白闪，出点均取字幕落幕后15帧且落在白闪恢复段之后，未切峰值",
+    "ep14取55–57末句独立成段（f1382–1454），未扩到52–57整轮",
+    "ep20亮背景导致白芯工具漏检，已用暗描边+目视复核字幕亮/落幕（f1422→f1569）",
+    "N段53句：48句沿用V1同场景起点按V2句长截取，5句新选/合并句：N010 ep01 2915–2987、N011 ep02 84–194、N016 ep08 1065–1223、N035 ep14 1345–1376、N039 ep17 1606–1717",
+    "V2总时长272.76s，比V1(269.36s)长3.40s（新增5处原声+27.6s，N缩短-24.2s），略超「总时长不拉长」口径，属O完整句保留所致"
+  ]
+}

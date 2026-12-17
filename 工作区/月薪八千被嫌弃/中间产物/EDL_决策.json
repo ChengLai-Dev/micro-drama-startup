@@ -1,0 +1,2508 @@
+{
+  "version": "V5",
+  "fps": 25,
+  "total_frames": 6887,
+  "total_s": 275.48,
+  "segment_count": 66,
+  "generated_by": "V5 最小修补（基于 V4 EDL：仅改 N002 源镜 ep01 f1513–1588）",
+  "spec": "看片版 V5 最小修补（仅 N002 源镜改 ep01 f1513–1588 接 O001 尾帧连续，修同镜跳切，其余 65 段源帧/out_start/总帧 6887/总时长 275.48s 全不变）：52 N + 14 O = 66 段（用户口径 52N+14O=66；原写 68 段系按 V3 68 段误记）；先词后画；O001–O014 全部沿用 V3 源帧与三证；N 同文本复用 V3 源镜（V4 trim 重算 frames，实测全部一致），文本改动/新增 10 个 N（N013/N014/N018/N019/N041/N042/N043/N044/N045/N046）重选源镜，另 N031 因 V3 旧源与 N030 重叠 15 帧改用同集相邻干净镜 ep11 f1347–1432；全片同集 N/O 源帧零重叠；单轨 ASS 上置双字幕；发布版收尾（去字幕/铺BGM）不在本版",
+  "segments": [
+    {
+      "id": "N001",
+      "type": "N",
+      "text": "相亲男刚说出月薪八千",
+      "trim_wav": "N001_trim.wav",
+      "trim_s": 2.15,
+      "frames": 64,
+      "out_start_frame": 0,
+      "source": {
+        "ep": 1,
+        "start_frame": 878,
+        "end_frame_excl": 942
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          21,
+          878,
+          942
+        ]
+      ],
+      "sub_frac": 0.46,
+      "luma_max": 148.8,
+      "selected_reason": "V4 同文本复用 V3 N001 源镜（ep01 f878 起连续 64 帧；V3 长 64 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=64 帧；跨 1 镜 [[21, 878, 942]]；平均字幕占比 0.46，luma_max 148.8，无 bright_any",
+      "reason": "先词后画：相亲男刚说出月薪八千",
+      "entry_frame": 878,
+      "entry_time_s": 35.12,
+      "exit_frame_excl": 942,
+      "exit_time_s": 37.68
+    },
+    {
+      "id": "O001",
+      "type": "O",
+      "text": "那我们不合适，成年人的时间很贵。你没条件，就别互相耽误",
+      "frames": 183,
+      "out_start_frame": 64,
+      "source": {
+        "ep": 1,
+        "start_frame": 1330,
+        "end_frame_excl": 1513
+      },
+      "shot_count": 5,
+      "selected_reason": "定稿原声点 ep01｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f1330（0.32s 预卷，同镜 shot34）；出点=字幕落幕 f1498+15；定稿引文前半句『月薪八千』实为前一句字幕 f1230–1255（49.20–50.20s），与拒绝句间隔 3.3s，O 取完整拒绝回合。",
+      "reference_text": "月薪八千，没条件，就别互相耽误",
+      "entry_audit": {
+        "subtitle_frame": 1338,
+        "subtitle_time_s": 53.52,
+        "entry_frame": 1330,
+        "entry_time_s": 53.2,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1255,
+        "prev_subtitle_off_s": 50.2,
+        "rms_gap_db": -40.3,
+        "tile": "中间产物/定帧/O001_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O001_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1498,
+        "subtitle_off_s": 59.92,
+        "exit_frame_excl": 1513,
+        "exit_time_s": 60.52,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -24.6,
+        "tile": "中间产物/定帧/O001_out_tile.jpg",
+        "restriction": ""
+      },
+      "v1_id": "O001",
+      "note": "沿用V3三证（V3 O001；沿用V2三证（V2 O001；沿用V1三证（V1 O001）））",
+      "v2_id": "O001",
+      "v3_id": "O001"
+    },
+    {
+      "id": "N002",
+      "type": "N",
+      "text": "对面的姑娘当场拉下脸 拎起包就走",
+      "trim_wav": "N002_trim.wav",
+      "trim_s": 2.57,
+      "frames": 75,
+      "out_start_frame": 247,
+      "source": {
+        "ep": 1,
+        "start_frame": 1513,
+        "end_frame_excl": 1588
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          38,
+          1513,
+          1559
+        ],
+        [
+          39,
+          1559,
+          1588
+        ]
+      ],
+      "sub_frac": 0.05,
+      "luma_max": 149.9,
+      "selected_reason": "V5 接 O001 尾帧连续，修 9s 同镜跳切：N002 源镜由 V4 ep01 f1523–1598 改为 ep01 f1513–1588（f1513 紧接 O001 尾帧 f1512 后首帧，连续无跳；跨 shot38/39 连续镜头，跨 2 镜 [[38, 1513, 1559], [39, 1559, 1588]]；frames=75 不变，总帧/out_start 不变，平均字幕占比 0.05，luma_max 149.9，无 bright_any）",
+      "reason": "先词后画：对面的姑娘当场拉下脸 拎起包就走｜V5 接 O001 尾帧连续，修 9s 同镜跳切（ep01 f1513–1588，紧接 O001 尾帧 f1512）",
+      "entry_frame": 1513,
+      "entry_time_s": 60.52,
+      "exit_frame_excl": 1588,
+      "exit_time_s": 63.52,
+      "v4_old_source": {
+        "ep": 1,
+        "start_frame": 1523,
+        "end_frame_excl": 1598
+      }
+    },
+    {
+      "id": "N003",
+      "type": "N",
+      "text": "走就走吧 她连自己那杯咖啡都没付",
+      "trim_wav": "N003_trim.wav",
+      "trim_s": 2.75,
+      "frames": 79,
+      "out_start_frame": 322,
+      "source": {
+        "ep": 1,
+        "start_frame": 2251,
+        "end_frame_excl": 2330
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          56,
+          2251,
+          2280
+        ],
+        [
+          57,
+          2280,
+          2330
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 111.5,
+      "selected_reason": "V4 同文本复用 V3 N003 源镜（ep01 f2251 起连续 79 帧；V3 长 79 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=79 帧；跨 2 镜 [[56, 2251, 2280], [57, 2280, 2330]]；平均字幕占比 0.00，luma_max 111.5，无 bright_any",
+      "reason": "先词后画：走就走吧 她连自己那杯咖啡都没付",
+      "entry_frame": 2251,
+      "entry_time_s": 90.04,
+      "exit_frame_excl": 2330,
+      "exit_time_s": 93.2
+    },
+    {
+      "id": "N004",
+      "type": "N",
+      "text": "男人没计较 两杯一百五十八块全结了",
+      "trim_wav": "N004_trim.wav",
+      "trim_s": 2.81,
+      "frames": 81,
+      "out_start_frame": 401,
+      "source": {
+        "ep": 1,
+        "start_frame": 1818,
+        "end_frame_excl": 1899
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          44,
+          1818,
+          1873
+        ],
+        [
+          45,
+          1873,
+          1899
+        ]
+      ],
+      "sub_frac": 0.24,
+      "luma_max": 137.5,
+      "selected_reason": "V4 同文本复用 V3 N004 源镜（ep01 f1818 起连续 81 帧；V3 长 81 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=81 帧；跨 2 镜 [[44, 1818, 1873], [45, 1873, 1899]]；平均字幕占比 0.24，luma_max 137.5，无 bright_any",
+      "reason": "先词后画：男人没计较 两杯一百五十八块全结了",
+      "entry_frame": 1818,
+      "entry_time_s": 72.72,
+      "exit_frame_excl": 1899,
+      "exit_time_s": 75.96
+    },
+    {
+      "id": "N005",
+      "type": "N",
+      "text": "可姑娘刚出门 就发了条朋友圈",
+      "trim_wav": "N005_trim.wav",
+      "trim_s": 2.23,
+      "frames": 66,
+      "out_start_frame": 482,
+      "source": {
+        "ep": 1,
+        "start_frame": 2552,
+        "end_frame_excl": 2618
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          62,
+          2552,
+          2618
+        ]
+      ],
+      "sub_frac": 0.83,
+      "luma_max": 129.7,
+      "selected_reason": "V4 同文本复用 V3 N005 源镜（ep01 f2552 起连续 66 帧；V3 长 66 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=66 帧；跨 1 镜 [[62, 2552, 2618]]；平均字幕占比 0.83，luma_max 129.7，无 bright_any",
+      "reason": "先词后画：可姑娘刚出门 就发了条朋友圈",
+      "entry_frame": 2552,
+      "entry_time_s": 102.08,
+      "exit_frame_excl": 2618,
+      "exit_time_s": 104.72
+    },
+    {
+      "id": "N006",
+      "type": "N",
+      "text": "说相亲遇到个奇葩普信男 月薪才八千",
+      "trim_wav": "N006_trim.wav",
+      "trim_s": 3.21,
+      "frames": 91,
+      "out_start_frame": 548,
+      "source": {
+        "ep": 2,
+        "start_frame": 910,
+        "end_frame_excl": 1001
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          18,
+          910,
+          967
+        ],
+        [
+          19,
+          967,
+          1001
+        ]
+      ],
+      "sub_frac": 0.71,
+      "luma_max": 156.7,
+      "selected_reason": "V4 同文本复用 V3 N006 源镜（ep02 f910 起连续 91 帧；V3 长 91 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=91 帧；跨 2 镜 [[18, 910, 967], [19, 967, 1001]]；平均字幕占比 0.71，luma_max 156.7，无 bright_any",
+      "reason": "先词后画：说相亲遇到个奇葩普信男 月薪才八千",
+      "entry_frame": 910,
+      "entry_time_s": 36.4,
+      "exit_frame_excl": 1001,
+      "exit_time_s": 40.04
+    },
+    {
+      "id": "N007",
+      "type": "N",
+      "text": "两杯咖啡一百五十八 还是她付的钱",
+      "trim_wav": "N007_trim.wav",
+      "trim_s": 2.7,
+      "frames": 78,
+      "out_start_frame": 639,
+      "source": {
+        "ep": 2,
+        "start_frame": 1001,
+        "end_frame_excl": 1079
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          19,
+          1001,
+          1032
+        ],
+        [
+          20,
+          1032,
+          1079
+        ]
+      ],
+      "sub_frac": 0.69,
+      "luma_max": 156.2,
+      "selected_reason": "V4 同文本复用 V3 N007 源镜（ep02 f1001 起连续 78 帧；V3 长 78 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=78 帧；跨 2 镜 [[19, 1001, 1032], [20, 1032, 1079]]；平均字幕占比 0.69，luma_max 156.2，无 bright_any",
+      "reason": "先词后画：两杯咖啡一百五十八 还是她付的钱",
+      "entry_frame": 1001,
+      "entry_time_s": 40.04,
+      "exit_frame_excl": 1079,
+      "exit_time_s": 43.16
+    },
+    {
+      "id": "N008",
+      "type": "N",
+      "text": "这条朋友圈 转眼传进五百人的相亲群",
+      "trim_wav": "N008_trim.wav",
+      "trim_s": 2.82,
+      "frames": 81,
+      "out_start_frame": 717,
+      "source": {
+        "ep": 2,
+        "start_frame": 412,
+        "end_frame_excl": 493
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          412,
+          493
+        ]
+      ],
+      "sub_frac": 0.75,
+      "luma_max": 145.6,
+      "selected_reason": "V4 同文本复用 V3 N008 源镜（ep02 f412 起连续 81 帧；V3 长 81 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=81 帧；跨 1 镜 [[7, 412, 493]]；平均字幕占比 0.75，luma_max 145.6，无 bright_any",
+      "reason": "先词后画：这条朋友圈 转眼传进五百人的相亲群",
+      "entry_frame": 412,
+      "entry_time_s": 16.48,
+      "exit_frame_excl": 493,
+      "exit_time_s": 19.72
+    },
+    {
+      "id": "N009",
+      "type": "N",
+      "text": "二百多人跟着骂他穷酸",
+      "trim_wav": "N009_trim.wav",
+      "trim_s": 1.34,
+      "frames": 44,
+      "out_start_frame": 798,
+      "source": {
+        "ep": 6,
+        "start_frame": 1948,
+        "end_frame_excl": 1992
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          44,
+          1948,
+          1992
+        ]
+      ],
+      "sub_frac": 0.65,
+      "luma_max": 130.9,
+      "selected_reason": "V4 同文本复用 V3 N009 源镜（ep06 f1948 起连续 44 帧；V3 长 44 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=44 帧；跨 1 镜 [[44, 1948, 1992]]；平均字幕占比 0.65，luma_max 130.9，无 bright_any",
+      "reason": "先词后画：二百多人跟着骂他穷酸",
+      "entry_frame": 1948,
+      "entry_time_s": 77.92,
+      "exit_frame_excl": 1992,
+      "exit_time_s": 79.68
+    },
+    {
+      "id": "N010",
+      "type": "N",
+      "text": "而他们骂的这个人 刚走出咖啡店 电话就响了",
+      "trim_wav": "N010_trim.wav",
+      "trim_s": 3.39,
+      "frames": 95,
+      "out_start_frame": 842,
+      "source": {
+        "ep": 1,
+        "start_frame": 2915,
+        "end_frame_excl": 3010
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          69,
+          2915,
+          2972
+        ],
+        [
+          70,
+          2972,
+          2997
+        ],
+        [
+          71,
+          2997,
+          3010
+        ]
+      ],
+      "sub_frac": 0.11,
+      "luma_max": 161.1,
+      "selected_reason": "V4 同文本复用 V3 N010 源镜（ep01 f2915 起连续 95 帧；V3 长 95 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=95 帧；跨 3 镜 [[69, 2915, 2972], [70, 2972, 2997], [71, 2997, 3010]]；平均字幕占比 0.11，luma_max 161.1，无 bright_any",
+      "reason": "先词后画：而他们骂的这个人 刚走出咖啡店 电话就响了",
+      "entry_frame": 2915,
+      "entry_time_s": 116.6,
+      "exit_frame_excl": 3010,
+      "exit_time_s": 120.4
+    },
+    {
+      "id": "O002",
+      "type": "O",
+      "text": "北哥，中金领投的四点二亿元合同盖章了，就等你回来签字了",
+      "frames": 144,
+      "out_start_frame": 937,
+      "source": {
+        "ep": 1,
+        "start_frame": 3010,
+        "end_frame_excl": 3154
+      },
+      "shot_count": 2,
+      "selected_reason": "定稿原声点 ep01｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f3010（120.40s，『北哥』为画外音无字幕，起音约 f3018，预卷≥0.3s）；首字幕亮帧 f3039（『中金领投的』）；出点=末字幕落幕 f3139+15；下一句『嗯』在 127.12s。",
+      "reference_text": "四点二亿元合同盖章了，就等你回来签字了",
+      "entry_audit": {
+        "subtitle_frame": 3039,
+        "subtitle_time_s": 121.56,
+        "entry_frame": 3010,
+        "entry_time_s": 120.4,
+        "entry_le_subtitle": true,
+        "prep_frames": 29,
+        "prep_s": 1.16,
+        "prev_subtitle_off_frame": 2804,
+        "prev_subtitle_off_s": 112.16,
+        "rms_gap_db": -39.1,
+        "tile": "中间产物/定帧/O002_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O002_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 3139,
+        "subtitle_off_s": 125.56,
+        "exit_frame_excl": 3154,
+        "exit_time_s": 126.16,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -28.4,
+        "tile": "中间产物/定帧/O002_out_tile.jpg",
+        "restriction": ""
+      },
+      "v1_id": "O002",
+      "note": "沿用V3三证（V3 O002；沿用V2三证（V2 O002；沿用V1三证（V1 O002）））",
+      "v2_id": "O002",
+      "v3_id": "O002"
+    },
+    {
+      "id": "N011",
+      "type": "N",
+      "text": "转眼到了公司 兄弟把那条朋友圈递到他面前",
+      "trim_wav": "N011_trim.wav",
+      "trim_s": 3.59,
+      "frames": 100,
+      "out_start_frame": 1081,
+      "source": {
+        "ep": 2,
+        "start_frame": 84,
+        "end_frame_excl": 184
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          84,
+          184
+        ]
+      ],
+      "sub_frac": 0.76,
+      "luma_max": 157.7,
+      "selected_reason": "V4 同文本复用 V3 N011 源镜（ep02 f84 起连续 100 帧；V3 长 100 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=100 帧；跨 1 镜 [[2, 84, 184]]；平均字幕占比 0.76，luma_max 157.7，无 bright_any",
+      "reason": "先词后画：转眼到了公司 兄弟把那条朋友圈递到他面前",
+      "entry_frame": 84,
+      "entry_time_s": 3.36,
+      "exit_frame_excl": 184,
+      "exit_time_s": 7.36
+    },
+    {
+      "id": "O003",
+      "type": "O",
+      "text": "我这就把付款记录和你的截图一起甩出去，让她当场社死",
+      "frames": 102,
+      "out_start_frame": 1181,
+      "source": {
+        "ep": 2,
+        "start_frame": 1173,
+        "end_frame_excl": 1275
+      },
+      "shot_count": 3,
+      "selected_reason": "V3新增原声点 ep02 47–50｜实测三证：sub/rms/逐帧tile + 逐帧 strip 目视复核（见 中间产物/定帧/O段三证表_V3_新增.md）",
+      "reason": "赵刚（兄弟）笑着起哄原声整句（V3 新增）：入点 f1173（46.92s，预卷 8 帧 0.32s，shot24 内近景无字幕）；首字幕亮帧 f1181（47.24s，切 shot25 宽景同帧亮『我这就把付款记录』，工具白芯从 f1182 检到、逐帧 strip 复核 f1181 已亮）；ASR 47.18–50.36，字幕换行续至末字『让她当场社死』f1259（50.36s），落幕 f1260（50.40s，切林北反应镜）；出点=落幕+15=f1275（51.00s，林北反应镜内），距下一句 O004 入点 f1278 仅 3 帧、下一声 ASR 51.28s（f1282）不撞；无白闪。",
+      "reference_text": "我这就把付款记录和你的截图一起甩出去，让她当场社死",
+      "entry_audit": {
+        "subtitle_frame": 1181,
+        "subtitle_time_s": 47.24,
+        "entry_frame": 1173,
+        "entry_time_s": 46.92,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1137,
+        "prev_subtitle_off_s": 45.48,
+        "tile": "中间产物/定帧/V3_O_ep02_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V3_O_ep02_sub.json",
+        "rms_gap_db": -33.5
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1260,
+        "subtitle_off_s": 50.4,
+        "exit_frame_excl": 1275,
+        "exit_time_s": 51.0,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V3_O_ep02_out_tile.jpg",
+        "restriction": "",
+        "rms_gap_db": -28.7
+      },
+      "note": "沿用V3三证（V3 O003；V3新增（非沿用））",
+      "v3_id": "O003"
+    },
+    {
+      "id": "N012",
+      "type": "N",
+      "text": "男人只淡淡说了句",
+      "trim_wav": "N012_trim.wav",
+      "trim_s": 1.02,
+      "frames": 36,
+      "out_start_frame": 1283,
+      "source": {
+        "ep": 2,
+        "start_frame": 539,
+        "end_frame_excl": 575
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          9,
+          539,
+          575
+        ]
+      ],
+      "sub_frac": 0.2,
+      "luma_max": 166.3,
+      "selected_reason": "V4 同文本复用 V3 N012 源镜（ep02 f539 起连续 36 帧；V3 长 36 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=36 帧；跨 1 镜 [[9, 539, 575]]；平均字幕占比 0.20，luma_max 166.3，无 bright_any",
+      "reason": "先词后画：男人只淡淡说了句",
+      "entry_frame": 539,
+      "entry_time_s": 21.56,
+      "exit_frame_excl": 575,
+      "exit_time_s": 23.0
+    },
+    {
+      "id": "O004",
+      "type": "O",
+      "text": "付款记录留着，余额不用。嫌弃我收入低，是她的选择，但捏造事实，是另外一回事",
+      "frames": 198,
+      "out_start_frame": 1319,
+      "source": {
+        "ep": 2,
+        "start_frame": 1278,
+        "end_frame_excl": 1476
+      },
+      "shot_count": 5,
+      "selected_reason": "定稿原声点 ep02｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f1278（51.12s，预卷 0.32s；前句字幕 f1260 落幕）；首字幕亮帧 f1286；『余额不用』为原片字幕原文；出点=末字幕落幕 f1461+15；尾部原片 BGM/音效床约 −10dB 无 <−24 谷，按字幕落幕+15 收口，未撞下一句。",
+      "reference_text": "嫌弃我收入低，是她的选择，但捏造事实，是另外一回事",
+      "entry_audit": {
+        "subtitle_frame": 1286,
+        "subtitle_time_s": 51.44,
+        "entry_frame": 1278,
+        "entry_time_s": 51.12,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1260,
+        "prev_subtitle_off_s": 50.4,
+        "rms_gap_db": -36.7,
+        "tile": "中间产物/定帧/O003_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O003_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1461,
+        "subtitle_off_s": 58.44,
+        "exit_frame_excl": 1476,
+        "exit_time_s": 59.04,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -9.4,
+        "tile": "中间产物/定帧/O003_out_tile.jpg",
+        "restriction": "尾段原片 BGM/音效床约 −10dB 无 <−24 谷，按字幕落幕+15 收口，未撞下一句"
+      },
+      "v1_id": "O003",
+      "note": "沿用V3三证（V3 O004；沿用V2三证（V2 O003；沿用V1三证（V1 O003）））",
+      "v2_id": "O003",
+      "v3_id": "O004"
+    },
+    {
+      "id": "N013",
+      "type": "N",
+      "text": "他拿付款截图找她对质 她非但不删那条朋友圈",
+      "trim_wav": "N013_trim.wav",
+      "trim_s": 3.57,
+      "frames": 100,
+      "out_start_frame": 1517,
+      "source": {
+        "ep": 6,
+        "start_frame": 680,
+        "end_frame_excl": 780
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          15,
+          680,
+          780
+        ]
+      ],
+      "sub_frac": 0.61,
+      "luma_max": 106.2,
+      "selected_reason": "V4 拆分新句 N013（他拿付款截图找她对质 她非但不删那条朋友圈）：ep06 对质场景 shot15（f680–844，164 帧，s0.61，L106）前 100 帧 f680–780；与 N014 同镜顺接（V4 重选）；段长=ceil((trim_s+0.4)*25)=100 帧；跨 1 镜 [[15, 680, 780]]；平均字幕占比 0.61，luma_max 106.2，无 bright_any",
+      "reason": "先词后画：他拿付款截图找她对质 她非但不删那条朋友圈",
+      "entry_frame": 680,
+      "entry_time_s": 27.2,
+      "exit_frame_excl": 780,
+      "exit_time_s": 31.2
+    },
+    {
+      "id": "N014",
+      "type": "N",
+      "text": "还反咬截图是他事后伪造的",
+      "trim_wav": "N014_trim.wav",
+      "trim_s": 2.13,
+      "frames": 64,
+      "out_start_frame": 1617,
+      "source": {
+        "ep": 6,
+        "start_frame": 780,
+        "end_frame_excl": 844
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          15,
+          780,
+          844
+        ]
+      ],
+      "sub_frac": 0.61,
+      "luma_max": 106.2,
+      "selected_reason": "V4 拆分新句 N014（还反咬截图是他事后伪造的）：ep06 同 shot15 后 64 帧 f780–844（紧接 N013，两者正好覆盖整镜 164 帧），零重叠（V4 重选）；段长=ceil((trim_s+0.4)*25)=64 帧；跨 1 镜 [[15, 780, 844]]；平均字幕占比 0.61，luma_max 106.2，无 bright_any",
+      "reason": "先词后画：还反咬截图是他事后伪造的",
+      "entry_frame": 780,
+      "entry_time_s": 31.2,
+      "exit_frame_excl": 844,
+      "exit_time_s": 33.76
+    },
+    {
+      "id": "N015",
+      "type": "N",
+      "text": "直到咖啡店的店员亲自站出来",
+      "trim_wav": "N015_trim.wav",
+      "trim_s": 2.34,
+      "frames": 69,
+      "out_start_frame": 1681,
+      "source": {
+        "ep": 6,
+        "start_frame": 2059,
+        "end_frame_excl": 2128
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          45,
+          2059,
+          2128
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 104.5,
+      "selected_reason": "V4 同文本复用 V3 N014 源镜（ep06 f2059 起连续 69 帧；V3 长 69 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=69 帧；跨 1 镜 [[45, 2059, 2128]]；平均字幕占比 1.00，luma_max 104.5，无 bright_any",
+      "reason": "先词后画：直到咖啡店的店员亲自站出来",
+      "entry_frame": 2059,
+      "entry_time_s": 82.36,
+      "exit_frame_excl": 2128,
+      "exit_time_s": 85.12
+    },
+    {
+      "id": "O005",
+      "type": "O",
+      "text": "因为那天是我收的款，一百五十八元。林先生当场扫码，你离开之后没有回来，更没有付过钱",
+      "frames": 208,
+      "out_start_frame": 1750,
+      "source": {
+        "ep": 7,
+        "start_frame": 151,
+        "end_frame_excl": 359
+      },
+      "shot_count": 5,
+      "selected_reason": "定稿原声点 ep07｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "0–2.84s『你一个服务员，掺和我们的事干什么』为闺蜜质问，N014 已引入店员，O 取店员完整回答；入点 f151（6.04s，预卷 0.32s，同镜 shot3）；首字幕亮帧 f159；出点=末字幕落幕 f344+15；下一句 14.84s。",
+      "reference_text": "因为那天是我收的款，一百五十八元。林先生当场扫码，你离开之后没有回来，更没有付过钱",
+      "entry_audit": {
+        "subtitle_frame": 159,
+        "subtitle_time_s": 6.36,
+        "entry_frame": 151,
+        "entry_time_s": 6.04,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 71,
+        "prev_subtitle_off_s": 2.84,
+        "rms_gap_db": -21.6,
+        "tile": "中间产物/定帧/O004_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O004_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 344,
+        "subtitle_off_s": 13.76,
+        "exit_frame_excl": 359,
+        "exit_time_s": 14.36,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -25.3,
+        "tile": "中间产物/定帧/O004_out_tile.jpg",
+        "restriction": ""
+      },
+      "v1_id": "O004",
+      "note": "沿用V3三证（V3 O005；沿用V2三证（V2 O004；沿用V1三证（V1 O004）））",
+      "v2_id": "O004",
+      "v3_id": "O005"
+    },
+    {
+      "id": "N016",
+      "type": "N",
+      "text": "她反笑他八千块养不活自己 出来相亲就是耽误人",
+      "trim_wav": "N016_trim.wav",
+      "trim_s": 4.23,
+      "frames": 116,
+      "out_start_frame": 1958,
+      "source": {
+        "ep": 7,
+        "start_frame": 681,
+        "end_frame_excl": 797
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          13,
+          681,
+          759
+        ],
+        [
+          14,
+          759,
+          793
+        ],
+        [
+          15,
+          793,
+          797
+        ]
+      ],
+      "sub_frac": 0.84,
+      "luma_max": 110.5,
+      "selected_reason": "V4 同文本复用 V3 N015 源镜（ep07 f681 起连续 116 帧；V3 长 116 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=116 帧；跨 3 镜 [[13, 681, 759], [14, 759, 793], [15, 793, 797]]；平均字幕占比 0.84，luma_max 110.5，无 bright_any",
+      "reason": "先词后画：她反笑他八千块养不活自己 出来相亲就是耽误人",
+      "entry_frame": 681,
+      "entry_time_s": 27.24,
+      "exit_frame_excl": 797,
+      "exit_time_s": 31.88
+    },
+    {
+      "id": "O006",
+      "type": "O",
+      "text": "我刚刚应聘了北辰的公关部，211本科，四年大厂经验，进面试不过就是走个流程。等我入了职，像你这种底层技术岗，最好离我远一点",
+      "frames": 342,
+      "out_start_frame": 2074,
+      "source": {
+        "ep": 7,
+        "start_frame": 1387,
+        "end_frame_excl": 1729
+      },
+      "shot_count": 7,
+      "selected_reason": "V2新增原声点 ep07｜实测三证：sub/rms/逐帧tile + 白芯/暗描边/亮度复核（见 中间产物/定帧/O段三证表_V2_新增.md）",
+      "reason": "苏婉炫耀进北辰公关部完整回合（单句，含56–57s句内换镜气口，不拼词）；入点 f1387（55.48s，预卷 8 帧 0.32s，同镜 shot31，f1387–1394 无口型无字幕）；首字幕亮帧 f1395（55.80s『我刚刚应聘了』）；末字幕最后可见 f1713，落幕 f1714（68.56s）；出点=落幕+15=f1729（69.16s），落于 shot37 反应镜，未撞下一声（『行』73.14s）。",
+      "reference_text": "我刚刚应聘了北辰的公关部，211本科，四年大厂经验，进面试不过就是走个流程。等我入了职，像你这种底层技术岗，最好离我远一点",
+      "entry_audit": {
+        "subtitle_frame": 1395,
+        "subtitle_time_s": 55.8,
+        "entry_frame": 1387,
+        "entry_time_s": 55.48,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1329,
+        "prev_subtitle_off_s": 53.16,
+        "tile": "中间产物/定帧/V2_O_ep07_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V2_O_ep07_sub.json",
+        "rms_gap_db": -27.6
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1714,
+        "subtitle_off_s": 68.56,
+        "exit_frame_excl": 1729,
+        "exit_time_s": 69.16,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V2_O_ep07_out_tile.jpg",
+        "restriction": "",
+        "rms_gap_db": -21.7
+      },
+      "note": "沿用V3三证（V3 O006；沿用V2三证（V2 O005））",
+      "v2_id": "O005",
+      "v3_id": "O006"
+    },
+    {
+      "id": "N017",
+      "type": "N",
+      "text": "可她简历真就过了北辰的初筛",
+      "trim_wav": "N017_trim.wav",
+      "trim_s": 2.2,
+      "frames": 65,
+      "out_start_frame": 2416,
+      "source": {
+        "ep": 8,
+        "start_frame": 0,
+        "end_frame_excl": 65
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          65
+        ]
+      ],
+      "sub_frac": 0.43,
+      "luma_max": 166.4,
+      "selected_reason": "V4 同文本复用 V3 N016 源镜（ep08 f0 起连续 65 帧；V3 长 65 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=65 帧；跨 1 镜 [[0, 0, 65]]；平均字幕占比 0.43，luma_max 166.4，无 bright_any",
+      "reason": "先词后画：可她简历真就过了北辰的初筛",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 65,
+      "exit_time_s": 2.6
+    },
+    {
+      "id": "N018",
+      "type": "N",
+      "text": "按流程 由他这位产品线负责人主面 他提前向人事报备 三名考官独立评分 标准不改",
+      "trim_wav": "N018_trim.wav",
+      "trim_s": 7.11,
+      "frames": 188,
+      "out_start_frame": 2481,
+      "source": {
+        "ep": 8,
+        "start_frame": 1065,
+        "end_frame_excl": 1253
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          18,
+          1065,
+          1140
+        ],
+        [
+          19,
+          1140,
+          1182
+        ],
+        [
+          20,
+          1182,
+          1253
+        ]
+      ],
+      "sub_frac": 0.58,
+      "luma_max": 103.6,
+      "selected_reason": "V4 新句 N018（按流程由他这位产品线负责人主面 他提前向人事报备…）：ep08 shot18–20 连续三镜 f1065–1253（188 帧，沿用 V3 N017 起点顺延；避开 N017 f0–65，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=188 帧；跨 3 镜 [[18, 1065, 1140], [19, 1140, 1182], [20, 1182, 1253]]；平均字幕占比 0.58，luma_max 103.6，无 bright_any",
+      "reason": "先词后画：按流程 由他这位产品线负责人主面 他提前向人事报备 三名考官独立评分 标准不改",
+      "entry_frame": 1065,
+      "entry_time_s": 42.6,
+      "exit_frame_excl": 1253,
+      "exit_time_s": 50.12
+    },
+    {
+      "id": "N019",
+      "type": "N",
+      "text": "她转头还放话 月薪八千的底层员工影响不了她",
+      "trim_wav": "N019_trim.wav",
+      "trim_s": 3.73,
+      "frames": 104,
+      "out_start_frame": 2669,
+      "source": {
+        "ep": 8,
+        "start_frame": 1981,
+        "end_frame_excl": 2085
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          34,
+          1981,
+          2045
+        ],
+        [
+          35,
+          2045,
+          2085
+        ]
+      ],
+      "sub_frac": 0.93,
+      "luma_max": 140.3,
+      "selected_reason": "V4 改句 N019（她转头还放话…）：ep08 shot34–35 f1981–2085（104 帧，沿用 V3 旧同句源镜起点顺延；避开 N018 f1065–1253，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=104 帧；跨 2 镜 [[34, 1981, 2045], [35, 2045, 2085]]；平均字幕占比 0.93，luma_max 140.3，无 bright_any",
+      "reason": "先词后画：她转头还放话 月薪八千的底层员工影响不了她",
+      "entry_frame": 1981,
+      "entry_time_s": 79.24,
+      "exit_frame_excl": 2085,
+      "exit_time_s": 83.4
+    },
+    {
+      "id": "N020",
+      "type": "N",
+      "text": "面试当天 她撞见男人 还笑他靠运气混进总部",
+      "trim_wav": "N020_trim.wav",
+      "trim_s": 4.81,
+      "frames": 131,
+      "out_start_frame": 2773,
+      "source": {
+        "ep": 9,
+        "start_frame": 1507,
+        "end_frame_excl": 1638
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          30,
+          1507,
+          1560
+        ],
+        [
+          31,
+          1560,
+          1638
+        ]
+      ],
+      "sub_frac": 0.69,
+      "luma_max": 148.7,
+      "selected_reason": "V4 同文本复用 V3 N019 源镜（ep09 f1507 起连续 131 帧；V3 长 131 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=131 帧；跨 2 镜 [[30, 1507, 1560], [31, 1560, 1638]]；平均字幕占比 0.69，luma_max 148.7，无 bright_any",
+      "reason": "先词后画：面试当天 她撞见男人 还笑他靠运气混进总部",
+      "entry_frame": 1507,
+      "entry_time_s": 60.28,
+      "exit_frame_excl": 1638,
+      "exit_time_s": 65.52
+    },
+    {
+      "id": "N021",
+      "type": "N",
+      "text": "可推门坐下 主位上正是那个她瞧不起的人",
+      "trim_wav": "N021_trim.wav",
+      "trim_s": 3.01,
+      "frames": 86,
+      "out_start_frame": 2904,
+      "source": {
+        "ep": 9,
+        "start_frame": 2368,
+        "end_frame_excl": 2454
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          43,
+          2368,
+          2454
+        ]
+      ],
+      "sub_frac": 0.06,
+      "luma_max": 140.3,
+      "selected_reason": "V4 同文本复用 V3 N020 源镜（ep09 f2368 起连续 86 帧；V3 长 86 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=86 帧；跨 1 镜 [[43, 2368, 2454]]；平均字幕占比 0.06，luma_max 140.3，无 bright_any",
+      "reason": "先词后画：可推门坐下 主位上正是那个她瞧不起的人",
+      "entry_frame": 2368,
+      "entry_time_s": 94.72,
+      "exit_frame_excl": 2454,
+      "exit_time_s": 98.16
+    },
+    {
+      "id": "O007",
+      "type": "O",
+      "text": "怎么是你？",
+      "frames": 51,
+      "out_start_frame": 2990,
+      "source": {
+        "ep": 9,
+        "start_frame": 2483,
+        "end_frame_excl": 2534
+      },
+      "shot_count": 2,
+      "selected_reason": "V2新增原声点 ep09｜实测三证：sub/rms/逐帧tile + 白芯/暗描边/亮度复核（见 中间产物/定帧/O段三证表_V2_新增.md）",
+      "reason": "苏婉撞见主面是林北的惊愕短句；入点 f2483（99.32s，预卷 8 帧 0.32s，shot44 内，f2483–2490 无字幕）；首字幕亮帧 f2491（99.64s『怎么是你』）；末字幕肉眼复核可见至 f2518（100.72s，白芯工具因白闪洗白在 f2514 后漏检，逐帧 strip 复核），落幕 f2519（100.76s）；f2515–2527 原片转场白闪（峰 2522–2526，2528–2532 恢复）；出点=落幕+15=f2534（101.36s，白闪恢复后，未切峰值）。",
+      "reference_text": "怎么是你？",
+      "entry_audit": {
+        "subtitle_frame": 2491,
+        "subtitle_time_s": 99.64,
+        "entry_frame": 2483,
+        "entry_time_s": 99.32,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 2324,
+        "prev_subtitle_off_s": 92.96,
+        "tile": "中间产物/定帧/V2_O_ep09_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V2_O_ep09_edge.json",
+        "rms_gap_db": -16.8
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 2519,
+        "subtitle_off_s": 100.76,
+        "exit_frame_excl": 2534,
+        "exit_time_s": 101.36,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V2_O_ep09_out_tile.jpg",
+        "restriction": "尾段含原片转场白闪 f2515–2527（峰值 f2522–2526，f2528 起恢复）；末字幕至 f2518，出点取落幕后 15 帧=f2534，落于白闪完全恢复后的正常画面，未切峰值；余量 15 帧",
+        "rms_gap_db": -21.6
+      },
+      "note": "沿用V3三证（V3 O007；沿用V2三证（V2 O006））",
+      "v2_id": "O006",
+      "v3_id": "O007"
+    },
+    {
+      "id": "N022",
+      "type": "N",
+      "text": "前面几题 她答得确实漂亮",
+      "trim_wav": "N022_trim.wav",
+      "trim_s": 2.28,
+      "frames": 67,
+      "out_start_frame": 3041,
+      "source": {
+        "ep": 10,
+        "start_frame": 614,
+        "end_frame_excl": 681
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          16,
+          614,
+          663
+        ],
+        [
+          17,
+          663,
+          681
+        ]
+      ],
+      "sub_frac": 0.65,
+      "luma_max": 153.5,
+      "selected_reason": "V4 同文本复用 V3 N021 源镜（ep10 f614 起连续 67 帧；V3 长 67 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=67 帧；跨 2 镜 [[16, 614, 663], [17, 663, 681]]；平均字幕占比 0.65，luma_max 153.5，无 bright_any",
+      "reason": "先词后画：前面几题 她答得确实漂亮",
+      "entry_frame": 614,
+      "entry_time_s": 24.56,
+      "exit_frame_excl": 681,
+      "exit_time_s": 27.24
+    },
+    {
+      "id": "N023",
+      "type": "N",
+      "text": "最后一道情景题 男人问她",
+      "trim_wav": "N023_trim.wav",
+      "trim_s": 2.28,
+      "frames": 67,
+      "out_start_frame": 3108,
+      "source": {
+        "ep": 10,
+        "start_frame": 1559,
+        "end_frame_excl": 1626
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          42,
+          1559,
+          1626
+        ]
+      ],
+      "sub_frac": 0.52,
+      "luma_max": 102.7,
+      "selected_reason": "V4 同文本复用 V3 N022 源镜（ep10 f1559 起连续 67 帧；V3 长 67 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=67 帧；跨 1 镜 [[42, 1559, 1626]]；平均字幕占比 0.52，luma_max 102.7，无 bright_any",
+      "reason": "先词后画：最后一道情景题 男人问她",
+      "entry_frame": 1559,
+      "entry_time_s": 62.36,
+      "exit_frame_excl": 1626,
+      "exit_time_s": 65.04
+    },
+    {
+      "id": "N024",
+      "type": "N",
+      "text": "一个公关未经核实 在群里说别人逃单 证据出来还不认错 怎么处理",
+      "trim_wav": "N024_trim.wav",
+      "trim_s": 5.25,
+      "frames": 142,
+      "out_start_frame": 3175,
+      "source": {
+        "ep": 10,
+        "start_frame": 1731,
+        "end_frame_excl": 1873
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          45,
+          1731,
+          1782
+        ],
+        [
+          46,
+          1782,
+          1873
+        ]
+      ],
+      "sub_frac": 0.92,
+      "luma_max": 148.3,
+      "selected_reason": "V4 同文本复用 V3 N023 源镜（ep10 f1731 起连续 142 帧；V3 长 142 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=142 帧；跨 2 镜 [[45, 1731, 1782], [46, 1782, 1873]]；平均字幕占比 0.92，luma_max 148.3，无 bright_any",
+      "reason": "先词后画：一个公关未经核实 在群里说别人逃单 证据出来还不认错 怎么处理",
+      "entry_frame": 1731,
+      "entry_time_s": 69.24,
+      "exit_frame_excl": 1873,
+      "exit_time_s": 74.92
+    },
+    {
+      "id": "N025",
+      "type": "N",
+      "text": "她想都没想 脱口而出",
+      "trim_wav": "N025_trim.wav",
+      "trim_s": 1.72,
+      "frames": 53,
+      "out_start_frame": 3317,
+      "source": {
+        "ep": 10,
+        "start_frame": 1447,
+        "end_frame_excl": 1500
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          40,
+          1447,
+          1481
+        ],
+        [
+          41,
+          1481,
+          1500
+        ]
+      ],
+      "sub_frac": 0.31,
+      "luma_max": 148.3,
+      "selected_reason": "V4 同文本复用 V3 N024 源镜（ep10 f1447 起连续 53 帧；V3 长 53 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=53 帧；跨 2 镜 [[40, 1447, 1481], [41, 1481, 1500]]；平均字幕占比 0.31，luma_max 148.3，无 bright_any",
+      "reason": "先词后画：她想都没想 脱口而出",
+      "entry_frame": 1447,
+      "entry_time_s": 57.88,
+      "exit_frame_excl": 1500,
+      "exit_time_s": 60.0
+    },
+    {
+      "id": "O008",
+      "type": "O",
+      "text": "立即删帖，公开道歉，澄清事实；情节严重的，取消录用资格",
+      "frames": 167,
+      "out_start_frame": 3370,
+      "source": {
+        "ep": 10,
+        "start_frame": 1967,
+        "end_frame_excl": 2134
+      },
+      "shot_count": 5,
+      "selected_reason": "定稿原声点 ep10｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f1967（78.68s，预卷 0.32s，落在上一镜 shot47 末段，因镜头边界 f1975 与本句字幕亮帧重合）；首字幕亮帧 f1975；出点=末字幕落幕 f2119+15=85.36s，距下一句『好』起音 f2144（85.76s）约 10 帧，未撞声。",
+      "reference_text": "立即删帖，公开道歉，澄清事实；情节严重的，取消录用资格",
+      "entry_audit": {
+        "subtitle_frame": 1975,
+        "subtitle_time_s": 79.0,
+        "entry_frame": 1967,
+        "entry_time_s": 78.68,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1909,
+        "prev_subtitle_off_s": 76.36,
+        "rms_gap_db": -30.0,
+        "tile": "中间产物/定帧/O005_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O005_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 2119,
+        "subtitle_off_s": 84.76,
+        "exit_frame_excl": 2134,
+        "exit_time_s": 85.36,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -21.6,
+        "tile": "中间产物/定帧/O005_out_tile.jpg",
+        "restriction": "入点预卷 0.32s 落在上一镜（镜头边界与本句字幕亮帧重合），出点距下一句起音 f2144 约 10 帧"
+      },
+      "v1_id": "O005",
+      "note": "沿用V3三证（V3 O008；沿用V2三证（V2 O007；沿用V1三证（V1 O005）））",
+      "v2_id": "O007",
+      "v3_id": "O008"
+    },
+    {
+      "id": "N026",
+      "type": "N",
+      "text": "每个字都掷地有声 可惜说的正是她自己",
+      "trim_wav": "N026_trim.wav",
+      "trim_s": 3.04,
+      "frames": 86,
+      "out_start_frame": 3537,
+      "source": {
+        "ep": 10,
+        "start_frame": 2161,
+        "end_frame_excl": 2247
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          51,
+          2161,
+          2166
+        ],
+        [
+          52,
+          2166,
+          2188
+        ],
+        [
+          53,
+          2188,
+          2247
+        ]
+      ],
+      "sub_frac": 0.54,
+      "luma_max": 152.7,
+      "selected_reason": "V4 同文本复用 V3 N025 源镜（ep10 f2161 起连续 86 帧；V3 长 86 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=86 帧；跨 3 镜 [[51, 2161, 2166], [52, 2166, 2188], [53, 2188, 2247]]；平均字幕占比 0.54，luma_max 152.7，无 bright_any",
+      "reason": "先词后画：每个字都掷地有声 可惜说的正是她自己",
+      "entry_frame": 2161,
+      "entry_time_s": 86.44,
+      "exit_frame_excl": 2247,
+      "exit_time_s": 89.88
+    },
+    {
+      "id": "N027",
+      "type": "N",
+      "text": "男人追问 换成你呢",
+      "trim_wav": "N027_trim.wav",
+      "trim_s": 1.6,
+      "frames": 50,
+      "out_start_frame": 3623,
+      "source": {
+        "ep": 11,
+        "start_frame": 481,
+        "end_frame_excl": 531
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          481,
+          531
+        ]
+      ],
+      "sub_frac": 0.94,
+      "luma_max": 142.6,
+      "selected_reason": "V4 同文本复用 V3 N026 源镜（ep11 f481 起连续 50 帧；V3 长 50 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=50 帧；跨 1 镜 [[11, 481, 531]]；平均字幕占比 0.94，luma_max 142.6，无 bright_any",
+      "reason": "先词后画：男人追问 换成你呢",
+      "entry_frame": 481,
+      "entry_time_s": 19.24,
+      "exit_frame_excl": 531,
+      "exit_time_s": 21.24
+    },
+    {
+      "id": "N028",
+      "type": "N",
+      "text": "她慌忙改口 说是误会",
+      "trim_wav": "N028_trim.wav",
+      "trim_s": 1.88,
+      "frames": 57,
+      "out_start_frame": 3673,
+      "source": {
+        "ep": 11,
+        "start_frame": 930,
+        "end_frame_excl": 987
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          21,
+          930,
+          987
+        ]
+      ],
+      "sub_frac": 0.75,
+      "luma_max": 167.0,
+      "selected_reason": "V4 同文本复用 V3 N027 源镜（ep11 f930 起连续 57 帧；V3 长 57 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=57 帧；跨 1 镜 [[21, 930, 987]]；平均字幕占比 0.75，luma_max 167.0，无 bright_any",
+      "reason": "先词后画：她慌忙改口 说是误会",
+      "entry_frame": 930,
+      "entry_time_s": 37.2,
+      "exit_frame_excl": 987,
+      "exit_time_s": 39.48
+    },
+    {
+      "id": "N029",
+      "type": "N",
+      "text": "男人亮出付款截图 十四点三十七分 一百五十八元",
+      "trim_wav": "N029_trim.wav",
+      "trim_s": 3.93,
+      "frames": 109,
+      "out_start_frame": 3730,
+      "source": {
+        "ep": 11,
+        "start_frame": 1119,
+        "end_frame_excl": 1228
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          25,
+          1119,
+          1182
+        ],
+        [
+          26,
+          1182,
+          1228
+        ]
+      ],
+      "sub_frac": 0.96,
+      "luma_max": 147.9,
+      "selected_reason": "V4 同文本复用 V3 N028 源镜（ep11 f1119 起连续 109 帧；V3 长 109 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=109 帧；跨 2 镜 [[25, 1119, 1182], [26, 1182, 1228]]；平均字幕占比 0.96，luma_max 147.9，无 bright_any",
+      "reason": "先词后画：男人亮出付款截图 十四点三十七分 一百五十八元",
+      "entry_frame": 1119,
+      "entry_time_s": 44.76,
+      "exit_frame_excl": 1228,
+      "exit_time_s": 49.12
+    },
+    {
+      "id": "N030",
+      "type": "N",
+      "text": "截图都发你了 为什么还不删",
+      "trim_wav": "N030_trim.wav",
+      "trim_s": 2.1,
+      "frames": 63,
+      "out_start_frame": 3839,
+      "source": {
+        "ep": 11,
+        "start_frame": 1281,
+        "end_frame_excl": 1344
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          27,
+          1281,
+          1344
+        ]
+      ],
+      "sub_frac": 0.85,
+      "luma_max": 148.8,
+      "selected_reason": "V4 同文本复用 V3 N029 源镜（ep11 f1281 起连续 63 帧；V3 长 63 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=63 帧；跨 1 镜 [[27, 1281, 1344]]；平均字幕占比 0.85，luma_max 148.8，无 bright_any",
+      "reason": "先词后画：截图都发你了 为什么还不删",
+      "entry_frame": 1281,
+      "entry_time_s": 51.24,
+      "exit_frame_excl": 1344,
+      "exit_time_s": 53.76
+    },
+    {
+      "id": "N031",
+      "type": "N",
+      "text": "她还嘴硬 谁发朋友圈还逐字较真",
+      "trim_wav": "N031_trim.wav",
+      "trim_s": 2.97,
+      "frames": 85,
+      "out_start_frame": 3902,
+      "source": {
+        "ep": 11,
+        "start_frame": 1347,
+        "end_frame_excl": 1432
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          28,
+          1347,
+          1414
+        ],
+        [
+          29,
+          1414,
+          1432
+        ]
+      ],
+      "sub_frac": 0.94,
+      "luma_max": 148.5,
+      "selected_reason": "V4 同文本 N031（她还嘴硬 谁发朋友圈还逐字较真），V3 沿用源镜 f1329–1414 与 V4 N030 f1281–1344 重叠 15 帧：改用同集相邻干净镜 ep11 shot28 全段 + shot29 前 18 帧 f1347–1432（85 帧，紧接 N030 终点 f1344 后 3 帧，避开 N030/N029，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=85 帧；跨 2 镜 [[28, 1347, 1414], [29, 1414, 1432]]；平均字幕占比 0.94，luma_max 148.5，无 bright_any",
+      "reason": "先词后画：她还嘴硬 谁发朋友圈还逐字较真",
+      "entry_frame": 1347,
+      "entry_time_s": 53.88,
+      "exit_frame_excl": 1432,
+      "exit_time_s": 57.28
+    },
+    {
+      "id": "N032",
+      "type": "N",
+      "text": "三名考官当场独立评分",
+      "trim_wav": "N032_trim.wav",
+      "trim_s": 2.12,
+      "frames": 63,
+      "out_start_frame": 3987,
+      "source": {
+        "ep": 11,
+        "start_frame": 1678,
+        "end_frame_excl": 1741
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          35,
+          1678,
+          1741
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 103.3,
+      "selected_reason": "V4 同文本复用 V3 N031 源镜（ep11 f1678 起连续 63 帧；V3 长 63 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=63 帧；跨 1 镜 [[35, 1678, 1741]]；平均字幕占比 1.00，luma_max 103.3，无 bright_any",
+      "reason": "先词后画：三名考官当场独立评分",
+      "entry_frame": 1678,
+      "entry_time_s": 67.12,
+      "exit_frame_excl": 1741,
+      "exit_time_s": 69.64
+    },
+    {
+      "id": "O009",
+      "type": "O",
+      "text": "经过三位考官的独立评审，诚信与风险控制项三票不合格。综合评定，本轮不予录用",
+      "frames": 195,
+      "out_start_frame": 4050,
+      "source": {
+        "ep": 12,
+        "start_frame": 1313,
+        "end_frame_excl": 1508
+      },
+      "shot_count": 7,
+      "selected_reason": "定稿原声点 ep12｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f1313（52.52s，预卷 0.32s，同镜 shot30）；首字幕亮帧 f1321；出点=末字幕落幕 f1493+15；下一句 61.08s。",
+      "reference_text": "经过三位考官的独立评审，诚信与风险控制项三票不合格。综合评定，本轮不予录用",
+      "entry_audit": {
+        "subtitle_frame": 1321,
+        "subtitle_time_s": 52.84,
+        "entry_frame": 1313,
+        "entry_time_s": 52.52,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1256,
+        "prev_subtitle_off_s": 50.24,
+        "rms_gap_db": -41.3,
+        "tile": "中间产物/定帧/O006_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O006_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1493,
+        "subtitle_off_s": 59.72,
+        "exit_frame_excl": 1508,
+        "exit_time_s": 60.32,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -27.0,
+        "tile": "中间产物/定帧/O006_out_tile.jpg",
+        "restriction": ""
+      },
+      "v1_id": "O006",
+      "note": "沿用V3三证（V3 O009；沿用V2三证（V2 O008；沿用V1三证（V1 O006）））",
+      "v2_id": "O008",
+      "v3_id": "O009"
+    },
+    {
+      "id": "N033",
+      "type": "N",
+      "text": "她当场炸了 说你就是因为我没看上你 合伙整我",
+      "trim_wav": "N033_trim.wav",
+      "trim_s": 3.67,
+      "frames": 102,
+      "out_start_frame": 4245,
+      "source": {
+        "ep": 13,
+        "start_frame": 0,
+        "end_frame_excl": 102
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          0,
+          0,
+          45
+        ],
+        [
+          1,
+          45,
+          95
+        ],
+        [
+          2,
+          95,
+          102
+        ]
+      ],
+      "sub_frac": 0.29,
+      "luma_max": 176.7,
+      "selected_reason": "V4 同文本复用 V3 N032 源镜（ep13 f0 起连续 102 帧；V3 长 102 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=102 帧；跨 3 镜 [[0, 0, 45], [1, 45, 95], [2, 95, 102]]；平均字幕占比 0.29，luma_max 176.7，无 bright_any",
+      "reason": "先词后画：她当场炸了 说你就是因为我没看上你 合伙整我",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 102,
+      "exit_time_s": 4.08
+    },
+    {
+      "id": "N034",
+      "type": "N",
+      "text": "一位叼着棒棒糖的高管过来",
+      "trim_wav": "N034_trim.wav",
+      "trim_s": 1.62,
+      "frames": 51,
+      "out_start_frame": 4347,
+      "source": {
+        "ep": 13,
+        "start_frame": 1477,
+        "end_frame_excl": 1528
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          31,
+          1477,
+          1528
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 104.2,
+      "selected_reason": "V4 同文本复用 V3 N033 源镜（ep13 f1477 起连续 51 帧；V3 长 51 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=51 帧；跨 1 镜 [[31, 1477, 1528]]；平均字幕占比 1.00，luma_max 104.2，无 bright_any",
+      "reason": "先词后画：一位叼着棒棒糖的高管过来",
+      "entry_frame": 1477,
+      "entry_time_s": 59.08,
+      "exit_frame_excl": 1528,
+      "exit_time_s": 61.12
+    },
+    {
+      "id": "N035",
+      "type": "N",
+      "text": "听完只问了两句 题目改过没有 评分谁打的",
+      "trim_wav": "N035_trim.wav",
+      "trim_s": 3.47,
+      "frames": 97,
+      "out_start_frame": 4398,
+      "source": {
+        "ep": 14,
+        "start_frame": 512,
+        "end_frame_excl": 609
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          11,
+          512,
+          540
+        ],
+        [
+          12,
+          540,
+          609
+        ]
+      ],
+      "sub_frac": 0.77,
+      "luma_max": 101.6,
+      "selected_reason": "V4 同文本复用 V3 N034 源镜（ep14 f512 起连续 97 帧；V3 长 97 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=97 帧；跨 2 镜 [[11, 512, 540], [12, 540, 609]]；平均字幕占比 0.77，luma_max 101.6，无 bright_any",
+      "reason": "先词后画：听完只问了两句 题目改过没有 评分谁打的",
+      "entry_frame": 512,
+      "entry_time_s": 20.48,
+      "exit_frame_excl": 609,
+      "exit_time_s": 24.36
+    },
+    {
+      "id": "N036",
+      "type": "N",
+      "text": "然后一句 流程没问题 结果不用重开",
+      "trim_wav": "N036_trim.wav",
+      "trim_s": 3.23,
+      "frames": 91,
+      "out_start_frame": 4495,
+      "source": {
+        "ep": 14,
+        "start_frame": 713,
+        "end_frame_excl": 804
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          16,
+          713,
+          739
+        ],
+        [
+          17,
+          739,
+          778
+        ],
+        [
+          18,
+          778,
+          804
+        ]
+      ],
+      "sub_frac": 0.89,
+      "luma_max": 150.6,
+      "selected_reason": "V4 同文本复用 V3 N035 源镜（ep14 f713 起连续 91 帧；V3 长 91 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=91 帧；跨 3 镜 [[16, 713, 739], [17, 739, 778], [18, 778, 804]]；平均字幕占比 0.89，luma_max 150.6，无 bright_any",
+      "reason": "先词后画：然后一句 流程没问题 结果不用重开",
+      "entry_frame": 713,
+      "entry_time_s": 28.52,
+      "exit_frame_excl": 804,
+      "exit_time_s": 32.16
+    },
+    {
+      "id": "N037",
+      "type": "N",
+      "text": "她还不服",
+      "trim_wav": "N037_trim.wav",
+      "trim_s": 0.83,
+      "frames": 31,
+      "out_start_frame": 4586,
+      "source": {
+        "ep": 14,
+        "start_frame": 1345,
+        "end_frame_excl": 1376
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          28,
+          1345,
+          1376
+        ]
+      ],
+      "sub_frac": 0.86,
+      "luma_max": 94.4,
+      "selected_reason": "V4 同文本复用 V3 N036 源镜（ep14 f1345 起连续 31 帧；V3 长 31 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=31 帧；跨 1 镜 [[28, 1345, 1376]]；平均字幕占比 0.86，luma_max 94.4，无 bright_any",
+      "reason": "先词后画：她还不服",
+      "entry_frame": 1345,
+      "entry_time_s": 53.8,
+      "exit_frame_excl": 1376,
+      "exit_time_s": 55.04
+    },
+    {
+      "id": "O010",
+      "type": "O",
+      "text": "这位小姐，还请自重",
+      "frames": 72,
+      "out_start_frame": 4617,
+      "source": {
+        "ep": 14,
+        "start_frame": 1382,
+        "end_frame_excl": 1454
+      },
+      "shot_count": 3,
+      "selected_reason": "V2新增原声点 ep14｜实测三证：sub/rms/逐帧tile + 白芯/暗描边/亮度复核（见 中间产物/定帧/O段三证表_V2_新增.md）",
+      "reason": "赵总/高管压回苏婉的完整句；入点 f1382（55.28s，预卷 8 帧 0.32s，前句字幕『不会改变评分』恰于 f1381 落幕后首帧，shot27 内）；首字幕亮帧 f1390（55.60s『这位小姐』）；字幕两段 f1390–1409 / f1420–1438；末字幕最后可见 f1438（57.52s），落幕 f1439（57.56s）；尾部原片转场白闪 f1434 起渐亮、f1440–1445 峰值、f1448 起恢复（f1454 luma 70 近常态）；出点=落幕+15=f1454（58.16s），位于白闪恢复后，未切峰值。",
+      "reference_text": "这位小姐，还请自重",
+      "entry_audit": {
+        "subtitle_frame": 1390,
+        "subtitle_time_s": 55.6,
+        "entry_frame": 1382,
+        "entry_time_s": 55.28,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1382,
+        "prev_subtitle_off_s": 55.28,
+        "tile": "中间产物/定帧/V2_O_ep14_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V2_O_ep14_sub.json",
+        "rms_gap_db": -29.6
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1439,
+        "subtitle_off_s": 57.56,
+        "exit_frame_excl": 1454,
+        "exit_time_s": 58.16,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V2_O_ep14_out_tile.jpg",
+        "restriction": "尾段含原片转场白闪 f1434 起渐亮、f1440–1445 峰值、f1448 起恢复；末字幕至 f1438，出点取落幕后 15 帧=f1454（已过恢复段、未切峰值）；余量 15 帧",
+        "rms_gap_db": -17.0
+      },
+      "note": "沿用V3三证（V3 O010；沿用V2三证（V2 O009））",
+      "v2_id": "O009",
+      "v3_id": "O010"
+    },
+    {
+      "id": "N038",
+      "type": "N",
+      "text": "转头新公司录用她 品牌策划经理 年薪三十六万",
+      "trim_wav": "N038_trim.wav",
+      "trim_s": 4.15,
+      "frames": 114,
+      "out_start_frame": 4689,
+      "source": {
+        "ep": 15,
+        "start_frame": 640,
+        "end_frame_excl": 754
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          10,
+          640,
+          737
+        ],
+        [
+          11,
+          737,
+          754
+        ]
+      ],
+      "sub_frac": 0.47,
+      "luma_max": 159.6,
+      "selected_reason": "V4 同文本复用 V3 N037 源镜（ep15 f640 起连续 114 帧；V3 长 114 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=114 帧；跨 2 镜 [[10, 640, 737], [11, 737, 754]]；平均字幕占比 0.47，luma_max 159.6，无 bright_any",
+      "reason": "先词后画：转头新公司录用她 品牌策划经理 年薪三十六万",
+      "entry_frame": 640,
+      "entry_time_s": 25.6,
+      "exit_frame_excl": 754,
+      "exit_time_s": 30.16
+    },
+    {
+      "id": "N039",
+      "type": "N",
+      "text": "她扬眉吐气 这公司不要我 有的是公司抢着要我",
+      "trim_wav": "N039_trim.wav",
+      "trim_s": 3.68,
+      "frames": 102,
+      "out_start_frame": 4803,
+      "source": {
+        "ep": 15,
+        "start_frame": 1061,
+        "end_frame_excl": 1163
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          16,
+          1061,
+          1132
+        ],
+        [
+          17,
+          1132,
+          1163
+        ]
+      ],
+      "sub_frac": 0.65,
+      "luma_max": 149.2,
+      "selected_reason": "V4 同文本复用 V3 N038 源镜（ep15 f1061 起连续 102 帧；V3 长 102 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=102 帧；跨 2 镜 [[16, 1061, 1132], [17, 1132, 1163]]；平均字幕占比 0.65，luma_max 149.2，无 bright_any",
+      "reason": "先词后画：她扬眉吐气 这公司不要我 有的是公司抢着要我",
+      "entry_frame": 1061,
+      "entry_time_s": 42.44,
+      "exit_frame_excl": 1163,
+      "exit_time_s": 46.52
+    },
+    {
+      "id": "N040",
+      "type": "N",
+      "text": "入职第一单 就是帮AI修图公司拿北辰两千万投资",
+      "trim_wav": "N040_trim.wav",
+      "trim_s": 4.18,
+      "frames": 115,
+      "out_start_frame": 4905,
+      "source": {
+        "ep": 16,
+        "start_frame": 306,
+        "end_frame_excl": 421
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          306,
+          421
+        ]
+      ],
+      "sub_frac": 0.82,
+      "luma_max": 105.5,
+      "selected_reason": "V4 同文本复用 V3 N039 源镜（ep16 f306 起连续 115 帧；V3 长 115 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=115 帧；跨 1 镜 [[4, 306, 421]]；平均字幕占比 0.82，luma_max 105.5，无 bright_any",
+      "reason": "先词后画：入职第一单 就是帮AI修图公司拿北辰两千万投资",
+      "entry_frame": 306,
+      "entry_time_s": 12.24,
+      "exit_frame_excl": 421,
+      "exit_time_s": 16.84
+    },
+    {
+      "id": "N041",
+      "type": "N",
+      "text": "项目老板方总当场许诺 晚上带她去云上餐厅 见一位真正的重量级人物",
+      "trim_wav": "N041_trim.wav",
+      "trim_s": 5.46,
+      "frames": 147,
+      "out_start_frame": 5020,
+      "source": {
+        "ep": 17,
+        "start_frame": 1604,
+        "end_frame_excl": 1751
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          29,
+          1604,
+          1606
+        ],
+        [
+          30,
+          1606,
+          1675
+        ],
+        [
+          31,
+          1675,
+          1751
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 100.9,
+      "selected_reason": "V4 改句 N041（项目老板方总当场许诺…）：ep17 f1604–1751（147 帧，跨 shot29 尾 2 帧 + shot30–31 全段，收在 shot31 镜尾 f1751；V3 旧同句 N040 为 f1606–1717 长 111 不够，前移 2 帧补足；避开 O012 f632–687，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=147 帧；跨 3 镜 [[29, 1604, 1606], [30, 1606, 1675], [31, 1675, 1751]]；平均字幕占比 0.80，luma_max 100.9，无 bright_any",
+      "reason": "先词后画：项目老板方总当场许诺 晚上带她去云上餐厅 见一位真正的重量级人物",
+      "entry_frame": 1604,
+      "entry_time_s": 64.16,
+      "exit_frame_excl": 1751,
+      "exit_time_s": 70.04
+    },
+    {
+      "id": "N042",
+      "type": "N",
+      "text": "这人平时很少露面 连北辰的赵总都得听他的意见",
+      "trim_wav": "N042_trim.wav",
+      "trim_s": 3.57,
+      "frames": 100,
+      "out_start_frame": 5167,
+      "source": {
+        "ep": 20,
+        "start_frame": 77,
+        "end_frame_excl": 177
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          77,
+          126
+        ],
+        [
+          2,
+          126,
+          177
+        ]
+      ],
+      "sub_frac": 0.81,
+      "luma_max": 129.9,
+      "selected_reason": "V4 改句 N042（这人平时很少露面 连北辰的赵总都得听他的意见）：ep20 shot1–2 f77–177（100 帧，沿用 V3 旧同句 N041 起点顺延；避开 O011 f1414–1584，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=100 帧；跨 2 镜 [[1, 77, 126], [2, 126, 177]]；平均字幕占比 0.81，luma_max 129.9，无 bright_any",
+      "reason": "先词后画：这人平时很少露面 连北辰的赵总都得听他的意见",
+      "entry_frame": 77,
+      "entry_time_s": 3.08,
+      "exit_frame_excl": 177,
+      "exit_time_s": 7.08
+    },
+    {
+      "id": "O011",
+      "type": "O",
+      "text": "方总放心，技术您来判断，场面我来拿下",
+      "frames": 170,
+      "out_start_frame": 5267,
+      "source": {
+        "ep": 20,
+        "start_frame": 1414,
+        "end_frame_excl": 1584
+      },
+      "shot_count": 3,
+      "selected_reason": "V2新增原声点 ep20｜实测三证：sub/rms/逐帧tile + 白芯/暗描边/亮度复核（见 中间产物/定帧/O段三证表_V2_新增.md）",
+      "reason": "苏婉向方总立军令状完整句；入点 f1414（56.56s，预卷 8 帧 0.32s，shot23 内，f1414–1421 无字幕）；首字幕亮帧 f1422（56.88s『方总放心』，亮背景白芯工具失效，逐帧边缘+目视复核）；中段字幕 f1422–1497『方总放心』+ f1509–1558 续行，经 f1530–1541 句内换行闪断；末字幕『我来拿下』肉眼可见至 f1568（62.72s，白闪洗白段内字幕仍可见），落幕 f1569（62.76s）；原片白闪 f1558 起渐亮、f1564–1568 峰值、f1572 后恢复；出点=落幕+15=f1584（63.36s，白闪恢复后，shot25 内），未撞下一句（ASR 62.64 后无台词）。",
+      "reference_text": "方总放心，技术您来判断，场面我来拿下",
+      "entry_audit": {
+        "subtitle_frame": 1422,
+        "subtitle_time_s": 56.88,
+        "entry_frame": 1414,
+        "entry_time_s": 56.56,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1358,
+        "prev_subtitle_off_s": 54.32,
+        "tile": "中间产物/定帧/V2_O_ep20_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V2_O_ep20_edge.json",
+        "rms_gap_db": -39.1
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1569,
+        "subtitle_off_s": 62.76,
+        "exit_frame_excl": 1584,
+        "exit_time_s": 63.36,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V2_O_ep20_out_tile.jpg",
+        "restriction": "尾段撞原片白闪 f1558 起渐亮、f1564–1568 峰值、f1572 后恢复；末字幕/末字延伸至 f1568，为保末词完整不切半句，出点取落幕后 15 帧=f1584（已过白闪恢复段，未切峰值）；余量 15 帧",
+        "rms_gap_db": -18.0
+      },
+      "note": "沿用V3三证（V3 O011；沿用V2三证（V2 O010））",
+      "v2_id": "O010",
+      "v3_id": "O011"
+    },
+    {
+      "id": "N043",
+      "type": "N",
+      "text": "她进了新公司还不忘发朋友圈嘲讽",
+      "trim_wav": "N043_trim.wav",
+      "trim_s": 2.28,
+      "frames": 67,
+      "out_start_frame": 5437,
+      "source": {
+        "ep": 16,
+        "start_frame": 45,
+        "end_frame_excl": 112
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          45,
+          112
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 106.8,
+      "selected_reason": "V4 新句 N043（她进了新公司还不忘发朋友圈嘲讽）：ep16 shot1 单镜 f45–112（67 帧，s0.00 无字幕，L107，无 bright；避开 N040 f306–421）（V4 重选）；段长=ceil((trim_s+0.4)*25)=67 帧；跨 1 镜 [[1, 45, 112]]；平均字幕占比 0.00，luma_max 106.8，无 bright_any",
+      "reason": "先词后画：她进了新公司还不忘发朋友圈嘲讽",
+      "entry_frame": 45,
+      "entry_time_s": 1.8,
+      "exit_frame_excl": 112,
+      "exit_time_s": 4.48
+    },
+    {
+      "id": "N044",
+      "type": "N",
+      "text": "男人的兄弟刷到后拿来打趣他 说那姑娘找到工作 庆功宴都开到你头上了",
+      "trim_wav": "N044_trim.wav",
+      "trim_s": 4.7,
+      "frames": 128,
+      "out_start_frame": 5504,
+      "source": {
+        "ep": 17,
+        "start_frame": 0,
+        "end_frame_excl": 128
+      },
+      "shot_count": 5,
+      "shot_frames": [
+        [
+          0,
+          0,
+          38
+        ],
+        [
+          1,
+          38,
+          69
+        ],
+        [
+          2,
+          69,
+          97
+        ],
+        [
+          3,
+          97,
+          112
+        ],
+        [
+          4,
+          112,
+          128
+        ]
+      ],
+      "sub_frac": 0.56,
+      "luma_max": 147.0,
+      "selected_reason": "V4 改句 N044（男人的兄弟刷到后拿来打趣他…）：ep17 shot0–4 f0–128（128 帧，沿用 V3 旧同段 N043 起点顺延；无 bright，避开 O012 f632–687 与 N041 f1604–1751）（V4 重选）；段长=ceil((trim_s+0.4)*25)=128 帧；跨 5 镜 [[0, 0, 38], [1, 38, 69], [2, 69, 97], [3, 97, 112], [4, 112, 128]]；平均字幕占比 0.56，luma_max 147.0，无 bright_any",
+      "reason": "先词后画：男人的兄弟刷到后拿来打趣他 说那姑娘找到工作 庆功宴都开到你头上了",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 128,
+      "exit_time_s": 5.12
+    },
+    {
+      "id": "O012",
+      "type": "O",
+      "text": "你们根本不知道真相",
+      "frames": 55,
+      "out_start_frame": 5632,
+      "source": {
+        "ep": 17,
+        "start_frame": 632,
+        "end_frame_excl": 687
+      },
+      "shot_count": 3,
+      "selected_reason": "V2新增原声点 ep17｜实测三证：sub/rms/逐帧tile + 白芯/暗描边/亮度复核（见 中间产物/定帧/O段三证表_V2_新增.md）",
+      "reason": "林北（北哥）画外音压场句，画面为手机聊天屏；入点 f632（25.28s，预卷 8 帧 0.32s，shot16 起 f631，入点避开切镜首帧 f631；f632–639 无字幕）；首字幕亮帧 f640（25.60s）；末字幕最后可见 f671（26.84s，白芯工具 f656–664 因暗背景/手机屏断检，边缘检测+逐帧 strip 复核连续），落幕 f672（26.88s）；出点=落幕+15=f687（27.48s，shot17 手机屏内），未撞下一句。",
+      "reference_text": "你们根本不知道真相",
+      "entry_audit": {
+        "subtitle_frame": 640,
+        "subtitle_time_s": 25.6,
+        "entry_frame": 632,
+        "entry_time_s": 25.28,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": null,
+        "prev_subtitle_off_s": null,
+        "tile": "中间产物/定帧/V2_O_ep17_in_tile.jpg",
+        "sub_json": "中间产物/定帧/V2_O_ep17_edge.json",
+        "rms_gap_db": -27.9
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 672,
+        "subtitle_off_s": 26.88,
+        "exit_frame_excl": 687,
+        "exit_time_s": 27.48,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "tile": "中间产物/定帧/V2_O_ep17_out_tile.jpg",
+        "restriction": "",
+        "rms_gap_db": -27.2
+      },
+      "note": "沿用V3三证（V3 O012；沿用V2三证（V2 O011））",
+      "v2_id": "O011",
+      "v3_id": "O012"
+    },
+    {
+      "id": "N045",
+      "type": "N",
+      "text": "当天下午 电话来了 两千万的项目等他晚上去把关",
+      "trim_wav": "N045_trim.wav",
+      "trim_s": 4.03,
+      "frames": 111,
+      "out_start_frame": 5687,
+      "source": {
+        "ep": 19,
+        "start_frame": 635,
+        "end_frame_excl": 746
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          11,
+          635,
+          644
+        ],
+        [
+          12,
+          644,
+          746
+        ]
+      ],
+      "sub_frac": 0.57,
+      "luma_max": 140.5,
+      "selected_reason": "V4 改句 N045（当天下午 电话来了 两千万的项目等他晚上去把关）：ep19 shot11 尾 9 帧 + shot12 全 102 帧 f635–746（111 帧，收在 shot12 镜尾 f746；同 V3 旧 N046 电话段顺延，无 bright）（V4 重选）；段长=ceil((trim_s+0.4)*25)=111 帧；跨 2 镜 [[11, 635, 644], [12, 644, 746]]；平均字幕占比 0.57，luma_max 140.5，无 bright_any",
+      "reason": "先词后画：当天下午 电话来了 两千万的项目等他晚上去把关",
+      "entry_frame": 635,
+      "entry_time_s": 25.4,
+      "exit_frame_excl": 746,
+      "exit_time_s": 29.84
+    },
+    {
+      "id": "N046",
+      "type": "N",
+      "text": "到了晚上 云上餐厅 她盛装迎向赵总",
+      "trim_wav": "N046_trim.wav",
+      "trim_s": 3.2,
+      "frames": 90,
+      "out_start_frame": 5798,
+      "source": {
+        "ep": 21,
+        "start_frame": 62,
+        "end_frame_excl": 152
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          62,
+          152
+        ]
+      ],
+      "sub_frac": 0.37,
+      "luma_max": 142.3,
+      "selected_reason": "V4 改句 N046（到了晚上 云上餐厅 她盛装迎向赵总）：ep21 shot1 单镜 f62–152（90 帧，同 V3 旧同句 N048 起点 f62 截取；s0.37，L142，无 bright；避开 O013 ep22 f1200–1467 与 N047 ep21 f441–524）（V4 重选）；段长=ceil((trim_s+0.4)*25)=90 帧；跨 1 镜 [[1, 62, 152]]；平均字幕占比 0.37，luma_max 142.3，无 bright_any",
+      "reason": "先词后画：到了晚上 云上餐厅 她盛装迎向赵总",
+      "entry_frame": 62,
+      "entry_time_s": 2.48,
+      "exit_frame_excl": 152,
+      "exit_time_s": 6.08
+    },
+    {
+      "id": "N047",
+      "type": "N",
+      "text": "转头看见男人 只当他是跟来的随行人员",
+      "trim_wav": "N047_trim.wav",
+      "trim_s": 2.91,
+      "frames": 83,
+      "out_start_frame": 5888,
+      "source": {
+        "ep": 21,
+        "start_frame": 441,
+        "end_frame_excl": 524
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          9,
+          441,
+          499
+        ],
+        [
+          10,
+          499,
+          524
+        ]
+      ],
+      "sub_frac": 0.7,
+      "luma_max": 115.5,
+      "selected_reason": "V4 同文本复用 V3 N049 源镜（ep21 f441 起连续 83 帧；V3 长 83 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=83 帧；跨 2 镜 [[9, 441, 499], [10, 499, 524]]；平均字幕占比 0.70，luma_max 115.5，无 bright_any",
+      "reason": "先词后画：转头看见男人 只当他是跟来的随行人员",
+      "entry_frame": 441,
+      "entry_time_s": 17.64,
+      "exit_frame_excl": 524,
+      "exit_time_s": 20.96
+    },
+    {
+      "id": "N048",
+      "type": "N",
+      "text": "可赵总一开口 却朝他恭恭敬敬喊了一声北总",
+      "trim_wav": "N048_trim.wav",
+      "trim_s": 2.98,
+      "frames": 85,
+      "out_start_frame": 5971,
+      "source": {
+        "ep": 22,
+        "start_frame": 439,
+        "end_frame_excl": 524
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          439,
+          524
+        ]
+      ],
+      "sub_frac": 0.89,
+      "luma_max": 129.9,
+      "selected_reason": "V4 同文本复用 V3 N050 源镜（ep22 f439 起连续 85 帧；V3 长 85 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=85 帧；跨 1 镜 [[12, 439, 524]]；平均字幕占比 0.89，luma_max 129.9，无 bright_any",
+      "reason": "先词后画：可赵总一开口 却朝他恭恭敬敬喊了一声北总",
+      "entry_frame": 439,
+      "entry_time_s": 17.56,
+      "exit_frame_excl": 524,
+      "exit_time_s": 20.96
+    },
+    {
+      "id": "O013",
+      "type": "O",
+      "text": "北总。北总，所有的数据都在这了，请您过目。我姓林，叫我林北吧",
+      "frames": 267,
+      "out_start_frame": 6056,
+      "source": {
+        "ep": 22,
+        "start_frame": 1200,
+        "end_frame_excl": 1467
+      },
+      "shot_count": 6,
+      "selected_reason": "定稿原声点 ep22｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "首字幕『北总』亮帧 f1207（48.28s），上一句字幕『一个随行人员而已』于 f1200 落幕，入点=f1200（预卷 7 帧 0.28s，受前句字幕落幕限制）；含 49.4–53.8s 走位停顿（原片连贯，不拼词）；原片字幕为『请您过目』非定稿转述『请您公布』；末字幕『叫我林北吧』落幕 f1452，出点=+15；两处『北总』均保留。",
+      "reference_text": "北总」「所有的数据都在这了，请您公布」「我姓林，叫我林北吧",
+      "entry_audit": {
+        "subtitle_frame": 1207,
+        "subtitle_time_s": 48.28,
+        "entry_frame": 1200,
+        "entry_time_s": 48.0,
+        "entry_le_subtitle": true,
+        "prep_frames": 7,
+        "prep_s": 0.28,
+        "prev_subtitle_off_frame": 1200,
+        "prev_subtitle_off_s": 48.0,
+        "rms_gap_db": -29.2,
+        "tile": "中间产物/定帧/O007_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O007_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1452,
+        "subtitle_off_s": 58.08,
+        "exit_frame_excl": 1467,
+        "exit_time_s": 58.68,
+        "margin_frames": 15,
+        "margin_s": 0.6,
+        "rms_gap_db": -32.8,
+        "tile": "中间产物/定帧/O007_out_tile.jpg",
+        "restriction": "上一句字幕于 f1200 落幕、本句字幕 f1207 亮，入点=f1200（恰为新镜首帧）仅 7 帧预卷；中段 49.4–53.8s 为原片走位停顿，不拼词；出点 f1467 距片尾白闪 f1472 起 5 帧，避让未入闪"
+      },
+      "v1_id": "O007",
+      "note": "沿用V3三证（V3 O013；沿用V2三证（V2 O012；沿用V1三证（V1 O007）））",
+      "v2_id": "O012",
+      "v3_id": "O013"
+    },
+    {
+      "id": "N049",
+      "type": "N",
+      "text": "旁边有人补了一句 这位林总今晚来审项目 是北辰核心高层",
+      "trim_wav": "N049_trim.wav",
+      "trim_s": 4.86,
+      "frames": 132,
+      "out_start_frame": 6323,
+      "source": {
+        "ep": 23,
+        "start_frame": 1114,
+        "end_frame_excl": 1246
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          29,
+          1114,
+          1150
+        ],
+        [
+          30,
+          1150,
+          1197
+        ],
+        [
+          31,
+          1197,
+          1246
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 149.4,
+      "selected_reason": "V4 同文本复用 V3 N051 源镜（ep23 f1114 起连续 132 帧；V3 长 132 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=132 帧；跨 3 镜 [[29, 1114, 1150], [30, 1150, 1197], [31, 1197, 1246]]；平均字幕占比 1.00，luma_max 149.4，无 bright_any",
+      "reason": "先词后画：旁边有人补了一句 这位林总今晚来审项目 是北辰核心高层",
+      "entry_frame": 1114,
+      "entry_time_s": 44.56,
+      "exit_frame_excl": 1246,
+      "exit_time_s": 49.84
+    },
+    {
+      "id": "N050",
+      "type": "N",
+      "text": "姑娘僵在原地 血色一点点褪干净",
+      "trim_wav": "N050_trim.wav",
+      "trim_s": 2.6,
+      "frames": 75,
+      "out_start_frame": 6455,
+      "source": {
+        "ep": 23,
+        "start_frame": 323,
+        "end_frame_excl": 398
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          8,
+          323,
+          367
+        ],
+        [
+          9,
+          367,
+          398
+        ]
+      ],
+      "sub_frac": 0.41,
+      "luma_max": 158.4,
+      "selected_reason": "V4 同文本复用 V3 N052 源镜（ep23 f323 起连续 75 帧；V3 长 75 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=75 帧；跨 2 镜 [[8, 323, 367], [9, 367, 398]]；平均字幕占比 0.41，luma_max 158.4，无 bright_any",
+      "reason": "先词后画：姑娘僵在原地 血色一点点褪干净",
+      "entry_frame": 323,
+      "entry_time_s": 12.92,
+      "exit_frame_excl": 398,
+      "exit_time_s": 15.92
+    },
+    {
+      "id": "N051",
+      "type": "N",
+      "text": "她拼命巴结的大人物 就是被她嫌月薪八千 骂底层 造谣白嫖的那个男人",
+      "trim_wav": "N051_trim.wav",
+      "trim_s": 6.08,
+      "frames": 162,
+      "out_start_frame": 6530,
+      "source": {
+        "ep": 23,
+        "start_frame": 624,
+        "end_frame_excl": 786
+      },
+      "shot_count": 5,
+      "shot_frames": [
+        [
+          15,
+          624,
+          665
+        ],
+        [
+          16,
+          665,
+          714
+        ],
+        [
+          17,
+          714,
+          740
+        ],
+        [
+          18,
+          740,
+          763
+        ],
+        [
+          19,
+          763,
+          786
+        ]
+      ],
+      "sub_frac": 0.5,
+      "luma_max": 151.6,
+      "selected_reason": "V4 同文本复用 V3 N053 源镜（ep23 f624 起连续 162 帧；V3 长 162 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=162 帧；跨 5 镜 [[15, 624, 665], [16, 665, 714], [17, 714, 740], [18, 740, 763], [19, 763, 786]]；平均字幕占比 0.50，luma_max 151.6，无 bright_any",
+      "reason": "先词后画：她拼命巴结的大人物 就是被她嫌月薪八千 骂底层 造谣白嫖的那个男人",
+      "entry_frame": 624,
+      "entry_time_s": 24.96,
+      "exit_frame_excl": 786,
+      "exit_time_s": 31.44
+    },
+    {
+      "id": "N052",
+      "type": "N",
+      "text": "更讽刺的是 她今晚要的两千万 偏偏得过他那关",
+      "trim_wav": "N052_trim.wav",
+      "trim_s": 3.83,
+      "frames": 106,
+      "out_start_frame": 6692,
+      "source": {
+        "ep": 23,
+        "start_frame": 0,
+        "end_frame_excl": 106
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          0,
+          57
+        ],
+        [
+          1,
+          57,
+          106
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 151.5,
+      "selected_reason": "V4 同文本复用 V3 N054 源镜（ep23 f0 起连续 106 帧；V3 长 106 帧）（V3 复用）；段长=ceil((trim_s+0.4)*25)=106 帧；跨 2 镜 [[0, 0, 57], [1, 57, 106]]；平均字幕占比 1.00，luma_max 151.5，无 bright_any",
+      "reason": "先词后画：更讽刺的是 她今晚要的两千万 偏偏得过他那关",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 106,
+      "exit_time_s": 4.24
+    },
+    {
+      "id": "O014",
+      "type": "O",
+      "text": "林北…怎么会是你？",
+      "frames": 89,
+      "out_start_frame": 6798,
+      "source": {
+        "ep": 23,
+        "start_frame": 1324,
+        "end_frame_excl": 1413
+      },
+      "shot_count": 1,
+      "selected_reason": "定稿原声点 ep23｜原片实测因字幕带反白/亮景工具误判，对 ep22/ep23 用逐帧白芯+暗描边边缘计数复核；其余用工具_定帧取证 sub/rms/tile 三证",
+      "reason": "入点 f1324（52.96s，预卷 0.32s，同镜 shot33 起于 f1318）；首字幕『林北』亮帧 f1332（53.28s）；末字幕『怎么会是你』落幕 f1408（56.32s）；片尾白闪渐亮自 f1406、峰值平台 f1413–1416（luma 峰 234.3@f1415），为避峰值出点=f1413（字幕落幕后 5 帧，受限压尾），仍含完整末字口型与字幕。",
+      "reference_text": "林北…怎么会是你？",
+      "entry_audit": {
+        "subtitle_frame": 1332,
+        "subtitle_time_s": 53.28,
+        "entry_frame": 1324,
+        "entry_time_s": 52.96,
+        "entry_le_subtitle": true,
+        "prep_frames": 8,
+        "prep_s": 0.32,
+        "prev_subtitle_off_frame": 1312,
+        "prev_subtitle_off_s": 52.48,
+        "rms_gap_db": -23.9,
+        "tile": "中间产物/定帧/O008_in_tile.jpg",
+        "sub_json": "中间产物/定帧/O008_sub.json"
+      },
+      "exit_audit": {
+        "subtitle_off_frame": 1408,
+        "subtitle_off_s": 56.32,
+        "exit_frame_excl": 1413,
+        "exit_time_s": 56.52,
+        "margin_frames": 5,
+        "margin_s": 0.2,
+        "rms_gap_db": -17.8,
+        "tile": "中间产物/定帧/O008_out_tile.jpg",
+        "restriction": "白闪峰值 f1413–1416（峰 f1415 luma 234.3），出点止于峰值前，字幕落幕后余量 5 帧"
+      },
+      "v1_id": "O008",
+      "note": "沿用V3三证（V3 O014；沿用V2三证（V2 O013；沿用V1三证（V1 O008）））",
+      "v2_id": "O013",
+      "v3_id": "O014"
+    }
+  ],
+  "deletion_registry": [
+    {
+      "candidate": "ep01 49.20–50.20「月薪八千」",
+      "type": "O 候选片段",
+      "reason": "与后方拒绝句间隔 3.3s 走位/停顿，不并入 O001；沿用 O001=53.52–59.92 完整拒绝回合，N001/N002 已交代月薪八千"
+    },
+    {
+      "candidate": "ep02 51.44–53.40「付款记录留着／余额不用」",
+      "type": "O 前置句",
+      "reason": "已并入 O003 入点 f1278 以保完整回合与 ≥0.3s 预卷（定稿引文自『嫌弃我收入低』起）"
+    },
+    {
+      "candidate": "ep07 0–2.84「你一个服务员，掺和我们的事干什么」",
+      "type": "O 前置质问",
+      "reason": "N014 已引入店员，O004 只取店员完整回答（6.36–13.76s），避免跨 3.5s 空档"
+    },
+    {
+      "candidate": "ep10 85.92–89.84「好，你的答案，我们记下了」",
+      "type": "O 备选",
+      "reason": "紧邻 O005 下一句，O005 出点避让；未列入定稿 8 原声点"
+    },
+    {
+      "candidate": "ep22 46.16–48.00「一个随行人员而已」",
+      "type": "O 前置句",
+      "reason": "留给 N055 解说覆盖；O007 入点 f1200 在其落幕后"
+    },
+    {
+      "candidate": "ep23 51.84–52.64「林…」",
+      "type": "O 前置断句",
+      "reason": "定稿 O008 为『林北…怎么会是你？』，取 f1332『林北』亮帧起，前句『林』不并入"
+    },
+    {
+      "candidate": "ep05 19–25、ep07 55–69、ep10 86–89、ep14 44–45、ep17 25–26、ep20 56–62、ep23 46–49",
+      "type": "备选原声点",
+      "reason": "定稿已定 8 处原声；其余备选未采用，相关剧情由 N 段解说覆盖"
+    },
+    {
+      "candidate": "ep01 0–18.2s、20.6–21.8s、127.4s+；各集片尾白闪/水印区",
+      "type": "画面禁区",
+      "reason": "片头蒙太奇/剧名卡/白闪/字幕组水印，N 选镜全部避开"
+    },
+    {
+      "candidate": "V1 N016「还放话要进大公司做公关 让他这种底层离远点」",
+      "type": "V1 解说句",
+      "reason": "V2 用新增 O005 ep07 55–69 苏婉原声替换（炫耀北辰公关部完整回合）"
+    },
+    {
+      "candidate": "V1 N010「可他们谁也不知道 男人刚走出咖啡店 电话就响了」",
+      "type": "V1 解说句",
+      "reason": "V2 改为白描对照句 N010「而男人刚走出咖啡店 电话就响了」，去「谁也不知道」"
+    },
+    {
+      "candidate": "V1 N012「男人只淡淡说了句」+ V1 N048「男人只淡淡一句 你们根本不知道真相」",
+      "type": "V1 解说句",
+      "reason": "V2 合并为 N011 后半句并以新增 O011 ep17 25–26 原声「你们根本不知道真相」直接接住"
+    },
+    {
+      "candidate": "V1 N044「她补好口红 放话 技术您判断 场面我来拿下」/ V1 N045「技术型高管不擅长社交 这局她稳了」/ V1 N038「她还闹 被一句 这位小姐 还请自重 噎了回去」/ V1 N052「他说只是帮朋友看个数据」",
+      "type": "V1 解说句",
+      "reason": "V2 以新增 O006 ep09 99–101、O009 ep14 55–57、O010 ep20 56–62 原声替换对应解说转述，并精简铺垫句控制总时长"
+    },
+    {
+      "candidate": "V2 N010「而男人刚走出咖啡店 电话就响了」",
+      "type": "V2 解说句",
+      "reason": "V3 改写为「而他们骂的这个人 刚走出咖啡店 电话就响了」，源镜沿用 V2 N010 起点按新句长 95 帧顺延至 ep01 f3010"
+    },
+    {
+      "candidate": "V2 N011「兄弟气得要把付款记录甩出去 男人只淡淡说了句」",
+      "type": "V2 解说句",
+      "reason": "V3 拆为 N011 换场句（转眼到了公司 兄弟把那条朋友圈递到他面前）＋新增赵刚原声 O003 ep02 47–50「我这就把付款记录和你的截图一起甩出去，让她当场社死」＋N012「男人只淡淡说了句」＋沿用 ep02 51–57 林北原声 O004；台本按原声实况去「气得」"
+    },
+    {
+      "candidate": "V3 N013「姑娘非但没删 还嘴硬说截图是后补的」/ V3 N017「按流程由产品线负责人主面 他提前报备…」/ V3 N018「她还在朋友圈放话…」/ V3 N040「老板许诺…」/ V3 N041「这人平时很少露面 连赵总…」/ V3 N042「可她不知道 那点得意…」/ V3 N043「朋友气得抱不平…」/ V3 N044「那天下午 他在咖啡店听一个女孩竞聘店长」/ V3 N045「女孩把排班和损耗讲得明明白白」/ V3 N046「电话来了…」/ V3 N047「女孩催他先去忙…」/ V3 N048「到了晚上 云上餐厅 姑娘盛装迎向赵总」",
+      "type": "V3 解说句",
+      "reason": "V4 阶段7硬缺陷回改：U1 拆成 N013–N014；F1 补「他这位产品线负责人/提前向人事报备」；B1 去「在朋友圈」；F2 补「项目老板方总/北辰的赵总」；F3 删 V3 旧 N042；F4 改 N043–N044 写清朋友圈嘲讽与兄弟打趣；F5 咖啡店女孩段压成 N045；F6 N046 改「她盛装迎向赵总」；其余按 V4 文本顺延"
+    }
+  ],
+  "frame_ledger": {
+    "N_count": 52,
+    "O_count": 14,
+    "N_frames": 4644,
+    "O_frames": 2243,
+    "total_frames": 6887,
+    "total_s": 275.48,
+    "tts_trim_total_s": 164.21,
+    "O_total_s": 89.72,
+    "O_share": 0.3257,
+    "delta_vs_v3_frames": -82
+  }
+}

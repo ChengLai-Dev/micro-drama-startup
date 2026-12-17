@@ -1,0 +1,351 @@
+{
+  "ep": 18,
+  "source": "第18集.mp4",
+  "duration": 74.141,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 8.96,
+      "end": 11.42,
+      "text": "西王母亲授五岳真形图,",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "start": 8.96,
+          "end": 9.44,
+          "word": "西"
+        },
+        {
+          "start": 9.44,
+          "end": 9.58,
+          "word": "王"
+        },
+        {
+          "start": 9.58,
+          "end": 9.72,
+          "word": "母"
+        },
+        {
+          "start": 9.72,
+          "end": 10.02,
+          "word": "亲"
+        },
+        {
+          "start": 10.02,
+          "end": 10.14,
+          "word": "授"
+        },
+        {
+          "start": 10.14,
+          "end": 10.38,
+          "word": "五"
+        },
+        {
+          "start": 10.38,
+          "end": 10.46,
+          "word": "岳"
+        },
+        {
+          "start": 10.46,
+          "end": 10.68,
+          "word": "真"
+        },
+        {
+          "start": 10.68,
+          "end": 10.94,
+          "word": "形"
+        },
+        {
+          "start": 10.94,
+          "end": 11.42,
+          "word": "图,"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 11.72,
+      "end": 12.68,
+      "text": "勒令五岳地仙",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "start": 11.72,
+          "end": 11.82,
+          "word": "勒"
+        },
+        {
+          "start": 11.82,
+          "end": 11.9,
+          "word": "令"
+        },
+        {
+          "start": 11.9,
+          "end": 12.08,
+          "word": "五"
+        },
+        {
+          "start": 12.08,
+          "end": 12.24,
+          "word": "岳"
+        },
+        {
+          "start": 12.24,
+          "end": 12.5,
+          "word": "地"
+        },
+        {
+          "start": 12.5,
+          "end": 12.68,
+          "word": "仙"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 12.68,
+      "end": 14.28,
+      "text": "协力修筑三军大营,",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "start": 12.68,
+          "end": 12.96,
+          "word": "协"
+        },
+        {
+          "start": 12.96,
+          "end": 13.1,
+          "word": "力"
+        },
+        {
+          "start": 13.1,
+          "end": 13.32,
+          "word": "修"
+        },
+        {
+          "start": 13.32,
+          "end": 13.38,
+          "word": "筑"
+        },
+        {
+          "start": 13.38,
+          "end": 13.66,
+          "word": "三"
+        },
+        {
+          "start": 13.66,
+          "end": 13.72,
+          "word": "军"
+        },
+        {
+          "start": 13.72,
+          "end": 14.04,
+          "word": "大"
+        },
+        {
+          "start": 14.04,
+          "end": 14.28,
+          "word": "营,"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 14.54,
+      "end": 16.84,
+      "text": "即刻开工,以营三界统帅。",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "start": 14.54,
+          "end": 14.62,
+          "word": "即"
+        },
+        {
+          "start": 14.62,
+          "end": 14.7,
+          "word": "刻"
+        },
+        {
+          "start": 14.7,
+          "end": 14.96,
+          "word": "开"
+        },
+        {
+          "start": 14.96,
+          "end": 15.24,
+          "word": "工,"
+        },
+        {
+          "start": 15.44,
+          "end": 15.5,
+          "word": "以"
+        },
+        {
+          "start": 15.5,
+          "end": 15.62,
+          "word": "营"
+        },
+        {
+          "start": 15.62,
+          "end": 15.92,
+          "word": "三"
+        },
+        {
+          "start": 15.92,
+          "end": 16.04,
+          "word": "界"
+        },
+        {
+          "start": 16.04,
+          "end": 16.32,
+          "word": "统"
+        },
+        {
+          "start": 16.32,
+          "end": 16.84,
+          "word": "帅。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 17.36,
+      "end": 18.94,
+      "text": "小神接旨。",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.013,
+      "words": [
+        {
+          "start": 17.36,
+          "end": 17.6,
+          "word": "小"
+        },
+        {
+          "start": 17.6,
+          "end": 17.9,
+          "word": "神"
+        },
+        {
+          "start": 17.9,
+          "end": 18.22,
+          "word": "接"
+        },
+        {
+          "start": 18.22,
+          "end": 18.94,
+          "word": "旨。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 37.96,
+      "end": 39.54,
+      "text": "天神下凡!",
+      "avg_logprob": -0.421,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 37.96,
+          "end": 38.64,
+          "word": "天"
+        },
+        {
+          "start": 38.64,
+          "end": 38.78,
+          "word": "神"
+        },
+        {
+          "start": 38.78,
+          "end": 39.12,
+          "word": "下"
+        },
+        {
+          "start": 39.12,
+          "end": 39.54,
+          "word": "凡!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 39.94,
+      "end": 41.76,
+      "text": "天神显灵了!",
+      "avg_logprob": -0.421,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 39.94,
+          "end": 40.08,
+          "word": "天"
+        },
+        {
+          "start": 40.08,
+          "end": 40.3,
+          "word": "神"
+        },
+        {
+          "start": 40.3,
+          "end": 40.64,
+          "word": "显"
+        },
+        {
+          "start": 40.64,
+          "end": 40.78,
+          "word": "灵"
+        },
+        {
+          "start": 40.78,
+          "end": 41.76,
+          "word": "了!"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 70.98,
+      "end": 74.04,
+      "text": "中文字幕组",
+      "avg_logprob": -0.941,
+      "no_speech_prob": 0.924,
+      "words": [
+        {
+          "start": 70.98,
+          "end": 72.18,
+          "word": "中"
+        },
+        {
+          "start": 72.18,
+          "end": 73.38,
+          "word": "文"
+        },
+        {
+          "start": 73.38,
+          "end": 73.98,
+          "word": "字"
+        },
+        {
+          "start": 73.98,
+          "end": 74.0,
+          "word": "幕"
+        },
+        {
+          "start": 74.0,
+          "end": 74.04,
+          "word": "组"
+        }
+      ]
+    }
+  ]
+}

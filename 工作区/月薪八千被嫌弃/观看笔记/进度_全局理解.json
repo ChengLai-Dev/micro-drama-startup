@@ -1,0 +1,23 @@
+{
+  "stage": "2b",
+  "agent": "全局理解整理员",
+  "status": "done",
+  "started_at": "2026-12-16",
+  "finished_at": "2026-12-16",
+  "inputs_read": [
+    "tools/模板_全局理解_精简.md",
+    "观看笔记/观片_ep01-05.md",
+    "观看笔记/观片_ep06-10.md",
+    "观看笔记/观片_ep11-15.md",
+    "观看笔记/观片_ep16-20.md",
+    "观看笔记/观片_ep21-25.md",
+    "观看笔记/观片_ep26-30.md"
+  ],
+  "output": "观看笔记/全局理解.md",
+  "total_lines": 107,
+  "line_limit": 120,
+  "mainline_chars": 58,
+  "synopsis_chars": 199,
+  "recommended_stop": "ep23 53-56s 苏婉「林北…怎么会是你？」（身份刚揭晓，路演/拆穿/削预算后果未展开）",
+  "done": true
+}

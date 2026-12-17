@@ -1,0 +1,546 @@
+{
+  "ep": 22,
+  "source": "第22集.mp4",
+  "duration": 61.865,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 13.46,
+      "end": 14.8,
+      "text": "张总 张总",
+      "avg_logprob": -0.933,
+      "no_speech_prob": 0.01,
+      "words": [
+        {
+          "start": 13.46,
+          "end": 13.9,
+          "word": "张"
+        },
+        {
+          "start": 13.9,
+          "end": 14.1,
+          "word": "总"
+        },
+        {
+          "start": 14.14,
+          "end": 14.32,
+          "word": " 张"
+        },
+        {
+          "start": 14.32,
+          "end": 14.8,
+          "word": "总"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 16.22,
+      "end": 18.68,
+      "text": "张总您好 咱们之前见过",
+      "avg_logprob": -0.933,
+      "no_speech_prob": 0.01,
+      "words": [
+        {
+          "start": 16.22,
+          "end": 16.66,
+          "word": "张"
+        },
+        {
+          "start": 16.66,
+          "end": 16.78,
+          "word": "总"
+        },
+        {
+          "start": 16.78,
+          "end": 17.02,
+          "word": "您"
+        },
+        {
+          "start": 17.02,
+          "end": 17.32,
+          "word": "好"
+        },
+        {
+          "start": 17.46,
+          "end": 17.54,
+          "word": " 咱"
+        },
+        {
+          "start": 17.54,
+          "end": 17.62,
+          "word": "们"
+        },
+        {
+          "start": 17.62,
+          "end": 17.84,
+          "word": "之前"
+        },
+        {
+          "start": 17.84,
+          "end": 18.12,
+          "word": "见"
+        },
+        {
+          "start": 18.12,
+          "end": 18.68,
+          "word": "过"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 18.68,
+      "end": 21.38,
+      "text": "我是今晚项目的品牌负责人",
+      "avg_logprob": -0.933,
+      "no_speech_prob": 0.01,
+      "words": [
+        {
+          "start": 18.68,
+          "end": 19.32,
+          "word": "我是"
+        },
+        {
+          "start": 19.32,
+          "end": 19.58,
+          "word": "今"
+        },
+        {
+          "start": 19.58,
+          "end": 19.68,
+          "word": "晚"
+        },
+        {
+          "start": 19.68,
+          "end": 19.9,
+          "word": "项"
+        },
+        {
+          "start": 19.9,
+          "end": 19.96,
+          "word": "目"
+        },
+        {
+          "start": 19.96,
+          "end": 20.3,
+          "word": "的"
+        },
+        {
+          "start": 20.3,
+          "end": 20.46,
+          "word": "品"
+        },
+        {
+          "start": 20.46,
+          "end": 20.56,
+          "word": "牌"
+        },
+        {
+          "start": 20.56,
+          "end": 20.76,
+          "word": "负"
+        },
+        {
+          "start": 20.76,
+          "end": 20.82,
+          "word": "责"
+        },
+        {
+          "start": 20.82,
+          "end": 21.38,
+          "word": "人"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 23.88,
+      "end": 26.6,
+      "text": "快进来吧 就等你了",
+      "avg_logprob": -0.933,
+      "no_speech_prob": 0.01,
+      "words": [
+        {
+          "start": 23.88,
+          "end": 24.32,
+          "word": "快"
+        },
+        {
+          "start": 24.32,
+          "end": 24.48,
+          "word": "进"
+        },
+        {
+          "start": 24.48,
+          "end": 24.64,
+          "word": "来"
+        },
+        {
+          "start": 24.64,
+          "end": 25.12,
+          "word": "吧"
+        },
+        {
+          "start": 25.12,
+          "end": 25.44,
+          "word": " 就"
+        },
+        {
+          "start": 25.44,
+          "end": 25.62,
+          "word": "等"
+        },
+        {
+          "start": 25.62,
+          "end": 25.84,
+          "word": "你"
+        },
+        {
+          "start": 25.84,
+          "end": 26.6,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 40.46,
+      "end": 45.36,
+      "text": "你们终于到了",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 40.46,
+          "end": 40.86,
+          "word": "你们"
+        },
+        {
+          "start": 40.86,
+          "end": 41.26,
+          "word": "终"
+        },
+        {
+          "start": 41.26,
+          "end": 44.68,
+          "word": "于"
+        },
+        {
+          "start": 44.68,
+          "end": 45.36,
+          "word": "到了"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 46.16,
+      "end": 48.16,
+      "text": "一个随行人员而已",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 46.16,
+          "end": 46.56,
+          "word": "一个"
+        },
+        {
+          "start": 46.56,
+          "end": 46.86,
+          "word": "随"
+        },
+        {
+          "start": 46.86,
+          "end": 47.02,
+          "word": "行"
+        },
+        {
+          "start": 47.02,
+          "end": 47.22,
+          "word": "人"
+        },
+        {
+          "start": 47.22,
+          "end": 47.36,
+          "word": "员"
+        },
+        {
+          "start": 47.36,
+          "end": 48.16,
+          "word": "而已"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 48.16,
+      "end": 49.38,
+      "text": "北总",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 48.16,
+          "end": 48.68,
+          "word": "北"
+        },
+        {
+          "start": 48.68,
+          "end": 49.38,
+          "word": "总"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 53.54,
+      "end": 55.78,
+      "text": "北总 所有的数据都在这儿了",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 53.54,
+          "end": 53.94,
+          "word": "北"
+        },
+        {
+          "start": 53.94,
+          "end": 54.34,
+          "word": "总"
+        },
+        {
+          "start": 54.62,
+          "end": 54.68,
+          "word": " 所有"
+        },
+        {
+          "start": 54.68,
+          "end": 54.86,
+          "word": "的"
+        },
+        {
+          "start": 54.86,
+          "end": 54.94,
+          "word": "数"
+        },
+        {
+          "start": 54.94,
+          "end": 54.96,
+          "word": "据"
+        },
+        {
+          "start": 54.96,
+          "end": 55.08,
+          "word": "都"
+        },
+        {
+          "start": 55.08,
+          "end": 55.2,
+          "word": "在"
+        },
+        {
+          "start": 55.2,
+          "end": 55.4,
+          "word": "这"
+        },
+        {
+          "start": 55.4,
+          "end": 55.52,
+          "word": "儿"
+        },
+        {
+          "start": 55.52,
+          "end": 55.78,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 55.78,
+      "end": 56.54,
+      "text": "请您公布",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 55.78,
+          "end": 55.86,
+          "word": "请"
+        },
+        {
+          "start": 55.86,
+          "end": 56.0,
+          "word": "您"
+        },
+        {
+          "start": 56.0,
+          "end": 56.14,
+          "word": "公"
+        },
+        {
+          "start": 56.14,
+          "end": 56.54,
+          "word": "布"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 56.54,
+      "end": 59.1,
+      "text": "我姓林 叫我林北吧",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 56.54,
+          "end": 56.8,
+          "word": "我"
+        },
+        {
+          "start": 56.8,
+          "end": 56.94,
+          "word": "姓"
+        },
+        {
+          "start": 56.94,
+          "end": 57.36,
+          "word": "林"
+        },
+        {
+          "start": 57.64,
+          "end": 57.66,
+          "word": " 叫"
+        },
+        {
+          "start": 57.66,
+          "end": 57.78,
+          "word": "我"
+        },
+        {
+          "start": 57.78,
+          "end": 57.9,
+          "word": "林"
+        },
+        {
+          "start": 57.9,
+          "end": 58.0,
+          "word": "北"
+        },
+        {
+          "start": 58.0,
+          "end": 59.1,
+          "word": "吧"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 59.1,
+      "end": 59.64,
+      "text": "我姓林",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 59.1,
+          "end": 59.62,
+          "word": "我"
+        },
+        {
+          "start": 59.62,
+          "end": 59.64,
+          "word": "姓"
+        },
+        {
+          "start": 59.64,
+          "end": 59.64,
+          "word": "林"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 59.64,
+      "end": 59.66,
+      "text": "我姓林",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 59.64,
+          "end": 59.64,
+          "word": "我"
+        },
+        {
+          "start": 59.64,
+          "end": 59.66,
+          "word": "姓"
+        },
+        {
+          "start": 59.66,
+          "end": 59.66,
+          "word": "林"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 59.66,
+      "end": 59.76,
+      "text": "我姓林",
+      "avg_logprob": -0.576,
+      "no_speech_prob": 0.015,
+      "words": [
+        {
+          "start": 59.66,
+          "end": 59.66,
+          "word": "我"
+        },
+        {
+          "start": 59.66,
+          "end": 59.76,
+          "word": "姓"
+        },
+        {
+          "start": 59.76,
+          "end": 59.76,
+          "word": "林"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 59.76,
+      "end": 60.9,
+      "text": "我姓林",
+      "avg_logprob": -0.969,
+      "no_speech_prob": 0.892,
+      "words": [
+        {
+          "start": 59.76,
+          "end": 59.76,
+          "word": "我"
+        },
+        {
+          "start": 59.76,
+          "end": 59.76,
+          "word": "姓"
+        },
+        {
+          "start": 59.76,
+          "end": 60.9,
+          "word": "林"
+        }
+      ]
+    }
+  ]
+}

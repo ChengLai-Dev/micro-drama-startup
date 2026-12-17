@@ -1,0 +1,63 @@
+{
+ "base": "中间产物\\发布版_去字幕_视频_V7_prepatch.mp4",
+ "method": "single-frame wide-mask STTN (CUDA) per frame + NVENC cq19 re-mux",
+ "patches": [
+  {
+   "out": 3022,
+   "ep": 9,
+   "src": 2515,
+   "note": "O007 切点首帧 怎么是你(白底)",
+   "rect_x": [
+    376,
+    716
+   ],
+   "mask_px": 29054,
+   "resid_corr_after": 0.0696
+  },
+  {
+   "out": 5414,
+   "ep": 20,
+   "src": 1561,
+   "note": "O011 亮底尾帧 我来拿下",
+   "rect_x": [
+    370,
+    712
+   ],
+   "mask_px": 29121,
+   "resid_corr_after": 0.0492
+  },
+  {
+   "out": 5415,
+   "ep": 20,
+   "src": 1562,
+   "note": "O011 亮底尾帧 我来拿下",
+   "rect_x": [
+    370,
+    712
+   ],
+   "mask_px": 29049,
+   "resid_corr_after": 0.0429
+  },
+  {
+   "out": 5416,
+   "ep": 20,
+   "src": 1563,
+   "note": "O011 亮底尾帧 我来拿下",
+   "rect_x": [
+    370,
+    712
+   ],
+   "mask_px": 29088,
+   "resid_corr_after": 0.0303
+  }
+ ],
+ "frames": 6887,
+ "probe": {
+  "width": 1080,
+  "height": 1920,
+  "pix_fmt": "yuv420p",
+  "r_frame_rate": "25/1",
+  "nb_read_frames": "6887"
+ },
+ "elapsed_s": 73.0
+}

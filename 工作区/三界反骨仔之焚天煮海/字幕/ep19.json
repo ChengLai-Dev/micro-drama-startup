@@ -1,0 +1,1366 @@
+{
+  "ep": 19,
+  "source": "第19集.mp4",
+  "duration": 82.013,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.06,
+      "end": 3.5,
+      "text": "没想到为帝能劝助双方",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 1.06,
+          "end": 1.58,
+          "word": "没"
+        },
+        {
+          "start": 1.58,
+          "end": 1.8,
+          "word": "想"
+        },
+        {
+          "start": 1.8,
+          "end": 1.9,
+          "word": "到"
+        },
+        {
+          "start": 1.9,
+          "end": 2.14,
+          "word": "为"
+        },
+        {
+          "start": 2.14,
+          "end": 2.4,
+          "word": "帝"
+        },
+        {
+          "start": 2.4,
+          "end": 2.62,
+          "word": "能"
+        },
+        {
+          "start": 2.62,
+          "end": 2.82,
+          "word": "劝"
+        },
+        {
+          "start": 2.82,
+          "end": 2.94,
+          "word": "助"
+        },
+        {
+          "start": 2.94,
+          "end": 3.2,
+          "word": "双"
+        },
+        {
+          "start": 3.2,
+          "end": 3.5,
+          "word": "方"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.5,
+      "end": 4.92,
+      "text": "暂且不论主帅",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 3.5,
+          "end": 3.78,
+          "word": "暂"
+        },
+        {
+          "start": 3.78,
+          "end": 3.94,
+          "word": "且"
+        },
+        {
+          "start": 3.94,
+          "end": 4.14,
+          "word": "不"
+        },
+        {
+          "start": 4.14,
+          "end": 4.18,
+          "word": "论"
+        },
+        {
+          "start": 4.18,
+          "end": 4.48,
+          "word": "主"
+        },
+        {
+          "start": 4.48,
+          "end": 4.92,
+          "word": "帅"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.92,
+      "end": 6.72,
+      "text": "而是放权下来。",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 4.92,
+          "end": 5.26,
+          "word": "而"
+        },
+        {
+          "start": 5.26,
+          "end": 5.42,
+          "word": "是"
+        },
+        {
+          "start": 5.42,
+          "end": 5.64,
+          "word": "放"
+        },
+        {
+          "start": 5.64,
+          "end": 5.82,
+          "word": "权"
+        },
+        {
+          "start": 5.82,
+          "end": 6.08,
+          "word": "下"
+        },
+        {
+          "start": 6.08,
+          "end": 6.72,
+          "word": "来。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 7.1,
+      "end": 8.62,
+      "text": "目前参与四海作战的",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 7.1,
+          "end": 7.22,
+          "word": "目前"
+        },
+        {
+          "start": 7.22,
+          "end": 7.44,
+          "word": "参"
+        },
+        {
+          "start": 7.44,
+          "end": 7.56,
+          "word": "与"
+        },
+        {
+          "start": 7.56,
+          "end": 7.72,
+          "word": "四"
+        },
+        {
+          "start": 7.72,
+          "end": 7.84,
+          "word": "海"
+        },
+        {
+          "start": 7.84,
+          "end": 8.1,
+          "word": "作"
+        },
+        {
+          "start": 8.1,
+          "end": 8.18,
+          "word": "战"
+        },
+        {
+          "start": 8.18,
+          "end": 8.62,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8.62,
+      "end": 9.24,
+      "text": "只有我们",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 8.62,
+          "end": 8.8,
+          "word": "只有"
+        },
+        {
+          "start": 8.8,
+          "end": 9.24,
+          "word": "我们"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 9.24,
+      "end": 10.7,
+      "text": "谁能反驳阿维?",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 9.24,
+          "end": 9.84,
+          "word": "谁"
+        },
+        {
+          "start": 9.84,
+          "end": 9.98,
+          "word": "能"
+        },
+        {
+          "start": 9.98,
+          "end": 10.22,
+          "word": "反"
+        },
+        {
+          "start": 10.22,
+          "end": 10.3,
+          "word": "驳"
+        },
+        {
+          "start": 10.3,
+          "end": 10.54,
+          "word": "阿"
+        },
+        {
+          "start": 10.54,
+          "end": 10.7,
+          "word": "维?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 11.4,
+      "end": 13.62,
+      "text": "他现在是三界定序天尊",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 11.4,
+          "end": 11.56,
+          "word": "他"
+        },
+        {
+          "start": 11.56,
+          "end": 11.88,
+          "word": "现在"
+        },
+        {
+          "start": 11.88,
+          "end": 12.06,
+          "word": "是"
+        },
+        {
+          "start": 12.06,
+          "end": 12.34,
+          "word": "三"
+        },
+        {
+          "start": 12.34,
+          "end": 12.46,
+          "word": "界"
+        },
+        {
+          "start": 12.46,
+          "end": 12.72,
+          "word": "定"
+        },
+        {
+          "start": 12.72,
+          "end": 12.82,
+          "word": "序"
+        },
+        {
+          "start": 12.82,
+          "end": 13.16,
+          "word": "天"
+        },
+        {
+          "start": 13.16,
+          "end": 13.62,
+          "word": "尊"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 13.62,
+      "end": 16.44,
+      "text": "你们为什么一点尊重都没有?",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 13.62,
+          "end": 14.52,
+          "word": "你们"
+        },
+        {
+          "start": 14.52,
+          "end": 14.9,
+          "word": "为什么"
+        },
+        {
+          "start": 14.9,
+          "end": 15.2,
+          "word": "一点"
+        },
+        {
+          "start": 15.2,
+          "end": 15.58,
+          "word": "尊"
+        },
+        {
+          "start": 15.58,
+          "end": 15.62,
+          "word": "重"
+        },
+        {
+          "start": 15.62,
+          "end": 15.86,
+          "word": "都"
+        },
+        {
+          "start": 15.86,
+          "end": 16.44,
+          "word": "没有?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 18.18,
+      "end": 19.38,
+      "text": "我们尊重他",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 18.18,
+          "end": 18.42,
+          "word": "我们"
+        },
+        {
+          "start": 18.42,
+          "end": 18.7,
+          "word": "尊"
+        },
+        {
+          "start": 18.7,
+          "end": 18.8,
+          "word": "重"
+        },
+        {
+          "start": 18.8,
+          "end": 19.38,
+          "word": "他"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 19.38,
+      "end": 22.4,
+      "text": "但不是因为他敬畏天尊",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 19.38,
+          "end": 20.22,
+          "word": "但"
+        },
+        {
+          "start": 20.22,
+          "end": 20.48,
+          "word": "不是"
+        },
+        {
+          "start": 20.48,
+          "end": 20.72,
+          "word": "因为"
+        },
+        {
+          "start": 20.72,
+          "end": 20.92,
+          "word": "他"
+        },
+        {
+          "start": 20.92,
+          "end": 21.12,
+          "word": "敬"
+        },
+        {
+          "start": 21.12,
+          "end": 21.2,
+          "word": "畏"
+        },
+        {
+          "start": 21.2,
+          "end": 21.5,
+          "word": "天"
+        },
+        {
+          "start": 21.5,
+          "end": 22.4,
+          "word": "尊"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 23.38,
+      "end": 28.24,
+      "text": "是天尊本人值得敬重。",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 23.38,
+          "end": 23.9,
+          "word": "是"
+        },
+        {
+          "start": 23.9,
+          "end": 24.22,
+          "word": "天"
+        },
+        {
+          "start": 24.22,
+          "end": 24.36,
+          "word": "尊"
+        },
+        {
+          "start": 24.36,
+          "end": 24.68,
+          "word": "本"
+        },
+        {
+          "start": 24.68,
+          "end": 25.16,
+          "word": "人"
+        },
+        {
+          "start": 25.16,
+          "end": 25.48,
+          "word": "值"
+        },
+        {
+          "start": 25.48,
+          "end": 25.62,
+          "word": "得"
+        },
+        {
+          "start": 25.62,
+          "end": 25.88,
+          "word": "敬"
+        },
+        {
+          "start": 25.88,
+          "end": 28.24,
+          "word": "重。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 29.22,
+      "end": 29.9,
+      "text": "三位主帅",
+      "avg_logprob": -0.174,
+      "no_speech_prob": 0.046,
+      "words": [
+        {
+          "start": 29.22,
+          "end": 29.32,
+          "word": "三"
+        },
+        {
+          "start": 29.32,
+          "end": 29.42,
+          "word": "位"
+        },
+        {
+          "start": 29.42,
+          "end": 29.64,
+          "word": "主"
+        },
+        {
+          "start": 29.64,
+          "end": 29.9,
+          "word": "帅"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 29.9,
+      "end": 31.88,
+      "text": "天庭大军动作要快",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 29.9,
+          "end": 30.42,
+          "word": "天"
+        },
+        {
+          "start": 30.42,
+          "end": 30.56,
+          "word": "庭"
+        },
+        {
+          "start": 30.56,
+          "end": 30.8,
+          "word": "大"
+        },
+        {
+          "start": 30.8,
+          "end": 30.86,
+          "word": "军"
+        },
+        {
+          "start": 30.86,
+          "end": 31.06,
+          "word": "动"
+        },
+        {
+          "start": 31.06,
+          "end": 31.12,
+          "word": "作"
+        },
+        {
+          "start": 31.12,
+          "end": 31.3,
+          "word": "要"
+        },
+        {
+          "start": 31.3,
+          "end": 31.88,
+          "word": "快"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 31.88,
+      "end": 33.6,
+      "text": "如能迅速击破敌人",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 31.88,
+          "end": 32.18,
+          "word": "如"
+        },
+        {
+          "start": 32.18,
+          "end": 32.32,
+          "word": "能"
+        },
+        {
+          "start": 32.32,
+          "end": 32.56,
+          "word": "迅"
+        },
+        {
+          "start": 32.56,
+          "end": 32.64,
+          "word": "速"
+        },
+        {
+          "start": 32.64,
+          "end": 32.82,
+          "word": "击"
+        },
+        {
+          "start": 32.82,
+          "end": 32.94,
+          "word": "破"
+        },
+        {
+          "start": 32.94,
+          "end": 33.18,
+          "word": "敌"
+        },
+        {
+          "start": 33.18,
+          "end": 33.6,
+          "word": "人"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 33.6,
+      "end": 35.0,
+      "text": "找到妖刀之主",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 33.6,
+          "end": 33.82,
+          "word": "找"
+        },
+        {
+          "start": 33.82,
+          "end": 33.94,
+          "word": "到"
+        },
+        {
+          "start": 33.94,
+          "end": 34.1,
+          "word": "妖"
+        },
+        {
+          "start": 34.1,
+          "end": 34.22,
+          "word": "刀"
+        },
+        {
+          "start": 34.22,
+          "end": 34.46,
+          "word": "之"
+        },
+        {
+          "start": 34.46,
+          "end": 35.0,
+          "word": "主"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 35.0,
+      "end": 36.4,
+      "text": "伟大哥多半还有救。",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 35.0,
+          "end": 35.28,
+          "word": "伟"
+        },
+        {
+          "start": 35.28,
+          "end": 35.74,
+          "word": "大哥"
+        },
+        {
+          "start": 35.74,
+          "end": 35.98,
+          "word": "多"
+        },
+        {
+          "start": 35.98,
+          "end": 36.12,
+          "word": "半"
+        },
+        {
+          "start": 36.12,
+          "end": 36.34,
+          "word": "还有"
+        },
+        {
+          "start": 36.34,
+          "end": 36.54,
+          "word": "救。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 37.94,
+      "end": 38.08,
+      "text": "明白",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 37.94,
+          "end": 38.08,
+          "word": "明白"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 38.08,
+      "end": 38.52,
+      "text": "知道",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 38.08,
+          "end": 38.52,
+          "word": "知道"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 38.52,
+      "end": 39.9,
+      "text": "我去天河点兵到此",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 38.52,
+          "end": 38.76,
+          "word": "我"
+        },
+        {
+          "start": 38.76,
+          "end": 38.86,
+          "word": "去"
+        },
+        {
+          "start": 38.86,
+          "end": 39.1,
+          "word": "天"
+        },
+        {
+          "start": 39.1,
+          "end": 39.22,
+          "word": "河"
+        },
+        {
+          "start": 39.22,
+          "end": 39.42,
+          "word": "点"
+        },
+        {
+          "start": 39.42,
+          "end": 39.52,
+          "word": "兵"
+        },
+        {
+          "start": 39.52,
+          "end": 39.72,
+          "word": "到"
+        },
+        {
+          "start": 39.72,
+          "end": 39.92,
+          "word": "此"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 40.78,
+      "end": 41.9,
+      "text": "我去瑶池点兵",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 40.78,
+          "end": 41.18,
+          "word": "我"
+        },
+        {
+          "start": 41.18,
+          "end": 41.3,
+          "word": "去"
+        },
+        {
+          "start": 41.3,
+          "end": 41.46,
+          "word": "瑶"
+        },
+        {
+          "start": 41.46,
+          "end": 41.48,
+          "word": "池"
+        },
+        {
+          "start": 41.48,
+          "end": 41.66,
+          "word": "点"
+        },
+        {
+          "start": 41.66,
+          "end": 41.9,
+          "word": "兵"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 44.2,
+      "end": 45.4,
+      "text": "我去找李靖借兵",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 44.2,
+          "end": 44.6,
+          "word": "我"
+        },
+        {
+          "start": 44.6,
+          "end": 44.72,
+          "word": "去"
+        },
+        {
+          "start": 44.72,
+          "end": 44.82,
+          "word": "找"
+        },
+        {
+          "start": 44.82,
+          "end": 45.04,
+          "word": "李"
+        },
+        {
+          "start": 45.04,
+          "end": 45.06,
+          "word": "靖"
+        },
+        {
+          "start": 45.06,
+          "end": 45.24,
+          "word": "借"
+        },
+        {
+          "start": 45.24,
+          "end": 45.44,
+          "word": "兵"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 46.52,
+      "end": 47.4,
+      "text": "借得到吗?",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 46.52,
+          "end": 46.92,
+          "word": "借"
+        },
+        {
+          "start": 46.92,
+          "end": 47.12,
+          "word": "得"
+        },
+        {
+          "start": 47.12,
+          "end": 47.3,
+          "word": "到"
+        },
+        {
+          "start": 47.3,
+          "end": 47.5,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 48.56,
+      "end": 49.4,
+      "text": "要不要按老孙帮您?",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 48.56,
+          "end": 48.58,
+          "word": "要"
+        },
+        {
+          "start": 48.58,
+          "end": 48.72,
+          "word": "不要"
+        },
+        {
+          "start": 48.72,
+          "end": 48.88,
+          "word": "按"
+        },
+        {
+          "start": 48.88,
+          "end": 49.02,
+          "word": "老"
+        },
+        {
+          "start": 49.02,
+          "end": 49.12,
+          "word": "孙"
+        },
+        {
+          "start": 49.12,
+          "end": 49.3,
+          "word": "帮"
+        },
+        {
+          "start": 49.3,
+          "end": 49.5,
+          "word": "您?"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 51.24,
+      "end": 52.48,
+      "text": "危局因我而起",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 51.24,
+          "end": 51.32,
+          "word": "危"
+        },
+        {
+          "start": 51.32,
+          "end": 51.4,
+          "word": "局"
+        },
+        {
+          "start": 51.4,
+          "end": 51.6,
+          "word": "因"
+        },
+        {
+          "start": 51.6,
+          "end": 51.72,
+          "word": "我"
+        },
+        {
+          "start": 51.72,
+          "end": 51.96,
+          "word": "而"
+        },
+        {
+          "start": 51.96,
+          "end": 52.48,
+          "word": "起"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 52.48,
+      "end": 53.56,
+      "text": "就算是求",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 52.48,
+          "end": 52.9,
+          "word": "就"
+        },
+        {
+          "start": 52.9,
+          "end": 53.04,
+          "word": "算"
+        },
+        {
+          "start": 53.04,
+          "end": 53.2,
+          "word": "是"
+        },
+        {
+          "start": 53.2,
+          "end": 53.56,
+          "word": "求"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 53.56,
+      "end": 54.92,
+      "text": "我也会求来兵马。",
+      "avg_logprob": -0.118,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 53.56,
+          "end": 54.0,
+          "word": "我也"
+        },
+        {
+          "start": 54.0,
+          "end": 54.18,
+          "word": "会"
+        },
+        {
+          "start": 54.18,
+          "end": 54.34,
+          "word": "求"
+        },
+        {
+          "start": 54.34,
+          "end": 54.48,
+          "word": "来"
+        },
+        {
+          "start": 54.48,
+          "end": 54.64,
+          "word": "兵"
+        },
+        {
+          "start": 54.64,
+          "end": 54.92,
+          "word": "马。"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 58.32,
+      "end": 61.38,
+      "text": "我去调通明殿护法亲卫",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 58.32,
+          "end": 58.64,
+          "word": "我"
+        },
+        {
+          "start": 58.64,
+          "end": 58.8,
+          "word": "去"
+        },
+        {
+          "start": 58.8,
+          "end": 58.94,
+          "word": "调"
+        },
+        {
+          "start": 58.94,
+          "end": 59.2,
+          "word": "通"
+        },
+        {
+          "start": 59.2,
+          "end": 59.32,
+          "word": "明"
+        },
+        {
+          "start": 59.32,
+          "end": 59.48,
+          "word": "殿"
+        },
+        {
+          "start": 59.48,
+          "end": 59.72,
+          "word": "护"
+        },
+        {
+          "start": 59.72,
+          "end": 59.86,
+          "word": "法"
+        },
+        {
+          "start": 59.86,
+          "end": 60.1,
+          "word": "亲"
+        },
+        {
+          "start": 60.1,
+          "end": 61.38,
+          "word": "卫"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 61.38,
+      "end": 64.16,
+      "text": "我回西海请敖莫王大哥",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 61.38,
+          "end": 62.0,
+          "word": "我"
+        },
+        {
+          "start": 62.0,
+          "end": 62.14,
+          "word": "回"
+        },
+        {
+          "start": 62.14,
+          "end": 62.4,
+          "word": "西"
+        },
+        {
+          "start": 62.4,
+          "end": 62.52,
+          "word": "海"
+        },
+        {
+          "start": 62.52,
+          "end": 62.72,
+          "word": "请"
+        },
+        {
+          "start": 62.72,
+          "end": 62.88,
+          "word": "敖"
+        },
+        {
+          "start": 62.88,
+          "end": 62.94,
+          "word": "莫"
+        },
+        {
+          "start": 62.94,
+          "end": 63.12,
+          "word": "王"
+        },
+        {
+          "start": 63.12,
+          "end": 64.16,
+          "word": "大哥"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 67.78,
+      "end": 68.88,
+      "text": "到头来",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 67.78,
+          "end": 68.1,
+          "word": "到"
+        },
+        {
+          "start": 68.1,
+          "end": 68.26,
+          "word": "头"
+        },
+        {
+          "start": 68.26,
+          "end": 68.88,
+          "word": "来"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 68.88,
+      "end": 70.6,
+      "text": "俺俩倒像是多余的",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 68.88,
+          "end": 69.12,
+          "word": "俺"
+        },
+        {
+          "start": 69.12,
+          "end": 69.26,
+          "word": "俩"
+        },
+        {
+          "start": 69.26,
+          "end": 69.4,
+          "word": "倒"
+        },
+        {
+          "start": 69.4,
+          "end": 69.5,
+          "word": "像"
+        },
+        {
+          "start": 69.5,
+          "end": 69.64,
+          "word": "是"
+        },
+        {
+          "start": 69.64,
+          "end": 69.76,
+          "word": "多"
+        },
+        {
+          "start": 69.76,
+          "end": 69.86,
+          "word": "余"
+        },
+        {
+          "start": 69.86,
+          "end": 70.6,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 71.0,
+      "end": 71.32,
+      "text": "不会",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 71.0,
+          "end": 71.32,
+          "word": "不会"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 71.32,
+      "end": 72.7,
+      "text": "你那七十二辩",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 71.32,
+          "end": 71.74,
+          "word": "你"
+        },
+        {
+          "start": 71.74,
+          "end": 71.86,
+          "word": "那"
+        },
+        {
+          "start": 71.86,
+          "end": 72.0,
+          "word": "七"
+        },
+        {
+          "start": 72.0,
+          "end": 72.12,
+          "word": "十"
+        },
+        {
+          "start": 72.12,
+          "end": 72.26,
+          "word": "二"
+        },
+        {
+          "start": 72.26,
+          "end": 72.7,
+          "word": "辩"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 72.7,
+      "end": 74.34,
+      "text": "此事正有用处",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 72.7,
+          "end": 72.96,
+          "word": "此"
+        },
+        {
+          "start": 72.96,
+          "end": 73.06,
+          "word": "事"
+        },
+        {
+          "start": 73.06,
+          "end": 73.18,
+          "word": "正"
+        },
+        {
+          "start": 73.18,
+          "end": 73.38,
+          "word": "有"
+        },
+        {
+          "start": 73.38,
+          "end": 73.54,
+          "word": "用"
+        },
+        {
+          "start": 73.54,
+          "end": 74.34,
+          "word": "处"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 74.34,
+      "end": 75.54,
+      "text": "就像之前",
+      "avg_logprob": -0.161,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 74.34,
+          "end": 74.84,
+          "word": "就"
+        },
+        {
+          "start": 74.84,
+          "end": 74.98,
+          "word": "像"
+        },
+        {
+          "start": 74.98,
+          "end": 75.54,
+          "word": "之前"
+        }
+      ]
+    }
+  ]
+}

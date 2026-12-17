@@ -1,0 +1,149 @@
+{
+  "version": "V5",
+  "all_pass": true,
+  "checks": {
+    "spec": {
+      "ok": true,
+      "w": 1920,
+      "h": 1080,
+      "fps": "30/1",
+      "vcodec": "h264",
+      "acodec": "aac",
+      "sr": "48000",
+      "nb_frames": 8722,
+      "expected": 8722,
+      "duration": 290.733333
+    },
+    "single_track_ass": {
+      "ok": true,
+      "total_events": 88,
+      "N_events": 72,
+      "O_events": 16,
+      "o_texts": [
+        "什么！",
+        "这是我的挽歌！？",
+        "不用我一个个揪出来杀",
+        "你们自己跳出来找死",
+        "不是很懂事吗？",
+        "我派出神将突入敌阵",
+        "现已占其都城",
+        "吾掌握苇原，欲王则王，何需封哉！",
+        "速告汝君",
+        "我将遣兵屠你东南沿岸！",
+        "父亲不可！",
+        "少彦名大人",
+        "那首挽歌",
+        "请再让我看一眼",
+        "尘缘离本境 浮浪向荒溟",
+        "一去无归返 客殁外庭汀"
+      ]
+    },
+    "desub_residual": {
+      "ok": true,
+      "checked_frames": 4361,
+      "residual_hit_count": 0,
+      "false_positive_whitelist": {
+        "1776": "少彦名头饰/白衣羽毛高光误报（底片 f1776 与干净帧对照均无字幕，已人工看图）"
+      },
+      "raw_hits": [
+        {
+          "out_frame": 1776,
+          "t": 59.2
+        }
+      ],
+      "sample_sheet": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\审核\\发布版去字幕样张\\去字幕样张_底部条带.jpg"
+    },
+    "bgm": {
+      "ok": true,
+      "stem_rms_dbfs_before_tail15": -28.06,
+      "max_zero_run_ms_before_tail": 100,
+      "tail15_range_s": [
+        275.73,
+        290.73
+      ],
+      "tail15_max_abs_i16": 0,
+      "tail15_digitally_silent": true,
+      "o_segments": [
+        {
+          "id": "O001",
+          "stem_rms_db": -25.85,
+          "stem_max_abs": 5343,
+          "bgm_on_before_tail15": true,
+          "overlaps_tail15": false
+        },
+        {
+          "id": "O002",
+          "stem_rms_db": -26.11,
+          "stem_max_abs": 5415,
+          "bgm_on_before_tail15": true,
+          "overlaps_tail15": false
+        },
+        {
+          "id": "O003",
+          "stem_rms_db": -25.97,
+          "stem_max_abs": 5654,
+          "bgm_on_before_tail15": true,
+          "overlaps_tail15": false
+        },
+        {
+          "id": "O004",
+          "stem_rms_db": -36.37,
+          "stem_max_abs": 4115,
+          "bgm_on_before_tail15": true,
+          "overlaps_tail15": false
+        },
+        {
+          "id": "O005",
+          "stem_rms_db": -33.62,
+          "stem_max_abs": 4071,
+          "bgm_on_before_tail15": true,
+          "overlaps_tail15": true
+        }
+      ],
+      "bgm_rule": "全片开启；最后 15 秒停乐（0.5s 淡出、整段数字静音）"
+    },
+    "loudness": {
+      "ok": true,
+      "N_rms_median_db": -19.3,
+      "O_rms_median_db": -16.8,
+      "max_minus_min_db": 8.5,
+      "mix_rms_dbfs": -19.3,
+      "max_abs_i16": 32700
+    },
+    "o_transcribe": {
+      "ok": true,
+      "O": [
+        {
+          "id": "O001",
+          "lang": "ja",
+          "ok": true,
+          "text": "なに、これがワガバンカーだと言うのか"
+        },
+        {
+          "id": "O002",
+          "lang": "zh",
+          "ok": true,
+          "text": "不用我一个个揪出来杀你们自己跳出来找死不是很懂事吗"
+        },
+        {
+          "id": "O003",
+          "lang": "zh",
+          "ok": true,
+          "text": "我派出神将突入敌阵现已占其都城"
+        },
+        {
+          "id": "O004",
+          "lang": "ja",
+          "ok": true,
+          "text": "次回予告"
+        },
+        {
+          "id": "O005",
+          "lang": "ja",
+          "ok": true,
+          "text": "少ない子なのにこそ、その番下をもう一度見せて下さい"
+        }
+      ]
+    }
+  }
+}

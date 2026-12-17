@@ -1,0 +1,1511 @@
+{
+  "ep": 3,
+  "source": "第3集.mp4",
+  "duration": 112.468,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 4.58,
+      "end": 7.7,
+      "text": "终于穿得像郑景文了。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 4.58,
+          "end": 5.02,
+          "word": "终"
+        },
+        {
+          "start": 5.02,
+          "end": 5.18,
+          "word": "于"
+        },
+        {
+          "start": 5.18,
+          "end": 5.38,
+          "word": "穿"
+        },
+        {
+          "start": 5.38,
+          "end": 5.5,
+          "word": "得"
+        },
+        {
+          "start": 5.5,
+          "end": 5.62,
+          "word": "像"
+        },
+        {
+          "start": 5.62,
+          "end": 5.88,
+          "word": "郑"
+        },
+        {
+          "start": 5.88,
+          "end": 5.98,
+          "word": "景"
+        },
+        {
+          "start": 5.98,
+          "end": 6.02,
+          "word": "文"
+        },
+        {
+          "start": 6.02,
+          "end": 7.7,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 7.7,
+      "end": 9.5,
+      "text": "我妈毕业的,",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 7.7,
+          "end": 7.86,
+          "word": "我"
+        },
+        {
+          "start": 7.86,
+          "end": 8.1,
+          "word": "妈"
+        },
+        {
+          "start": 8.1,
+          "end": 8.4,
+          "word": "毕"
+        },
+        {
+          "start": 8.4,
+          "end": 8.5,
+          "word": "业"
+        },
+        {
+          "start": 8.5,
+          "end": 9.5,
+          "word": "的,"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.68,
+      "end": 10.68,
+      "text": "第二次相亲,",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 9.68,
+          "end": 9.94,
+          "word": "第二"
+        },
+        {
+          "start": 9.94,
+          "end": 10.06,
+          "word": "次"
+        },
+        {
+          "start": 10.06,
+          "end": 10.34,
+          "word": "相"
+        },
+        {
+          "start": 10.34,
+          "end": 10.68,
+          "word": "亲,"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.42,
+      "end": 11.96,
+      "text": "还在那家。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 11.42,
+          "end": 11.54,
+          "word": "还"
+        },
+        {
+          "start": 11.54,
+          "end": 11.66,
+          "word": "在"
+        },
+        {
+          "start": 11.66,
+          "end": 11.82,
+          "word": "那"
+        },
+        {
+          "start": 11.82,
+          "end": 11.96,
+          "word": "家。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.82,
+      "end": 14.8,
+      "text": "重返案发现场。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 12.82,
+          "end": 13.24,
+          "word": "重"
+        },
+        {
+          "start": 13.24,
+          "end": 13.38,
+          "word": "返"
+        },
+        {
+          "start": 13.38,
+          "end": 13.64,
+          "word": "案"
+        },
+        {
+          "start": 13.64,
+          "end": 13.92,
+          "word": "发"
+        },
+        {
+          "start": 13.92,
+          "end": 14.18,
+          "word": "现"
+        },
+        {
+          "start": 14.18,
+          "end": 14.8,
+          "word": "场。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 17.38,
+      "end": 19.64,
+      "text": "贝哥,这回你可一定要记得,",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 17.38,
+          "end": 17.54,
+          "word": "贝"
+        },
+        {
+          "start": 17.54,
+          "end": 17.8,
+          "word": "哥,"
+        },
+        {
+          "start": 18.16,
+          "end": 18.4,
+          "word": "这"
+        },
+        {
+          "start": 18.4,
+          "end": 18.58,
+          "word": "回"
+        },
+        {
+          "start": 18.58,
+          "end": 18.8,
+          "word": "你"
+        },
+        {
+          "start": 18.8,
+          "end": 18.92,
+          "word": "可"
+        },
+        {
+          "start": 18.92,
+          "end": 19.22,
+          "word": "一定要"
+        },
+        {
+          "start": 19.22,
+          "end": 19.48,
+          "word": "记"
+        },
+        {
+          "start": 19.48,
+          "end": 19.64,
+          "word": "得,"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 19.78,
+      "end": 21.94,
+      "text": "别又被人顺走咖啡了。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 19.78,
+          "end": 19.98,
+          "word": "别"
+        },
+        {
+          "start": 19.98,
+          "end": 20.2,
+          "word": "又"
+        },
+        {
+          "start": 20.2,
+          "end": 20.3,
+          "word": "被"
+        },
+        {
+          "start": 20.3,
+          "end": 20.5,
+          "word": "人"
+        },
+        {
+          "start": 20.5,
+          "end": 20.68,
+          "word": "顺"
+        },
+        {
+          "start": 20.68,
+          "end": 20.9,
+          "word": "走"
+        },
+        {
+          "start": 20.9,
+          "end": 21.26,
+          "word": "咖"
+        },
+        {
+          "start": 21.26,
+          "end": 21.36,
+          "word": "啡"
+        },
+        {
+          "start": 21.36,
+          "end": 21.94,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 22.36,
+      "end": 23.3,
+      "text": "好好吃你的饭。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 22.36,
+          "end": 22.54,
+          "word": "好好"
+        },
+        {
+          "start": 22.54,
+          "end": 22.66,
+          "word": "吃"
+        },
+        {
+          "start": 22.66,
+          "end": 22.9,
+          "word": "你的"
+        },
+        {
+          "start": 22.9,
+          "end": 23.3,
+          "word": "饭。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 29.54,
+      "end": 29.98,
+      "text": "买一个吧。",
+      "avg_logprob": -0.419,
+      "no_speech_prob": 0.072,
+      "words": [
+        {
+          "start": 29.54,
+          "end": 29.98,
+          "word": "买"
+        },
+        {
+          "start": 29.98,
+          "end": 29.98,
+          "word": "一个"
+        },
+        {
+          "start": 29.98,
+          "end": 29.98,
+          "word": "吧。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 32.04,
+      "end": 32.98,
+      "text": "林北,",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 32.04,
+          "end": 32.6,
+          "word": "林"
+        },
+        {
+          "start": 32.6,
+          "end": 32.98,
+          "word": "北,"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 34.54,
+      "end": 36.5,
+      "text": "一杯美式,对吧?",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 34.54,
+          "end": 34.54,
+          "word": "一"
+        },
+        {
+          "start": 34.54,
+          "end": 34.64,
+          "word": "杯"
+        },
+        {
+          "start": 34.64,
+          "end": 34.9,
+          "word": "美"
+        },
+        {
+          "start": 34.9,
+          "end": 35.1,
+          "word": "式,"
+        },
+        {
+          "start": 35.34,
+          "end": 35.34,
+          "word": "对"
+        },
+        {
+          "start": 35.34,
+          "end": 36.5,
+          "word": "吧?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 37.22,
+      "end": 37.84,
+      "text": "你记得我?",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 37.22,
+          "end": 37.22,
+          "word": "你"
+        },
+        {
+          "start": 37.22,
+          "end": 37.34,
+          "word": "记"
+        },
+        {
+          "start": 37.34,
+          "end": 37.46,
+          "word": "得"
+        },
+        {
+          "start": 37.46,
+          "end": 37.84,
+          "word": "我?"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 38.7,
+      "end": 40.5,
+      "text": "店里计分卡都有记录。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 38.7,
+          "end": 39.04,
+          "word": "店"
+        },
+        {
+          "start": 39.04,
+          "end": 39.2,
+          "word": "里"
+        },
+        {
+          "start": 39.2,
+          "end": 39.34,
+          "word": "计"
+        },
+        {
+          "start": 39.34,
+          "end": 39.42,
+          "word": "分"
+        },
+        {
+          "start": 39.42,
+          "end": 39.62,
+          "word": "卡"
+        },
+        {
+          "start": 39.62,
+          "end": 39.86,
+          "word": "都有"
+        },
+        {
+          "start": 39.86,
+          "end": 40.04,
+          "word": "记"
+        },
+        {
+          "start": 40.04,
+          "end": 40.5,
+          "word": "录。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 40.5,
+      "end": 41.44,
+      "text": "稍等。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 40.5,
+          "end": 40.88,
+          "word": "稍"
+        },
+        {
+          "start": 40.88,
+          "end": 41.44,
+          "word": "等。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 42.78,
+      "end": 44.1,
+      "text": "再加一杯拿铁。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 42.78,
+          "end": 43.34,
+          "word": "再"
+        },
+        {
+          "start": 43.34,
+          "end": 43.42,
+          "word": "加"
+        },
+        {
+          "start": 43.42,
+          "end": 43.54,
+          "word": "一"
+        },
+        {
+          "start": 43.54,
+          "end": 43.58,
+          "word": "杯"
+        },
+        {
+          "start": 43.58,
+          "end": 43.8,
+          "word": "拿"
+        },
+        {
+          "start": 43.8,
+          "end": 44.1,
+          "word": "铁。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 45.2,
+      "end": 45.76,
+      "text": "好的。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 45.2,
+          "end": 45.76,
+          "word": "好的。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 52.82,
+      "end": 54.44,
+      "text": "你是林北吧?",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 52.82,
+          "end": 53.06,
+          "word": "你是"
+        },
+        {
+          "start": 53.06,
+          "end": 53.28,
+          "word": "林"
+        },
+        {
+          "start": 53.28,
+          "end": 53.44,
+          "word": "北"
+        },
+        {
+          "start": 53.44,
+          "end": 54.44,
+          "word": "吧?"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 56.06,
+      "end": 56.5,
+      "text": "是。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 56.06,
+          "end": 56.5,
+          "word": "是。"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 57.82,
+      "end": 58.9,
+      "text": "你好,我是周敏。",
+      "avg_logprob": -0.217,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 57.82,
+          "end": 58.02,
+          "word": "你好,"
+        },
+        {
+          "start": 58.2,
+          "end": 58.38,
+          "word": "我是"
+        },
+        {
+          "start": 58.38,
+          "end": 58.7,
+          "word": "周"
+        },
+        {
+          "start": 58.7,
+          "end": 58.9,
+          "word": "敏。"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 58.9,
+      "end": 61.34,
+      "text": "我姑姑曾经教过你。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 58.9,
+          "end": 59.78,
+          "word": "我"
+        },
+        {
+          "start": 59.78,
+          "end": 60.02,
+          "word": "姑"
+        },
+        {
+          "start": 60.02,
+          "end": 60.2,
+          "word": "姑"
+        },
+        {
+          "start": 60.2,
+          "end": 60.46,
+          "word": "曾"
+        },
+        {
+          "start": 60.46,
+          "end": 60.54,
+          "word": "经"
+        },
+        {
+          "start": 60.54,
+          "end": 60.72,
+          "word": "教"
+        },
+        {
+          "start": 60.72,
+          "end": 60.8,
+          "word": "过"
+        },
+        {
+          "start": 60.8,
+          "end": 61.34,
+          "word": "你。"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 61.88,
+      "end": 62.84,
+      "text": "她说你成为第一,",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 61.88,
+          "end": 61.88,
+          "word": "她"
+        },
+        {
+          "start": 61.88,
+          "end": 61.96,
+          "word": "说"
+        },
+        {
+          "start": 61.96,
+          "end": 62.18,
+          "word": "你"
+        },
+        {
+          "start": 62.18,
+          "end": 62.5,
+          "word": "成"
+        },
+        {
+          "start": 62.5,
+          "end": 62.5,
+          "word": "为"
+        },
+        {
+          "start": 62.5,
+          "end": 62.84,
+          "word": "第一,"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 62.84,
+      "end": 64.42,
+      "text": "成为顶尖大学。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 62.84,
+          "end": 63.52,
+          "word": "成"
+        },
+        {
+          "start": 63.52,
+          "end": 63.54,
+          "word": "为"
+        },
+        {
+          "start": 63.54,
+          "end": 63.72,
+          "word": "顶"
+        },
+        {
+          "start": 63.72,
+          "end": 63.92,
+          "word": "尖"
+        },
+        {
+          "start": 63.92,
+          "end": 64.24,
+          "word": "大"
+        },
+        {
+          "start": 64.24,
+          "end": 64.42,
+          "word": "学。"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 64.76,
+      "end": 65.52,
+      "text": "朱老师?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 64.76,
+          "end": 65.22,
+          "word": "朱"
+        },
+        {
+          "start": 65.22,
+          "end": 65.52,
+          "word": "老"
+        },
+        {
+          "start": 65.52,
+          "end": 65.52,
+          "word": "师?"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 66.5,
+      "end": 67.48,
+      "text": "她还好吗?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 66.5,
+          "end": 66.98,
+          "word": "她"
+        },
+        {
+          "start": 66.98,
+          "end": 67.22,
+          "word": "还"
+        },
+        {
+          "start": 67.22,
+          "end": 67.28,
+          "word": "好"
+        },
+        {
+          "start": 67.28,
+          "end": 67.48,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 68.18,
+      "end": 68.42,
+      "text": "很好。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 68.18,
+          "end": 68.42,
+          "word": "很好。"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 69.96,
+      "end": 71.52,
+      "text": "你现在在哪里工作?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 69.96,
+          "end": 70.44,
+          "word": "你"
+        },
+        {
+          "start": 70.44,
+          "end": 70.92,
+          "word": "现在"
+        },
+        {
+          "start": 70.92,
+          "end": 71.26,
+          "word": "在"
+        },
+        {
+          "start": 71.26,
+          "end": 71.26,
+          "word": "哪"
+        },
+        {
+          "start": 71.26,
+          "end": 71.26,
+          "word": "里"
+        },
+        {
+          "start": 71.26,
+          "end": 71.52,
+          "word": "工作?"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 72.58,
+      "end": 73.42,
+      "text": "北辰科技。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 72.58,
+          "end": 72.98,
+          "word": "北"
+        },
+        {
+          "start": 72.98,
+          "end": 72.98,
+          "word": "辰"
+        },
+        {
+          "start": 72.98,
+          "end": 73.22,
+          "word": "科"
+        },
+        {
+          "start": 73.22,
+          "end": 73.42,
+          "word": "技。"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 73.64,
+      "end": 74.96,
+      "text": "你也在北辰?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 73.64,
+          "end": 73.9,
+          "word": "你"
+        },
+        {
+          "start": 73.9,
+          "end": 74.04,
+          "word": "也"
+        },
+        {
+          "start": 74.04,
+          "end": 74.08,
+          "word": "在"
+        },
+        {
+          "start": 74.08,
+          "end": 74.36,
+          "word": "北"
+        },
+        {
+          "start": 74.36,
+          "end": 74.96,
+          "word": "辰?"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 75.64,
+      "end": 77.42,
+      "text": "我上个月刚进市场部。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 75.64,
+          "end": 76.12,
+          "word": "我"
+        },
+        {
+          "start": 76.12,
+          "end": 76.12,
+          "word": "上"
+        },
+        {
+          "start": 76.12,
+          "end": 76.3,
+          "word": "个"
+        },
+        {
+          "start": 76.3,
+          "end": 76.48,
+          "word": "月"
+        },
+        {
+          "start": 76.48,
+          "end": 76.74,
+          "word": "刚"
+        },
+        {
+          "start": 76.74,
+          "end": 76.82,
+          "word": "进"
+        },
+        {
+          "start": 76.82,
+          "end": 77.02,
+          "word": "市"
+        },
+        {
+          "start": 77.02,
+          "end": 77.26,
+          "word": "场"
+        },
+        {
+          "start": 77.26,
+          "end": 77.42,
+          "word": "部。"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 77.44,
+      "end": 78.62,
+      "text": "你在哪个部门?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 77.44,
+          "end": 77.7,
+          "word": "你在"
+        },
+        {
+          "start": 77.7,
+          "end": 77.86,
+          "word": "哪"
+        },
+        {
+          "start": 77.86,
+          "end": 77.9,
+          "word": "个"
+        },
+        {
+          "start": 77.9,
+          "end": 78.1,
+          "word": "部"
+        },
+        {
+          "start": 78.1,
+          "end": 78.62,
+          "word": "门?"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 80.04,
+      "end": 81.42,
+      "text": "产品和技术。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 80.04,
+          "end": 80.52,
+          "word": "产"
+        },
+        {
+          "start": 80.52,
+          "end": 80.58,
+          "word": "品"
+        },
+        {
+          "start": 80.58,
+          "end": 80.74,
+          "word": "和"
+        },
+        {
+          "start": 80.74,
+          "end": 80.92,
+          "word": "技"
+        },
+        {
+          "start": 80.92,
+          "end": 81.42,
+          "word": "术。"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 82.82,
+      "end": 84.9,
+      "text": "怪不得我没有见过你。",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 82.82,
+          "end": 83.3,
+          "word": "怪"
+        },
+        {
+          "start": 83.3,
+          "end": 83.46,
+          "word": "不"
+        },
+        {
+          "start": 83.46,
+          "end": 83.7,
+          "word": "得"
+        },
+        {
+          "start": 83.7,
+          "end": 83.8,
+          "word": "我"
+        },
+        {
+          "start": 83.8,
+          "end": 84.06,
+          "word": "没有"
+        },
+        {
+          "start": 84.06,
+          "end": 84.3,
+          "word": "见"
+        },
+        {
+          "start": 84.3,
+          "end": 84.48,
+          "word": "过"
+        },
+        {
+          "start": 84.48,
+          "end": 84.9,
+          "word": "你。"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 85.12,
+      "end": 87.64,
+      "text": "你应该认识老板赵总吧?",
+      "avg_logprob": -0.332,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 85.12,
+          "end": 85.54,
+          "word": "你"
+        },
+        {
+          "start": 85.54,
+          "end": 85.72,
+          "word": "应"
+        },
+        {
+          "start": 85.72,
+          "end": 85.74,
+          "word": "该"
+        },
+        {
+          "start": 85.74,
+          "end": 86.14,
+          "word": "认"
+        },
+        {
+          "start": 86.14,
+          "end": 86.46,
+          "word": "识"
+        },
+        {
+          "start": 86.46,
+          "end": 86.88,
+          "word": "老"
+        },
+        {
+          "start": 86.88,
+          "end": 86.94,
+          "word": "板"
+        },
+        {
+          "start": 86.94,
+          "end": 87.26,
+          "word": "赵"
+        },
+        {
+          "start": 87.26,
+          "end": 87.4,
+          "word": "总"
+        },
+        {
+          "start": 87.4,
+          "end": 87.64,
+          "word": "吧?"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 89.94,
+      "end": 92.52,
+      "text": "那个叫赵刚。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 89.94,
+          "end": 90.44,
+          "word": "那个"
+        },
+        {
+          "start": 90.44,
+          "end": 90.94,
+          "word": "叫"
+        },
+        {
+          "start": 90.94,
+          "end": 91.34,
+          "word": "赵"
+        },
+        {
+          "start": 91.34,
+          "end": 92.52,
+          "word": "刚。"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 93.74,
+      "end": 94.5,
+      "text": "认识。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 93.74,
+          "end": 94.24,
+          "word": "认"
+        },
+        {
+          "start": 94.24,
+          "end": 94.5,
+          "word": "识。"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 95.76,
+      "end": 97.66,
+      "text": "赵老板年轻有为,",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 95.76,
+          "end": 95.96,
+          "word": "赵"
+        },
+        {
+          "start": 95.96,
+          "end": 96.24,
+          "word": "老"
+        },
+        {
+          "start": 96.24,
+          "end": 96.48,
+          "word": "板"
+        },
+        {
+          "start": 96.48,
+          "end": 96.86,
+          "word": "年"
+        },
+        {
+          "start": 96.86,
+          "end": 97.08,
+          "word": "轻"
+        },
+        {
+          "start": 97.08,
+          "end": 97.34,
+          "word": "有"
+        },
+        {
+          "start": 97.34,
+          "end": 97.66,
+          "word": "为,"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 97.78,
+      "end": 99.68,
+      "text": "团建的时候还亲自给我们考察。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 97.78,
+          "end": 97.92,
+          "word": "团"
+        },
+        {
+          "start": 97.92,
+          "end": 98.1,
+          "word": "建"
+        },
+        {
+          "start": 98.1,
+          "end": 98.54,
+          "word": "的时候"
+        },
+        {
+          "start": 98.54,
+          "end": 98.82,
+          "word": "还"
+        },
+        {
+          "start": 98.82,
+          "end": 98.9,
+          "word": "亲"
+        },
+        {
+          "start": 98.9,
+          "end": 99.0,
+          "word": "自"
+        },
+        {
+          "start": 99.0,
+          "end": 99.06,
+          "word": "给"
+        },
+        {
+          "start": 99.06,
+          "end": 99.28,
+          "word": "我们"
+        },
+        {
+          "start": 99.28,
+          "end": 99.52,
+          "word": "考"
+        },
+        {
+          "start": 99.52,
+          "end": 99.68,
+          "word": "察。"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 101.58,
+      "end": 101.9,
+      "text": "知道。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 101.58,
+          "end": 101.9,
+          "word": "知道。"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 102.54,
+      "end": 104.42,
+      "text": "他也经常给我考察。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 102.54,
+          "end": 102.8,
+          "word": "他"
+        },
+        {
+          "start": 102.8,
+          "end": 103.0,
+          "word": "也"
+        },
+        {
+          "start": 103.0,
+          "end": 103.2,
+          "word": "经"
+        },
+        {
+          "start": 103.2,
+          "end": 103.72,
+          "word": "常"
+        },
+        {
+          "start": 103.72,
+          "end": 104.06,
+          "word": "给我"
+        },
+        {
+          "start": 104.06,
+          "end": 104.28,
+          "word": "考"
+        },
+        {
+          "start": 104.28,
+          "end": 104.42,
+          "word": "察。"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 106.04,
+      "end": 107.04,
+      "text": "对了。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 106.04,
+          "end": 106.54,
+          "word": "对"
+        },
+        {
+          "start": 106.54,
+          "end": 107.04,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 107.68,
+      "end": 108.62,
+      "text": "我们加个微信吧。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 107.68,
+          "end": 107.8,
+          "word": "我们"
+        },
+        {
+          "start": 107.8,
+          "end": 107.98,
+          "word": "加"
+        },
+        {
+          "start": 107.98,
+          "end": 108.1,
+          "word": "个"
+        },
+        {
+          "start": 108.1,
+          "end": 108.18,
+          "word": "微"
+        },
+        {
+          "start": 108.18,
+          "end": 108.3,
+          "word": "信"
+        },
+        {
+          "start": 108.3,
+          "end": 108.62,
+          "word": "吧。"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 108.72,
+      "end": 109.88,
+      "text": "以后我们就是同事。",
+      "avg_logprob": -0.25,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 108.72,
+          "end": 108.88,
+          "word": "以"
+        },
+        {
+          "start": 108.88,
+          "end": 109.02,
+          "word": "后"
+        },
+        {
+          "start": 109.02,
+          "end": 109.2,
+          "word": "我们"
+        },
+        {
+          "start": 109.2,
+          "end": 109.36,
+          "word": "就是"
+        },
+        {
+          "start": 109.36,
+          "end": 109.58,
+          "word": "同"
+        },
+        {
+          "start": 109.58,
+          "end": 109.88,
+          "word": "事。"
+        }
+      ]
+    }
+  ]
+}

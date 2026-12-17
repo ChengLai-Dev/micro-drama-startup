@@ -1,0 +1,766 @@
+{
+  "ep01": {
+    "duration": 74.884,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 74.88,
+        "gap_len": 74.88,
+        "loudest_at": 58.95,
+        "loudest_rms_db": -8.2
+      }
+    ]
+  },
+  "ep02": {
+    "duration": 143.755,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 143.75,
+        "gap_len": 143.75,
+        "loudest_at": 79.45,
+        "loudest_rms_db": -6.1
+      }
+    ]
+  },
+  "ep03": {
+    "duration": 123.716,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 123.72,
+        "gap_len": 123.72,
+        "loudest_at": 3.55,
+        "loudest_rms_db": -6.1
+      }
+    ]
+  },
+  "ep04": {
+    "duration": 101.634,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 101.63,
+        "gap_len": 101.63,
+        "loudest_at": 1.65,
+        "loudest_rms_db": -6.2
+      }
+    ]
+  },
+  "ep05": {
+    "duration": 81.409,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 81.41,
+        "gap_len": 81.41,
+        "loudest_at": 42.9,
+        "loudest_rms_db": -8.5
+      }
+    ]
+  },
+  "ep06": {
+    "duration": 78.623,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 78.62,
+        "gap_len": 78.62,
+        "loudest_at": 26.25,
+        "loudest_rms_db": -5.4
+      }
+    ]
+  },
+  "ep07": {
+    "duration": 122.834,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 122.83,
+        "gap_len": 122.83,
+        "loudest_at": 92.35,
+        "loudest_rms_db": -8.3
+      }
+    ]
+  },
+  "ep08": {
+    "duration": 89.583,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 89.58,
+        "gap_len": 89.58,
+        "loudest_at": 36.55,
+        "loudest_rms_db": -8.7
+      }
+    ]
+  },
+  "ep09": {
+    "duration": 98.151,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 17.02,
+        "gap_len": 17.02,
+        "loudest_at": 10.35,
+        "loudest_rms_db": -13.2
+      },
+      {
+        "gap_start": 21.12,
+        "gap_end": 23.1,
+        "gap_len": 1.98,
+        "loudest_at": 23.35,
+        "loudest_rms_db": -16.3
+      },
+      {
+        "gap_start": 36.3,
+        "gap_end": 40.14,
+        "gap_len": 3.84,
+        "loudest_at": 39.7,
+        "loudest_rms_db": -10.2
+      },
+      {
+        "gap_start": 41.1,
+        "gap_end": 44.76,
+        "gap_len": 3.66,
+        "loudest_at": 45.95,
+        "loudest_rms_db": -15.0
+      },
+      {
+        "gap_start": 53.38,
+        "gap_end": 59.02,
+        "gap_len": 5.64,
+        "loudest_at": 59.9,
+        "loudest_rms_db": -12.6
+      },
+      {
+        "gap_start": 68.6,
+        "gap_end": 73.3,
+        "gap_len": 4.7,
+        "loudest_at": 73.25,
+        "loudest_rms_db": -13.1
+      },
+      {
+        "gap_start": 87.98,
+        "gap_end": 90.2,
+        "gap_len": 2.22,
+        "loudest_at": 90.75,
+        "loudest_rms_db": -19.0
+      },
+      {
+        "gap_start": 93.2,
+        "gap_end": 98.15,
+        "gap_len": 4.95,
+        "loudest_at": 93.9,
+        "loudest_rms_db": -23.3
+      }
+    ]
+  },
+  "ep10": {
+    "duration": 86.889,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 86.89,
+        "gap_len": 86.89,
+        "loudest_at": 62.45,
+        "loudest_rms_db": -10.7
+      }
+    ]
+  },
+  "ep11": {
+    "duration": 85.984,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 85.98,
+        "gap_len": 85.98,
+        "loudest_at": 64.15,
+        "loudest_rms_db": -6.9
+      }
+    ]
+  },
+  "ep12": {
+    "duration": 81.804,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 81.8,
+        "gap_len": 81.8,
+        "loudest_at": 54.35,
+        "loudest_rms_db": -8.3
+      }
+    ]
+  },
+  "ep13": {
+    "duration": 88.282,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 20.82,
+        "gap_end": 28.86,
+        "gap_len": 8.04,
+        "loudest_at": 29.25,
+        "loudest_rms_db": -12.7
+      },
+      {
+        "gap_start": 33.78,
+        "gap_end": 39.74,
+        "gap_len": 5.96,
+        "loudest_at": 40.65,
+        "loudest_rms_db": -10.4
+      },
+      {
+        "gap_start": 50.64,
+        "gap_end": 55.58,
+        "gap_len": 4.94,
+        "loudest_at": 56.6,
+        "loudest_rms_db": -14.2
+      },
+      {
+        "gap_start": 83.42,
+        "gap_end": 85.78,
+        "gap_len": 2.36,
+        "loudest_at": 86.0,
+        "loudest_rms_db": -10.8
+      },
+      {
+        "gap_start": 86.9,
+        "gap_end": 88.28,
+        "gap_len": 1.38,
+        "loudest_at": 86.9,
+        "loudest_rms_db": -23.6
+      }
+    ]
+  },
+  "ep14": {
+    "duration": 118.886,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 23.0,
+        "gap_end": 27.3,
+        "gap_len": 4.3,
+        "loudest_at": 27.5,
+        "loudest_rms_db": -14.6
+      },
+      {
+        "gap_start": 33.0,
+        "gap_end": 34.62,
+        "gap_len": 1.62,
+        "loudest_at": 34.35,
+        "loudest_rms_db": -14.7
+      },
+      {
+        "gap_start": 47.46,
+        "gap_end": 48.72,
+        "gap_len": 1.26,
+        "loudest_at": 48.65,
+        "loudest_rms_db": -12.8
+      },
+      {
+        "gap_start": 50.12,
+        "gap_end": 54.26,
+        "gap_len": 4.14,
+        "loudest_at": 56.3,
+        "loudest_rms_db": -15.4
+      },
+      {
+        "gap_start": 57.7,
+        "gap_end": 60.46,
+        "gap_len": 2.76,
+        "loudest_at": 60.7,
+        "loudest_rms_db": -14.9
+      },
+      {
+        "gap_start": 62.0,
+        "gap_end": 65.96,
+        "gap_len": 3.96,
+        "loudest_at": 74.15,
+        "loudest_rms_db": -16.1
+      },
+      {
+        "gap_start": 74.98,
+        "gap_end": 77.88,
+        "gap_len": 2.9,
+        "loudest_at": 84.6,
+        "loudest_rms_db": -14.1
+      },
+      {
+        "gap_start": 97.24,
+        "gap_end": 98.6,
+        "gap_len": 1.36,
+        "loudest_at": 98.65,
+        "loudest_rms_db": -19.3
+      },
+      {
+        "gap_start": 106.94,
+        "gap_end": 108.54,
+        "gap_len": 1.6,
+        "loudest_at": 108.55,
+        "loudest_rms_db": -16.3
+      },
+      {
+        "gap_start": 112.34,
+        "gap_end": 113.66,
+        "gap_len": 1.32,
+        "loudest_at": 112.75,
+        "loudest_rms_db": -14.3
+      },
+      {
+        "gap_start": 114.98,
+        "gap_end": 118.26,
+        "gap_len": 3.28,
+        "loudest_at": 116.0,
+        "loudest_rms_db": -14.5
+      }
+    ]
+  },
+  "ep15": {
+    "duration": 90.21,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 1.7,
+        "gap_len": 1.7,
+        "loudest_at": 2.1,
+        "loudest_rms_db": -16.3
+      },
+      {
+        "gap_start": 13.5,
+        "gap_end": 14.86,
+        "gap_len": 1.36,
+        "loudest_at": 15.65,
+        "loudest_rms_db": -15.3
+      },
+      {
+        "gap_start": 26.18,
+        "gap_end": 31.02,
+        "gap_len": 4.84,
+        "loudest_at": 29.3,
+        "loudest_rms_db": -13.6
+      },
+      {
+        "gap_start": 46.14,
+        "gap_end": 52.92,
+        "gap_len": 6.78,
+        "loudest_at": 53.35,
+        "loudest_rms_db": -16.7
+      },
+      {
+        "gap_start": 64.8,
+        "gap_end": 69.2,
+        "gap_len": 4.4,
+        "loudest_at": 69.25,
+        "loudest_rms_db": -14.5
+      },
+      {
+        "gap_start": 79.5,
+        "gap_end": 85.92,
+        "gap_len": 6.42,
+        "loudest_at": 87.9,
+        "loudest_rms_db": -16.2
+      },
+      {
+        "gap_start": 88.46,
+        "gap_end": 90.21,
+        "gap_len": 1.75,
+        "loudest_at": 88.5,
+        "loudest_rms_db": -29.4
+      }
+    ]
+  },
+  "ep16": {
+    "duration": 84.521,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 84.52,
+        "gap_len": 84.52,
+        "loudest_at": 33.8,
+        "loudest_rms_db": -8.5
+      }
+    ]
+  },
+  "ep17": {
+    "duration": 132.749,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 132.75,
+        "gap_len": 132.75,
+        "loudest_at": 16.7,
+        "loudest_rms_db": -7.9
+      }
+    ]
+  },
+  "ep18": {
+    "duration": 74.141,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 74.14,
+        "gap_len": 74.14,
+        "loudest_at": 27.55,
+        "loudest_rms_db": -6.5
+      }
+    ]
+  },
+  "ep19": {
+    "duration": 82.013,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 82.01,
+        "gap_len": 82.01,
+        "loudest_at": 8.65,
+        "loudest_rms_db": -7.1
+      }
+    ]
+  },
+  "ep20": {
+    "duration": 70.147,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 70.15,
+        "gap_len": 70.15,
+        "loudest_at": 45.05,
+        "loudest_rms_db": -8.9
+      }
+    ]
+  },
+  "ep21": {
+    "duration": 100.287,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 100.29,
+        "gap_len": 100.29,
+        "loudest_at": 7.6,
+        "loudest_rms_db": -7.4
+      }
+    ]
+  },
+  "ep22": {
+    "duration": 82.942,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 3.3,
+        "gap_len": 3.3,
+        "loudest_at": 3.7,
+        "loudest_rms_db": -12.3
+      },
+      {
+        "gap_start": 7.34,
+        "gap_end": 11.24,
+        "gap_len": 3.9,
+        "loudest_at": 9.55,
+        "loudest_rms_db": -12.6
+      },
+      {
+        "gap_start": 20.0,
+        "gap_end": 23.66,
+        "gap_len": 3.66,
+        "loudest_at": 23.8,
+        "loudest_rms_db": -10.2
+      },
+      {
+        "gap_start": 35.9,
+        "gap_end": 37.4,
+        "gap_len": 1.5,
+        "loudest_at": 37.45,
+        "loudest_rms_db": -10.2
+      },
+      {
+        "gap_start": 38.2,
+        "gap_end": 39.42,
+        "gap_len": 1.22,
+        "loudest_at": 39.75,
+        "loudest_rms_db": -12.9
+      },
+      {
+        "gap_start": 46.64,
+        "gap_end": 48.1,
+        "gap_len": 1.46,
+        "loudest_at": 49.0,
+        "loudest_rms_db": -14.0
+      },
+      {
+        "gap_start": 61.0,
+        "gap_end": 65.74,
+        "gap_len": 4.74,
+        "loudest_at": 64.1,
+        "loudest_rms_db": -12.4
+      },
+      {
+        "gap_start": 67.1,
+        "gap_end": 68.6,
+        "gap_len": 1.5,
+        "loudest_at": 68.7,
+        "loudest_rms_db": -14.6
+      },
+      {
+        "gap_start": 70.68,
+        "gap_end": 72.06,
+        "gap_len": 1.38,
+        "loudest_at": 72.75,
+        "loudest_rms_db": -12.2
+      },
+      {
+        "gap_start": 77.36,
+        "gap_end": 78.6,
+        "gap_len": 1.24,
+        "loudest_at": 78.65,
+        "loudest_rms_db": -11.5
+      },
+      {
+        "gap_start": 79.62,
+        "gap_end": 82.94,
+        "gap_len": 3.32,
+        "loudest_at": 80.05,
+        "loudest_rms_db": -21.5
+      }
+    ]
+  },
+  "ep23": {
+    "duration": 78.251,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 15.64,
+        "gap_end": 18.72,
+        "gap_len": 3.08,
+        "loudest_at": 20.65,
+        "loudest_rms_db": -18.6
+      },
+      {
+        "gap_start": 23.0,
+        "gap_end": 24.74,
+        "gap_len": 1.74,
+        "loudest_at": 25.55,
+        "loudest_rms_db": -18.2
+      },
+      {
+        "gap_start": 26.38,
+        "gap_end": 31.18,
+        "gap_len": 4.8,
+        "loudest_at": 28.45,
+        "loudest_rms_db": -10.2
+      },
+      {
+        "gap_start": 34.0,
+        "gap_end": 42.24,
+        "gap_len": 8.24,
+        "loudest_at": 44.45,
+        "loudest_rms_db": -10.3
+      },
+      {
+        "gap_start": 50.26,
+        "gap_end": 52.08,
+        "gap_len": 1.82,
+        "loudest_at": 50.75,
+        "loudest_rms_db": -11.0
+      },
+      {
+        "gap_start": 73.6,
+        "gap_end": 75.06,
+        "gap_len": 1.46,
+        "loudest_at": 74.15,
+        "loudest_rms_db": -11.4
+      }
+    ]
+  },
+  "ep24": {
+    "duration": 84.846,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 66.34,
+        "gap_end": 69.84,
+        "gap_len": 3.5,
+        "loudest_at": 69.9,
+        "loudest_rms_db": -9.7
+      },
+      {
+        "gap_start": 74.04,
+        "gap_end": 77.24,
+        "gap_len": 3.2,
+        "loudest_at": 76.8,
+        "loudest_rms_db": -10.5
+      },
+      {
+        "gap_start": 79.42,
+        "gap_end": 84.2,
+        "gap_len": 4.78,
+        "loudest_at": 79.85,
+        "loudest_rms_db": -15.3
+      }
+    ]
+  },
+  "ep25": {
+    "duration": 63.112,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 6.14,
+        "gap_end": 10.0,
+        "gap_len": 3.86,
+        "loudest_at": 10.45,
+        "loudest_rms_db": -9.9
+      },
+      {
+        "gap_start": 11.64,
+        "gap_end": 12.86,
+        "gap_len": 1.22,
+        "loudest_at": 13.85,
+        "loudest_rms_db": -10.5
+      },
+      {
+        "gap_start": 14.64,
+        "gap_end": 16.7,
+        "gap_len": 2.06,
+        "loudest_at": 17.85,
+        "loudest_rms_db": -11.0
+      },
+      {
+        "gap_start": 29.2,
+        "gap_end": 30.9,
+        "gap_len": 1.7,
+        "loudest_at": 31.75,
+        "loudest_rms_db": -11.1
+      },
+      {
+        "gap_start": 37.48,
+        "gap_end": 38.84,
+        "gap_len": 1.36,
+        "loudest_at": 38.9,
+        "loudest_rms_db": -7.5
+      },
+      {
+        "gap_start": 41.0,
+        "gap_end": 46.76,
+        "gap_len": 5.76,
+        "loudest_at": 46.95,
+        "loudest_rms_db": -9.3
+      },
+      {
+        "gap_start": 59.82,
+        "gap_end": 61.42,
+        "gap_len": 1.6,
+        "loudest_at": 60.9,
+        "loudest_rms_db": -13.0
+      }
+    ]
+  },
+  "ep26": {
+    "duration": 79.319,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 25.36,
+        "gap_end": 27.3,
+        "gap_len": 1.94,
+        "loudest_at": 27.45,
+        "loudest_rms_db": -12.0
+      },
+      {
+        "gap_start": 39.46,
+        "gap_end": 40.92,
+        "gap_len": 1.46,
+        "loudest_at": 39.45,
+        "loudest_rms_db": -9.9
+      },
+      {
+        "gap_start": 50.22,
+        "gap_end": 51.76,
+        "gap_len": 1.54,
+        "loudest_at": 52.4,
+        "loudest_rms_db": -12.0
+      },
+      {
+        "gap_start": 57.38,
+        "gap_end": 59.06,
+        "gap_len": 1.68,
+        "loudest_at": 59.7,
+        "loudest_rms_db": -10.3
+      },
+      {
+        "gap_start": 68.62,
+        "gap_end": 70.54,
+        "gap_len": 1.92,
+        "loudest_at": 70.55,
+        "loudest_rms_db": -14.0
+      },
+      {
+        "gap_start": 74.38,
+        "gap_end": 79.32,
+        "gap_len": 4.94,
+        "loudest_at": 74.45,
+        "loudest_rms_db": -24.4
+      }
+    ]
+  },
+  "ep27": {
+    "duration": 77.74,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 27.24,
+        "gap_len": 27.24,
+        "loudest_at": 24.85,
+        "loudest_rms_db": -11.8
+      },
+      {
+        "gap_start": 29.98,
+        "gap_end": 66.58,
+        "gap_len": 36.6,
+        "loudest_at": 63.95,
+        "loudest_rms_db": -9.8
+      }
+    ]
+  },
+  "ep28": {
+    "duration": 93.112,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 93.11,
+        "gap_len": 93.11,
+        "loudest_at": 55.1,
+        "loudest_rms_db": -7.6
+      }
+    ]
+  },
+  "ep29": {
+    "duration": 87.353,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 87.35,
+        "gap_len": 87.35,
+        "loudest_at": 64.0,
+        "loudest_rms_db": -8.4
+      }
+    ]
+  },
+  "ep30": {
+    "duration": 120.976,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 120.98,
+        "gap_len": 120.98,
+        "loudest_at": 37.7,
+        "loudest_rms_db": -6.6
+      }
+    ]
+  },
+  "ep31": {
+    "duration": 83.22,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 83.22,
+        "gap_len": 83.22,
+        "loudest_at": 76.4,
+        "loudest_rms_db": -8.7
+      }
+    ]
+  }
+}

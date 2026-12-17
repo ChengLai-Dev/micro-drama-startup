@@ -1,0 +1,561 @@
+{
+  "ep": 6,
+  "source": "第6集.mp4",
+  "duration": 78.623,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 24.08,
+      "end": 29.98,
+      "text": "天帝的神话",
+      "avg_logprob": -1.597,
+      "no_speech_prob": 0.287,
+      "words": [
+        {
+          "start": 24.08,
+          "end": 25.48,
+          "word": "天"
+        },
+        {
+          "start": 25.48,
+          "end": 26.16,
+          "word": "帝"
+        },
+        {
+          "start": 26.16,
+          "end": 28.28,
+          "word": "的"
+        },
+        {
+          "start": 28.28,
+          "end": 29.98,
+          "word": "神"
+        },
+        {
+          "start": 29.98,
+          "end": 29.98,
+          "word": "话"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 31.0,
+      "text": "你不應該見我",
+      "avg_logprob": -0.324,
+      "no_speech_prob": 0.194,
+      "words": [
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "你"
+        },
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "不"
+        },
+        {
+          "start": 30.0,
+          "end": 30.1,
+          "word": "應該"
+        },
+        {
+          "start": 30.1,
+          "end": 30.38,
+          "word": "見"
+        },
+        {
+          "start": 30.38,
+          "end": 31.0,
+          "word": "我"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 38.54,
+      "end": 41.3,
+      "text": "換一個更強大的統治者",
+      "avg_logprob": -0.324,
+      "no_speech_prob": 0.194,
+      "words": [
+        {
+          "start": 38.54,
+          "end": 39.12,
+          "word": "換"
+        },
+        {
+          "start": 39.12,
+          "end": 39.7,
+          "word": "一個"
+        },
+        {
+          "start": 39.7,
+          "end": 39.98,
+          "word": "更"
+        },
+        {
+          "start": 39.98,
+          "end": 40.3,
+          "word": "強"
+        },
+        {
+          "start": 40.3,
+          "end": 40.48,
+          "word": "大的"
+        },
+        {
+          "start": 40.48,
+          "end": 40.78,
+          "word": "統"
+        },
+        {
+          "start": 40.78,
+          "end": 40.94,
+          "word": "治"
+        },
+        {
+          "start": 40.94,
+          "end": 41.3,
+          "word": "者"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 41.3,
+      "end": 44.02,
+      "text": "對你們來說很難接受",
+      "avg_logprob": -0.324,
+      "no_speech_prob": 0.194,
+      "words": [
+        {
+          "start": 41.3,
+          "end": 41.8,
+          "word": "對"
+        },
+        {
+          "start": 41.8,
+          "end": 42.04,
+          "word": "你們"
+        },
+        {
+          "start": 42.04,
+          "end": 42.42,
+          "word": "來說"
+        },
+        {
+          "start": 42.42,
+          "end": 42.7,
+          "word": "很"
+        },
+        {
+          "start": 42.7,
+          "end": 42.86,
+          "word": "難"
+        },
+        {
+          "start": 42.86,
+          "end": 43.18,
+          "word": "接"
+        },
+        {
+          "start": 43.18,
+          "end": 44.02,
+          "word": "受"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 48.02,
+      "end": 51.36,
+      "text": "你們的神庭之中竟然有乞丐",
+      "avg_logprob": -0.324,
+      "no_speech_prob": 0.194,
+      "words": [
+        {
+          "start": 48.02,
+          "end": 48.6,
+          "word": "你們"
+        },
+        {
+          "start": 48.6,
+          "end": 48.86,
+          "word": "的"
+        },
+        {
+          "start": 48.86,
+          "end": 49.02,
+          "word": "神"
+        },
+        {
+          "start": 49.02,
+          "end": 49.08,
+          "word": "庭"
+        },
+        {
+          "start": 49.08,
+          "end": 49.34,
+          "word": "之"
+        },
+        {
+          "start": 49.34,
+          "end": 49.96,
+          "word": "中"
+        },
+        {
+          "start": 49.96,
+          "end": 50.44,
+          "word": "竟"
+        },
+        {
+          "start": 50.44,
+          "end": 50.58,
+          "word": "然"
+        },
+        {
+          "start": 50.58,
+          "end": 50.82,
+          "word": "有"
+        },
+        {
+          "start": 50.82,
+          "end": 51.12,
+          "word": "乞"
+        },
+        {
+          "start": 51.12,
+          "end": 51.36,
+          "word": "丐"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 57.5,
+      "end": 58.66,
+      "text": "也就是",
+      "avg_logprob": -0.324,
+      "no_speech_prob": 0.194,
+      "words": [
+        {
+          "start": 57.5,
+          "end": 58.08,
+          "word": "也"
+        },
+        {
+          "start": 58.08,
+          "end": 58.66,
+          "word": "就是"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 59.34,
+      "end": 61.7,
+      "text": "需要農夫開墾",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 59.34,
+          "end": 59.96,
+          "word": "需要"
+        },
+        {
+          "start": 59.96,
+          "end": 60.22,
+          "word": "農"
+        },
+        {
+          "start": 60.22,
+          "end": 60.44,
+          "word": "夫"
+        },
+        {
+          "start": 60.44,
+          "end": 60.76,
+          "word": "開"
+        },
+        {
+          "start": 60.76,
+          "end": 61.7,
+          "word": "墾"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 61.7,
+      "end": 63.82,
+      "text": "詩人唱詩舞者集舞",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 61.7,
+          "end": 62.14,
+          "word": "詩"
+        },
+        {
+          "start": 62.14,
+          "end": 62.32,
+          "word": "人"
+        },
+        {
+          "start": 62.32,
+          "end": 62.62,
+          "word": "唱"
+        },
+        {
+          "start": 62.62,
+          "end": 62.8,
+          "word": "詩"
+        },
+        {
+          "start": 62.8,
+          "end": 63.04,
+          "word": "舞"
+        },
+        {
+          "start": 63.04,
+          "end": 63.22,
+          "word": "者"
+        },
+        {
+          "start": 63.22,
+          "end": 63.46,
+          "word": "集"
+        },
+        {
+          "start": 63.46,
+          "end": 63.82,
+          "word": "舞"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 63.82,
+      "end": 65.84,
+      "text": "把一切獻給天神",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 63.82,
+          "end": 64.14,
+          "word": "把"
+        },
+        {
+          "start": 64.14,
+          "end": 64.44,
+          "word": "一"
+        },
+        {
+          "start": 64.44,
+          "end": 64.6,
+          "word": "切"
+        },
+        {
+          "start": 64.6,
+          "end": 64.84,
+          "word": "獻"
+        },
+        {
+          "start": 64.84,
+          "end": 65.04,
+          "word": "給"
+        },
+        {
+          "start": 65.04,
+          "end": 65.42,
+          "word": "天"
+        },
+        {
+          "start": 65.42,
+          "end": 65.84,
+          "word": "神"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 66.66,
+      "end": 68.66,
+      "text": "才能維持神界繁榮嗎",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 66.43,
+          "end": 66.74,
+          "word": "才"
+        },
+        {
+          "start": 66.74,
+          "end": 66.98,
+          "word": "能"
+        },
+        {
+          "start": 66.98,
+          "end": 67.3,
+          "word": "維"
+        },
+        {
+          "start": 67.3,
+          "end": 67.48,
+          "word": "持"
+        },
+        {
+          "start": 67.48,
+          "end": 67.82,
+          "word": "神"
+        },
+        {
+          "start": 67.82,
+          "end": 68.04,
+          "word": "界"
+        },
+        {
+          "start": 68.04,
+          "end": 68.44,
+          "word": "繁"
+        },
+        {
+          "start": 68.44,
+          "end": 68.58,
+          "word": "榮"
+        },
+        {
+          "start": 68.58,
+          "end": 68.89,
+          "word": "嗎"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 69.48,
+      "end": 70.48,
+      "text": "是 殿下",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 69.48,
+          "end": 69.72,
+          "word": "是"
+        },
+        {
+          "start": 69.72,
+          "end": 69.92,
+          "word": " 殿"
+        },
+        {
+          "start": 69.92,
+          "end": 70.48,
+          "word": "下"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 70.48,
+      "end": 71.66,
+      "text": "這兒從前都是這樣",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 70.48,
+          "end": 70.78,
+          "word": "這"
+        },
+        {
+          "start": 70.78,
+          "end": 70.82,
+          "word": "兒"
+        },
+        {
+          "start": 70.82,
+          "end": 70.9,
+          "word": "從"
+        },
+        {
+          "start": 70.9,
+          "end": 71.26,
+          "word": "前"
+        },
+        {
+          "start": 71.26,
+          "end": 71.48,
+          "word": "都是"
+        },
+        {
+          "start": 71.48,
+          "end": 71.79,
+          "word": "這樣"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 73.9,
+      "end": 75.82,
+      "text": "從來如此",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 73.9,
+          "end": 74.52,
+          "word": "從"
+        },
+        {
+          "start": 74.52,
+          "end": 74.84,
+          "word": "來"
+        },
+        {
+          "start": 74.84,
+          "end": 75.82,
+          "word": "如此"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 75.82,
+      "end": 77.66,
+      "text": "就對了嗎",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.038,
+      "words": [
+        {
+          "start": 75.82,
+          "end": 76.64,
+          "word": "就"
+        },
+        {
+          "start": 76.64,
+          "end": 77.0,
+          "word": "對了"
+        },
+        {
+          "start": 77.0,
+          "end": 77.66,
+          "word": "嗎"
+        }
+      ]
+    }
+  ]
+}

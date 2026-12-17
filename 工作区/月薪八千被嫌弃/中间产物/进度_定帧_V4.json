@@ -1,0 +1,175 @@
+{
+  "stage": "阶段4_定帧/EDL_V4",
+  "status": "done",
+  "updated_at": "2026-12-16 13:13:55",
+  "outputs": {
+    "edl": "中间产物/EDL_决策.json",
+    "edl_v3_backup": "中间产物/EDL_决策_V3.json",
+    "selfcheck": "中间产物/EDL自检_V4.json",
+    "generator": "script/阶段4_生成EDL_V4.py",
+    "selfcheck_script": "script/阶段4_EDL自检_V4.py"
+  },
+  "stats": {
+    "segments": 66,
+    "N_count": 52,
+    "O_count": 14,
+    "total_frames": 6887,
+    "total_s": 275.48,
+    "N_frames": 4644,
+    "O_frames": 2243,
+    "O_total_s": 89.72,
+    "O_share": 0.3257,
+    "tts_trim_total_s": 164.21,
+    "delta_vs_v3_frames": -82,
+    "V3_backup_frames": 6969,
+    "V3_backup_segments": 68
+  },
+  "O_reuse": "O001–O014 全部沿用 V3 源帧/text/entry_audit/exit_audit（自检 O_all_same_as_V3=true）",
+  "N_reuse": {
+    "reused_same_text_count": 41,
+    "method": "V4 文本与 V3 N 精确同文本匹配；V4 trim 重算 frames 均与 V3 帧数一致，逐段沿用 V3 源镜起点"
+  },
+  "N_reselected": [
+    {
+      "id": "N013",
+      "ep": 6,
+      "start": 680,
+      "end_excl": 780,
+      "frames": 100,
+      "shot_count": 1,
+      "sub_frac": 0.61,
+      "luma_max": 106.2,
+      "text": "他拿付款截图找她对质 她非但不删那条朋友圈"
+    },
+    {
+      "id": "N014",
+      "ep": 6,
+      "start": 780,
+      "end_excl": 844,
+      "frames": 64,
+      "shot_count": 1,
+      "sub_frac": 0.61,
+      "luma_max": 106.2,
+      "text": "还反咬截图是他事后伪造的"
+    },
+    {
+      "id": "N018",
+      "ep": 8,
+      "start": 1065,
+      "end_excl": 1253,
+      "frames": 188,
+      "shot_count": 3,
+      "sub_frac": 0.58,
+      "luma_max": 103.6,
+      "text": "按流程 由他这位产品线负责人主面 他提前向人事报备 三名考官独立评分 标准不改"
+    },
+    {
+      "id": "N019",
+      "ep": 8,
+      "start": 1981,
+      "end_excl": 2085,
+      "frames": 104,
+      "shot_count": 2,
+      "sub_frac": 0.93,
+      "luma_max": 140.3,
+      "text": "她转头还放话 月薪八千的底层员工影响不了她"
+    },
+    {
+      "id": "N031",
+      "ep": 11,
+      "start": 1347,
+      "end_excl": 1432,
+      "frames": 85,
+      "shot_count": 2,
+      "sub_frac": 0.94,
+      "luma_max": 148.5,
+      "text": "她还嘴硬 谁发朋友圈还逐字较真"
+    },
+    {
+      "id": "N041",
+      "ep": 17,
+      "start": 1604,
+      "end_excl": 1751,
+      "frames": 147,
+      "shot_count": 3,
+      "sub_frac": 0.8,
+      "luma_max": 100.9,
+      "text": "项目老板方总当场许诺 晚上带她去云上餐厅 见一位真正的重量级人物"
+    },
+    {
+      "id": "N042",
+      "ep": 20,
+      "start": 77,
+      "end_excl": 177,
+      "frames": 100,
+      "shot_count": 2,
+      "sub_frac": 0.81,
+      "luma_max": 129.9,
+      "text": "这人平时很少露面 连北辰的赵总都得听他的意见"
+    },
+    {
+      "id": "N043",
+      "ep": 16,
+      "start": 45,
+      "end_excl": 112,
+      "frames": 67,
+      "shot_count": 1,
+      "sub_frac": 0.0,
+      "luma_max": 106.8,
+      "text": "她进了新公司还不忘发朋友圈嘲讽"
+    },
+    {
+      "id": "N044",
+      "ep": 17,
+      "start": 0,
+      "end_excl": 128,
+      "frames": 128,
+      "shot_count": 5,
+      "sub_frac": 0.56,
+      "luma_max": 147.0,
+      "text": "男人的兄弟刷到后拿来打趣他 说那姑娘找到工作 庆功宴都开到你头上了"
+    },
+    {
+      "id": "N045",
+      "ep": 19,
+      "start": 635,
+      "end_excl": 746,
+      "frames": 111,
+      "shot_count": 2,
+      "sub_frac": 0.57,
+      "luma_max": 140.5,
+      "text": "当天下午 电话来了 两千万的项目等他晚上去把关"
+    },
+    {
+      "id": "N046",
+      "ep": 21,
+      "start": 62,
+      "end_excl": 152,
+      "frames": 90,
+      "shot_count": 1,
+      "sub_frac": 0.37,
+      "luma_max": 142.3,
+      "text": "到了晚上 云上餐厅 她盛装迎向赵总"
+    }
+  ],
+  "count_note": "V4 词稿 N52 + O14 = 66 段（任务文字写 68 段=52N+14O 系算术笔误；V3 为 54N+14O=68 段）",
+  "selfcheck": {
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "zero_source_overlap_all": true,
+    "trim_wav_all_exist": true,
+    "N_frames_all_ge_need": true
+  },
+  "synthesis_dry_check": {
+    "trim_wav_all_exist": true,
+    "tts_overflow": false,
+    "ass_text_split_ok": true
+  },
+  "notes": [
+    "N031 虽文本同 V3，但 V3 旧源 ep11 f1329–1414 与 V4 N030 f1281–1344 重叠 15 帧（V1–V3 继承的 N/N 重叠），按零重叠要求改 ep11 shot28+shot29前18帧 f1347–1432（85 帧，距 N030 终点 3 帧）",
+    "N016 V4 文本与 V3 N015 同文本（她反笑…）trim4.23 同帧数116，复用 ep07 f681–797；N017 同 V3 N016 ep08 f0–65；其余41段同文本复用",
+    "O003 ep02 f1173–1275 等14个O源帧与所有新选N零重叠；N046 取 ep21 f62–152，未使用 ep22 O013 区间",
+    "新选源镜均避开 bright_any 与短镜；最长跨镜为 N044 ep17 shot0–4（5镜，沿用 V3 旧同段起点顺延）"
+  ]
+}

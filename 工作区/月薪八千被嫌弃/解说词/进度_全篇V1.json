@@ -1,0 +1,21 @@
+{
+  "stage": "3",
+  "task": "全篇解说词V1",
+  "done": true,
+  "output": "解说词/解说词定稿_V1.md",
+  "read_references": [
+    "douyin_7718112523089726771_字幕.md",
+    "douyin_7718292324077276466_字幕.md",
+    "douyin_7718660082770169126_字幕.md",
+    "douyin_7718843096343121190_字幕.md",
+    "douyin_7719196696843963658_字幕.md"
+  ],
+  "user_gate": "用户已看方向稿并明确放行：按你觉得好的来就行",
+  "stop_point": "ep23 53–56 苏经理「林北…怎么会是你？」",
+  "narration_sentences": 60,
+  "original_sound_points": 8,
+  "narration_chars_no_space": 988,
+  "estimated_duration_sec": 220,
+  "status": "done",
+  "updated_at": "2026-12-16"
+}

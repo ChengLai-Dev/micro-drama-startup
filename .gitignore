@@ -1,0 +1,36 @@
+# ==== 媒体与大二进制（不进 git，本地保留）====
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.jpg
+*.jpeg
+*.png
+*.webp
+*.bmp
+*.gif
+*.ttc
+*.ttf
+*.otf
+*.npy
+*.npz
+*.pth
+*.onnx
+*.pt
+*.bin
+*.safetensors
+
+# ==== 模型目录 ====
+models/
+
+# ==== 缓存与临时产物 ====
+__pycache__/
+*.pyc
+*.pyo
+*.log
+.pytest_cache/
+_done

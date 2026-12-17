@@ -1,0 +1,14 @@
+{
+  "target": "看片版_V4",
+  "method": "PySceneDetect ContentDetector(27, min_scene_len=1) 扫出 7 组 <8帧短段；脚本逐帧回源片同帧比对（source_max_diff 0.16–2.5，全部连续源帧、无外来帧），并出 270×480 逐帧 tile 人工看图裁定。",
+  "manual_visual_adjudication": [
+    {"seg": "N016", "out": "2070–2074", "len": 4, "tile": "中间产物/机检V4/short/short_01_f02070_f02074.jpg", "ruling": "ep07 苏婉反打快切（男→女反应）源片原有快切，非编辑漏帧"},
+    {"seg": "N021", "out": "2917–2920", "len": 3, "tile": "中间产物/机检V4/short/short_02_f02917_f02920.jpg", "ruling": "ep09 面试坐下白闪/强光过渡帧，连续源帧，非外来帧"},
+    {"seg": "N026", "out": "3537–3542", "len": 5, "tile": "中间产物/机检V4/short/short_03_f03537_f03542.jpg", "ruling": "ep10 林北低头表情尾段后切苏婉，源片原有时长/镜头尾，非漏帧"},
+    {"seg": "N033", "out": "4340–4347", "len": 7, "tile": "中间产物/机检V4/short/short_04_f04340_f04347.jpg", "ruling": "ep13 苏婉白裙短镜（同景别不同机位快切）源片原有短镜，非漏帧"},
+    {"seg": "O010", "out": "4682–4689", "len": 7, "tile": "中间产物/机检V4/short/short_05_f04682_f04689.jpg", "ruling": "ep14 原片转场白闪渐退段（红西装赵总），连续源帧，非漏帧"},
+    {"seg": "N041", "out": "5020–5022", "len": 2, "tile": "中间产物/机检V4/short/short_06_f05020_f05022.jpg", "ruling": "ep17 苏婉台词中2帧会议桌听者快切插镜后切回，源片原有快切，非外来帧"},
+    {"seg": "O013", "out": "6184–6188", "len": 4, "tile": "中间产物/机检V4/short/short_07_f06184_f06188.jpg", "ruling": "ep22 前景人物走过形成头发/肩部遮挡运动模糊，检测器误报，非切镜漏帧"}
+  ],
+  "result": "PASS：7/7 为源片原有内容，无外来插入帧/编辑漏帧"
+}

@@ -1,0 +1,905 @@
+{
+  "target": "成片\\发布版_V5_TimeBack.mp4",
+  "clean": "中间产物\\发布版_去字幕_视频.mp4",
+  "ass": "中间产物\\sub_release.ass",
+  "passed": true,
+  "exit_code": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "1_规格帧账": {
+      "passed": true,
+      "details": {
+        "codec": "h264",
+        "w": 1080,
+        "h": 1920,
+        "fps": "25/1",
+        "pix_fmt": "yuv420p",
+        "nb_frames": 6887,
+        "duration": "275.480000",
+        "container_dur": "275.480000",
+        "acodec": "aac",
+        "sr": "48000",
+        "ch": 2,
+        "bitrate": "196515"
+      }
+    },
+    "2_ASS单轨文本覆盖与宽度": {
+      "passed": true,
+      "details": {
+        "events": 140,
+        "n_events": 101,
+        "o_events": 39,
+        "o_segments": 14,
+        "max_width": 936.0,
+        "over_width": 0,
+        "N_coverage_bad": [],
+        "O_coverage_bad": [],
+        "unowned_events": [],
+        "O_events": [
+          {
+            "id": "O001",
+            "n_events": 3,
+            "text": "那我们不合适成年人的时间很贵你没条件就别互相耽误",
+            "expected": "那我们不合适，成年人的时间很贵。你没条件，就别互相耽误"
+          },
+          {
+            "id": "O002",
+            "n_events": 3,
+            "text": "北哥中金领投的四点二亿元合同盖章了就等你回来签字了",
+            "expected": "北哥，中金领投的四点二亿元合同盖章了，就等你回来签字了"
+          },
+          {
+            "id": "O003",
+            "n_events": 3,
+            "text": "我这就把付款记录和你的截图一起甩出去让她当场社死",
+            "expected": "我这就把付款记录和你的截图一起甩出去，让她当场社死"
+          },
+          {
+            "id": "O004",
+            "n_events": 3,
+            "text": "付款记录留着余额不用嫌弃我收入低是她的选择但捏造事实是另外一回事",
+            "expected": "付款记录留着，余额不用。嫌弃我收入低，是她的选择，但捏造事实，是另外一回事"
+          },
+          {
+            "id": "O005",
+            "n_events": 5,
+            "text": "因为那天是我收的款一百五十八元林先生当场扫码你离开之后没有回来更没有付过钱",
+            "expected": "因为那天是我收的款，一百五十八元。林先生当场扫码，你离开之后没有回来，更没有付过钱"
+          },
+          {
+            "id": "O006",
+            "n_events": 6,
+            "text": "我刚刚应聘了北辰的公关部211本科四年大厂经验进面试不过就是走个流程等我入了职像你这种底层技术岗最好离我远一点",
+            "expected": "我刚刚应聘了北辰的公关部，211本科，四年大厂经验，进面试不过就是走个流程。等我入了职，像你这种底层技术岗，最好离我远一点"
+          },
+          {
+            "id": "O007",
+            "n_events": 1,
+            "text": "怎么是你？",
+            "expected": "怎么是你？"
+          },
+          {
+            "id": "O008",
+            "n_events": 3,
+            "text": "立即删帖公开道歉澄清事实情节严重的取消录用资格",
+            "expected": "立即删帖，公开道歉，澄清事实；情节严重的，取消录用资格"
+          },
+          {
+            "id": "O009",
+            "n_events": 3,
+            "text": "经过三位考官的独立评审诚信与风险控制项三票不合格综合评定本轮不予录用",
+            "expected": "经过三位考官的独立评审，诚信与风险控制项三票不合格。综合评定，本轮不予录用"
+          },
+          {
+            "id": "O010",
+            "n_events": 1,
+            "text": "这位小姐还请自重",
+            "expected": "这位小姐，还请自重"
+          },
+          {
+            "id": "O011",
+            "n_events": 2,
+            "text": "方总放心技术您来判断场面我来拿下",
+            "expected": "方总放心，技术您来判断，场面我来拿下"
+          },
+          {
+            "id": "O012",
+            "n_events": 1,
+            "text": "你们根本不知道真相",
+            "expected": "你们根本不知道真相"
+          },
+          {
+            "id": "O013",
+            "n_events": 4,
+            "text": "北总北总所有的数据都在这了请您过目我姓林叫我林北吧",
+            "expected": "北总。北总，所有的数据都在这了，请您过目。我姓林，叫我林北吧"
+          },
+          {
+            "id": "O014",
+            "n_events": 1,
+            "text": "林北…怎么会是你？",
+            "expected": "林北…怎么会是你？"
+          }
+        ]
+      }
+    },
+    "3_去原字幕母带残留": {
+      "passed": true,
+      "details": {
+        "clean_frames": 6887,
+        "source_subtitle_frames_detected": 3789,
+        "residual_frames_detected_in_clean": 0,
+        "residual_examples": []
+      }
+    },
+    "4_BGM铺乐与高潮停乐": {
+      "passed": true,
+      "details": {
+        "bgm_source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+        "source_duration_s": 244.729,
+        "gain_db": -14.26,
+        "target_rms_dbfs": -28.0,
+        "bgm_active_rms_dbfs_after_gain": -29.76,
+        "main_range_s": [
+          0.0,
+          242.24
+        ],
+        "stop_o_id": "O013",
+        "stop_range_s": [
+          242.24,
+          252.92
+        ],
+        "stem_stop_max_abs_i16": 0,
+        "tail_resume": {
+          "range_s": [
+            252.92,
+            271.92
+          ],
+          "source_offset_s": 6.0,
+          "source_used_s": [
+            6.0,
+            25.0
+          ]
+        },
+        "final_o_id": "O014",
+        "final_o_range_s": [
+          271.92,
+          275.48
+        ],
+        "stem_final_o_max_abs_i16": 0,
+        "mix_rms_dbfs": -18.6,
+        "clip_count": 0
+      }
+    },
+    "5_N段原片静音窗": {
+      "passed": true,
+      "details": {
+        "worst_gap_50ms_db": -100.0,
+        "bad": [],
+        "bed_sr": 48000
+      }
+    },
+    "6_发布版响度差≤12dB": {
+      "passed": true,
+      "details": {
+        "N_median_active_dbfs": -19.37,
+        "O_median_dbfs": -17.26,
+        "diff_db": 2.11,
+        "N_min_max": [
+          -23.51,
+          -17.41
+        ],
+        "O_min_max": [
+          -22.08,
+          -13.28
+        ]
+      }
+    },
+    "7_发布版分段转写(O完整/N只出解说)": {
+      "passed": true,
+      "details": {
+        "model": "D:\\Users\\Administrator\\AppData\\Local\\VideoCaptioner\\AppData\\models\\faster-whisper-medium",
+        "fail_count": 0,
+        "failed": [],
+        "O_control_or_direct": [
+          {
+            "id": "O001",
+            "ratio": 0.667,
+            "cover": false,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O002",
+            "ratio": 0.75,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "ratio": 0.857,
+            "cover": false,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O004",
+            "ratio": 0.938,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "ratio": 0.833,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "ratio": 0.927,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "ratio": 1.0,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "ratio": 0.957,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O009",
+            "ratio": 0.971,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O010",
+            "ratio": 1.0,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O011",
+            "ratio": 0.875,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O012",
+            "ratio": 1.0,
+            "cover": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O013",
+            "ratio": 0.784,
+            "cover": false,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O014",
+            "ratio": 0.857,
+            "cover": false,
+            "judgement": "whisper_mishear_control_same"
+          }
+        ],
+        "rows": [
+          {
+            "id": "N001",
+            "type": "N",
+            "ratio": 0.636,
+            "cover": false,
+            "hyp": "乡亲男刚说出月薪8000",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O001",
+            "type": "O",
+            "ratio": 0.667,
+            "cover": false,
+            "hyp": "那我们不合适的成年人的时间很贵没调整不简单",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "那我们不合适的成年人的时间很贵没调整不简单",
+            "control_sim": 1.0
+          },
+          {
+            "id": "N002",
+            "type": "N",
+            "ratio": 0.933,
+            "cover": true,
+            "hyp": "對面的姑娘當場拉下臉拎起包就走",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N003",
+            "type": "N",
+            "ratio": 0.933,
+            "cover": false,
+            "hyp": "走就走吧她连自己那杯咖啡都没服",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N004",
+            "type": "N",
+            "ratio": 0.733,
+            "cover": true,
+            "hyp": "男人没计较 两杯158块全结了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N005",
+            "type": "N",
+            "ratio": 0.846,
+            "cover": true,
+            "hyp": "可姑娘剛出門就發了條朋友圈",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N006",
+            "type": "N",
+            "ratio": 0.647,
+            "cover": false,
+            "hyp": "说相亲遇到的奇葩谱性男月薪才8000",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N007",
+            "type": "N",
+            "ratio": 0.643,
+            "cover": true,
+            "hyp": "兩杯咖啡158還是他付的錢",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N008",
+            "type": "N",
+            "ratio": 0.848,
+            "cover": true,
+            "hyp": "这条朋友圈转眼传进500人的相亲群",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N009",
+            "type": "N",
+            "ratio": 0.9,
+            "cover": true,
+            "hyp": "二百多人跟著罵她窮酸",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N010",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "而他們罵的這個人剛走出咖啡店電話就響了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O002",
+            "type": "O",
+            "ratio": 0.75,
+            "cover": true,
+            "hyp": "北哥中金领备4.2议员合同盖章了就等你回来签字了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N011",
+            "type": "N",
+            "ratio": 0.842,
+            "cover": false,
+            "hyp": "轉眼到了公司兄弟把那條朋友圈遞到他面前",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "type": "O",
+            "ratio": 0.857,
+            "cover": false,
+            "hyp": "我这就把付款记录和你的截图一起甩出去让他当头射死好",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "我这就把付款记录和你的截图一起甩出去让他当头射死好",
+            "control_sim": 1.0
+          },
+          {
+            "id": "N012",
+            "type": "N",
+            "ratio": 0.875,
+            "cover": false,
+            "hyp": "來人只淡淡說了句",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O004",
+            "type": "O",
+            "ratio": 0.938,
+            "cover": true,
+            "hyp": "付款记录留着 余额不用嫌弃我收入低是他的选择在捏造事实是另外一回事",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N013",
+            "type": "N",
+            "ratio": 0.9,
+            "cover": true,
+            "hyp": "他拿付款截图找他对质他非但不删那条朋友圈",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N014",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "还反咬截图是他事后伪造的",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N015",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "直到咖啡店的店員親自站出來",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "type": "O",
+            "ratio": 0.833,
+            "cover": true,
+            "hyp": "因为那天是我收的款158元林先生当场骚骂你离开之后没有回来更没有付过钱",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N016",
+            "type": "N",
+            "ratio": 0.857,
+            "cover": false,
+            "hyp": "他返校他八千块养不活自己出来相亲就是耽误人",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "type": "O",
+            "ratio": 0.927,
+            "cover": true,
+            "hyp": "我刚刚应聘了北城的公关部211本科四年大厂经验进面试不过就是走个流程等我入了职散了这种底层技术感最好离我远一点",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N017",
+            "type": "N",
+            "ratio": 0.923,
+            "cover": false,
+            "hyp": "可他简历真就过了北辰的初筛",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N018",
+            "type": "N",
+            "ratio": 0.8,
+            "cover": true,
+            "hyp": "按流程由他這位產品縣負責人主面他提前向人事報備三名考官獨立評分 標準不改",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N019",
+            "type": "N",
+            "ratio": 0.9,
+            "cover": false,
+            "hyp": "她轉頭還放話月薪八千的底層員工影響不了她",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N020",
+            "type": "N",
+            "ratio": 0.947,
+            "cover": true,
+            "hyp": "面试当天他撞见男人还笑他靠运气混进总部",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N021",
+            "type": "N",
+            "ratio": 0.944,
+            "cover": true,
+            "hyp": "可推门坐下主位上正是那个他瞧不起的人",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "type": "O",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "怎么是你",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N022",
+            "type": "N",
+            "ratio": 0.818,
+            "cover": true,
+            "hyp": "前面几题他答的确实漂亮",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N023",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "最後一道情景題男人問她",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N024",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "一个公关未经核实在群里说别人逃单证据出来还不认错怎么处理",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N025",
+            "type": "N",
+            "ratio": 0.824,
+            "cover": false,
+            "hyp": "她想都沒想脫口出",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "type": "O",
+            "ratio": 0.957,
+            "cover": true,
+            "hyp": "立即删帖 公开道歉 澄清事实情节严重的 取消录影资格",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N026",
+            "type": "N",
+            "ratio": 0.882,
+            "cover": true,
+            "hyp": "每个字都置地有声可惜说的正是他自己",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N027",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "男人追问换成你呢",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N028",
+            "type": "N",
+            "ratio": 0.889,
+            "cover": false,
+            "hyp": "他慌忙改口說是誤會",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N029",
+            "type": "N",
+            "ratio": 0.564,
+            "cover": false,
+            "hyp": "男人亮出付款截图14点37分158元",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N030",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "截图都发你了为什么还不删",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N031",
+            "type": "N",
+            "ratio": 0.643,
+            "cover": false,
+            "hyp": "她還嘴硬誰發朋友圈還竹子叫針",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N032",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "三名考官当场独立评分",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O009",
+            "type": "O",
+            "ratio": 0.971,
+            "cover": true,
+            "hyp": "经过三位考官的独立评审诚信与风险控制下三票不合格综合评定本轮不予录用",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N033",
+            "type": "N",
+            "ratio": 0.95,
+            "cover": false,
+            "hyp": "他当场炸了说你就是因为我没看上你合伙整我",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N034",
+            "type": "N",
+            "ratio": 0.917,
+            "cover": true,
+            "hyp": "一位叼着棒棒糖的高板过来",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N035",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "听完只问了两句 题目改过没有 评分谁打的",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N036",
+            "type": "N",
+            "ratio": 0.867,
+            "cover": true,
+            "hyp": "然后依据 流程没问题 结果不用重开",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N037",
+            "type": "N",
+            "ratio": 0.75,
+            "cover": false,
+            "hyp": "他還不服",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O010",
+            "type": "O",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "这位小姐还请自重",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N038",
+            "type": "N",
+            "ratio": 0.821,
+            "cover": false,
+            "hyp": "转头新公司录用它品牌策划经理年薪36万",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N039",
+            "type": "N",
+            "ratio": 0.85,
+            "cover": false,
+            "hyp": "开阳没吐气这公司不要我有的是公司抢着要我",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N040",
+            "type": "N",
+            "ratio": 0.87,
+            "cover": true,
+            "hyp": "入职第一单就是帮AI修图公司拿北辰2000万投资",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N041",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "项目老板方总当场许诺晚上带她去云上餐厅见一位真正的重量级人物",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N042",
+            "type": "N",
+            "ratio": 0.952,
+            "cover": true,
+            "hyp": "这人平时很少露面连北城的赵总都得听他的意见",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O011",
+            "type": "O",
+            "ratio": 0.875,
+            "cover": true,
+            "hyp": "方總放心技術您來判斷場面我來拿下",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N043",
+            "type": "N",
+            "ratio": 0.8,
+            "cover": false,
+            "hyp": "他進了新公司還不忘發朋友圈嘲諷",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N044",
+            "type": "N",
+            "ratio": 0.968,
+            "cover": true,
+            "hyp": "男人的兄弟刷到后拿来打去他说那姑娘找到工作庆功宴都开到你头上了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O012",
+            "type": "O",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "你们根本不知道真相",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N045",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "当天下午电话来了两千万的项目等他晚上去把关",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N046",
+            "type": "N",
+            "ratio": 0.933,
+            "cover": true,
+            "hyp": "到了晚上云上餐厅他盛装迎向赵总",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N047",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "转头看见男人 只当他是跟来的随行人员",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N048",
+            "type": "N",
+            "ratio": 1.0,
+            "cover": true,
+            "hyp": "可赵总一开口却朝他恭恭敬敬喊了一声北总",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O013",
+            "type": "O",
+            "ratio": 0.784,
+            "cover": false,
+            "hyp": "贝总贝总所有的数据都在这儿了请您公布我姓林叫我林贝吧",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "贝总贝总所有的数据都在这儿了请您公布我姓林叫我林北吧",
+            "control_sim": 0.962
+          },
+          {
+            "id": "N049",
+            "type": "N",
+            "ratio": 0.84,
+            "cover": false,
+            "hyp": "旁邊有人補了一句這位林總今晚來審項目是北辰核心高層",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N050",
+            "type": "N",
+            "ratio": 0.714,
+            "cover": false,
+            "hyp": "姑娘將在原地,血色一點點推乾淨",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N051",
+            "type": "N",
+            "ratio": 0.933,
+            "cover": false,
+            "hyp": "他拼命巴结的大人物,就是被他嫌月薪八千,骂底层,造谣白嫖的那个男人。",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N052",
+            "type": "N",
+            "ratio": 0.95,
+            "cover": true,
+            "hyp": "更讽刺的是他今晚要的两千万偏偏得过他那关",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O014",
+            "type": "O",
+            "ratio": 0.857,
+            "cover": false,
+            "hyp": "临北 怎么会是你",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "林北怎么会是你",
+            "control_sim": 0.857
+          }
+        ]
+      }
+    },
+    "8_最终混音电平提示": {
+      "passed": true,
+      "details": {
+        "final_mix_rms_dbfs_16k": -18.93,
+        "peak_hint": "见合成自检"
+      }
+    }
+  }
+}

@@ -1,0 +1,208 @@
+{
+ "stage": "sample_test_done_pending_visual_confirmation",
+ "weights": "D:\\Code\\temp\\vsr_src\\backend\\models\\sttn-det\\sttn.pth",
+ "mask": "去字幕_掩码V5.py v5.2",
+ "elapsed_s": 272.4,
+ "samples": [
+  {
+   "id": "S01_ep01_f1391_白衬衫细笔画",
+   "ep": 1,
+   "center_src_frame": 1391,
+   "window": [
+    1385,
+    1398
+   ],
+   "frames": 13,
+   "active_frames": 13,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 50928,
+   "images": [
+    "中间产物\\去字幕V7小样\\S01_ep01_f1391_白衬衫细笔画_f1390_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S01_ep01_f1391_白衬衫细笔画_f1391_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S01_ep01_f1391_白衬衫细笔画_f1392_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S01_ep01_f1391_白衬衫细笔画_f1391_full.jpg",
+   "elapsed_s": 3.7
+  },
+  {
+   "id": "S02_ep01_f1455_米色衣服",
+   "ep": 1,
+   "center_src_frame": 1455,
+   "window": [
+    1449,
+    1462
+   ],
+   "frames": 13,
+   "active_frames": 13,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 19948,
+   "images": [
+    "中间产物\\去字幕V7小样\\S02_ep01_f1455_米色衣服_f1454_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S02_ep01_f1455_米色衣服_f1455_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S02_ep01_f1455_米色衣服_f1456_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S02_ep01_f1455_米色衣服_f1455_full.jpg",
+   "elapsed_s": 3.6
+  },
+  {
+   "id": "S03_ep02_f541_亮墙",
+   "ep": 2,
+   "center_src_frame": 541,
+   "window": [
+    535,
+    548
+   ],
+   "frames": 13,
+   "active_frames": 11,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 20460,
+   "images": [
+    "中间产物\\去字幕V7小样\\S03_ep02_f541_亮墙_f540_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S03_ep02_f541_亮墙_f541_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S03_ep02_f541_亮墙_f542_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S03_ep02_f541_亮墙_f541_full.jpg",
+   "elapsed_s": 6.6
+  },
+  {
+   "id": "S04_ep02_f1062_N007白气泡",
+   "ep": 2,
+   "center_src_frame": 1062,
+   "window": [
+    1056,
+    1069
+   ],
+   "frames": 13,
+   "active_frames": 0,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 0,
+   "images": [
+    "中间产物\\去字幕V7小样\\S04_ep02_f1062_N007白气泡_f1061_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S04_ep02_f1062_N007白气泡_f1062_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S04_ep02_f1062_N007白气泡_f1063_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S04_ep02_f1062_N007白气泡_f1062_full.jpg",
+   "elapsed_s": 0.1
+  },
+  {
+   "id": "S05_ep10_f2188_你的答案",
+   "ep": 10,
+   "center_src_frame": 2188,
+   "window": [
+    2182,
+    2195
+   ],
+   "frames": 13,
+   "active_frames": 13,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 27158,
+   "images": [
+    "中间产物\\去字幕V7小样\\S05_ep10_f2188_你的答案_f2187_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S05_ep10_f2188_你的答案_f2188_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S05_ep10_f2188_你的答案_f2189_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S05_ep10_f2188_你的答案_f2188_full.jpg",
+   "elapsed_s": 7.0
+  },
+  {
+   "id": "S06_ep12_f1418_三票不合格",
+   "ep": 12,
+   "center_src_frame": 1418,
+   "window": [
+    1412,
+    1425
+   ],
+   "frames": 13,
+   "active_frames": 13,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 32182,
+   "images": [
+    "中间产物\\去字幕V7小样\\S06_ep12_f1418_三票不合格_f1417_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S06_ep12_f1418_三票不合格_f1418_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S06_ep12_f1418_三票不合格_f1419_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S06_ep12_f1418_三票不合格_f1418_full.jpg",
+   "elapsed_s": 5.6
+  },
+  {
+   "id": "S07_ep22_f1210_北总",
+   "ep": 22,
+   "center_src_frame": 1210,
+   "window": [
+    1204,
+    1217
+   ],
+   "frames": 13,
+   "active_frames": 10,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 13469,
+   "images": [
+    "中间产物\\去字幕V7小样\\S07_ep22_f1210_北总_f1209_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S07_ep22_f1210_北总_f1210_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S07_ep22_f1210_北总_f1211_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S07_ep22_f1210_北总_f1210_full.jpg",
+   "elapsed_s": 5.1
+  },
+  {
+   "id": "S08_ep22_f1360_白裙粘连了",
+   "ep": 22,
+   "center_src_frame": 1360,
+   "window": [
+    1354,
+    1367
+   ],
+   "frames": 13,
+   "active_frames": 13,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 59997,
+   "images": [
+    "中间产物\\去字幕V7小样\\S08_ep22_f1360_白裙粘连了_f1359_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S08_ep22_f1360_白裙粘连了_f1360_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S08_ep22_f1360_白裙粘连了_f1361_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S08_ep22_f1360_白裙粘连了_f1360_full.jpg",
+   "elapsed_s": 6.3
+  },
+  {
+   "id": "S09_ep14_f1390_这位小姐",
+   "ep": 14,
+   "center_src_frame": 1390,
+   "window": [
+    1384,
+    1397
+   ],
+   "frames": 13,
+   "active_frames": 7,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 26436,
+   "images": [
+    "中间产物\\去字幕V7小样\\S09_ep14_f1390_这位小姐_f1389_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S09_ep14_f1390_这位小姐_f1390_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S09_ep14_f1390_这位小姐_f1391_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S09_ep14_f1390_这位小姐_f1390_full.jpg",
+   "elapsed_s": 4.6
+  },
+  {
+   "id": "S10_ep20_f1518_白裙场面",
+   "ep": 20,
+   "center_src_frame": 1518,
+   "window": [
+    1511,
+    1534
+   ],
+   "frames": 23,
+   "active_frames": 21,
+   "no_sub_frames_identical": true,
+   "mask_px_center": 14481,
+   "images": [
+    "中间产物\\去字幕V7小样\\S10_ep20_f1518_白裙场面_f1517_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S10_ep20_f1518_白裙场面_f1518_band_上源下V7.png",
+    "中间产物\\去字幕V7小样\\S10_ep20_f1518_白裙场面_f1519_band_上源下V7.png"
+   ],
+   "full_image": "中间产物\\去字幕V7小样\\S10_ep20_f1518_白裙场面_f1518_full.jpg",
+   "elapsed_s": 225.1
+  }
+ ]
+}

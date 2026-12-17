@@ -1,0 +1,57 @@
+{
+  "bgm_path": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+  "bgm_source_duration_s": 244.73,
+  "film_duration_s": 290.73,
+  "target_rms_dbfs": -28.0,
+  "source_active_rms_db": -14.23,
+  "gain_db": -13.77,
+  "bgm_active_rms_after_gain_db": -28.06,
+  "bgm_full_rms_dbfs": -28.29,
+  "bgm_rule": "默认全片 BGM 开启；仅当 O 段同时满足“高潮片段＋该段原片原本已有 BGM”才停乐；用户 2026-12-16 追加：成片最后 15 秒不播我们的 BGM（前 0.5s 淡出、后整段数字静音）。",
+  "stop_ranges": [
+    [
+      275.73,
+      290.73
+    ]
+  ],
+  "tail_bgm_off_s": 15.0,
+  "tail_silence_max_abs_i16": 0,
+  "o_stem_checks": [
+    {
+      "id": "O001",
+      "rms_dbfs": -25.85,
+      "max_abs_i16": 5343,
+      "overlaps_tail15": false
+    },
+    {
+      "id": "O002",
+      "rms_dbfs": -26.11,
+      "max_abs_i16": 5415,
+      "overlaps_tail15": false
+    },
+    {
+      "id": "O003",
+      "rms_dbfs": -25.97,
+      "max_abs_i16": 5654,
+      "overlaps_tail15": false
+    },
+    {
+      "id": "O004",
+      "rms_dbfs": -36.37,
+      "max_abs_i16": 4115,
+      "overlaps_tail15": false
+    },
+    {
+      "id": "O005",
+      "rms_dbfs": -39.79,
+      "max_abs_i16": 4071,
+      "overlaps_tail15": true
+    }
+  ],
+  "mix_peak_raw": 34484.6,
+  "clip_count_raw": 12,
+  "clip_count": 0,
+  "mix_rms_dbfs": -19.31,
+  "stem_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\中间产物\\发布版_BGM声部.wav",
+  "mix_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\中间产物\\发布版_混音音轨.wav"
+}

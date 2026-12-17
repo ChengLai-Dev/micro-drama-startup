@@ -1,0 +1,2235 @@
+{
+  "target": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\成片\\审核片_V3.mp4",
+  "edl": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\中间产物\\EDL_决策.json",
+  "ver": "V3",
+  "time": "2026-12-16 13:02:17",
+  "elapsed_s": 111.2,
+  "passed": true,
+  "exit_code": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "1_规格帧率": {
+      "passed": true,
+      "details": {
+        "codec": "h264",
+        "w": 1080,
+        "h": 1920,
+        "fps": "25/1",
+        "pix_fmt": "yuv420p",
+        "v_dur": "278.760000",
+        "nb_frames": 6969,
+        "acodec": "aac",
+        "sr": "48000",
+        "ch": 2,
+        "container_dur": "278.760000"
+      }
+    },
+    "2_帧账与EDL结构": {
+      "passed": true,
+      "details": {
+        "issues": [],
+        "src_bad": [],
+        "sum_frames": 6969,
+        "total_frames": 6969,
+        "output_nb_frames": 6969
+      }
+    },
+    "2b_N段长≥TTS+0.4s": {
+      "passed": true,
+      "details": {
+        "bad_len": [],
+        "tts_mismatch": [],
+        "count_N": 54
+      }
+    },
+    "3_字幕宽度与文本覆盖": {
+      "passed": true,
+      "details": {
+        "events": 107,
+        "max_width": {
+          "text": "兄弟把那条朋友圈递到他面前",
+          "w": 936.0,
+          "start": 44.63,
+          "end": 47.18
+        },
+        "over_952": [],
+        "coverage_bad": [],
+        "ass_in_O": [],
+        "safe_margin_width": 960
+      }
+    },
+    "4_O段入出三证与余量": {
+      "passed": true,
+      "details": {
+        "issues": [],
+        "warnings": [
+          {
+            "id": "O013",
+            "what": "prep_frames=7 boundary-limited(0.28s)",
+            "prep": 7
+          },
+          {
+            "id": "O014",
+            "what": "margin<15 documented: 白闪峰值 f1413–1416（峰 f1415 luma 234.3），出点止于峰值前，字幕落幕后余量 5 帧",
+            "margin": 5
+          }
+        ],
+        "O_rows": [
+          {
+            "id": "O001",
+            "ep": 1,
+            "src": [
+              1330,
+              1513
+            ],
+            "out_s": 0.0,
+            "subtitle_frame": 1338,
+            "entry_frame": 1330,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1498,
+            "exit_frame_excl": 1513,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O002",
+            "ep": 1,
+            "src": [
+              3010,
+              3154
+            ],
+            "out_s": 37.48,
+            "subtitle_frame": 3039,
+            "entry_frame": 3010,
+            "prep_frames": 29,
+            "subtitle_off_frame": 3139,
+            "exit_frame_excl": 3154,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O003",
+            "ep": 2,
+            "src": [
+              1173,
+              1275
+            ],
+            "out_s": 47.24,
+            "subtitle_frame": 1181,
+            "entry_frame": 1173,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1260,
+            "exit_frame_excl": 1275,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O004",
+            "ep": 2,
+            "src": [
+              1278,
+              1476
+            ],
+            "out_s": 52.76,
+            "subtitle_frame": 1286,
+            "entry_frame": 1278,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1461,
+            "exit_frame_excl": 1476,
+            "margin_frames": 15,
+            "restriction": "尾段原片 BGM/音效床约 −10dB 无 <−24 谷，按字幕落幕+15 收口，未撞下一句"
+          },
+          {
+            "id": "O005",
+            "ep": 7,
+            "src": [
+              151,
+              359
+            ],
+            "out_s": 67.08,
+            "subtitle_frame": 159,
+            "entry_frame": 151,
+            "prep_frames": 8,
+            "subtitle_off_frame": 344,
+            "exit_frame_excl": 359,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O006",
+            "ep": 7,
+            "src": [
+              1387,
+              1729
+            ],
+            "out_s": 80.04,
+            "subtitle_frame": 1395,
+            "entry_frame": 1387,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1714,
+            "exit_frame_excl": 1729,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O007",
+            "ep": 9,
+            "src": [
+              2483,
+              2534
+            ],
+            "out_s": 115.68,
+            "subtitle_frame": 2491,
+            "entry_frame": 2483,
+            "prep_frames": 8,
+            "subtitle_off_frame": 2519,
+            "exit_frame_excl": 2534,
+            "margin_frames": 15,
+            "restriction": "尾段含原片转场白闪 f2515–2527（峰值 f2522–2526，f2528 起恢复）；末字幕至 f2518，出点取落幕后 15 帧=f2534，落于白闪完全恢复后的正常画面，未切峰值；余量 15 帧"
+          },
+          {
+            "id": "O008",
+            "ep": 10,
+            "src": [
+              1967,
+              2134
+            ],
+            "out_s": 130.88,
+            "subtitle_frame": 1975,
+            "entry_frame": 1967,
+            "prep_frames": 8,
+            "subtitle_off_frame": 2119,
+            "exit_frame_excl": 2134,
+            "margin_frames": 15,
+            "restriction": "入点预卷 0.32s 落在上一镜（镜头边界与本句字幕亮帧重合），出点距下一句起音 f2144 约 10 帧"
+          },
+          {
+            "id": "O009",
+            "ep": 12,
+            "src": [
+              1313,
+              1508
+            ],
+            "out_s": 158.08,
+            "subtitle_frame": 1321,
+            "entry_frame": 1313,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1493,
+            "exit_frame_excl": 1508,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O010",
+            "ep": 14,
+            "src": [
+              1382,
+              1454
+            ],
+            "out_s": 180.76,
+            "subtitle_frame": 1390,
+            "entry_frame": 1382,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1439,
+            "exit_frame_excl": 1454,
+            "margin_frames": 15,
+            "restriction": "尾段含原片转场白闪 f1434 起渐亮、f1440–1445 峰值、f1448 起恢复；末字幕至 f1438，出点取落幕后 15 帧=f1454（已过恢复段、未切峰值）；余量 15 帧"
+          },
+          {
+            "id": "O011",
+            "ep": 20,
+            "src": [
+              1414,
+              1584
+            ],
+            "out_s": 204.72,
+            "subtitle_frame": 1422,
+            "entry_frame": 1414,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1569,
+            "exit_frame_excl": 1584,
+            "margin_frames": 15,
+            "restriction": "尾段撞原片白闪 f1558 起渐亮、f1564–1568 峰值、f1572 后恢复；末字幕/末字延伸至 f1568，为保末词完整不切半句，出点取落幕后 15 帧=f1584（已过白闪恢复段，未切峰值）；余量 15 帧"
+          },
+          {
+            "id": "O012",
+            "ep": 17,
+            "src": [
+              632,
+              687
+            ],
+            "out_s": 219.68,
+            "subtitle_frame": 640,
+            "entry_frame": 632,
+            "prep_frames": 8,
+            "subtitle_off_frame": 672,
+            "exit_frame_excl": 687,
+            "margin_frames": 15,
+            "restriction": ""
+          },
+          {
+            "id": "O013",
+            "ep": 22,
+            "src": [
+              1200,
+              1467
+            ],
+            "out_s": 245.52,
+            "subtitle_frame": 1207,
+            "entry_frame": 1200,
+            "prep_frames": 7,
+            "subtitle_off_frame": 1452,
+            "exit_frame_excl": 1467,
+            "margin_frames": 15,
+            "restriction": "上一句字幕于 f1200 落幕、本句字幕 f1207 亮，入点=f1200（恰为新镜首帧）仅 7 帧预卷；中段 49.4–53.8s 为原片走位停顿，不拼词；出点 f1467 距片尾白闪 f1472 起 5 帧，避让未入闪"
+          },
+          {
+            "id": "O014",
+            "ep": 23,
+            "src": [
+              1324,
+              1413
+            ],
+            "out_s": 275.2,
+            "subtitle_frame": 1332,
+            "entry_frame": 1324,
+            "prep_frames": 8,
+            "subtitle_off_frame": 1408,
+            "exit_frame_excl": 1413,
+            "margin_frames": 5,
+            "restriction": "白闪峰值 f1413–1416（峰 f1415 luma 234.3），出点止于峰值前，字幕落幕后余量 5 帧"
+          }
+        ]
+      }
+    },
+    "5_接点±12帧tile与闪白扫描": {
+      "passed": true,
+      "details": {
+        "decoded_frames": 6969,
+        "joins": 67,
+        "tiles_dir": "中间产物\\机检V3",
+        "tiles_count": 67,
+        "flash_at_join": [],
+        "tail_peak_windows": [
+          {
+            "join": "O007-N021",
+            "frame": 2943,
+            "time_s": 117.72,
+            "peak_luma": 250.3,
+            "peak_frame": 2932,
+            "peak_offset": -11,
+            "boundary_luma": [
+              148.3,
+              152.3
+            ],
+            "status": "tail_peak_in_window",
+            "tile": "中间产物\\机检V3\\join_27_O007-N021_f02943.jpg"
+          },
+          {
+            "join": "O010-N037",
+            "frame": 4591,
+            "time_s": 183.64,
+            "peak_luma": 226.0,
+            "peak_frame": 4579,
+            "peak_offset": -12,
+            "boundary_luma": [
+              94.0,
+              153.0
+            ],
+            "status": "tail_peak_in_window",
+            "tile": "中间产物\\机检V3\\join_46_O010-N037_f04591.jpg"
+          }
+        ],
+        "white_intervals_ge190": [
+          [
+            2924,
+            2937
+          ],
+          [
+            4574,
+            4583
+          ],
+          [
+            5265,
+            5274
+          ],
+          [
+            6965,
+            6968
+          ]
+        ],
+        "join_scan": [
+          {
+            "join": "O001-N001",
+            "frame": 183,
+            "time_s": 7.32,
+            "peak_luma": 149.8,
+            "peak_frame": 171,
+            "peak_offset": -12,
+            "boundary_luma": [
+              119.6,
+              149.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_01_O001-N001_f00183.jpg"
+          },
+          {
+            "join": "N001-N002",
+            "frame": 247,
+            "time_s": 9.88,
+            "peak_luma": 146.0,
+            "peak_frame": 242,
+            "peak_offset": -5,
+            "boundary_luma": [
+              144.7,
+              116.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_02_N001-N002_f00247.jpg"
+          },
+          {
+            "join": "N002-N003",
+            "frame": 322,
+            "time_s": 12.88,
+            "peak_luma": 144.2,
+            "peak_frame": 321,
+            "peak_offset": -1,
+            "boundary_luma": [
+              144.2,
+              99.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_03_N002-N003_f00322.jpg"
+          },
+          {
+            "join": "N003-N004",
+            "frame": 401,
+            "time_s": 16.04,
+            "peak_luma": 136.9,
+            "peak_frame": 406,
+            "peak_offset": 5,
+            "boundary_luma": [
+              112.0,
+              136.3
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_04_N003-N004_f00401.jpg"
+          },
+          {
+            "join": "N004-N005",
+            "frame": 482,
+            "time_s": 19.28,
+            "peak_luma": 129.1,
+            "peak_frame": 486,
+            "peak_offset": 4,
+            "boundary_luma": [
+              111.5,
+              128.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_05_N004-N005_f00482.jpg"
+          },
+          {
+            "join": "N005-N006",
+            "frame": 548,
+            "time_s": 21.92,
+            "peak_luma": 147.5,
+            "peak_frame": 560,
+            "peak_offset": 12,
+            "boundary_luma": [
+              129.4,
+              146.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_06_N005-N006_f00548.jpg"
+          },
+          {
+            "join": "N006-N007",
+            "frame": 639,
+            "time_s": 25.56,
+            "peak_luma": 102.7,
+            "peak_frame": 651,
+            "peak_offset": 12,
+            "boundary_luma": [
+              97.5,
+              97.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_07_N006-N007_f00639.jpg"
+          },
+          {
+            "join": "N007-N008",
+            "frame": 717,
+            "time_s": 28.68,
+            "peak_luma": 154.6,
+            "peak_frame": 716,
+            "peak_offset": -1,
+            "boundary_luma": [
+              154.6,
+              134.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_08_N007-N008_f00717.jpg"
+          },
+          {
+            "join": "N008-N009",
+            "frame": 798,
+            "time_s": 31.92,
+            "peak_luma": 144.9,
+            "peak_frame": 797,
+            "peak_offset": -1,
+            "boundary_luma": [
+              144.9,
+              125.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_09_N008-N009_f00798.jpg"
+          },
+          {
+            "join": "N009-N010",
+            "frame": 842,
+            "time_s": 33.68,
+            "peak_luma": 138.3,
+            "peak_frame": 843,
+            "peak_offset": 1,
+            "boundary_luma": [
+              125.0,
+              138.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_10_N009-N010_f00842.jpg"
+          },
+          {
+            "join": "N010-O002",
+            "frame": 937,
+            "time_s": 37.48,
+            "peak_luma": 115.1,
+            "peak_frame": 936,
+            "peak_offset": -1,
+            "boundary_luma": [
+              115.1,
+              115.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_11_N010-O002_f00937.jpg"
+          },
+          {
+            "join": "O002-N011",
+            "frame": 1081,
+            "time_s": 43.24,
+            "peak_luma": 156.3,
+            "peak_frame": 1086,
+            "peak_offset": 5,
+            "boundary_luma": [
+              146.0,
+              156.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_12_O002-N011_f01081.jpg"
+          },
+          {
+            "join": "N011-O003",
+            "frame": 1181,
+            "time_s": 47.24,
+            "peak_luma": 161.1,
+            "peak_frame": 1192,
+            "peak_offset": 11,
+            "boundary_luma": [
+              156.8,
+              100.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_13_N011-O003_f01181.jpg"
+          },
+          {
+            "join": "O003-N012",
+            "frame": 1283,
+            "time_s": 51.32,
+            "peak_luma": 164.7,
+            "peak_frame": 1286,
+            "peak_offset": 3,
+            "boundary_luma": [
+              151.6,
+              164.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_14_O003-N012_f01283.jpg"
+          },
+          {
+            "join": "N012-O004",
+            "frame": 1319,
+            "time_s": 52.76,
+            "peak_luma": 164.9,
+            "peak_frame": 1317,
+            "peak_offset": -2,
+            "boundary_luma": [
+              164.4,
+              99.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_15_N012-O004_f01319.jpg"
+          },
+          {
+            "join": "O004-N013",
+            "frame": 1517,
+            "time_s": 60.68,
+            "peak_luma": 99.0,
+            "peak_frame": 1505,
+            "peak_offset": -12,
+            "boundary_luma": [
+              96.8,
+              97.8
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_16_O004-N013_f01517.jpg"
+          },
+          {
+            "join": "N013-N014",
+            "frame": 1608,
+            "time_s": 64.32,
+            "peak_luma": 103.0,
+            "peak_frame": 1606,
+            "peak_offset": -2,
+            "boundary_luma": [
+              102.7,
+              97.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_17_N013-N014_f01608.jpg"
+          },
+          {
+            "join": "N014-O005",
+            "frame": 1677,
+            "time_s": 67.08,
+            "peak_luma": 112.0,
+            "peak_frame": 1682,
+            "peak_offset": 5,
+            "boundary_luma": [
+              103.4,
+              111.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_18_N014-O005_f01677.jpg"
+          },
+          {
+            "join": "O005-N015",
+            "frame": 1885,
+            "time_s": 75.4,
+            "peak_luma": 112.7,
+            "peak_frame": 1873,
+            "peak_offset": -12,
+            "boundary_luma": [
+              112.2,
+              92.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_19_O005-N015_f01885.jpg"
+          },
+          {
+            "join": "N015-O006",
+            "frame": 2001,
+            "time_s": 80.04,
+            "peak_luma": 119.9,
+            "peak_frame": 2013,
+            "peak_offset": 12,
+            "boundary_luma": [
+              108.7,
+              118.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_20_N015-O006_f02001.jpg"
+          },
+          {
+            "join": "O006-N016",
+            "frame": 2343,
+            "time_s": 93.72,
+            "peak_luma": 118.9,
+            "peak_frame": 2355,
+            "peak_offset": 12,
+            "boundary_luma": [
+              85.0,
+              74.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_21_O006-N016_f02343.jpg"
+          },
+          {
+            "join": "N016-N017",
+            "frame": 2408,
+            "time_s": 96.32,
+            "peak_luma": 150.2,
+            "peak_frame": 2406,
+            "peak_offset": -2,
+            "boundary_luma": [
+              148.8,
+              93.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_22_N016-N017_f02408.jpg"
+          },
+          {
+            "join": "N017-N018",
+            "frame": 2566,
+            "time_s": 102.64,
+            "peak_luma": 118.3,
+            "peak_frame": 2571,
+            "peak_offset": 5,
+            "boundary_luma": [
+              102.9,
+              118.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_23_N017-N018_f02566.jpg"
+          },
+          {
+            "join": "N018-N019",
+            "frame": 2675,
+            "time_s": 107.0,
+            "peak_luma": 147.5,
+            "peak_frame": 2676,
+            "peak_offset": 1,
+            "boundary_luma": [
+              139.8,
+              147.3
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_24_N018-N019_f02675.jpg"
+          },
+          {
+            "join": "N019-N020",
+            "frame": 2806,
+            "time_s": 112.24,
+            "peak_luma": 138.6,
+            "peak_frame": 2818,
+            "peak_offset": 12,
+            "boundary_luma": [
+              94.3,
+              88.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_25_N019-N020_f02806.jpg"
+          },
+          {
+            "join": "N020-O007",
+            "frame": 2892,
+            "time_s": 115.68,
+            "peak_luma": 140.6,
+            "peak_frame": 2900,
+            "peak_offset": 8,
+            "boundary_luma": [
+              56.0,
+              140.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_26_N020-O007_f02892.jpg"
+          },
+          {
+            "join": "O007-N021",
+            "frame": 2943,
+            "time_s": 117.72,
+            "peak_luma": 250.3,
+            "peak_frame": 2932,
+            "peak_offset": -11,
+            "boundary_luma": [
+              148.3,
+              152.3
+            ],
+            "status": "tail_peak_in_window",
+            "tile": "中间产物\\机检V3\\join_27_O007-N021_f02943.jpg"
+          },
+          {
+            "join": "N021-N022",
+            "frame": 3010,
+            "time_s": 120.4,
+            "peak_luma": 142.6,
+            "peak_frame": 2998,
+            "peak_offset": -12,
+            "boundary_luma": [
+              142.5,
+              97.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_28_N021-N022_f03010.jpg"
+          },
+          {
+            "join": "N022-N023",
+            "frame": 3077,
+            "time_s": 123.08,
+            "peak_luma": 146.7,
+            "peak_frame": 3080,
+            "peak_offset": 3,
+            "boundary_luma": [
+              88.9,
+              146.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_29_N022-N023_f03077.jpg"
+          },
+          {
+            "join": "N023-N024",
+            "frame": 3219,
+            "time_s": 128.76,
+            "peak_luma": 116.7,
+            "peak_frame": 3220,
+            "peak_offset": 1,
+            "boundary_luma": [
+              93.9,
+              116.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_30_N023-N024_f03219.jpg"
+          },
+          {
+            "join": "N024-O008",
+            "frame": 3272,
+            "time_s": 130.88,
+            "peak_luma": 150.8,
+            "peak_frame": 3281,
+            "peak_offset": 9,
+            "boundary_luma": [
+              145.8,
+              147.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_31_N024-O008_f03272.jpg"
+          },
+          {
+            "join": "O008-N025",
+            "frame": 3439,
+            "time_s": 137.56,
+            "peak_luma": 149.9,
+            "peak_frame": 3444,
+            "peak_offset": 5,
+            "boundary_luma": [
+              96.1,
+              86.8
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_32_O008-N025_f03439.jpg"
+          },
+          {
+            "join": "N025-N026",
+            "frame": 3525,
+            "time_s": 141.0,
+            "peak_luma": 138.1,
+            "peak_frame": 3530,
+            "peak_offset": 5,
+            "boundary_luma": [
+              101.0,
+              137.3
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_33_N025-N026_f03525.jpg"
+          },
+          {
+            "join": "N026-N027",
+            "frame": 3575,
+            "time_s": 143.0,
+            "peak_luma": 165.5,
+            "peak_frame": 3580,
+            "peak_offset": 5,
+            "boundary_luma": [
+              140.5,
+              165.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_34_N026-N027_f03575.jpg"
+          },
+          {
+            "join": "N027-N028",
+            "frame": 3632,
+            "time_s": 145.28,
+            "peak_luma": 164.7,
+            "peak_frame": 3631,
+            "peak_offset": -1,
+            "boundary_luma": [
+              164.7,
+              131.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_35_N027-N028_f03632.jpg"
+          },
+          {
+            "join": "N028-N029",
+            "frame": 3741,
+            "time_s": 149.64,
+            "peak_luma": 147.0,
+            "peak_frame": 3742,
+            "peak_offset": 1,
+            "boundary_luma": [
+              97.5,
+              146.8
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_36_N028-N029_f03741.jpg"
+          },
+          {
+            "join": "N029-N030",
+            "frame": 3804,
+            "time_s": 152.16,
+            "peak_luma": 143.1,
+            "peak_frame": 3803,
+            "peak_offset": -1,
+            "boundary_luma": [
+              143.1,
+              142.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_37_N029-N030_f03804.jpg"
+          },
+          {
+            "join": "N030-N031",
+            "frame": 3889,
+            "time_s": 155.56,
+            "peak_luma": 136.7,
+            "peak_frame": 3877,
+            "peak_offset": -12,
+            "boundary_luma": [
+              134.9,
+              102.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_38_N030-N031_f03889.jpg"
+          },
+          {
+            "join": "N031-O009",
+            "frame": 3952,
+            "time_s": 158.08,
+            "peak_luma": 157.5,
+            "peak_frame": 3954,
+            "peak_offset": 2,
+            "boundary_luma": [
+              100.6,
+              157.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_39_N031-O009_f03952.jpg"
+          },
+          {
+            "join": "O009-N032",
+            "frame": 4147,
+            "time_s": 165.88,
+            "peak_luma": 155.9,
+            "peak_frame": 4158,
+            "peak_offset": 11,
+            "boundary_luma": [
+              145.5,
+              155.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_40_O009-N032_f04147.jpg"
+          },
+          {
+            "join": "N032-N033",
+            "frame": 4249,
+            "time_s": 169.96,
+            "peak_luma": 144.6,
+            "peak_frame": 4240,
+            "peak_offset": -9,
+            "boundary_luma": [
+              141.7,
+              100.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_41_N032-N033_f04249.jpg"
+          },
+          {
+            "join": "N033-N034",
+            "frame": 4300,
+            "time_s": 172.0,
+            "peak_luma": 93.8,
+            "peak_frame": 4288,
+            "peak_offset": -12,
+            "boundary_luma": [
+              88.6,
+              84.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_42_N033-N034_f04300.jpg"
+          },
+          {
+            "join": "N034-N035",
+            "frame": 4397,
+            "time_s": 175.88,
+            "peak_luma": 114.1,
+            "peak_frame": 4406,
+            "peak_offset": 9,
+            "boundary_luma": [
+              100.0,
+              111.9
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_43_N034-N035_f04397.jpg"
+          },
+          {
+            "join": "N035-N036",
+            "frame": 4488,
+            "time_s": 179.52,
+            "peak_luma": 94.9,
+            "peak_frame": 4497,
+            "peak_offset": 9,
+            "boundary_luma": [
+              88.4,
+              92.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_44_N035-N036_f04488.jpg"
+          },
+          {
+            "join": "N036-O010",
+            "frame": 4519,
+            "time_s": 180.76,
+            "peak_luma": 95.0,
+            "peak_frame": 4510,
+            "peak_offset": -9,
+            "boundary_luma": [
+              93.8,
+              92.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_45_N036-O010_f04519.jpg"
+          },
+          {
+            "join": "O010-N037",
+            "frame": 4591,
+            "time_s": 183.64,
+            "peak_luma": 226.0,
+            "peak_frame": 4579,
+            "peak_offset": -12,
+            "boundary_luma": [
+              94.0,
+              153.0
+            ],
+            "status": "tail_peak_in_window",
+            "tile": "中间产物\\机检V3\\join_46_O010-N037_f04591.jpg"
+          },
+          {
+            "join": "N037-N038",
+            "frame": 4705,
+            "time_s": 188.2,
+            "peak_luma": 146.6,
+            "peak_frame": 4706,
+            "peak_offset": 1,
+            "boundary_luma": [
+              125.8,
+              146.5
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_47_N037-N038_f04705.jpg"
+          },
+          {
+            "join": "N038-N039",
+            "frame": 4807,
+            "time_s": 192.28,
+            "peak_luma": 127.9,
+            "peak_frame": 4795,
+            "peak_offset": -12,
+            "boundary_luma": [
+              126.4,
+              99.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_48_N038-N039_f04807.jpg"
+          },
+          {
+            "join": "N039-N040",
+            "frame": 4922,
+            "time_s": 196.88,
+            "peak_luma": 105.3,
+            "peak_frame": 4912,
+            "peak_offset": -10,
+            "boundary_luma": [
+              104.5,
+              101.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_49_N039-N040_f04922.jpg"
+          },
+          {
+            "join": "N040-N041",
+            "frame": 5033,
+            "time_s": 201.32,
+            "peak_luma": 124.2,
+            "peak_frame": 5042,
+            "peak_offset": 9,
+            "boundary_luma": [
+              71.3,
+              120.4
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_50_N040-N041_f05033.jpg"
+          },
+          {
+            "join": "N041-O011",
+            "frame": 5118,
+            "time_s": 204.72,
+            "peak_luma": 175.7,
+            "peak_frame": 5119,
+            "peak_offset": 1,
+            "boundary_luma": [
+              125.9,
+              175.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_51_N041-O011_f05118.jpg"
+          },
+          {
+            "join": "O011-N042",
+            "frame": 5288,
+            "time_s": 211.52,
+            "peak_luma": 145.9,
+            "peak_frame": 5276,
+            "peak_offset": -12,
+            "boundary_luma": [
+              118.4,
+              115.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_52_O011-N042_f05288.jpg"
+          },
+          {
+            "join": "N042-N043",
+            "frame": 5386,
+            "time_s": 215.44,
+            "peak_luma": 145.9,
+            "peak_frame": 5395,
+            "peak_offset": 9,
+            "boundary_luma": [
+              109.1,
+              144.9
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_53_N042-N043_f05386.jpg"
+          },
+          {
+            "join": "N043-O012",
+            "frame": 5492,
+            "time_s": 219.68,
+            "peak_luma": 119.4,
+            "peak_frame": 5483,
+            "peak_offset": -9,
+            "boundary_luma": [
+              116.8,
+              75.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_54_N043-O012_f05492.jpg"
+          },
+          {
+            "join": "O012-N044",
+            "frame": 5547,
+            "time_s": 221.88,
+            "peak_luma": 137.7,
+            "peak_frame": 5554,
+            "peak_offset": 7,
+            "boundary_luma": [
+              87.2,
+              136.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_55_O012-N044_f05547.jpg"
+          },
+          {
+            "join": "N044-N045",
+            "frame": 5641,
+            "time_s": 225.64,
+            "peak_luma": 141.9,
+            "peak_frame": 5646,
+            "peak_offset": 5,
+            "boundary_luma": [
+              122.2,
+              141.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_56_N044-N045_f05641.jpg"
+          },
+          {
+            "join": "N045-N046",
+            "frame": 5718,
+            "time_s": 228.72,
+            "peak_luma": 143.8,
+            "peak_frame": 5717,
+            "peak_offset": -1,
+            "boundary_luma": [
+              143.8,
+              136.6
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_57_N045-N046_f05718.jpg"
+          },
+          {
+            "join": "N046-N047",
+            "frame": 5806,
+            "time_s": 232.24,
+            "peak_luma": 148.1,
+            "peak_frame": 5807,
+            "peak_offset": 1,
+            "boundary_luma": [
+              138.0,
+              148.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_58_N046-N047_f05806.jpg"
+          },
+          {
+            "join": "N047-N048",
+            "frame": 5874,
+            "time_s": 234.96,
+            "peak_luma": 145.1,
+            "peak_frame": 5873,
+            "peak_offset": -1,
+            "boundary_luma": [
+              145.1,
+              70.7
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_59_N047-N048_f05874.jpg"
+          },
+          {
+            "join": "N048-N049",
+            "frame": 5970,
+            "time_s": 238.8,
+            "peak_luma": 113.4,
+            "peak_frame": 5982,
+            "peak_offset": 12,
+            "boundary_luma": [
+              95.3,
+              111.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_60_N048-N049_f05970.jpg"
+          },
+          {
+            "join": "N049-N050",
+            "frame": 6053,
+            "time_s": 242.12,
+            "peak_luma": 127.9,
+            "peak_frame": 6064,
+            "peak_offset": 11,
+            "boundary_luma": [
+              81.4,
+              127.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_61_N049-N050_f06053.jpg"
+          },
+          {
+            "join": "N050-O013",
+            "frame": 6138,
+            "time_s": 245.52,
+            "peak_luma": 128.0,
+            "peak_frame": 6137,
+            "peak_offset": -1,
+            "boundary_luma": [
+              128.0,
+              88.9
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_62_N050-O013_f06138.jpg"
+          },
+          {
+            "join": "O013-N051",
+            "frame": 6405,
+            "time_s": 256.2,
+            "peak_luma": 129.1,
+            "peak_frame": 6417,
+            "peak_offset": 12,
+            "boundary_luma": [
+              87.2,
+              127.2
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_63_O013-N051_f06405.jpg"
+          },
+          {
+            "join": "N051-N052",
+            "frame": 6537,
+            "time_s": 261.48,
+            "peak_luma": 146.6,
+            "peak_frame": 6536,
+            "peak_offset": -1,
+            "boundary_luma": [
+              146.6,
+              137.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_64_N051-N052_f06537.jpg"
+          },
+          {
+            "join": "N052-N053",
+            "frame": 6612,
+            "time_s": 264.48,
+            "peak_luma": 155.1,
+            "peak_frame": 6611,
+            "peak_offset": -1,
+            "boundary_luma": [
+              155.1,
+              148.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_65_N052-N053_f06612.jpg"
+          },
+          {
+            "join": "N053-N054",
+            "frame": 6774,
+            "time_s": 270.96,
+            "peak_luma": 150.6,
+            "peak_frame": 6781,
+            "peak_offset": 7,
+            "boundary_luma": [
+              108.9,
+              150.0
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_66_N053-N054_f06774.jpg"
+          },
+          {
+            "join": "N054-O014",
+            "frame": 6880,
+            "time_s": 275.2,
+            "peak_luma": 146.2,
+            "peak_frame": 6881,
+            "peak_offset": 1,
+            "boundary_luma": [
+              144.4,
+              146.1
+            ],
+            "status": "ok",
+            "tile": "中间产物\\机检V3\\join_67_N054-O014_f06880.jpg"
+          }
+        ]
+      }
+    },
+    "6_头尾像素比对": {
+      "passed": true,
+      "details": {
+        "failed": [],
+        "summary": {
+          "segments": 68,
+          "max_head_intended": 2.66,
+          "max_tail_intended": 2.66
+        }
+      }
+    },
+    "7_短镜头<8帧扫描": {
+      "passed": true,
+      "details": {
+        "scene_count": 160,
+        "short_count": 7,
+        "short_groups": [
+          {
+            "out_start": 181,
+            "out_end_excl": 183,
+            "len_frames": 2,
+            "time_s": 7.24,
+            "seg": "O001",
+            "ep": 1,
+            "src_start": 1511,
+            "src_end_excl": 1513,
+            "src_shot": {
+              "index": 38,
+              "len_frames": 61
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 0.53,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_01_f00181_f00183.jpg"
+          },
+          {
+            "out_start": 1997,
+            "out_end_excl": 2001,
+            "len_frames": 4,
+            "time_s": 79.88,
+            "seg": "N015",
+            "ep": 7,
+            "src_start": 793,
+            "src_end_excl": 797,
+            "src_shot": {
+              "index": 15,
+              "len_frames": 27
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 2.5,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_02_f01997_f02001.jpg"
+          },
+          {
+            "out_start": 2819,
+            "out_end_excl": 2822,
+            "len_frames": 3,
+            "time_s": 112.76,
+            "seg": "N020",
+            "ep": 9,
+            "src_start": 2381,
+            "src_end_excl": 2384,
+            "src_shot": {
+              "index": 43,
+              "len_frames": 86
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 1.5,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_03_f02819_f02822.jpg"
+          },
+          {
+            "out_start": 3439,
+            "out_end_excl": 3444,
+            "len_frames": 5,
+            "time_s": 137.56,
+            "seg": "N025",
+            "ep": 10,
+            "src_start": 2161,
+            "src_end_excl": 2166,
+            "src_shot": {
+              "index": 51,
+              "len_frames": 47
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 0.35,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_04_f03439_f03444.jpg"
+          },
+          {
+            "out_start": 4242,
+            "out_end_excl": 4249,
+            "len_frames": 7,
+            "time_s": 169.68,
+            "seg": "N032",
+            "ep": 13,
+            "src_start": 95,
+            "src_end_excl": 102,
+            "src_shot": {
+              "index": 2,
+              "len_frames": 38
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 1.36,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_05_f04242_f04249.jpg"
+          },
+          {
+            "out_start": 4584,
+            "out_end_excl": 4591,
+            "len_frames": 7,
+            "time_s": 183.36,
+            "seg": "O010",
+            "ep": 14,
+            "src_start": 1447,
+            "src_end_excl": 1454,
+            "src_shot": {
+              "index": 30,
+              "len_frames": 129
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 0.33,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_06_f04584_f04591.jpg"
+          },
+          {
+            "out_start": 6266,
+            "out_end_excl": 6270,
+            "len_frames": 4,
+            "time_s": 250.64,
+            "seg": "O013",
+            "ep": 22,
+            "src_start": 1328,
+            "src_end_excl": 1332,
+            "src_shot": {
+              "index": 28,
+              "len_frames": 42
+            },
+            "source_contiguous_match": true,
+            "source_max_diff": 0.16,
+            "foreign_frames": [],
+            "tile_270px": "中间产物\\机检V3\\short\\short_07_f06266_f06270.jpg"
+          }
+        ],
+        "bad_foreign_frames": [],
+        "note": "每个<8帧短段已逐帧回源片同帧比对(270x480)，全部为连续源内容/源片快切/白闪/运动模糊，无外来帧；并出270px逐帧tile供人工看图"
+      }
+    },
+    "8a_N段解说静音窗RMS": {
+      "passed": true,
+      "details": {
+        "bad_over_-45": [],
+        "worst_overall_db": -76.91,
+        "count": 54
+      }
+    },
+    "8b_响度差≤12dB": {
+      "passed": true,
+      "details": {
+        "N_median_active_db": -19.43,
+        "O_median_db": -17.12,
+        "diff_db": 2.31,
+        "N_min_max": [
+          -25.86,
+          -17.2
+        ],
+        "O_min_max": [
+          -21.88,
+          -13.13
+        ]
+      }
+    },
+    "8c_分段转写(N解说/O原声首末词)": {
+      "passed": true,
+      "details": {
+        "model": "D:\\Users\\Administrator\\AppData\\Local\\VideoCaptioner\\AppData\\models\\faster-whisper-medium",
+        "fail_count": 0,
+        "failed": [],
+        "rows": [
+          {
+            "id": "O001",
+            "type": "O",
+            "ratio": 0.667,
+            "first_last_cover": false,
+            "hyp": "那我们不合适的成年人的时间很贵没调整不简单",
+            "expected": "那我们不合适，成年人的时间很贵。你没条件，就别互相耽误",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "那我们不合适的成年人的时间很贵没调整不简单",
+            "control_sim": 1.0,
+            "control_same_as_output": true
+          },
+          {
+            "id": "N001",
+            "type": "N",
+            "ratio": 0.636,
+            "only_n_ratio_ok": true,
+            "hyp": "乡亲男刚说出月薪8000",
+            "expected": "相亲男刚说出月薪八千",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N002",
+            "type": "N",
+            "ratio": 0.933,
+            "only_n_ratio_ok": true,
+            "hyp": "對面的姑娘當場拉下臉,拎起包就走",
+            "expected": "对面的姑娘当场拉下脸 拎起包就走",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N003",
+            "type": "N",
+            "ratio": 0.867,
+            "only_n_ratio_ok": true,
+            "hyp": "走就走吧 他连自己那杯咖啡都没服",
+            "expected": "走就走吧 她连自己那杯咖啡都没付",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N004",
+            "type": "N",
+            "ratio": 0.733,
+            "only_n_ratio_ok": true,
+            "hyp": "男人没计较 两杯158块全结了",
+            "expected": "男人没计较 两杯一百五十八块全结了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N005",
+            "type": "N",
+            "ratio": 0.769,
+            "only_n_ratio_ok": true,
+            "hyp": "可姑娘剛出門就發了條朋友圈",
+            "expected": "可姑娘刚出门 就发了条朋友圈",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N006",
+            "type": "N",
+            "ratio": 0.875,
+            "only_n_ratio_ok": true,
+            "hyp": "说乡亲遇到个奇葩普姓男,月薪才八千。",
+            "expected": "说相亲遇到个奇葩普信男 月薪才八千",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N007",
+            "type": "N",
+            "ratio": 0.643,
+            "only_n_ratio_ok": true,
+            "hyp": "兩杯咖啡158,還是他付的錢",
+            "expected": "两杯咖啡一百五十八 还是她付的钱",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N008",
+            "type": "N",
+            "ratio": 0.848,
+            "only_n_ratio_ok": true,
+            "hyp": "这条朋友圈转眼传进500人的相亲群",
+            "expected": "这条朋友圈 转眼传进五百人的相亲群",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N009",
+            "type": "N",
+            "ratio": 0.762,
+            "only_n_ratio_ok": true,
+            "hyp": "200多人跟著罵他窮酸",
+            "expected": "二百多人跟着骂他穷酸",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N010",
+            "type": "N",
+            "ratio": 0.947,
+            "only_n_ratio_ok": true,
+            "hyp": "而他們罵的這個人剛走出咖啡店電話就響了",
+            "expected": "而他们骂的这个人 刚走出咖啡店 电话就响了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O002",
+            "type": "O",
+            "ratio": 0.75,
+            "first_last_cover": true,
+            "hyp": "北哥中金领头4.2议员合同盖章了就等你回来签字了",
+            "expected": "北哥，中金领投的四点二亿元合同盖章了，就等你回来签字了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N011",
+            "type": "N",
+            "ratio": 0.842,
+            "only_n_ratio_ok": true,
+            "hyp": "轉眼到了公司,兄弟把那條朋友圈遞到他面前。",
+            "expected": "转眼到了公司 兄弟把那条朋友圈递到他面前",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "type": "O",
+            "ratio": 0.898,
+            "first_last_cover": false,
+            "hyp": "我这就把付款记录和你的截图一起甩出去让他当场射死好",
+            "expected": "我这就把付款记录和你的截图一起甩出去，让她当场社死",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "我这就把付款记录和你的截图一起甩出去让他当头射死好",
+            "control_sim": 0.96,
+            "control_same_as_output": true
+          },
+          {
+            "id": "N012",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "男人只淡淡說了句",
+            "expected": "男人只淡淡说了句",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O004",
+            "type": "O",
+            "ratio": 0.969,
+            "first_last_cover": true,
+            "hyp": "付款记录留着 余额不用嫌弃我收入低是他的选择但捏造事实是另外一回事",
+            "expected": "付款记录留着，余额不用。嫌弃我收入低，是她的选择，但捏造事实，是另外一回事",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N013",
+            "type": "N",
+            "ratio": 0.875,
+            "only_n_ratio_ok": true,
+            "hyp": "姑娘非但沒刪,還嘴硬說截圖是後補的。",
+            "expected": "姑娘非但没删 还嘴硬说截图是后补的",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N014",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "直到咖啡店的店員親自站出來",
+            "expected": "直到咖啡店的店员亲自站出来",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "type": "O",
+            "ratio": 0.778,
+            "first_last_cover": true,
+            "hyp": "因為那天是我說的款158元明先生當場騷擾你離開之後沒有回來更沒有付過錢",
+            "expected": "因为那天是我收的款，一百五十八元。林先生当场扫码，你离开之后没有回来，更没有付过钱",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N015",
+            "type": "N",
+            "ratio": 0.857,
+            "only_n_ratio_ok": true,
+            "hyp": "他返校他八千块养不活自己出来相亲就是耽误人",
+            "expected": "她反笑他八千块养不活自己 出来相亲就是耽误人",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "type": "O",
+            "ratio": 0.927,
+            "first_last_cover": true,
+            "hyp": "我刚刚应聘了北城的公关部211本科四年大厂经验进面试不过就是走个流程等我入了职散的这种底层技术感最好离我远一点",
+            "expected": "我刚刚应聘了北辰的公关部，211本科，四年大厂经验，进面试不过就是走个流程。等我入了职，像你这种底层技术岗，最好离我远一点",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N016",
+            "type": "N",
+            "ratio": 0.923,
+            "only_n_ratio_ok": true,
+            "hyp": "可他简历真就过了北辰的初筛",
+            "expected": "可她简历真就过了北辰的初筛",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N017",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "按流程,由产品线负责人主面,他提前报备,三名考官独立评分,标准不改。",
+            "expected": "按流程由产品线负责人主面 他提前报备 三名考官独立评分 标准不改",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N018",
+            "type": "N",
+            "ratio": 0.739,
+            "only_n_ratio_ok": true,
+            "hyp": "他還在朋友圈放話, 月薪8000的底層員工影響不了他。",
+            "expected": "她还在朋友圈放话 月薪八千的底层员工影响不了她",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N019",
+            "type": "N",
+            "ratio": 0.947,
+            "only_n_ratio_ok": true,
+            "hyp": "面试当天,他撞见男人,还笑他靠运气混进总部。",
+            "expected": "面试当天 她撞见男人 还笑他靠运气混进总部",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N020",
+            "type": "N",
+            "ratio": 0.944,
+            "only_n_ratio_ok": true,
+            "hyp": "可推门坐下主位上正是那个他瞧不起的人",
+            "expected": "可推门坐下 主位上正是那个她瞧不起的人",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "type": "O",
+            "ratio": 1.0,
+            "first_last_cover": true,
+            "hyp": "怎么是你",
+            "expected": "怎么是你？",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N021",
+            "type": "N",
+            "ratio": 0.818,
+            "only_n_ratio_ok": true,
+            "hyp": "前面几题他答的确实漂亮",
+            "expected": "前面几题 她答得确实漂亮",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N022",
+            "type": "N",
+            "ratio": 0.909,
+            "only_n_ratio_ok": true,
+            "hyp": "最後一道情景題 男人問他",
+            "expected": "最后一道情景题 男人问她",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N023",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "一个公关未经核实,在群里说别人逃单,证据出来还不认错,怎么处理?",
+            "expected": "一个公关未经核实 在群里说别人逃单 证据出来还不认错 怎么处理",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N024",
+            "type": "N",
+            "ratio": 0.706,
+            "only_n_ratio_ok": true,
+            "hyp": "他想都沒想,脫口出。",
+            "expected": "她想都没想 脱口而出",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "type": "O",
+            "ratio": 0.957,
+            "first_last_cover": true,
+            "hyp": "立即删帖 公開道歉 澄清事實情節嚴重的 取消錄影資格",
+            "expected": "立即删帖，公开道歉，澄清事实；情节严重的，取消录用资格",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N025",
+            "type": "N",
+            "ratio": 0.882,
+            "only_n_ratio_ok": true,
+            "hyp": "每个字都质地有声,可惜说的正是他自己。",
+            "expected": "每个字都掷地有声 可惜说的正是她自己",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N026",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "男人追问换成你呢",
+            "expected": "男人追问 换成你呢",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N027",
+            "type": "N",
+            "ratio": 0.889,
+            "only_n_ratio_ok": true,
+            "hyp": "他慌忙改口說是誤會",
+            "expected": "她慌忙改口 说是误会",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N028",
+            "type": "N",
+            "ratio": 0.564,
+            "only_n_ratio_ok": true,
+            "hyp": "男人亮出付款截图 14点37分 158元",
+            "expected": "男人亮出付款截图 十四点三十七分 一百五十八元",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N029",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "截图都发你了 为什么还不删",
+            "expected": "截图都发你了 为什么还不删",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N030",
+            "type": "N",
+            "ratio": 0.571,
+            "only_n_ratio_ok": true,
+            "hyp": "他還嘴硬,誰發朋友圈還竹子叫針。",
+            "expected": "她还嘴硬 谁发朋友圈还逐字较真",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N031",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "三名考官,当场独立评分",
+            "expected": "三名考官当场独立评分",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O009",
+            "type": "O",
+            "ratio": 0.971,
+            "first_last_cover": true,
+            "hyp": "经过三位考官的独立评审诚信与风险控制下三票不合格综合评定本轮不予录用",
+            "expected": "经过三位考官的独立评审，诚信与风险控制项三票不合格。综合评定，本轮不予录用",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N032",
+            "type": "N",
+            "ratio": 0.9,
+            "only_n_ratio_ok": true,
+            "hyp": "他當場炸了 說你就是因為我沒看上你 合夥整我",
+            "expected": "她当场炸了 说你就是因为我没看上你 合伙整我",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N033",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "一位叼着棒棒糖的高管过来",
+            "expected": "一位叼着棒棒糖的高管过来",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N034",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "听完只问了两句 题目改过没有 评分谁打的",
+            "expected": "听完只问了两句 题目改过没有 评分谁打的",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N035",
+            "type": "N",
+            "ratio": 0.867,
+            "only_n_ratio_ok": true,
+            "hyp": "然后依据流程没问题,结果不用重开。",
+            "expected": "然后一句 流程没问题 结果不用重开",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N036",
+            "type": "N",
+            "ratio": 0.75,
+            "only_n_ratio_ok": true,
+            "hyp": "他還不服",
+            "expected": "她还不服",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O010",
+            "type": "O",
+            "ratio": 1.0,
+            "first_last_cover": true,
+            "hyp": "这位小姐还请自重",
+            "expected": "这位小姐，还请自重",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N037",
+            "type": "N",
+            "ratio": 0.821,
+            "only_n_ratio_ok": true,
+            "hyp": "转头新公司录用它,品牌策划经理年薪36万。",
+            "expected": "转头新公司录用她 品牌策划经理 年薪三十六万",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N038",
+            "type": "N",
+            "ratio": 0.8,
+            "only_n_ratio_ok": true,
+            "hyp": "太陽沒吐氣,這公司不要我,有的是公司搶著要我。",
+            "expected": "她扬眉吐气 这公司不要我 有的是公司抢着要我",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N039",
+            "type": "N",
+            "ratio": 0.87,
+            "only_n_ratio_ok": true,
+            "hyp": "入职第一单就是帮AI修图公司拿北辰2000万投资",
+            "expected": "入职第一单 就是帮AI修图公司拿北辰两千万投资",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N040",
+            "type": "N",
+            "ratio": 0.952,
+            "only_n_ratio_ok": true,
+            "hyp": "老板许诺晚上带他去云上餐厅见一位重量级人物",
+            "expected": "老板许诺 晚上带她去云上餐厅 见一位重量级人物",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N041",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "这人平时很少露面连赵总都得听他的意见",
+            "expected": "这人平时很少露面 连赵总都得听他的意见",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O011",
+            "type": "O",
+            "ratio": 0.839,
+            "first_last_cover": false,
+            "hyp": "方總放心技術您來判斷場面我來拿",
+            "expected": "方总放心，技术您来判断，场面我来拿下",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "方總放心技術您來判斷場面我來拿下",
+            "control_sim": 0.968,
+            "control_same_as_output": true
+          },
+          {
+            "id": "N042",
+            "type": "N",
+            "ratio": 0.947,
+            "only_n_ratio_ok": true,
+            "hyp": "可他不知道,那点得意早被递到了大人物面前。",
+            "expected": "可她不知道 那点得意早被递到了大人物面前",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N043",
+            "type": "N",
+            "ratio": 0.87,
+            "only_n_ratio_ok": true,
+            "hyp": "朋友氣得報不平,說人家找到工作,慶功宴都看你頭上了。",
+            "expected": "朋友气得抱不平 说人家找到工作 庆功宴都开你头上了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O012",
+            "type": "O",
+            "ratio": 1.0,
+            "first_last_cover": true,
+            "hyp": "你們根本不知道真相",
+            "expected": "你们根本不知道真相",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N044",
+            "type": "N",
+            "ratio": 0.722,
+            "only_n_ratio_ok": true,
+            "hyp": "那天下午,她在咖啡店聽一個女孩競拼電場。",
+            "expected": "那天下午 他在咖啡店听一个女孩竞聘店长",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N045",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "女孩把排班和损耗讲得明明白白",
+            "expected": "女孩把排班和损耗讲得明明白白",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N046",
+            "type": "N",
+            "ratio": 0.941,
+            "only_n_ratio_ok": true,
+            "hyp": "電話來了,兩千萬的項目等他晚上去把關",
+            "expected": "电话来了 两千万的项目等他晚上去把关",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N047",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "女孩催他先去忙,饭可以晚点吃",
+            "expected": "女孩催他先去忙 饭可以晚点吃",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N048",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "到了晚上,云上餐厅,姑娘盛装迎向赵总。",
+            "expected": "到了晚上 云上餐厅 姑娘盛装迎向赵总",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N049",
+            "type": "N",
+            "ratio": 0.882,
+            "only_n_ratio_ok": true,
+            "hyp": "轉頭看見男人,只當他是跟來的隨行人員。",
+            "expected": "转头看见男人 只当他是跟来的随行人员",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N050",
+            "type": "N",
+            "ratio": 1.0,
+            "only_n_ratio_ok": true,
+            "hyp": "可赵总一开口却朝他恭恭敬敬喊了一声北总",
+            "expected": "可赵总一开口 却朝他恭恭敬敬喊了一声北总",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O013",
+            "type": "O",
+            "ratio": 0.824,
+            "first_last_cover": false,
+            "hyp": "贝总贝总 所有的数据都在这儿了请您公布我姓林 叫我林北吧",
+            "expected": "北总。北总，所有的数据都在这了，请您过目。我姓林，叫我林北吧",
+            "passed": true,
+            "judgement": "whisper_mishear_control_same",
+            "control_hyp": "贝总贝总所有的数据都在这儿了请您公布我姓林叫我林北吧",
+            "control_sim": 1.0,
+            "control_same_as_output": true
+          },
+          {
+            "id": "N051",
+            "type": "N",
+            "ratio": 0.84,
+            "only_n_ratio_ok": true,
+            "hyp": "旁邊有人補了一句,這位林總今晚來審項目,是北辰核心高層。",
+            "expected": "旁边有人补了一句 这位林总今晚来审项目 是北辰核心高层",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N052",
+            "type": "N",
+            "ratio": 0.714,
+            "only_n_ratio_ok": true,
+            "hyp": "姑娘將在原地,血色一點點推乾淨。",
+            "expected": "姑娘僵在原地 血色一点点褪干净",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N053",
+            "type": "N",
+            "ratio": 0.933,
+            "only_n_ratio_ok": true,
+            "hyp": "他拼命巴结的大人物就是被他嫌月薪八千 骂底层 造谣白嫖的那个男人",
+            "expected": "她拼命巴结的大人物 就是被她嫌月薪八千 骂底层 造谣白嫖的那个男人",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "N054",
+            "type": "N",
+            "ratio": 0.95,
+            "only_n_ratio_ok": true,
+            "hyp": "更讽刺的是他今晚要的两千万偏偏得过他那关",
+            "expected": "更讽刺的是 她今晚要的两千万 偏偏得过他那关",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O014",
+            "type": "O",
+            "ratio": 1.0,
+            "first_last_cover": true,
+            "hyp": "林北怎么会是你",
+            "expected": "林北…怎么会是你？",
+            "passed": true,
+            "judgement": "direct"
+          }
+        ]
+      }
+    },
+    "9_节奏与占比提示(不判FAIL)": {
+      "passed": true,
+      "note": "只记录提示，不判 FAIL",
+      "details": {
+        "O_count": 14,
+        "N_count": 54,
+        "O_frames": 2243,
+        "O_share": 0.322,
+        "longest_single_O_s": 13.68,
+        "O_runs_frames": [
+          183,
+          144,
+          102,
+          198,
+          208,
+          342,
+          51,
+          167,
+          195,
+          72,
+          170,
+          55,
+          267,
+          89
+        ],
+        "longest_continuous_N_s": 30.16,
+        "top_episode_share": [
+          {
+            "ep": 1,
+            "frames": 787,
+            "share": 0.113
+          },
+          {
+            "ep": 2,
+            "frames": 686,
+            "share": 0.098
+          },
+          {
+            "ep": 7,
+            "frames": 666,
+            "share": 0.096
+          },
+          {
+            "ep": 10,
+            "frames": 582,
+            "share": 0.084
+          },
+          {
+            "ep": 23,
+            "frames": 564,
+            "share": 0.081
+          }
+        ],
+        "over_40pct_episode": []
+      }
+    }
+  }
+}

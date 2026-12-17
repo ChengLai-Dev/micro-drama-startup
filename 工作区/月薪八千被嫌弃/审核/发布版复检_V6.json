@@ -1,0 +1,416 @@
+{
+  "target": "成片\\发布版_V6_TimeBack.mp4",
+  "clean": "中间产物\\发布版_去字幕_视频.mp4",
+  "ass": "中间产物\\sub_release.ass",
+  "passed": true,
+  "exit_code": 0,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "1_规格帧账": {
+      "passed": true,
+      "details": {
+        "codec": "h264",
+        "w": 1080,
+        "h": 1920,
+        "fps": "25/1",
+        "pix_fmt": "yuv420p",
+        "nb_frames": 6887,
+        "duration": "275.480000",
+        "container_dur": "275.480000",
+        "acodec": "aac",
+        "sr": "48000",
+        "ch": 2,
+        "bitrate": "196879"
+      }
+    },
+    "2_ASS单轨文本覆盖与宽度": {
+      "passed": true,
+      "details": {
+        "events": 140,
+        "n_events": 101,
+        "o_events": 39,
+        "o_segments": 14,
+        "max_width": 936.0,
+        "over_width": 0,
+        "N_coverage_bad": [],
+        "O_coverage_bad": [],
+        "unowned_events": [],
+        "O_events": [
+          {
+            "id": "O001",
+            "n_events": 3,
+            "text": "那我们不合适成年人的时间很贵你没条件就别互相耽误",
+            "expected": "那我们不合适，成年人的时间很贵。你没条件，就别互相耽误"
+          },
+          {
+            "id": "O002",
+            "n_events": 3,
+            "text": "北哥中金领投的四点二亿元合同盖章了就等你回来签字了",
+            "expected": "北哥，中金领投的四点二亿元合同盖章了，就等你回来签字了"
+          },
+          {
+            "id": "O003",
+            "n_events": 3,
+            "text": "我这就把付款记录和你的截图一起甩出去让她当场社死",
+            "expected": "我这就把付款记录和你的截图一起甩出去，让她当场社死"
+          },
+          {
+            "id": "O004",
+            "n_events": 3,
+            "text": "付款记录留着余额不用嫌弃我收入低是她的选择但捏造事实是另外一回事",
+            "expected": "付款记录留着，余额不用。嫌弃我收入低，是她的选择，但捏造事实，是另外一回事"
+          },
+          {
+            "id": "O005",
+            "n_events": 5,
+            "text": "因为那天是我收的款一百五十八元林先生当场扫码你离开之后没有回来更没有付过钱",
+            "expected": "因为那天是我收的款，一百五十八元。林先生当场扫码，你离开之后没有回来，更没有付过钱"
+          },
+          {
+            "id": "O006",
+            "n_events": 6,
+            "text": "我刚刚应聘了北辰的公关部211本科四年大厂经验进面试不过就是走个流程等我入了职像你这种底层技术岗最好离我远一点",
+            "expected": "我刚刚应聘了北辰的公关部，211本科，四年大厂经验，进面试不过就是走个流程。等我入了职，像你这种底层技术岗，最好离我远一点"
+          },
+          {
+            "id": "O007",
+            "n_events": 1,
+            "text": "怎么是你？",
+            "expected": "怎么是你？"
+          },
+          {
+            "id": "O008",
+            "n_events": 3,
+            "text": "立即删帖公开道歉澄清事实情节严重的取消录用资格",
+            "expected": "立即删帖，公开道歉，澄清事实；情节严重的，取消录用资格"
+          },
+          {
+            "id": "O009",
+            "n_events": 3,
+            "text": "经过三位考官的独立评审诚信与风险控制项三票不合格综合评定本轮不予录用",
+            "expected": "经过三位考官的独立评审，诚信与风险控制项三票不合格。综合评定，本轮不予录用"
+          },
+          {
+            "id": "O010",
+            "n_events": 1,
+            "text": "这位小姐还请自重",
+            "expected": "这位小姐，还请自重"
+          },
+          {
+            "id": "O011",
+            "n_events": 2,
+            "text": "方总放心技术您来判断场面我来拿下",
+            "expected": "方总放心，技术您来判断，场面我来拿下"
+          },
+          {
+            "id": "O012",
+            "n_events": 1,
+            "text": "你们根本不知道真相",
+            "expected": "你们根本不知道真相"
+          },
+          {
+            "id": "O013",
+            "n_events": 4,
+            "text": "北总北总所有的数据都在这了请您过目我姓林叫我林北吧",
+            "expected": "北总。北总，所有的数据都在这了，请您过目。我姓林，叫我林北吧"
+          },
+          {
+            "id": "O014",
+            "n_events": 1,
+            "text": "林北…怎么会是你？",
+            "expected": "林北…怎么会是你？"
+          }
+        ]
+      }
+    },
+    "3_去原字幕母带残留": {
+      "passed": true,
+      "details": {
+        "clean_frames": 6887,
+        "source_subtitle_frames_detected": 3789,
+        "residual_frames_detected_in_clean": 0,
+        "residual_examples": []
+      }
+    },
+    "4_BGM铺乐与开停规则(仅高潮+原片自带BGM停乐)": {
+      "passed": true,
+      "details": {
+        "bgm_source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+        "source_duration_s": 244.729,
+        "gain_db": -14.26,
+        "target_rms_dbfs": -28.0,
+        "bgm_active_rms_dbfs_after_gain": -28.09,
+        "bgm_rule": "仅当 O 段同时满足“高潮片段＋该段原片原本已有 BGM”时关我们的 BGM；其余段落（含其他 O 与片尾）全部不关",
+        "stop_qualification": {
+          "stop_o_ids": [
+            "O013"
+          ],
+          "climax": "ep22 饭局身份揭晓「北总…我姓林」（O013）",
+          "original_has_bgm": true,
+          "basis": "O013 为身份揭晓高潮片段；原片该段自带餐厅/悬念 BGM 床；其余 O 段非高潮，不关我们的 BGM（含 O014 片尾）"
+        },
+        "main_range_s": [
+          0.0,
+          242.24
+        ],
+        "stop_o_ids": [
+          "O013"
+        ],
+        "stop_range_s": [
+          242.24,
+          252.92
+        ],
+        "stem_stop_max_abs_i16": 0,
+        "tail_resume": {
+          "range_s": [
+            252.92,
+            275.48
+          ],
+          "source_offset_s": 6.0,
+          "source_used_s": [
+            6.0,
+            28.56
+          ]
+        },
+        "final_o_id": "O014",
+        "final_o_range_s": [
+          271.92,
+          275.48
+        ],
+        "final_o_bgm_on": true,
+        "stem_final_o_max_abs_i16": 4038,
+        "o_stem_checks": [
+          {
+            "id": "O001",
+            "out_start_s": 2.56,
+            "out_end_s": 9.88,
+            "max_abs_i16": 3929,
+            "rms_dbfs": -40.34
+          },
+          {
+            "id": "O002",
+            "out_start_s": 37.48,
+            "out_end_s": 43.24,
+            "max_abs_i16": 3942,
+            "rms_dbfs": -34.58
+          },
+          {
+            "id": "O003",
+            "out_start_s": 47.24,
+            "out_end_s": 51.32,
+            "max_abs_i16": 3846,
+            "rms_dbfs": -34.46
+          },
+          {
+            "id": "O004",
+            "out_start_s": 52.76,
+            "out_end_s": 60.68,
+            "max_abs_i16": 5069,
+            "rms_dbfs": -28.12
+          },
+          {
+            "id": "O005",
+            "out_start_s": 70.0,
+            "out_end_s": 78.32,
+            "max_abs_i16": 4929,
+            "rms_dbfs": -26.47
+          },
+          {
+            "id": "O006",
+            "out_start_s": 82.96,
+            "out_end_s": 96.64,
+            "max_abs_i16": 5584,
+            "rms_dbfs": -25.56
+          },
+          {
+            "id": "O007",
+            "out_start_s": 119.6,
+            "out_end_s": 121.64,
+            "max_abs_i16": 5083,
+            "rms_dbfs": -26.4
+          },
+          {
+            "id": "O008",
+            "out_start_s": 134.8,
+            "out_end_s": 141.48,
+            "max_abs_i16": 3765,
+            "rms_dbfs": -32.71
+          },
+          {
+            "id": "O009",
+            "out_start_s": 162.0,
+            "out_end_s": 169.8,
+            "max_abs_i16": 5081,
+            "rms_dbfs": -26.66
+          },
+          {
+            "id": "O010",
+            "out_start_s": 184.68,
+            "out_end_s": 187.56,
+            "max_abs_i16": 5277,
+            "rms_dbfs": -25.01
+          },
+          {
+            "id": "O011",
+            "out_start_s": 210.68,
+            "out_end_s": 217.48,
+            "max_abs_i16": 4872,
+            "rms_dbfs": -26.77
+          },
+          {
+            "id": "O012",
+            "out_start_s": 225.28,
+            "out_end_s": 227.48,
+            "max_abs_i16": 3624,
+            "rms_dbfs": -33.22
+          },
+          {
+            "id": "O013",
+            "out_start_s": 242.24,
+            "out_end_s": 252.92,
+            "max_abs_i16": 0,
+            "rms_dbfs": -240.0
+          },
+          {
+            "id": "O014",
+            "out_start_s": 271.92,
+            "out_end_s": 275.48,
+            "max_abs_i16": 4038,
+            "rms_dbfs": -35.67
+          }
+        ],
+        "mix_rms_dbfs": -19.28,
+        "clip_count": 0
+      }
+    },
+    "5_N段原片静音窗": {
+      "passed": true,
+      "details": {
+        "worst_gap_50ms_db": -100.0,
+        "bad": [],
+        "bed_sr": 48000
+      }
+    },
+    "6_发布版响度差≤12dB": {
+      "passed": true,
+      "details": {
+        "N_median_active_dbfs": -20.17,
+        "O_median_dbfs": -17.81,
+        "diff_db": 2.36,
+        "N_min_max": [
+          -24.32,
+          -18.22
+        ],
+        "O_min_max": [
+          -22.68,
+          -13.86
+        ]
+      }
+    },
+    "7_发布版分段转写(干声床V5全帧转写复用；成品=干声床+BGM叠加)": {
+      "passed": true,
+      "details": {
+        "asr_source_qc": "审核\\机检看片版_V5.json",
+        "bed": "中间产物\\成片音轨.wav",
+        "bed_note": "干声床与看片版V5机检同源（N TTS+O原片全电平）；成品混音=干声床+BGM声部，未改台词",
+        "rows_count": 66,
+        "fail_count": 0,
+        "O_rows": [
+          {
+            "id": "O001",
+            "ratio": 0.667,
+            "passed": true,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O002",
+            "ratio": 0.75,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "ratio": 0.88,
+            "passed": true,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O004",
+            "ratio": 0.969,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "ratio": 0.778,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "ratio": 0.927,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "ratio": 1.0,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "ratio": 0.957,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O009",
+            "ratio": 0.971,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O010",
+            "ratio": 1.0,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O011",
+            "ratio": 1.0,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O012",
+            "ratio": 1.0,
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O013",
+            "ratio": 0.784,
+            "passed": true,
+            "judgement": "whisper_mishear_control_same"
+          },
+          {
+            "id": "O014",
+            "ratio": 0.857,
+            "passed": true,
+            "judgement": "whisper_mishear_control_same"
+          }
+        ],
+        "failed": []
+      }
+    },
+    "8_最终混音电平提示": {
+      "passed": true,
+      "details": {
+        "final_mix_rms_dbfs_16k": -19.6,
+        "peak_hint": "见合成自检"
+      }
+    }
+  }
+}

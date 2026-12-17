@@ -1,0 +1,158 @@
+{
+  "bgm_path": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+  "bgm_source_duration_s": 244.729,
+  "bgm_start_offset_s": 12.0,
+  "bgm_start_note": "用户 2026-12-16 要求：删掉前面十几秒几乎无声前奏，从 12.0s 首句清晰旋律（持续有声）开始",
+  "bed": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\中间产物\\成片音轨.wav",
+  "total_frames": 6887,
+  "film_duration_s": 275.48,
+  "target_rms_dbfs": -28.0,
+  "source_active_rms_db": -13.61,
+  "gain_db": -14.39,
+  "bgm_active_rms_after_gain_db": -28.24,
+  "bgm_rule": "仅当 O 段同时满足“高潮片段＋该段原片原本已有 BGM”时关我们的 BGM；其余段落（含其他 O 与片尾）全部不关",
+  "stop_qualification": {
+    "stop_o_ids": [
+      "O013"
+    ],
+    "climax": "ep22 饭局身份揭晓「北总…我姓林」（O013）",
+    "original_has_bgm": true,
+    "basis": "O013 为身份揭晓高潮片段；原片该段自带餐厅/悬念 BGM 床；其余 O 段非高潮，不关我们的 BGM（含 O014 片尾）"
+  },
+  "main_range_s": [
+    0.0,
+    242.24
+  ],
+  "climax_o_id": "O013",
+  "stop_range_s": [
+    242.24,
+    252.92
+  ],
+  "tail_resume": {
+    "range_s": [
+      252.92,
+      275.48
+    ],
+    "source_offset_s": 12.0,
+    "source_used_s": [
+      12.0,
+      34.56
+    ]
+  },
+  "final_o_id": "O014",
+  "final_o_range_s": [
+    271.92,
+    275.48
+  ],
+  "final_o_bgm_on": true,
+  "final_o_stem_rms_dbfs": -34.84,
+  "o_stem_checks": [
+    {
+      "id": "O001",
+      "out_start_s": 2.56,
+      "out_end_s": 9.88,
+      "max_abs_i16": 3796,
+      "rms_dbfs": -36.98
+    },
+    {
+      "id": "O002",
+      "out_start_s": 37.48,
+      "out_end_s": 43.24,
+      "max_abs_i16": 3776,
+      "rms_dbfs": -33.92
+    },
+    {
+      "id": "O003",
+      "out_start_s": 47.24,
+      "out_end_s": 51.32,
+      "max_abs_i16": 4972,
+      "rms_dbfs": -26.72
+    },
+    {
+      "id": "O004",
+      "out_start_s": 52.76,
+      "out_end_s": 60.68,
+      "max_abs_i16": 4865,
+      "rms_dbfs": -26.74
+    },
+    {
+      "id": "O005",
+      "out_start_s": 70.0,
+      "out_end_s": 78.32,
+      "max_abs_i16": 5501,
+      "rms_dbfs": -26.04
+    },
+    {
+      "id": "O006",
+      "out_start_s": 82.96,
+      "out_end_s": 96.64,
+      "max_abs_i16": 5319,
+      "rms_dbfs": -26.12
+    },
+    {
+      "id": "O007",
+      "out_start_s": 119.6,
+      "out_end_s": 121.64,
+      "max_abs_i16": 3554,
+      "rms_dbfs": -32.48
+    },
+    {
+      "id": "O008",
+      "out_start_s": 134.8,
+      "out_end_s": 141.48,
+      "max_abs_i16": 4987,
+      "rms_dbfs": -26.7
+    },
+    {
+      "id": "O009",
+      "out_start_s": 162.0,
+      "out_end_s": 169.8,
+      "max_abs_i16": 5312,
+      "rms_dbfs": -25.46
+    },
+    {
+      "id": "O010",
+      "out_start_s": 184.68,
+      "out_end_s": 187.56,
+      "max_abs_i16": 4781,
+      "rms_dbfs": -26.61
+    },
+    {
+      "id": "O011",
+      "out_start_s": 210.68,
+      "out_end_s": 217.48,
+      "max_abs_i16": 3747,
+      "rms_dbfs": -32.88
+    },
+    {
+      "id": "O012",
+      "out_start_s": 225.28,
+      "out_end_s": 227.48,
+      "max_abs_i16": 3815,
+      "rms_dbfs": -39.24
+    },
+    {
+      "id": "O013",
+      "out_start_s": 242.24,
+      "out_end_s": 252.92,
+      "max_abs_i16": 0,
+      "rms_dbfs": -240.0
+    },
+    {
+      "id": "O014",
+      "out_start_s": 271.92,
+      "out_end_s": 275.48,
+      "max_abs_i16": 3805,
+      "rms_dbfs": -34.84
+    }
+  ],
+  "stem_stop_max_abs_i16": 0,
+  "stem_final_o_max_abs_i16": 3805,
+  "mix_peak_raw": 36516.1,
+  "clip_count_raw": 1076,
+  "mix_peak_abs": 32700.0,
+  "clip_count": 0,
+  "mix_rms_dbfs": -19.23,
+  "mix_stem_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\中间产物\\发布版_BGM声部.wav",
+  "mix_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\中间产物\\发布版_混音音轨.wav"
+}

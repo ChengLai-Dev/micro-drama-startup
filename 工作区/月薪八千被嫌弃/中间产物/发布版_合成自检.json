@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\成片\\发布版_V7_TimeBack.mp4",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "25/1",
+    "nb_frames": 6887,
+    "duration": "275.480000"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "bitrate": "195821"
+  },
+  "duration": "275.480000",
+  "expected_frames": 6887,
+  "frames_match": true,
+  "ass_events": 140,
+  "o_events": 39,
+  "size": 192894275
+}

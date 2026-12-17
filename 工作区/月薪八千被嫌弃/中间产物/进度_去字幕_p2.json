@@ -1,0 +1,12 @@
+{
+  "stage": "running",
+  "done_frames": 1498,
+  "total_frames": 3400,
+  "percent": 44.06,
+  "elapsed_s": 1702.0,
+  "last_update": "2026-12-16 16:41:57",
+  "task_index": 37,
+  "task_total": 80,
+  "current": "N040 ep16 306-421",
+  "fps_eff": 0.88
+}

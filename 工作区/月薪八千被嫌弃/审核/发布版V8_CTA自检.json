@@ -1,0 +1,31 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\成片\\发布版_V8_TimeBack_CTA.mp4",
+  "source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\成片\\发布版_V7_TimeBack.mp4",
+  "card_png": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\月薪八千被嫌弃\\中间产物\\片尾字卡_V8.png",
+  "card_frames": 125,
+  "card_duration_s": 5.0,
+  "source_duration_s": 275.48,
+  "total_frames_expected": 7012,
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "25/1",
+    "nb_frames": 7012,
+    "duration": "280.480000"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "duration": "280.480000"
+  },
+  "container_duration": "280.480000",
+  "frames_match": true,
+  "text": [
+    "红果短剧搜",
+    "晚晚的咖啡",
+    "观看完整版"
+  ],
+  "size": 187658137
+}

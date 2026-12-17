@@ -1,0 +1,1151 @@
+{
+  "ep": 9,
+  "source": "第9集.mp4",
+  "duration": 98.151,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 17.02,
+      "end": 19.9,
+      "text": "天尊,你的袖子。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 17.02,
+          "end": 17.42,
+          "word": "天"
+        },
+        {
+          "start": 17.42,
+          "end": 17.76,
+          "word": "尊,"
+        },
+        {
+          "start": 17.76,
+          "end": 18.26,
+          "word": "你的"
+        },
+        {
+          "start": 18.26,
+          "end": 18.54,
+          "word": "袖"
+        },
+        {
+          "start": 18.54,
+          "end": 19.9,
+          "word": "子。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 20.18,
+      "end": 21.12,
+      "text": "哦,没事。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 20.18,
+          "end": 20.54,
+          "word": "哦,"
+        },
+        {
+          "start": 20.74,
+          "end": 21.12,
+          "word": "没事。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 23.1,
+      "end": 23.86,
+      "text": "此战已定。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 23.1,
+          "end": 23.38,
+          "word": "此"
+        },
+        {
+          "start": 23.38,
+          "end": 23.48,
+          "word": "战"
+        },
+        {
+          "start": 23.48,
+          "end": 23.72,
+          "word": "已"
+        },
+        {
+          "start": 23.72,
+          "end": 23.86,
+          "word": "定。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 24.6,
+      "end": 26.66,
+      "text": "也没必要留着了。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 24.6,
+          "end": 24.8,
+          "word": "也"
+        },
+        {
+          "start": 24.8,
+          "end": 24.94,
+          "word": "没"
+        },
+        {
+          "start": 24.94,
+          "end": 25.08,
+          "word": "必"
+        },
+        {
+          "start": 25.08,
+          "end": 25.16,
+          "word": "要"
+        },
+        {
+          "start": 25.16,
+          "end": 25.4,
+          "word": "留"
+        },
+        {
+          "start": 25.4,
+          "end": 25.58,
+          "word": "着"
+        },
+        {
+          "start": 25.58,
+          "end": 26.66,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 26.86,
+      "end": 27.2,
+      "text": "不如。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 26.86,
+          "end": 26.98,
+          "word": "不"
+        },
+        {
+          "start": 26.98,
+          "end": 27.2,
+          "word": "如。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 27.5,
+      "end": 28.18,
+      "text": "启禀天尊,",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 27.5,
+          "end": 27.7,
+          "word": "启"
+        },
+        {
+          "start": 27.7,
+          "end": 27.76,
+          "word": "禀"
+        },
+        {
+          "start": 27.76,
+          "end": 28.02,
+          "word": "天"
+        },
+        {
+          "start": 28.02,
+          "end": 28.18,
+          "word": "尊,"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 28.48,
+      "end": 29.98,
+      "text": "我等对于异界神庭并不了解。",
+      "avg_logprob": -0.604,
+      "no_speech_prob": 0.197,
+      "words": [
+        {
+          "start": 28.48,
+          "end": 28.68,
+          "word": "我"
+        },
+        {
+          "start": 28.68,
+          "end": 28.78,
+          "word": "等"
+        },
+        {
+          "start": 28.78,
+          "end": 28.98,
+          "word": "对"
+        },
+        {
+          "start": 28.98,
+          "end": 29.12,
+          "word": "于"
+        },
+        {
+          "start": 29.12,
+          "end": 29.24,
+          "word": "异"
+        },
+        {
+          "start": 29.24,
+          "end": 29.36,
+          "word": "界"
+        },
+        {
+          "start": 29.36,
+          "end": 29.6,
+          "word": "神"
+        },
+        {
+          "start": 29.6,
+          "end": 29.68,
+          "word": "庭"
+        },
+        {
+          "start": 29.68,
+          "end": 29.88,
+          "word": "并"
+        },
+        {
+          "start": 29.88,
+          "end": 29.98,
+          "word": "不"
+        },
+        {
+          "start": 29.98,
+          "end": 29.98,
+          "word": "了"
+        },
+        {
+          "start": 29.98,
+          "end": 29.98,
+          "word": "解。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 29.98,
+      "end": 32.68,
+      "text": "这人或许另有用处。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 29.98,
+          "end": 30.26,
+          "word": "这"
+        },
+        {
+          "start": 30.26,
+          "end": 31.18,
+          "word": "人"
+        },
+        {
+          "start": 31.18,
+          "end": 31.36,
+          "word": "或"
+        },
+        {
+          "start": 31.36,
+          "end": 31.52,
+          "word": "许"
+        },
+        {
+          "start": 31.52,
+          "end": 31.64,
+          "word": "另"
+        },
+        {
+          "start": 31.64,
+          "end": 31.8,
+          "word": "有"
+        },
+        {
+          "start": 31.8,
+          "end": 32.04,
+          "word": "用"
+        },
+        {
+          "start": 32.04,
+          "end": 32.68,
+          "word": "处。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 33.06,
+      "end": 34.12,
+      "text": "是否暂留一命?",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 33.06,
+          "end": 33.08,
+          "word": "是"
+        },
+        {
+          "start": 33.08,
+          "end": 33.24,
+          "word": "否"
+        },
+        {
+          "start": 33.24,
+          "end": 33.36,
+          "word": "暂"
+        },
+        {
+          "start": 33.36,
+          "end": 33.5,
+          "word": "留"
+        },
+        {
+          "start": 33.5,
+          "end": 33.74,
+          "word": "一"
+        },
+        {
+          "start": 33.74,
+          "end": 34.12,
+          "word": "命?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 35.14,
+      "end": 36.3,
+      "text": "你说得对。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 35.14,
+          "end": 35.42,
+          "word": "你说"
+        },
+        {
+          "start": 35.42,
+          "end": 35.62,
+          "word": "得"
+        },
+        {
+          "start": 35.62,
+          "end": 36.3,
+          "word": "对。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 40.14,
+      "end": 41.1,
+      "text": "照准。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 40.14,
+          "end": 40.62,
+          "word": "照"
+        },
+        {
+          "start": 40.62,
+          "end": 41.1,
+          "word": "准。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 44.76,
+      "end": 46.88,
+      "text": "天尊跨界投入真君与大圣。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 44.76,
+          "end": 45.0,
+          "word": "天"
+        },
+        {
+          "start": 45.0,
+          "end": 45.12,
+          "word": "尊"
+        },
+        {
+          "start": 45.12,
+          "end": 45.36,
+          "word": "跨"
+        },
+        {
+          "start": 45.36,
+          "end": 45.5,
+          "word": "界"
+        },
+        {
+          "start": 45.5,
+          "end": 45.76,
+          "word": "投"
+        },
+        {
+          "start": 45.76,
+          "end": 45.86,
+          "word": "入"
+        },
+        {
+          "start": 45.86,
+          "end": 46.12,
+          "word": "真"
+        },
+        {
+          "start": 46.12,
+          "end": 46.22,
+          "word": "君"
+        },
+        {
+          "start": 46.22,
+          "end": 46.38,
+          "word": "与"
+        },
+        {
+          "start": 46.38,
+          "end": 46.7,
+          "word": "大"
+        },
+        {
+          "start": 46.7,
+          "end": 46.88,
+          "word": "圣。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 47.38,
+      "end": 48.56,
+      "text": "此战已获全胜。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 47.38,
+          "end": 47.62,
+          "word": "此"
+        },
+        {
+          "start": 47.62,
+          "end": 47.72,
+          "word": "战"
+        },
+        {
+          "start": 47.72,
+          "end": 47.94,
+          "word": "已"
+        },
+        {
+          "start": 47.94,
+          "end": 48.04,
+          "word": "获"
+        },
+        {
+          "start": 48.04,
+          "end": 48.4,
+          "word": "全"
+        },
+        {
+          "start": 48.4,
+          "end": 48.56,
+          "word": "胜。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 49.06,
+      "end": 50.96,
+      "text": "请各部天将返回神位,",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 49.06,
+          "end": 49.22,
+          "word": "请"
+        },
+        {
+          "start": 49.22,
+          "end": 49.46,
+          "word": "各"
+        },
+        {
+          "start": 49.46,
+          "end": 49.58,
+          "word": "部"
+        },
+        {
+          "start": 49.58,
+          "end": 49.78,
+          "word": "天"
+        },
+        {
+          "start": 49.78,
+          "end": 49.96,
+          "word": "将"
+        },
+        {
+          "start": 49.96,
+          "end": 50.28,
+          "word": "返"
+        },
+        {
+          "start": 50.28,
+          "end": 50.4,
+          "word": "回"
+        },
+        {
+          "start": 50.4,
+          "end": 50.7,
+          "word": "神"
+        },
+        {
+          "start": 50.7,
+          "end": 50.96,
+          "word": "位,"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 51.26,
+      "end": 53.38,
+      "text": "等候御旨进驻异界。",
+      "avg_logprob": -0.108,
+      "no_speech_prob": 0.057,
+      "words": [
+        {
+          "start": 51.26,
+          "end": 51.42,
+          "word": "等"
+        },
+        {
+          "start": 51.42,
+          "end": 51.58,
+          "word": "候"
+        },
+        {
+          "start": 51.58,
+          "end": 51.84,
+          "word": "御"
+        },
+        {
+          "start": 51.84,
+          "end": 52.04,
+          "word": "旨"
+        },
+        {
+          "start": 52.04,
+          "end": 52.42,
+          "word": "进"
+        },
+        {
+          "start": 52.42,
+          "end": 52.56,
+          "word": "驻"
+        },
+        {
+          "start": 52.56,
+          "end": 52.88,
+          "word": "异"
+        },
+        {
+          "start": 52.88,
+          "end": 53.38,
+          "word": "界。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 59.02,
+      "end": 60.26,
+      "text": "初任天尊,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 59.02,
+          "end": 59.46,
+          "word": "初"
+        },
+        {
+          "start": 59.46,
+          "end": 59.62,
+          "word": "任"
+        },
+        {
+          "start": 59.62,
+          "end": 59.94,
+          "word": "天"
+        },
+        {
+          "start": 59.94,
+          "end": 60.26,
+          "word": "尊,"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 60.32,
+      "end": 61.92,
+      "text": "你该有些威仪。",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 60.32,
+          "end": 60.78,
+          "word": "你"
+        },
+        {
+          "start": 60.78,
+          "end": 60.9,
+          "word": "该"
+        },
+        {
+          "start": 60.9,
+          "end": 61.12,
+          "word": "有"
+        },
+        {
+          "start": 61.12,
+          "end": 61.22,
+          "word": "些"
+        },
+        {
+          "start": 61.22,
+          "end": 61.5,
+          "word": "威"
+        },
+        {
+          "start": 61.5,
+          "end": 61.92,
+          "word": "仪。"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 62.78,
+      "end": 63.88,
+      "text": "都没人给我送礼,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 62.78,
+          "end": 62.92,
+          "word": "都"
+        },
+        {
+          "start": 62.92,
+          "end": 63.02,
+          "word": "没"
+        },
+        {
+          "start": 63.02,
+          "end": 63.12,
+          "word": "人"
+        },
+        {
+          "start": 63.12,
+          "end": 63.38,
+          "word": "给我"
+        },
+        {
+          "start": 63.38,
+          "end": 63.56,
+          "word": "送"
+        },
+        {
+          "start": 63.56,
+          "end": 63.88,
+          "word": "礼,"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 64.38,
+      "end": 68.6,
+      "text": "可见不是真领导。",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 64.38,
+          "end": 64.54,
+          "word": "可"
+        },
+        {
+          "start": 64.54,
+          "end": 64.64,
+          "word": "见"
+        },
+        {
+          "start": 64.64,
+          "end": 64.88,
+          "word": "不是"
+        },
+        {
+          "start": 64.88,
+          "end": 65.04,
+          "word": "真"
+        },
+        {
+          "start": 65.04,
+          "end": 65.22,
+          "word": "领"
+        },
+        {
+          "start": 65.22,
+          "end": 68.6,
+          "word": "导。"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 73.3,
+      "end": 73.54,
+      "text": "灵文,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 73.3,
+          "end": 73.44,
+          "word": "灵"
+        },
+        {
+          "start": 73.44,
+          "end": 73.54,
+          "word": "文,"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 73.98,
+      "end": 74.98,
+      "text": "为什么还不出兵?",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 73.98,
+          "end": 74.3,
+          "word": "为什么"
+        },
+        {
+          "start": 74.3,
+          "end": 74.5,
+          "word": "还"
+        },
+        {
+          "start": 74.5,
+          "end": 74.58,
+          "word": "不"
+        },
+        {
+          "start": 74.58,
+          "end": 74.8,
+          "word": "出"
+        },
+        {
+          "start": 74.8,
+          "end": 74.98,
+          "word": "兵?"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 75.32,
+      "end": 76.04,
+      "text": "我们在等什么?",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 75.32,
+          "end": 75.46,
+          "word": "我们"
+        },
+        {
+          "start": 75.46,
+          "end": 75.64,
+          "word": "在"
+        },
+        {
+          "start": 75.64,
+          "end": 75.74,
+          "word": "等"
+        },
+        {
+          "start": 75.74,
+          "end": 76.04,
+          "word": "什么?"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 76.86,
+      "end": 77.74,
+      "text": "出兵之前,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 76.86,
+          "end": 77.08,
+          "word": "出"
+        },
+        {
+          "start": 77.08,
+          "end": 77.2,
+          "word": "兵"
+        },
+        {
+          "start": 77.2,
+          "end": 77.74,
+          "word": "之前,"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 78.48,
+      "end": 80.32,
+      "text": "要定好由谁调兵遣将,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 78.48,
+          "end": 78.64,
+          "word": "要"
+        },
+        {
+          "start": 78.64,
+          "end": 78.9,
+          "word": "定"
+        },
+        {
+          "start": 78.9,
+          "end": 79.04,
+          "word": "好"
+        },
+        {
+          "start": 79.04,
+          "end": 79.28,
+          "word": "由"
+        },
+        {
+          "start": 79.28,
+          "end": 79.42,
+          "word": "谁"
+        },
+        {
+          "start": 79.42,
+          "end": 79.62,
+          "word": "调"
+        },
+        {
+          "start": 79.62,
+          "end": 79.8,
+          "word": "兵"
+        },
+        {
+          "start": 79.8,
+          "end": 80.1,
+          "word": "遣"
+        },
+        {
+          "start": 80.1,
+          "end": 80.32,
+          "word": "将,"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 81.1,
+      "end": 82.34,
+      "text": "由谁统一指挥。",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 81.1,
+          "end": 81.32,
+          "word": "由"
+        },
+        {
+          "start": 81.32,
+          "end": 81.46,
+          "word": "谁"
+        },
+        {
+          "start": 81.46,
+          "end": 81.72,
+          "word": "统"
+        },
+        {
+          "start": 81.72,
+          "end": 81.84,
+          "word": "一"
+        },
+        {
+          "start": 81.84,
+          "end": 82.1,
+          "word": "指"
+        },
+        {
+          "start": 82.1,
+          "end": 82.34,
+          "word": "挥。"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 82.92,
+      "end": 83.36,
+      "text": "天尊,",
+      "avg_logprob": -0.183,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 82.92,
+          "end": 83.36,
+          "word": "天"
+        },
+        {
+          "start": 83.36,
+          "end": 83.36,
+          "word": "尊,"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 83.36,
+      "end": 84.98,
+      "text": "谁当老大,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 83.36,
+          "end": 83.96,
+          "word": "谁"
+        },
+        {
+          "start": 83.96,
+          "end": 84.14,
+          "word": "当"
+        },
+        {
+          "start": 84.14,
+          "end": 84.38,
+          "word": "老"
+        },
+        {
+          "start": 84.38,
+          "end": 84.98,
+          "word": "大,"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 85.14,
+      "end": 87.98,
+      "text": "难道比收复师弟还重要吗?",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 85.14,
+          "end": 85.2,
+          "word": "难"
+        },
+        {
+          "start": 85.2,
+          "end": 85.28,
+          "word": "道"
+        },
+        {
+          "start": 85.28,
+          "end": 85.46,
+          "word": "比"
+        },
+        {
+          "start": 85.46,
+          "end": 85.66,
+          "word": "收"
+        },
+        {
+          "start": 85.66,
+          "end": 85.76,
+          "word": "复"
+        },
+        {
+          "start": 85.76,
+          "end": 85.94,
+          "word": "师"
+        },
+        {
+          "start": 85.94,
+          "end": 86.04,
+          "word": "弟"
+        },
+        {
+          "start": 86.04,
+          "end": 86.24,
+          "word": "还"
+        },
+        {
+          "start": 86.24,
+          "end": 86.48,
+          "word": "重要"
+        },
+        {
+          "start": 86.48,
+          "end": 87.98,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 90.2,
+      "end": 91.96,
+      "text": "你现在的身份能想这个问题,",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 90.2,
+          "end": 90.28,
+          "word": "你"
+        },
+        {
+          "start": 90.28,
+          "end": 90.56,
+          "word": "现在"
+        },
+        {
+          "start": 90.56,
+          "end": 90.78,
+          "word": "的"
+        },
+        {
+          "start": 90.78,
+          "end": 90.9,
+          "word": "身"
+        },
+        {
+          "start": 90.9,
+          "end": 91.02,
+          "word": "份"
+        },
+        {
+          "start": 91.02,
+          "end": 91.2,
+          "word": "能"
+        },
+        {
+          "start": 91.2,
+          "end": 91.36,
+          "word": "想"
+        },
+        {
+          "start": 91.36,
+          "end": 91.6,
+          "word": "这个"
+        },
+        {
+          "start": 91.6,
+          "end": 91.96,
+          "word": "问题,"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 92.5,
+      "end": 93.2,
+      "text": "我不能想。",
+      "avg_logprob": -0.097,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 92.5,
+          "end": 92.7,
+          "word": "我不"
+        },
+        {
+          "start": 92.7,
+          "end": 92.96,
+          "word": "能"
+        },
+        {
+          "start": 92.96,
+          "end": 93.2,
+          "word": "想。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "running",
+  "done_frames": 1517,
+  "total_frames": 3487,
+  "percent": 43.5,
+  "elapsed_s": 1699.4,
+  "last_update": "2026-12-16 16:41:54",
+  "task_index": 33,
+  "task_total": 73,
+  "current": "O004 ep2 1456-1476",
+  "fps_eff": 0.89
+}
