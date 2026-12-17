@@ -1,0 +1,2901 @@
+parsed sentences: 108
+GPT2InferenceModel has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+>> Low-VRAM mode enabled (7.9 GB < 10 GB), long text will be split into chunks
+>> QwenEmotion not loaded (use_qwen_emo=False)
+>> GPT weights restored from: D:\Code\downloads\index-tts\checkpoints_25\gpt.pth
+>> semantic_codec weights restored from: D:\Code\downloads\index-tts\checkpoints_25\codec.pth
+>> semantic_codec weights restored cost:  0.8194934999992256
+cfm loaded
+length_regulator loaded
+>> s2mel weights restored from: D:\Code\downloads\index-tts\checkpoints_25\s2mel.pth
+>> campplus_model weights restored from: D:\Code\downloads\index-tts\checkpoints_25\hf_cache\campplus_cn_common.bin
+Loading config.json from local directory
+Loading weights from local directory
+Removing weight norm...
+>> bigvgan weights restored from: D:\Code\downloads\index-tts\checkpoints_25\hf_cache\bigvgan
+model loaded 14.2s (todo=108)
+Passing a tuple of `past_key_values` is deprecated and will be removed in Transformers v4.53.0. You should pass an instance of `Cache` instead, e.g. `past_key_values=DynamicCache.from_legacy_cache(past_key_values)`.
+>> starting inference...
+text after normalization: 头目拿枪顶着丈夫脑门
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  4%|▍         | 1/25 [00:00<00:04,  5.59it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 20.78it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 27.80it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 29.57it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 31.32it/s]
+ 92%|█████████▏| 23/25 [00:00<00:00, 29.30it/s]
+100%|██████████| 25/25 [00:00<00:00, 27.89it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 3.93 seconds
+>> s2mel_time: 0.91 seconds
+>> bigvgan_time: 0.27 seconds
+>> Total inference time: 21.59 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 10.4491
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N001.wav
+tts ok N001 21.6s 头目拿枪顶着丈夫脑门
+
+>> starting inference...
+text after normalization: 这个娇气的阔太太
+Use the specified emotion vector
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 26.10it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 29.34it/s]
+ 40%|████      | 10/25 [00:00<00:00, 27.14it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 28.39it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 28.66it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 29.05it/s]
+ 92%|█████████▏| 23/25 [00:00<00:00, 28.58it/s]
+100%|██████████| 25/25 [00:00<00:00, 28.62it/s]
+torch.Size([1, 39424])
+>> gpt_gen_time: 1.95 seconds
+>> s2mel_time: 0.89 seconds
+>> bigvgan_time: 0.15 seconds
+>> Total inference time: 2.99 seconds
+>> Generated audio length: 1.79 seconds
+>> RTF: 1.6745
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N002.wav
+tts ok N002 3.0s 这个娇气的阔太太
+>> starting inference...
+text after normalization: 竟从袖口里摸出一把手枪
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  4%|▍         | 1/25 [00:00<00:05,  4.38it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 12.51it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 14.59it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 15.24it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 16.67it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 16.44it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 17.88it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 18.41it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 18.69it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 19.20it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.99it/s]
+torch.Size([1, 51456])
+>> gpt_gen_time: 2.19 seconds
+>> s2mel_time: 1.48 seconds
+>> bigvgan_time: 0.15 seconds
+>> Total inference time: 3.88 seconds
+>> Generated audio length: 2.33 seconds
+>> RTF: 1.6643
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N003.wav
+tts ok N003 3.9s 竟从袖口里摸出一把手枪
+>> starting inference...
+text after normalization: 平时在家
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 24.83it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 18.41it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 17.61it/s]
+ 40%|████      | 10/25 [00:00<00:00, 16.93it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 16.71it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 16.57it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 16.40it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 16.32it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 16.18it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 16.14it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 15.99it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.71it/s]
+torch.Size([1, 26112])
+>> gpt_gen_time: 7.68 seconds
+>> s2mel_time: 1.51 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 9.42 seconds
+>> Generated audio length: 1.18 seconds
+>> RTF: 7.9522
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N004.wav
+tts ok N004 9.4s 平时在家
+>> starting inference...
+text after normalization: 她切颗草莓划破了手
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 28.29it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 20.09it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 15.99it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 15.24it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 14.43it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 14.39it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 13.95it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 13.20it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 12.75it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 15.55it/s]
+100%|██████████| 25/25 [00:01<00:00, 15.21it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 2.42 seconds
+>> s2mel_time: 1.65 seconds
+>> bigvgan_time: 2.04 seconds
+>> Total inference time: 6.12 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 2.9625
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N005.wav
+tts ok N005 6.1s 她切颗草莓划破了手
+>> starting inference...
+text after normalization: 丈夫把厨房的刀全撤了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 38.21it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 43.83it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 40.85it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 41.30it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 40.42it/s]
+100%|██████████| 25/25 [00:00<00:00, 41.21it/s]
+torch.Size([1, 44800])
+>> gpt_gen_time: 3.34 seconds
+>> s2mel_time: 0.62 seconds
+>> bigvgan_time: 0.09 seconds
+>> Total inference time: 4.05 seconds
+>> Generated audio length: 2.03 seconds
+>> RTF: 1.9951
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N006.wav
+tts ok N006 4.1s 丈夫把厨房的刀全撤了
+>> starting inference...
+text after normalization: 连切水果的厨子都换了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 33.82it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 37.03it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 37.68it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 38.00it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 38.13it/s]
+100%|██████████| 25/25 [00:00<00:00, 38.31it/s]
+torch.Size([1, 44032])
+>> gpt_gen_time: 6.25 seconds
+>> s2mel_time: 0.66 seconds
+>> bigvgan_time: 0.09 seconds
+>> Total inference time: 7.00 seconds
+>> Generated audio length: 2.00 seconds
+>> RTF: 3.5075
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N007.wav
+tts ok N007 7.0s 连切水果的厨子都换了
+>> starting inference...
+text after normalization: 全家人把她当瓷娃娃护着
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 40.36it/s]
+ 40%|████      | 10/25 [00:00<00:00, 43.44it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 41.75it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 40.94it/s]
+100%|██████████| 25/25 [00:00<00:00, 40.27it/s]
+100%|██████████| 25/25 [00:00<00:00, 40.87it/s]
+torch.Size([1, 46336])
+>> gpt_gen_time: 13.76 seconds
+>> s2mel_time: 0.62 seconds
+>> bigvgan_time: 0.08 seconds
+>> Total inference time: 14.48 seconds
+>> Generated audio length: 2.10 seconds
+>> RTF: 6.8900
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N008.wav
+tts ok N008 14.5s 全家人把她当瓷娃娃护着
+>> starting inference...
+text after normalization: 可寿宴这天
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 24.83it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 31.47it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 35.05it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 35.37it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 29.71it/s]
+ 92%|█████████▏| 23/25 [00:00<00:00, 28.83it/s]
+100%|██████████| 25/25 [00:00<00:00, 30.76it/s]
+torch.Size([1, 30464])
+>> gpt_gen_time: 11.59 seconds
+>> s2mel_time: 0.82 seconds
+>> bigvgan_time: 4.19 seconds
+>> Total inference time: 16.61 seconds
+>> Generated audio length: 1.38 seconds
+>> RTF: 12.0223
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N009.wav
+tts ok N009 16.6s 可寿宴这天
+
+>> starting inference...
+text after normalization: 一伙枪手闯进家门
+Use the specified emotion vector
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 43.02it/s]
+ 40%|████      | 10/25 [00:00<00:00, 36.33it/s]
+ 56%|█████▌    | 14/25 [00:03<00:03,  3.22it/s]
+ 72%|███████▏  | 18/25 [00:03<00:01,  4.75it/s]
+ 88%|████████▊ | 22/25 [00:03<00:00,  6.68it/s]
+100%|██████████| 25/25 [00:04<00:00,  4.12it/s]
+100%|██████████| 25/25 [00:04<00:00,  5.04it/s]
+torch.Size([1, 44032])
+>> gpt_gen_time: 6.75 seconds
+>> s2mel_time: 4.96 seconds
+>> bigvgan_time: 3.42 seconds
+>> Total inference time: 15.14 seconds
+>> Generated audio length: 2.00 seconds
+>> RTF: 7.5832
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N010.wav
+tts ok N010 15.2s 一伙枪手闯进家门
+>> starting inference...
+text after normalization: 丈夫把她死死护在怀里
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 32.39it/s]
+ 32%|███▏      | 8/25 [00:07<00:18,  1.08s/it]
+ 40%|████      | 10/25 [00:11<00:19,  1.33s/it]
+ 48%|████▊     | 12/25 [00:15<00:20,  1.55s/it]
+ 56%|█████▌    | 14/25 [00:19<00:18,  1.71s/it]
+ 64%|██████▍   | 16/25 [00:24<00:16,  1.87s/it]
+ 68%|██████▊   | 17/25 [00:30<00:20,  2.61s/it]
+ 84%|████████▍ | 21/25 [00:30<00:05,  1.34s/it]
+ 88%|████████▊ | 22/25 [00:30<00:03,  1.19s/it]
+ 92%|█████████▏| 23/25 [00:34<00:03,  1.71s/it]
+100%|██████████| 25/25 [00:34<00:00,  1.40s/it]
+torch.Size([1, 42496])
+>> gpt_gen_time: 14.21 seconds
+>> s2mel_time: 34.98 seconds
+>> bigvgan_time: 0.11 seconds
+>> Total inference time: 49.32 seconds
+>> Generated audio length: 1.93 seconds
+>> RTF: 25.5888
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N011.wav
+tts ok N011 49.3s 丈夫把她死死护在怀里
+>> starting inference...
+text after normalization: 她却从袖口掏出一把小手枪
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:08,  2.79it/s]
+ 12%|█▏        | 3/25 [00:03<00:30,  1.38s/it]
+ 16%|█▌        | 4/25 [00:03<00:20,  1.00it/s]
+ 20%|██        | 5/25 [00:04<00:15,  1.28it/s]
+ 24%|██▍       | 6/25 [00:04<00:11,  1.66it/s]
+ 28%|██▊       | 7/25 [00:07<00:25,  1.42s/it]
+ 32%|███▏      | 8/25 [00:07<00:18,  1.08s/it]
+ 40%|████      | 10/25 [00:08<00:10,  1.42it/s]
+ 44%|████▍     | 11/25 [00:11<00:17,  1.28s/it]
+ 60%|██████    | 15/25 [00:12<00:05,  1.69it/s]
+ 64%|██████▍   | 16/25 [00:15<00:09,  1.11s/it]
+ 76%|███████▌  | 19/25 [00:16<00:04,  1.40it/s]
+ 80%|████████  | 20/25 [00:16<00:03,  1.58it/s]
+ 84%|████████▍ | 21/25 [00:19<00:04,  1.14s/it]
+ 92%|█████████▏| 23/25 [00:20<00:01,  1.21it/s]
+ 96%|█████████▌| 24/25 [00:23<00:01,  1.39s/it]
+100%|██████████| 25/25 [00:23<00:00,  1.05it/s]
+torch.Size([1, 58880])
+>> gpt_gen_time: 14.22 seconds
+>> s2mel_time: 23.75 seconds
+>> bigvgan_time: 4.35 seconds
+>> Total inference time: 42.47 seconds
+>> Generated audio length: 2.67 seconds
+>> RTF: 15.9031
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N012.wav
+tts ok N012 42.5s 她却从袖口掏出一把小手枪
+>> starting inference...
+text after normalization: 只说了一句话
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:03<00:28,  1.30s/it]
+ 20%|██        | 5/25 [00:04<00:15,  1.31it/s]
+ 24%|██▍       | 6/25 [00:04<00:11,  1.66it/s]
+ 28%|██▊       | 7/25 [00:04<00:09,  1.99it/s]
+ 32%|███▏      | 8/25 [00:07<00:21,  1.24s/it]
+ 44%|████▍     | 11/25 [00:08<00:08,  1.62it/s]
+ 48%|████▊     | 12/25 [00:08<00:06,  1.87it/s]
+ 56%|█████▌    | 14/25 [00:08<00:04,  2.63it/s]
+ 60%|██████    | 15/25 [00:08<00:03,  2.84it/s]
+ 64%|██████▍   | 16/25 [00:11<00:08,  1.01it/s]
+ 72%|███████▏  | 18/25 [00:12<00:04,  1.52it/s]
+ 76%|███████▌  | 19/25 [00:12<00:03,  1.73it/s]
+ 84%|████████▍ | 21/25 [00:15<00:03,  1.09it/s]
+ 88%|████████▊ | 22/25 [00:15<00:02,  1.31it/s]
+ 96%|█████████▌| 24/25 [00:15<00:00,  1.87it/s]
+100%|██████████| 25/25 [00:16<00:00,  2.06it/s]
+100%|██████████| 25/25 [00:16<00:00,  1.54it/s]
+torch.Size([1, 30464])
+>> gpt_gen_time: 5.27 seconds
+>> s2mel_time: 16.29 seconds
+>> bigvgan_time: 3.13 seconds
+>> Total inference time: 24.80 seconds
+>> Generated audio length: 1.38 seconds
+>> RTF: 17.9493
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N013.wav
+tts ok N013 24.8s 只说了一句话
+>> starting inference...
+text after normalization: 他们是冲着北港来的
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  4%|▍         | 1/25 [00:00<00:06,  3.95it/s]
+  8%|▊         | 2/25 [00:03<00:43,  1.90s/it]
+ 12%|█▏        | 3/25 [00:03<00:25,  1.18s/it]
+ 20%|██        | 5/25 [00:04<00:13,  1.53it/s]
+ 24%|██▍       | 6/25 [00:07<00:25,  1.37s/it]
+ 28%|██▊       | 7/25 [00:07<00:18,  1.05s/it]
+ 36%|███▌      | 9/25 [00:07<00:10,  1.54it/s]
+ 40%|████      | 10/25 [00:08<00:07,  1.89it/s]
+ 44%|████▍     | 11/25 [00:08<00:05,  2.35it/s]
+ 52%|█████▏    | 13/25 [00:11<00:11,  1.07it/s]
+ 56%|█████▌    | 14/25 [00:11<00:08,  1.27it/s]
+ 60%|██████    | 15/25 [00:12<00:06,  1.45it/s]
+ 64%|██████▍   | 16/25 [00:15<00:11,  1.32s/it]
+ 72%|███████▏  | 18/25 [00:15<00:05,  1.18it/s]
+ 76%|███████▌  | 19/25 [00:15<00:04,  1.37it/s]
+ 84%|████████▍ | 21/25 [00:18<00:04,  1.01s/it]
+ 88%|████████▊ | 22/25 [00:19<00:02,  1.15it/s]
+ 92%|█████████▏| 23/25 [00:19<00:01,  1.34it/s]
+100%|██████████| 25/25 [00:22<00:00,  1.05s/it]
+100%|██████████| 25/25 [00:22<00:00,  1.11it/s]
+torch.Size([1, 38144])
+>> gpt_gen_time: 11.72 seconds
+>> s2mel_time: 22.55 seconds
+>> bigvgan_time: 0.68 seconds
+>> Total inference time: 34.96 seconds
+>> Generated audio length: 1.73 seconds
+>> RTF: 20.2119
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N014.wav
+tts ok N014 35.0s 他们是冲着北港来的
+>> starting inference...
+text after normalization: 那是陆家三代人的命脉
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 39.18it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 40.28it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 36.63it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 37.66it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 38.10it/s]
+100%|██████████| 25/25 [00:04<00:00,  5.37it/s]
+torch.Size([1, 42496])
+>> gpt_gen_time: 22.45 seconds
+>> s2mel_time: 4.66 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 27.25 seconds
+>> Generated audio length: 1.93 seconds
+>> RTF: 14.1369
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N015.wav
+tts ok N015 27.3s 那是陆家三代人的命脉
+>> starting inference...
+text after normalization: 他们放了话
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:03<00:38,  1.66s/it]
+ 16%|█▌        | 4/25 [00:03<00:16,  1.30it/s]
+ 28%|██▊       | 7/25 [00:03<00:06,  2.78it/s]
+ 40%|████      | 10/25 [00:03<00:03,  4.59it/s]
+ 52%|█████▏    | 13/25 [00:03<00:01,  6.77it/s]
+ 64%|██████▍   | 16/25 [00:04<00:00,  9.12it/s]
+ 80%|████████  | 20/25 [00:04<00:00, 12.59it/s]
+ 92%|█████████▏| 23/25 [00:04<00:00, 15.10it/s]
+100%|██████████| 25/25 [00:04<00:00,  5.70it/s]
+torch.Size([1, 25344])
+>> gpt_gen_time: 4.41 seconds
+>> s2mel_time: 4.43 seconds
+>> bigvgan_time: 2.61 seconds
+>> Total inference time: 11.44 seconds
+>> Generated audio length: 1.15 seconds
+>> RTF: 9.9571
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N016.wav
+tts ok N016 11.4s 他们放了话
+>> starting inference...
+text after normalization: 今晚十二点前交出北港
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 27.99it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 24.46it/s]
+ 40%|████      | 10/25 [00:00<00:00, 23.99it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 22.66it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 20.50it/s]
+ 76%|███████▌  | 19/25 [00:03<00:02,  2.80it/s]
+ 84%|████████▍ | 21/25 [00:03<00:01,  3.52it/s]
+100%|██████████| 25/25 [00:03<00:00,  5.46it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.41it/s]
+torch.Size([1, 47104])
+>> gpt_gen_time: 7.78 seconds
+>> s2mel_time: 3.91 seconds
+>> bigvgan_time: 0.09 seconds
+>> Total inference time: 11.81 seconds
+>> Generated audio length: 2.14 seconds
+>> RTF: 5.5304
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N017.wav
+tts ok N017 11.8s 今晚十二点前交出北港
+>> starting inference...
+text after normalization: 不然寿宴变丧宴
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:03<00:15,  1.33it/s]
+ 28%|██▊       | 7/25 [00:03<00:06,  2.62it/s]
+ 44%|████▍     | 11/25 [00:03<00:02,  4.77it/s]
+ 56%|█████▌    | 14/25 [00:03<00:01,  6.68it/s]
+ 68%|██████▊   | 17/25 [00:03<00:00,  8.83it/s]
+ 80%|████████  | 20/25 [00:03<00:00, 11.35it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00, 13.80it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.61it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 4.38 seconds
+>> s2mel_time: 3.79 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 8.28 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 4.9853
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N018.wav
+tts ok N018 8.3s 不然寿宴变丧宴
+>> starting inference...
+text after normalization: 可陆家第一件事
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 35.94it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 28.87it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 29.98it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 29.52it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 28.84it/s]
+ 88%|████████▊ | 22/25 [00:03<00:00,  3.09it/s]
+100%|██████████| 25/25 [00:03<00:00,  4.18it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.61it/s]
+torch.Size([1, 29696])
+>> gpt_gen_time: 7.14 seconds
+>> s2mel_time: 3.79 seconds
+>> bigvgan_time: 0.13 seconds
+>> Total inference time: 11.07 seconds
+>> Generated audio length: 1.35 seconds
+>> RTF: 8.2176
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N019.wav
+tts ok N019 11.1s 可陆家第一件事
+>> starting inference...
+text after normalization: 不是保生意
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 37.14it/s]
+ 32%|███▏      | 8/25 [00:03<00:08,  2.12it/s]
+ 48%|████▊     | 12/25 [00:03<00:03,  3.72it/s]
+ 60%|██████    | 15/25 [00:03<00:01,  5.21it/s]
+ 72%|███████▏  | 18/25 [00:03<00:00,  7.07it/s]
+ 84%|████████▍ | 21/25 [00:03<00:00,  9.28it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00, 11.61it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.58it/s]
+torch.Size([1, 29184])
+>> gpt_gen_time: 4.26 seconds
+>> s2mel_time: 3.81 seconds
+>> bigvgan_time: 0.12 seconds
+>> Total inference time: 8.20 seconds
+>> Generated audio length: 1.32 seconds
+>> RTF: 6.1927
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N020.wav
+tts ok N020 8.2s 不是保生意
+>> starting inference...
+text after normalization: 是连夜把她送走
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 41.21it/s]
+ 40%|████      | 10/25 [00:00<00:00, 38.64it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 40.26it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 39.49it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 38.87it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.12it/s]
+torch.Size([1, 34304])
+>> gpt_gen_time: 6.96 seconds
+>> s2mel_time: 3.52 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 10.58 seconds
+>> Generated audio length: 1.56 seconds
+>> RTF: 6.8005
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N021.wav
+tts ok N021 10.6s 是连夜把她送走
+>> starting inference...
+text after normalization: 丈夫挑了六个最信得过的保镖
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 24.48it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 25.88it/s]
+ 40%|████      | 10/25 [00:00<00:00, 23.15it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 26.27it/s]
+ 68%|██████▊   | 17/25 [00:03<00:02,  2.97it/s]
+ 80%|████████  | 20/25 [00:03<00:01,  4.15it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  5.64it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.72it/s]
+torch.Size([1, 51456])
+>> gpt_gen_time: 9.15 seconds
+>> s2mel_time: 3.73 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 13.01 seconds
+>> Generated audio length: 2.33 seconds
+>> RTF: 5.5771
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N022.wav
+tts ok N022 13.0s 丈夫挑了六个最信得过的保镖
+>> starting inference...
+text after normalization: 儿子把家里的船转到她名下
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:02<00:26,  1.16s/it]
+ 12%|█▏        | 3/25 [00:04<00:34,  1.58s/it]
+ 16%|█▌        | 4/25 [00:07<00:45,  2.18s/it]
+ 20%|██        | 5/25 [00:12<00:59,  2.96s/it]
+ 24%|██▍       | 6/25 [00:13<00:45,  2.41s/it]
+ 28%|██▊       | 7/25 [00:19<01:04,  3.58s/it]
+ 32%|███▏      | 8/25 [00:20<00:46,  2.74s/it]
+ 36%|███▌      | 9/25 [00:22<00:40,  2.51s/it]
+ 40%|████      | 10/25 [00:25<00:40,  2.68s/it]
+ 44%|████▍     | 11/25 [00:26<00:32,  2.34s/it]
+ 48%|████▊     | 12/25 [00:30<00:34,  2.65s/it]
+ 52%|█████▏    | 13/25 [00:32<00:29,  2.45s/it]
+ 56%|█████▌    | 14/25 [00:35<00:29,  2.72s/it]
+ 60%|██████    | 15/25 [00:38<00:26,  2.61s/it]
+ 64%|██████▍   | 16/25 [00:40<00:23,  2.56s/it]
+ 68%|██████▊   | 17/25 [00:43<00:20,  2.62s/it]
+ 72%|███████▏  | 18/25 [00:46<00:19,  2.86s/it]
+ 76%|███████▌  | 19/25 [00:50<00:18,  3.16s/it]
+ 80%|████████  | 20/25 [00:52<00:13,  2.66s/it]
+ 84%|████████▍ | 21/25 [00:53<00:09,  2.35s/it]
+ 88%|████████▊ | 22/25 [00:56<00:07,  2.63s/it]
+ 92%|█████████▏| 23/25 [00:59<00:05,  2.58s/it]
+ 96%|█████████▌| 24/25 [01:03<00:03,  3.14s/it]
+100%|██████████| 25/25 [01:05<00:00,  2.81s/it]
+100%|██████████| 25/25 [01:05<00:00,  2.63s/it]
+torch.Size([1, 49920])
+>> gpt_gen_time: 9.97 seconds
+>> s2mel_time: 65.90 seconds
+>> bigvgan_time: 3.95 seconds
+>> Total inference time: 80.24 seconds
+>> Generated audio length: 2.26 seconds
+>> RTF: 35.4432
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N023.wav
+tts ok N023 80.2s 儿子把家里的船转到她名下
+>> starting inference...
+text after normalization: 危险明明冲着陆家来
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:08,  2.60it/s]
+ 12%|█▏        | 3/25 [00:03<00:25,  1.16s/it]
+ 16%|█▌        | 4/25 [00:04<00:30,  1.46s/it]
+ 20%|██        | 5/25 [00:06<00:31,  1.57s/it]
+ 24%|██▍       | 6/25 [00:09<00:34,  1.84s/it]
+ 28%|██▊       | 7/25 [00:11<00:35,  1.99s/it]
+ 32%|███▏      | 8/25 [00:14<00:37,  2.22s/it]
+ 36%|███▌      | 9/25 [00:16<00:35,  2.20s/it]
+ 40%|████      | 10/25 [00:17<00:29,  1.98s/it]
+ 44%|████▍     | 11/25 [00:20<00:29,  2.10s/it]
+ 48%|████▊     | 12/25 [00:22<00:27,  2.10s/it]
+ 52%|█████▏    | 13/25 [00:23<00:23,  1.94s/it]
+ 56%|█████▌    | 14/25 [00:25<00:20,  1.84s/it]
+ 60%|██████    | 15/25 [00:27<00:19,  1.92s/it]
+ 64%|██████▍   | 16/25 [00:30<00:21,  2.37s/it]
+ 68%|██████▊   | 17/25 [00:32<00:17,  2.22s/it]
+ 72%|███████▏  | 18/25 [00:33<00:12,  1.85s/it]
+ 76%|███████▌  | 19/25 [00:36<00:12,  2.08s/it]
+ 80%|████████  | 20/25 [00:39<00:11,  2.32s/it]
+ 84%|████████▍ | 21/25 [00:40<00:08,  2.05s/it]
+ 88%|████████▊ | 22/25 [00:42<00:06,  2.06s/it]
+ 92%|█████████▏| 23/25 [00:45<00:04,  2.24s/it]
+ 96%|█████████▌| 24/25 [00:47<00:02,  2.20s/it]
+100%|██████████| 25/25 [00:47<00:00,  1.66s/it]
+100%|██████████| 25/25 [00:47<00:00,  1.92s/it]
+torch.Size([1, 40960])
+>> gpt_gen_time: 3.59 seconds
+>> s2mel_time: 48.01 seconds
+>> bigvgan_time: 0.25 seconds
+>> Total inference time: 51.95 seconds
+>> Generated audio length: 1.86 seconds
+>> RTF: 27.9650
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N024.wav
+tts ok N024 52.0s 危险明明冲着陆家来
+>> starting inference...
+text after normalization: 他们却把保镖好车退路
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 15.40it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.00it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.57it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.88it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.92it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.46it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.20it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.34it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  9.93it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.95it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.45it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.83it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.31it/s]
+torch.Size([1, 39424])
+>> gpt_gen_time: 1.27 seconds
+>> s2mel_time: 2.44 seconds
+>> bigvgan_time: 0.33 seconds
+>> Total inference time: 4.09 seconds
+>> Generated audio length: 1.79 seconds
+>> RTF: 2.2860
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N025.wav
+tts ok N025 4.1s 他们却把保镖好车退路
+>> starting inference...
+text after normalization: 全塞给了她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.15it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.12it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.40it/s]
+ 36%|███▌      | 9/25 [00:00<00:01,  9.94it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.86it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.75it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.60it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.05it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.77it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00,  9.37it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.44it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00, 10.20it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.89it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.39it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.29it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 1.00 seconds
+>> s2mel_time: 2.44 seconds
+>> bigvgan_time: 0.24 seconds
+>> Total inference time: 3.75 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 2.4645
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N026.wav
+tts ok N026 3.8s 全塞给了她
+>> starting inference...
+text after normalization: 她心里直嘀咕
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 15.30it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.57it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.97it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.53it/s]
+ 44%|████▍     | 11/25 [00:01<00:01, 10.27it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.36it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  9.94it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.73it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00,  8.82it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  8.85it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.56it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.64it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.50it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.47it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.07it/s]
+torch.Size([1, 35840])
+>> gpt_gen_time: 1.10 seconds
+>> s2mel_time: 2.49 seconds
+>> bigvgan_time: 0.31 seconds
+>> Total inference time: 3.98 seconds
+>> Generated audio length: 1.63 seconds
+>> RTF: 2.4480
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N027.wav
+tts ok N027 4.4s 她心里直嘀咕
+>> starting inference...
+text after normalization: 这家人是不是脑子不好
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.89it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.24it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.18it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.69it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.65it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.90it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.08it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00,  9.97it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  9.72it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.28it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.66it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.91it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.78it/s]
+torch.Size([1, 44032])
+>> gpt_gen_time: 1.32 seconds
+>> s2mel_time: 2.33 seconds
+>> bigvgan_time: 0.31 seconds
+>> Total inference time: 4.09 seconds
+>> Generated audio length: 2.00 seconds
+>> RTF: 2.0493
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N028.wav
+tts ok N028 4.1s 这家人是不是脑子不好
+>> starting inference...
+text after normalization: 可车刚开出不远
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 13.87it/s]
+ 20%|██        | 5/25 [00:00<00:01, 10.99it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.89it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.50it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.98it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.95it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.76it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.07it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00,  9.90it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  9.86it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.69it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.62it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.68it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.54it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.49it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.02it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 1.12 seconds
+>> s2mel_time: 2.50 seconds
+>> bigvgan_time: 0.25 seconds
+>> Total inference time: 3.94 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 2.3756
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N029.wav
+tts ok N029 4.1s 可车刚开出不远
+>> starting inference...
+text after normalization: 前车就炸了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.54it/s]
+ 20%|██        | 5/25 [00:00<00:01, 13.10it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 12.03it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.74it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.09it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.29it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.07it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.34it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.79it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.75it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.45it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.13it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.27it/s]
+torch.Size([1, 29696])
+>> gpt_gen_time: 0.95 seconds
+>> s2mel_time: 2.23 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 3.43 seconds
+>> Generated audio length: 1.35 seconds
+>> RTF: 2.5503
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N030.wav
+tts ok N030 3.4s 前车就炸了
+>> starting inference...
+text after normalization: 东面七个人西面五个人
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 15.21it/s]
+ 20%|██        | 5/25 [00:00<00:01, 10.97it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.27it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.11it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.94it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.84it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.53it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.22it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.18it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.30it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.53it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.58it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.36it/s]
+torch.Size([1, 41728])
+>> gpt_gen_time: 1.31 seconds
+>> s2mel_time: 2.42 seconds
+>> bigvgan_time: 0.30 seconds
+>> Total inference time: 4.13 seconds
+>> Generated audio length: 1.89 seconds
+>> RTF: 2.1819
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N031.wav
+tts ok N031 4.1s 东面七个人西面五个人
+>> starting inference...
+text after normalization: 全是装样子
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.99it/s]
+ 20%|██        | 5/25 [00:00<00:01, 14.88it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 13.51it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 12.64it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 12.32it/s]
+ 52%|█████▏    | 13/25 [00:01<00:00, 12.06it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.58it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.52it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 11.01it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 11.58it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 10.94it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.52it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.99it/s]
+torch.Size([1, 31232])
+>> gpt_gen_time: 0.94 seconds
+>> s2mel_time: 2.09 seconds
+>> bigvgan_time: 0.21 seconds
+>> Total inference time: 3.30 seconds
+>> Generated audio length: 1.42 seconds
+>> RTF: 2.3329
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N032.wav
+tts ok N032 3.3s 全是装样子
+>> starting inference...
+text after normalization: 不是要抓她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 19.91it/s]
+ 20%|██        | 5/25 [00:00<00:01, 14.01it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.92it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.73it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.07it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.20it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.40it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.77it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 11.46it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.94it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 11.16it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.96it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.47it/s]
+torch.Size([1, 26880])
+>> gpt_gen_time: 0.79 seconds
+>> s2mel_time: 2.19 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 3.20 seconds
+>> Generated audio length: 1.22 seconds
+>> RTF: 2.6274
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N033.wav
+tts ok N033 3.2s 不是要抓她
+>> starting inference...
+text after normalization: 是要逼丈夫
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 19.37it/s]
+ 20%|██        | 5/25 [00:00<00:01, 14.73it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 13.17it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 12.63it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.52it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.18it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.73it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.68it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.70it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.69it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 11.04it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.22it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.54it/s]
+torch.Size([1, 25344])
+>> gpt_gen_time: 0.74 seconds
+>> s2mel_time: 2.17 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 3.14 seconds
+>> Generated audio length: 1.15 seconds
+>> RTF: 2.7285
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N034.wav
+tts ok N034 3.1s 是要逼丈夫
+>> starting inference...
+text after normalization: 把最能打的保镖全派出来
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.00it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 12.78it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 11.76it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 11.34it/s]
+ 40%|████      | 10/25 [00:00<00:01, 10.99it/s]
+ 48%|████▊     | 12/25 [00:01<00:01, 10.98it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01, 10.53it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.67it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.93it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.88it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.92it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.12it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.61it/s]
+torch.Size([1, 47104])
+>> gpt_gen_time: 1.50 seconds
+>> s2mel_time: 2.36 seconds
+>> bigvgan_time: 0.31 seconds
+>> Total inference time: 4.29 seconds
+>> Generated audio length: 2.14 seconds
+>> RTF: 2.0088
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N035.wav
+tts ok N035 4.3s 把最能打的保镖全派出来
+>> starting inference...
+text after normalization: 她的路线对方一清二楚
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.10it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 12.73it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 10.46it/s]
+ 32%|███▏      | 8/25 [00:00<00:01,  9.64it/s]
+ 40%|████      | 10/25 [00:00<00:01, 10.01it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.69it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01, 10.48it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.86it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 11.03it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 10.72it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00, 10.14it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.01it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.40it/s]
+torch.Size([1, 46336])
+>> gpt_gen_time: 1.35 seconds
+>> s2mel_time: 2.41 seconds
+>> bigvgan_time: 0.32 seconds
+>> Total inference time: 4.21 seconds
+>> Generated audio length: 2.10 seconds
+>> RTF: 2.0057
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N036.wav
+tts ok N036 4.2s 她的路线对方一清二楚
+>> starting inference...
+text after normalization: 家里有人泄密
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.04it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.35it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.82it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.38it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.18it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.58it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 12.05it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.92it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 12.18it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 12.38it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 12.52it/s]
+100%|██████████| 25/25 [00:02<00:00, 12.56it/s]
+100%|██████████| 25/25 [00:02<00:00, 12.14it/s]
+torch.Size([1, 27648])
+>> gpt_gen_time: 0.91 seconds
+>> s2mel_time: 2.07 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 3.23 seconds
+>> Generated audio length: 1.25 seconds
+>> RTF: 2.5766
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N037.wav
+tts ok N037 3.2s 家里有人泄密
+>> starting inference...
+text after normalization: 她当场让司机掉头
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 57.12it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 31.16it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 22.00it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 19.75it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 18.08it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 17.17it/s]
+100%|██████████| 25/25 [00:01<00:00, 20.29it/s]
+torch.Size([1, 38144])
+>> gpt_gen_time: 1.10 seconds
+>> s2mel_time: 1.24 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 2.57 seconds
+>> Generated audio length: 1.73 seconds
+>> RTF: 1.4856
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N038.wav
+tts ok N038 2.6s 她当场让司机掉头
+>> starting inference...
+text after normalization: 回公馆
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 24.23it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 18.72it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 17.68it/s]
+ 40%|████      | 10/25 [00:00<00:00, 17.02it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 16.16it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 16.13it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 16.05it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 15.96it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 16.01it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 16.01it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 15.97it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.53it/s]
+torch.Size([1, 25344])
+>> gpt_gen_time: 1.47 seconds
+>> s2mel_time: 1.52 seconds
+>> bigvgan_time: 0.17 seconds
+>> Total inference time: 3.20 seconds
+>> Generated audio length: 1.15 seconds
+>> RTF: 2.7863
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N039.wav
+tts ok N039 3.2s 回公馆
+>> starting inference...
+text after normalization: 头目带了至少三十个枪手
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 22.05it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 16.87it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 15.92it/s]
+ 40%|████      | 10/25 [00:00<00:01, 14.85it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 14.64it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 14.49it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 14.78it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 14.62it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 14.55it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 14.48it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 14.41it/s]
+100%|██████████| 25/25 [00:01<00:00, 14.88it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 2.52 seconds
+>> s2mel_time: 1.69 seconds
+>> bigvgan_time: 0.20 seconds
+>> Total inference time: 4.48 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 2.1698
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N040.wav
+tts ok N040 4.5s 头目带了至少三十个枪手
+>> starting inference...
+text after normalization: 公馆里还埋了十二处炸药
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 22.02it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 15.55it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 14.97it/s]
+ 40%|████      | 10/25 [00:00<00:01, 14.26it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 14.20it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 13.84it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 13.92it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 13.99it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 13.70it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 13.81it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 13.57it/s]
+100%|██████████| 25/25 [00:01<00:00, 14.14it/s]
+torch.Size([1, 49152])
+>> gpt_gen_time: 2.66 seconds
+>> s2mel_time: 1.78 seconds
+>> bigvgan_time: 0.22 seconds
+>> Total inference time: 4.74 seconds
+>> Generated audio length: 2.23 seconds
+>> RTF: 2.1282
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N041.wav
+tts ok N041 4.7s 公馆里还埋了十二处炸药
+>> starting inference...
+text after normalization: 丈夫的爸被枪指着也不低头
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 21.92it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 16.17it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 14.76it/s]
+ 40%|████      | 10/25 [00:00<00:01, 14.50it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 14.37it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 13.81it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 13.96it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 13.93it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 13.65it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 13.77it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 13.49it/s]
+100%|██████████| 25/25 [00:01<00:00, 14.24it/s]
+torch.Size([1, 53760])
+>> gpt_gen_time: 2.86 seconds
+>> s2mel_time: 1.77 seconds
+>> bigvgan_time: 0.24 seconds
+>> Total inference time: 4.95 seconds
+>> Generated audio length: 2.44 seconds
+>> RTF: 2.0320
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N042.wav
+tts ok N042 5.0s 丈夫的爸被枪指着也不低头
+>> starting inference...
+text after normalization: 为了救老爷子
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 17.79it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 13.75it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 12.58it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 12.66it/s]
+ 40%|████      | 10/25 [00:00<00:01, 12.27it/s]
+ 48%|████▊     | 12/25 [00:00<00:01, 12.46it/s]
+ 56%|█████▌    | 14/25 [00:01<00:00, 11.53it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 11.49it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 11.86it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 11.51it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 11.47it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.96it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.89it/s]
+torch.Size([1, 29184])
+>> gpt_gen_time: 1.42 seconds
+>> s2mel_time: 2.11 seconds
+>> bigvgan_time: 0.23 seconds
+>> Total inference time: 3.79 seconds
+>> Generated audio length: 1.32 seconds
+>> RTF: 2.8648
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N043.wav
+tts ok N043 3.9s 为了救老爷子
+>> starting inference...
+text after normalization: 她明知是局还是走了进去
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.82it/s]
+ 20%|██        | 5/25 [00:00<00:01, 13.69it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.68it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.41it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.44it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.31it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.55it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.98it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.87it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  9.78it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00, 10.04it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.79it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.58it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.16it/s]
+torch.Size([1, 47872])
+>> gpt_gen_time: 1.40 seconds
+>> s2mel_time: 2.47 seconds
+>> bigvgan_time: 0.34 seconds
+>> Total inference time: 4.37 seconds
+>> Generated audio length: 2.17 seconds
+>> RTF: 2.0125
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N044.wav
+tts ok N044 4.4s 她明知是局还是走了进去
+>> starting inference...
+text after normalization: 头目以为她是软柿子
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 18.88it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.58it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.79it/s]
+ 36%|███▌      | 9/25 [00:00<00:01,  9.62it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.71it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.32it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.29it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  9.83it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.41it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.52it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  8.94it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  8.94it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.55it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.22it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.02it/s]
+torch.Size([1, 44800])
+>> gpt_gen_time: 1.36 seconds
+>> s2mel_time: 2.50 seconds
+>> bigvgan_time: 0.28 seconds
+>> Total inference time: 4.28 seconds
+>> Generated audio length: 2.03 seconds
+>> RTF: 2.1049
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N045.wav
+tts ok N045 4.3s 头目以为她是软柿子
+>> starting inference...
+text after normalization: 当着丈夫的面就要羞辱她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.87it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 13.02it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 11.35it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 11.44it/s]
+ 40%|████      | 10/25 [00:00<00:01, 11.06it/s]
+ 48%|████▊     | 12/25 [00:01<00:01, 10.66it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01, 10.36it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.92it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 10.40it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 11.01it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00, 10.67it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.44it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.82it/s]
+torch.Size([1, 47872])
+>> gpt_gen_time: 1.42 seconds
+>> s2mel_time: 2.32 seconds
+>> bigvgan_time: 0.36 seconds
+>> Total inference time: 4.26 seconds
+>> Generated audio length: 2.17 seconds
+>> RTF: 1.9606
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N046.wav
+tts ok N046 4.3s 当着丈夫的面就要羞辱她
+>> starting inference...
+text after normalization: 可那头目刚碰到她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 17.24it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 11.15it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 10.92it/s]
+ 32%|███▏      | 8/25 [00:00<00:01,  9.56it/s]
+ 40%|████      | 10/25 [00:00<00:01,  9.40it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.33it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  8.51it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  8.63it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  8.20it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  8.14it/s]
+ 64%|██████▍   | 16/25 [00:01<00:01,  8.40it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.03it/s]
+ 76%|███████▌  | 19/25 [00:02<00:00,  9.06it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  9.07it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.08it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  8.43it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  8.61it/s]
+100%|██████████| 25/25 [00:02<00:00,  8.85it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.12it/s]
+torch.Size([1, 42496])
+>> gpt_gen_time: 1.30 seconds
+>> s2mel_time: 2.75 seconds
+>> bigvgan_time: 0.34 seconds
+>> Total inference time: 4.49 seconds
+>> Generated audio length: 1.93 seconds
+>> RTF: 2.3301
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N047.wav
+tts ok N047 4.5s 可那头目刚碰到她
+>> starting inference...
+text after normalization: 他手里那把枪本来就是她的
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 17.62it/s]
+ 16%|█▌        | 4/25 [00:00<00:02,  9.41it/s]
+ 24%|██▍       | 6/25 [00:00<00:02,  7.99it/s]
+ 28%|██▊       | 7/25 [00:00<00:02,  7.49it/s]
+ 32%|███▏      | 8/25 [00:00<00:02,  7.61it/s]
+ 36%|███▌      | 9/25 [00:01<00:02,  7.44it/s]
+ 40%|████      | 10/25 [00:01<00:01,  7.60it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  7.73it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  7.50it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  7.37it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  7.50it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  7.44it/s]
+ 64%|██████▍   | 16/25 [00:02<00:01,  7.09it/s]
+ 68%|██████▊   | 17/25 [00:02<00:01,  6.86it/s]
+ 72%|███████▏  | 18/25 [00:02<00:01,  6.95it/s]
+ 76%|███████▌  | 19/25 [00:02<00:00,  7.02it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  7.03it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  7.31it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  7.25it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  6.76it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00,  6.87it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.95it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.43it/s]
+torch.Size([1, 50688])
+>> gpt_gen_time: 1.52 seconds
+>> s2mel_time: 3.37 seconds
+>> bigvgan_time: 0.41 seconds
+>> Total inference time: 5.47 seconds
+>> Generated audio length: 2.30 seconds
+>> RTF: 2.3804
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N048.wav
+tts ok N048 5.5s 他手里那把枪本来就是她的
+>> starting inference...
+text after normalization: 她三两下拆成零件
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 17.51it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 11.97it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 10.94it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 10.24it/s]
+ 40%|████      | 10/25 [00:00<00:01,  9.77it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.56it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.91it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.91it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.92it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 10.34it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.72it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.76it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.12it/s]
+torch.Size([1, 37376])
+>> gpt_gen_time: 1.12 seconds
+>> s2mel_time: 2.48 seconds
+>> bigvgan_time: 0.26 seconds
+>> Total inference time: 3.93 seconds
+>> Generated audio length: 1.70 seconds
+>> RTF: 2.3205
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N049.wav
+tts ok N049 4.0s 她三两下拆成零件
+>> starting inference...
+text after normalization: 再摔翻他一枪送他上路
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.89it/s]
+ 16%|█▌        | 4/25 [00:00<00:02,  9.57it/s]
+ 24%|██▍       | 6/25 [00:00<00:02,  7.63it/s]
+ 28%|██▊       | 7/25 [00:00<00:02,  7.67it/s]
+ 32%|███▏      | 8/25 [00:01<00:02,  6.91it/s]
+ 36%|███▌      | 9/25 [00:01<00:02,  7.37it/s]
+ 40%|████      | 10/25 [00:01<00:01,  7.52it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  7.18it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  7.19it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  7.15it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  7.11it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  7.15it/s]
+ 64%|██████▍   | 16/25 [00:02<00:01,  7.64it/s]
+ 68%|██████▊   | 17/25 [00:02<00:01,  7.23it/s]
+ 72%|███████▏  | 18/25 [00:02<00:00,  7.20it/s]
+ 76%|███████▌  | 19/25 [00:02<00:00,  6.94it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  7.19it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  6.97it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  7.53it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  7.38it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00,  7.08it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.35it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.46it/s]
+torch.Size([1, 49920])
+>> gpt_gen_time: 1.54 seconds
+>> s2mel_time: 3.36 seconds
+>> bigvgan_time: 0.42 seconds
+>> Total inference time: 5.49 seconds
+>> Generated audio length: 2.26 seconds
+>> RTF: 2.4242
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N050.wav
+tts ok N050 5.5s 再摔翻他一枪送他上路
+>> starting inference...
+text after normalization: 剩下的打手急了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.36it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 11.55it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 10.74it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 11.02it/s]
+ 40%|████      | 10/25 [00:00<00:01, 10.54it/s]
+ 48%|████▊     | 12/25 [00:01<00:01, 10.11it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.75it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.80it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.99it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 10.24it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.85it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.87it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.53it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.15it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 1.02 seconds
+>> s2mel_time: 2.47 seconds
+>> bigvgan_time: 0.25 seconds
+>> Total inference time: 3.81 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 2.5062
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N051.wav
+tts ok N051 3.8s 剩下的打手急了
+>> starting inference...
+text after normalization: 连手雷都掏出来了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.55it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.53it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.18it/s]
+ 36%|███▌      | 9/25 [00:00<00:01,  9.49it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.87it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.84it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.70it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.01it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.99it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00,  9.78it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00, 10.12it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.27it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.13it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.23it/s]
+torch.Size([1, 35072])
+>> gpt_gen_time: 1.00 seconds
+>> s2mel_time: 2.45 seconds
+>> bigvgan_time: 0.26 seconds
+>> Total inference time: 3.81 seconds
+>> Generated audio length: 1.59 seconds
+>> RTF: 2.3950
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N052.wav
+tts ok N052 3.8s 连手雷都掏出来了
+>> starting inference...
+text after normalization: 她却只喊了一声
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 15.10it/s]
+ 20%|██        | 5/25 [00:00<00:01, 11.99it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.93it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.56it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.58it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.59it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.37it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.15it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.06it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.01it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.48it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.85it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.70it/s]
+torch.Size([1, 34304])
+>> gpt_gen_time: 1.04 seconds
+>> s2mel_time: 2.34 seconds
+>> bigvgan_time: 0.24 seconds
+>> Total inference time: 3.69 seconds
+>> Generated audio length: 1.56 seconds
+>> RTF: 2.3718
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N053.wav
+tts ok N053 3.7s 她却只喊了一声
+>> starting inference...
+text after normalization: 断电
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 20.63it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 19.91it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 19.33it/s]
+ 40%|████      | 10/25 [00:00<00:00, 17.24it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 16.15it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 16.79it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 18.01it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 16.38it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 16.93it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 16.65it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.42it/s]
+100%|██████████| 25/25 [00:01<00:00, 17.16it/s]
+torch.Size([1, 14848])
+>> gpt_gen_time: 0.47 seconds
+>> s2mel_time: 1.47 seconds
+>> bigvgan_time: 0.11 seconds
+>> Total inference time: 2.06 seconds
+>> Generated audio length: 0.67 seconds
+>> RTF: 3.0645
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N054.wav
+tts ok N054 2.1s 断电
+>> starting inference...
+text after normalization: 灯一黑
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.67it/s]
+ 20%|██        | 5/25 [00:00<00:01, 14.61it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 15.31it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 13.90it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 13.34it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 12.41it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 12.94it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 13.35it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 12.39it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 12.52it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 13.38it/s]
+100%|██████████| 25/25 [00:01<00:00, 13.25it/s]
+100%|██████████| 25/25 [00:01<00:00, 13.38it/s]
+torch.Size([1, 19968])
+>> gpt_gen_time: 0.66 seconds
+>> s2mel_time: 1.88 seconds
+>> bigvgan_time: 0.16 seconds
+>> Total inference time: 2.72 seconds
+>> Generated audio length: 0.91 seconds
+>> RTF: 3.0052
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N055.wav
+tts ok N055 2.8s 灯一黑
+>> starting inference...
+text after normalization: 她和丈夫儿子反打了回去
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 16.49it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 12.42it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 11.52it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 10.87it/s]
+ 40%|████      | 10/25 [00:00<00:01, 10.79it/s]
+ 48%|████▊     | 12/25 [00:01<00:01, 10.45it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01, 10.03it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.24it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.62it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.50it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.58it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.87it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.28it/s]
+torch.Size([1, 44032])
+>> gpt_gen_time: 1.32 seconds
+>> s2mel_time: 2.44 seconds
+>> bigvgan_time: 0.31 seconds
+>> Total inference time: 4.20 seconds
+>> Generated audio length: 2.00 seconds
+>> RTF: 2.1033
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N056.wav
+tts ok N056 4.2s 她和丈夫儿子反打了回去
+>> starting inference...
+text after normalization: 一个打手喊破了她的老底
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.34it/s]
+ 20%|██        | 5/25 [00:00<00:01, 13.31it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 12.21it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.89it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.86it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.51it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.53it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.51it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.06it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.19it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.88it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.08it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.73it/s]
+torch.Size([1, 47872])
+>> gpt_gen_time: 1.39 seconds
+>> s2mel_time: 2.34 seconds
+>> bigvgan_time: 0.32 seconds
+>> Total inference time: 4.20 seconds
+>> Generated audio length: 2.17 seconds
+>> RTF: 1.9333
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N057.wav
+tts ok N057 4.2s 一个打手喊破了她的老底
+>> starting inference...
+text after normalization: 黑月就是她以前卖命的组织
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.24it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.42it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.77it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.13it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.35it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.17it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.08it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.22it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.11it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.62it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.88it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.78it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.35it/s]
+torch.Size([1, 46336])
+>> gpt_gen_time: 1.33 seconds
+>> s2mel_time: 2.42 seconds
+>> bigvgan_time: 0.36 seconds
+>> Total inference time: 4.24 seconds
+>> Generated audio length: 2.10 seconds
+>> RTF: 2.0155
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N058.wav
+tts ok N058 4.2s 黑月就是她以前卖命的组织
+>> starting inference...
+text after normalization: 这个碰不得的阔太太
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.94it/s]
+ 20%|██        | 5/25 [00:00<00:01, 13.20it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.23it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.71it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.38it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.45it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.02it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.25it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.86it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.70it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.87it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.16it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.98it/s]
+torch.Size([1, 40960])
+>> gpt_gen_time: 1.26 seconds
+>> s2mel_time: 2.28 seconds
+>> bigvgan_time: 0.29 seconds
+>> Total inference time: 3.92 seconds
+>> Generated audio length: 1.86 seconds
+>> RTF: 2.1090
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N059.wav
+tts ok N059 3.9s 这个碰不得的阔太太
+>> starting inference...
+text after normalization: 竟是黑月以前的头号杀手
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.32it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 12.89it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 10.45it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 10.21it/s]
+ 40%|████      | 10/25 [00:00<00:01,  9.58it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.92it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.89it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.87it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.45it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.74it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.43it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.13it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.35it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.84it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 1.34 seconds
+>> s2mel_time: 2.55 seconds
+>> bigvgan_time: 0.30 seconds
+>> Total inference time: 4.31 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 2.0866
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N060.wav
+tts ok N060 4.3s 竟是黑月以前的头号杀手
+>> starting inference...
+text after normalization: 杀过的人比满屋子枪手都多
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 12.60it/s]
+ 16%|█▌        | 4/25 [00:00<00:02,  8.63it/s]
+ 20%|██        | 5/25 [00:00<00:02,  7.59it/s]
+ 24%|██▍       | 6/25 [00:00<00:02,  7.22it/s]
+ 28%|██▊       | 7/25 [00:00<00:02,  6.71it/s]
+ 32%|███▏      | 8/25 [00:01<00:02,  6.83it/s]
+ 36%|███▌      | 9/25 [00:01<00:02,  6.92it/s]
+ 40%|████      | 10/25 [00:01<00:02,  6.77it/s]
+ 44%|████▍     | 11/25 [00:01<00:02,  6.66it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  7.22it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  7.72it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  7.04it/s]
+ 60%|██████    | 15/25 [00:02<00:01,  7.07it/s]
+ 64%|██████▍   | 16/25 [00:02<00:01,  6.89it/s]
+ 68%|██████▊   | 17/25 [00:02<00:01,  7.38it/s]
+ 72%|███████▏  | 18/25 [00:02<00:00,  7.07it/s]
+ 76%|███████▌  | 19/25 [00:02<00:00,  7.33it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  7.51it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  7.42it/s]
+ 88%|████████▊ | 22/25 [00:03<00:00,  7.06it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  7.10it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00,  7.36it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.53it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.31it/s]
+torch.Size([1, 49920])
+>> gpt_gen_time: 1.46 seconds
+>> s2mel_time: 3.43 seconds
+>> bigvgan_time: 0.40 seconds
+>> Total inference time: 5.45 seconds
+>> Generated audio length: 2.26 seconds
+>> RTF: 2.4057
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N061.wav
+tts ok N061 5.5s 杀过的人比满屋子枪手都多
+>> starting inference...
+text after normalization: 黑月找了她三年
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 15.56it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.07it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.10it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.01it/s]
+ 44%|████▍     | 11/25 [00:01<00:01, 10.25it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.85it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  9.46it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.54it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 10.20it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 10.34it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00, 10.20it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.33it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.31it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 1.14 seconds
+>> s2mel_time: 2.43 seconds
+>> bigvgan_time: 0.25 seconds
+>> Total inference time: 3.89 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 2.3407
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N062.wav
+tts ok N062 3.9s 黑月找了她三年
+>> starting inference...
+text after normalization: 抢北港是假
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 13.98it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.18it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.81it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.09it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  9.69it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  9.60it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.51it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  9.91it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00,  9.69it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 10.32it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 10.19it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.62it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.53it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  9.44it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.36it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.97it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 1.05 seconds
+>> s2mel_time: 2.52 seconds
+>> bigvgan_time: 0.28 seconds
+>> Total inference time: 3.94 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 2.5894
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N063.wav
+tts ok N063 3.9s 抢北港是假
+>> starting inference...
+text after normalization: 逼她现身才是真
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 14.83it/s]
+ 20%|██        | 5/25 [00:00<00:01, 11.81it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.60it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.26it/s]
+ 44%|████▍     | 11/25 [00:01<00:01, 10.70it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.90it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.41it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.20it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.13it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  9.29it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  9.97it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.13it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.32it/s]
+torch.Size([1, 40960])
+>> gpt_gen_time: 1.19 seconds
+>> s2mel_time: 2.43 seconds
+>> bigvgan_time: 0.30 seconds
+>> Total inference time: 4.01 seconds
+>> Generated audio length: 1.86 seconds
+>> RTF: 2.1596
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N064.wav
+tts ok N064 4.0s 逼她现身才是真
+>> starting inference...
+text after normalization: 可他们不知道她最护这个家
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 13.60it/s]
+ 16%|█▌        | 4/25 [00:00<00:02,  8.18it/s]
+ 20%|██        | 5/25 [00:00<00:02,  8.43it/s]
+ 24%|██▍       | 6/25 [00:00<00:02,  8.06it/s]
+ 28%|██▊       | 7/25 [00:00<00:02,  8.04it/s]
+ 32%|███▏      | 8/25 [00:00<00:02,  7.48it/s]
+ 36%|███▌      | 9/25 [00:01<00:02,  7.91it/s]
+ 40%|████      | 10/25 [00:01<00:01,  8.29it/s]
+ 44%|████▍     | 11/25 [00:01<00:01,  8.48it/s]
+ 48%|████▊     | 12/25 [00:01<00:01,  7.52it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  7.61it/s]
+ 56%|█████▌    | 14/25 [00:01<00:01,  7.75it/s]
+ 60%|██████    | 15/25 [00:01<00:01,  7.84it/s]
+ 64%|██████▍   | 16/25 [00:01<00:01,  7.87it/s]
+ 68%|██████▊   | 17/25 [00:02<00:00,  8.21it/s]
+ 72%|███████▏  | 18/25 [00:02<00:00,  7.89it/s]
+ 76%|███████▌  | 19/25 [00:02<00:00,  8.20it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  8.10it/s]
+ 84%|████████▍ | 21/25 [00:02<00:00,  8.10it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  8.37it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00,  7.45it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  7.67it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.48it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.97it/s]
+torch.Size([1, 50688])
+>> gpt_gen_time: 1.43 seconds
+>> s2mel_time: 3.14 seconds
+>> bigvgan_time: 0.41 seconds
+>> Total inference time: 5.15 seconds
+>> Generated audio length: 2.30 seconds
+>> RTF: 2.2387
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N065.wav
+tts ok N065 5.2s 可他们不知道她最护这个家
+>> starting inference...
+text after normalization: 耳机里传来一个男人的声音
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.32it/s]
+ 20%|██        | 5/25 [00:00<00:01, 11.84it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.37it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.47it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.53it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 10.95it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.54it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 10.58it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.58it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00,  9.96it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.16it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.27it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.78it/s]
+torch.Size([1, 44800])
+>> gpt_gen_time: 1.32 seconds
+>> s2mel_time: 2.33 seconds
+>> bigvgan_time: 0.28 seconds
+>> Total inference time: 4.05 seconds
+>> Generated audio length: 2.03 seconds
+>> RTF: 1.9909
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N066.wav
+tts ok N066 4.0s 耳机里传来一个男人的声音
+>> starting inference...
+text after normalization: 说话的是她当年的搭档
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 16.52it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.88it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 10.70it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 10.69it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.92it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01,  9.82it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 10.09it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00,  9.76it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00,  9.41it/s]
+ 80%|████████  | 20/25 [00:01<00:00,  9.79it/s]
+ 88%|████████▊ | 22/25 [00:02<00:00,  9.84it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 10.31it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.36it/s]
+torch.Size([1, 47104])
+>> gpt_gen_time: 1.42 seconds
+>> s2mel_time: 2.42 seconds
+>> bigvgan_time: 0.28 seconds
+>> Total inference time: 4.31 seconds
+>> Generated audio length: 2.14 seconds
+>> RTF: 2.0168
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N067.wav
+tts ok N067 4.3s 说话的是她当年的搭档
+>> starting inference...
+text after normalization: 敢动我的家人
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.95it/s]
+ 20%|██        | 5/25 [00:00<00:01, 13.52it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 12.03it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.80it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 11.93it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.54it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.25it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.01it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 11.58it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.97it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 11.15it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.31it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.64it/s]
+torch.Size([1, 29184])
+>> gpt_gen_time: 0.90 seconds
+>> s2mel_time: 2.16 seconds
+>> bigvgan_time: 0.22 seconds
+>> Total inference time: 3.33 seconds
+>> Generated audio length: 1.32 seconds
+>> RTF: 2.5142
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N068.wav
+tts ok N068 3.3s 敢动我的家人
+>> starting inference...
+text after normalization: 我就再灭黑月一次
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 17.77it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.16it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 11.43it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 11.22it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 10.69it/s]
+ 52%|█████▏    | 13/25 [00:01<00:01, 11.72it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.38it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.18it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 10.97it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 10.58it/s]
+ 92%|█████████▏| 23/25 [00:02<00:00, 10.61it/s]
+100%|██████████| 25/25 [00:02<00:00, 10.69it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.16it/s]
+torch.Size([1, 37376])
+>> gpt_gen_time: 1.40 seconds
+>> s2mel_time: 2.25 seconds
+>> bigvgan_time: 0.25 seconds
+>> Total inference time: 3.98 seconds
+>> Generated audio length: 1.70 seconds
+>> RTF: 2.3454
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N069.wav
+tts ok N069 4.0s 我就再灭黑月一次
+>> starting inference...
+text after normalization: 然后把全家叫到一起
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.46it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 14.40it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 13.23it/s]
+ 32%|███▏      | 8/25 [00:00<00:01, 11.68it/s]
+ 40%|████      | 10/25 [00:00<00:01, 10.96it/s]
+ 48%|████▊     | 12/25 [00:01<00:01, 10.85it/s]
+ 56%|█████▌    | 14/25 [00:01<00:00, 11.37it/s]
+ 64%|██████▍   | 16/25 [00:01<00:00, 10.90it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 10.59it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 11.11it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 11.57it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 11.40it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.46it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 1.58 seconds
+>> s2mel_time: 2.19 seconds
+>> bigvgan_time: 0.28 seconds
+>> Total inference time: 4.17 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 2.0187
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N070.wav
+tts ok N070 4.2s 然后把全家叫到一起
+>> starting inference...
+text after normalization: 藏了多年的身份她不装了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 25.89it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 27.62it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 24.02it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 23.28it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 20.73it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 19.51it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 19.33it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 19.79it/s]
+100%|██████████| 25/25 [00:01<00:00, 20.91it/s]
+torch.Size([1, 48640])
+>> gpt_gen_time: 6.87 seconds
+>> s2mel_time: 1.21 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 8.31 seconds
+>> Generated audio length: 2.21 seconds
+>> RTF: 3.7683
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N071.wav
+tts ok N071 8.3s 藏了多年的身份她不装了
+>> starting inference...
+text after normalization: 她从小被黑月带走
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 28.63it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 23.53it/s]
+ 40%|████      | 10/25 [00:00<00:00, 22.91it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 22.41it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 23.04it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 23.61it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 24.82it/s]
+100%|██████████| 25/25 [00:01<00:00, 24.12it/s]
+100%|██████████| 25/25 [00:01<00:00, 23.88it/s]
+torch.Size([1, 38144])
+>> gpt_gen_time: 1.62 seconds
+>> s2mel_time: 1.06 seconds
+>> bigvgan_time: 0.13 seconds
+>> Total inference time: 2.85 seconds
+>> Generated audio length: 1.73 seconds
+>> RTF: 1.6484
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N072.wav
+tts ok N072 2.9s 她从小被黑月带走
+>> starting inference...
+text after normalization: 说是给口饭吃
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 32.50it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 27.74it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 26.28it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 25.22it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 22.04it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 22.77it/s]
+ 92%|█████████▏| 23/25 [00:00<00:00, 23.25it/s]
+100%|██████████| 25/25 [00:01<00:00, 23.99it/s]
+torch.Size([1, 29184])
+>> gpt_gen_time: 1.32 seconds
+>> s2mel_time: 1.05 seconds
+>> bigvgan_time: 0.11 seconds
+>> Total inference time: 2.51 seconds
+>> Generated audio length: 1.32 seconds
+>> RTF: 1.8937
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N073.wav
+tts ok N073 2.6s 说是给口饭吃
+>> starting inference...
+text after normalization: 后来才知道这饭不能白吃
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 20.17it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 19.55it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 18.71it/s]
+ 40%|████      | 10/25 [00:00<00:00, 18.17it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 18.12it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 21.49it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 21.01it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 20.58it/s]
+100%|██████████| 25/25 [00:01<00:00, 20.08it/s]
+100%|██████████| 25/25 [00:01<00:00, 19.92it/s]
+torch.Size([1, 48640])
+>> gpt_gen_time: 2.14 seconds
+>> s2mel_time: 1.27 seconds
+>> bigvgan_time: 0.16 seconds
+>> Total inference time: 3.63 seconds
+>> Generated audio length: 2.21 seconds
+>> RTF: 1.6467
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N074.wav
+tts ok N074 3.6s 后来才知道这饭不能白吃
+>> starting inference...
+text after normalization: 第一次出任务她才十二岁
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 28.83it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 20.40it/s]
+ 40%|████      | 10/25 [00:00<00:00, 20.12it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 19.95it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 22.15it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 21.21it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 21.76it/s]
+100%|██████████| 25/25 [00:01<00:00, 20.31it/s]
+100%|██████████| 25/25 [00:01<00:00, 20.98it/s]
+torch.Size([1, 42496])
+>> gpt_gen_time: 1.72 seconds
+>> s2mel_time: 1.20 seconds
+>> bigvgan_time: 0.14 seconds
+>> Total inference time: 3.10 seconds
+>> Generated audio length: 1.93 seconds
+>> RTF: 1.6068
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N075.wav
+tts ok N075 3.1s 第一次出任务她才十二岁
+>> starting inference...
+text after normalization: 身上十七处枪伤三十二处刀伤
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 27.73it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 20.67it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 19.26it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 18.65it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 17.89it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 16.55it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 16.37it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 16.15it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 13.70it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 14.21it/s]
+100%|██████████| 25/25 [00:01<00:00, 14.68it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.32it/s]
+torch.Size([1, 59648])
+>> gpt_gen_time: 2.11 seconds
+>> s2mel_time: 1.54 seconds
+>> bigvgan_time: 0.23 seconds
+>> Total inference time: 3.88 seconds
+>> Generated audio length: 2.71 seconds
+>> RTF: 1.4346
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N076.wav
+tts ok N076 3.9s 身上十七处枪伤三十二处刀伤
+>> starting inference...
+text after normalization: 后来她发现
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 18.70it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 19.04it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 17.94it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 19.43it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 18.83it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 19.01it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 18.72it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 18.46it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 17.87it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 18.10it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00,  5.67it/s]
+100%|██████████| 25/25 [00:02<00:00, 11.69it/s]
+torch.Size([1, 30464])
+>> gpt_gen_time: 1.25 seconds
+>> s2mel_time: 2.15 seconds
+>> bigvgan_time: 0.05 seconds
+>> Total inference time: 3.47 seconds
+>> Generated audio length: 1.38 seconds
+>> RTF: 2.5092
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N077.wav
+tts ok N077 3.5s 后来她发现
+>> starting inference...
+text after normalization: 黑月还在绑孩子
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 12.29it/s]
+ 20%|██        | 5/25 [00:00<00:01, 12.40it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 12.68it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 12.48it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 13.61it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 13.58it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.75it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 13.98it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 14.10it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 14.12it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 14.60it/s]
+100%|██████████| 25/25 [00:01<00:00, 13.52it/s]
+torch.Size([1, 34304])
+>> gpt_gen_time: 1.76 seconds
+>> s2mel_time: 1.86 seconds
+>> bigvgan_time: 0.16 seconds
+>> Total inference time: 3.82 seconds
+>> Generated audio length: 1.56 seconds
+>> RTF: 2.4529
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N078.wav
+tts ok N078 3.8s 黑月还在绑孩子
+>> starting inference...
+text after normalization: 她跟黑月翻了脸
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 13.51it/s]
+ 20%|██        | 5/25 [00:00<00:01, 16.62it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 14.72it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 12.12it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 13.76it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 13.00it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.42it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 12.97it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 12.60it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 12.18it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 13.24it/s]
+100%|██████████| 25/25 [00:01<00:00, 13.17it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 1.09 seconds
+>> s2mel_time: 1.91 seconds
+>> bigvgan_time: 0.26 seconds
+>> Total inference time: 3.27 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 2.1473
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N079.wav
+tts ok N079 3.3s 她跟黑月翻了脸
+>> starting inference...
+text after normalization: 她杀了七个高层
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:00<00:01, 12.87it/s]
+ 16%|█▌        | 4/25 [00:00<00:01, 13.43it/s]
+ 24%|██▍       | 6/25 [00:02<00:09,  1.96it/s]
+ 28%|██▊       | 7/25 [00:02<00:09,  1.99it/s]
+ 32%|███▏      | 8/25 [00:03<00:08,  2.04it/s]
+ 40%|████      | 10/25 [00:03<00:05,  2.74it/s]
+ 44%|████▍     | 11/25 [00:04<00:05,  2.69it/s]
+ 48%|████▊     | 12/25 [00:04<00:04,  3.17it/s]
+ 52%|█████▏    | 13/25 [00:04<00:03,  3.12it/s]
+ 56%|█████▌    | 14/25 [00:04<00:03,  3.31it/s]
+ 60%|██████    | 15/25 [00:05<00:02,  3.42it/s]
+ 64%|██████▍   | 16/25 [00:05<00:02,  3.28it/s]
+ 68%|██████▊   | 17/25 [00:05<00:02,  3.53it/s]
+ 72%|███████▏  | 18/25 [00:06<00:02,  3.21it/s]
+ 76%|███████▌  | 19/25 [00:06<00:02,  2.90it/s]
+ 80%|████████  | 20/25 [00:07<00:02,  2.42it/s]
+ 84%|████████▍ | 21/25 [00:07<00:01,  2.32it/s]
+ 88%|████████▊ | 22/25 [00:07<00:01,  2.31it/s]
+ 92%|█████████▏| 23/25 [00:08<00:00,  2.61it/s]
+ 96%|█████████▌| 24/25 [00:08<00:00,  2.66it/s]
+100%|██████████| 25/25 [00:08<00:00,  2.68it/s]
+100%|██████████| 25/25 [00:08<00:00,  2.80it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 2.20 seconds
+>> s2mel_time: 8.94 seconds
+>> bigvgan_time: 0.87 seconds
+>> Total inference time: 12.01 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 7.2334
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N080.wav
+tts ok N080 12.0s 她杀了七个高层
+>> starting inference...
+text after normalization: 带走组织的暗码
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  4%|▍         | 1/25 [00:00<00:05,  4.50it/s]
+  8%|▊         | 2/25 [00:00<00:05,  4.13it/s]
+ 12%|█▏        | 3/25 [00:00<00:06,  3.58it/s]
+ 16%|█▌        | 4/25 [00:01<00:06,  3.10it/s]
+ 20%|██        | 5/25 [00:01<00:06,  3.17it/s]
+ 24%|██▍       | 6/25 [00:01<00:06,  3.09it/s]
+ 28%|██▊       | 7/25 [00:02<00:06,  2.76it/s]
+ 32%|███▏      | 8/25 [00:03<00:13,  1.28it/s]
+ 36%|███▌      | 9/25 [00:04<00:09,  1.62it/s]
+ 40%|████      | 10/25 [00:04<00:08,  1.74it/s]
+ 44%|████▍     | 11/25 [00:06<00:12,  1.08it/s]
+ 48%|████▊     | 12/25 [00:06<00:09,  1.36it/s]
+ 52%|█████▏    | 13/25 [00:06<00:07,  1.70it/s]
+ 56%|█████▌    | 14/25 [00:07<00:05,  1.99it/s]
+ 60%|██████    | 15/25 [00:08<00:08,  1.22it/s]
+ 64%|██████▍   | 16/25 [00:09<00:05,  1.59it/s]
+ 72%|███████▏  | 18/25 [00:09<00:03,  2.20it/s]
+ 76%|███████▌  | 19/25 [00:09<00:02,  2.70it/s]
+ 80%|████████  | 20/25 [00:09<00:01,  2.87it/s]
+ 84%|████████▍ | 21/25 [00:10<00:01,  2.70it/s]
+ 88%|████████▊ | 22/25 [00:10<00:00,  3.02it/s]
+ 92%|█████████▏| 23/25 [00:10<00:00,  2.91it/s]
+ 96%|█████████▌| 24/25 [00:11<00:00,  3.02it/s]
+100%|██████████| 25/25 [00:11<00:00,  2.87it/s]
+100%|██████████| 25/25 [00:11<00:00,  2.15it/s]
+torch.Size([1, 29696])
+>> gpt_gen_time: 1.67 seconds
+>> s2mel_time: 11.64 seconds
+>> bigvgan_time: 0.93 seconds
+>> Total inference time: 14.37 seconds
+>> Generated audio length: 1.35 seconds
+>> RTF: 10.6691
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N081.wav
+tts ok N081 14.4s 带走组织的暗码
+>> starting inference...
+text after normalization: 还有一本机密底册
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 19.20it/s]
+ 20%|██        | 5/25 [00:00<00:01, 14.61it/s]
+ 28%|██▊       | 7/25 [00:00<00:01, 13.78it/s]
+ 36%|███▌      | 9/25 [00:00<00:01, 12.47it/s]
+ 44%|████▍     | 11/25 [00:00<00:01, 12.16it/s]
+ 52%|█████▏    | 13/25 [00:01<00:00, 12.05it/s]
+ 60%|██████    | 15/25 [00:01<00:00, 11.86it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 11.85it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 11.72it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 12.02it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 11.94it/s]
+100%|██████████| 25/25 [00:02<00:00, 12.22it/s]
+100%|██████████| 25/25 [00:02<00:00, 12.42it/s]
+torch.Size([1, 35072])
+>> gpt_gen_time: 1.12 seconds
+>> s2mel_time: 2.02 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 3.36 seconds
+>> Generated audio length: 1.59 seconds
+>> RTF: 2.1154
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N082.wav
+tts ok N082 3.4s 还有一本机密底册
+>> starting inference...
+text after normalization: 暗码就是密码
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:01, 21.40it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 17.84it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 17.74it/s]
+ 40%|████      | 10/25 [00:00<00:00, 16.63it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 16.99it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 18.59it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 18.58it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 18.25it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 16.15it/s]
+100%|██████████| 25/25 [00:01<00:00, 18.37it/s]
+100%|██████████| 25/25 [00:01<00:00, 17.94it/s]
+torch.Size([1, 29696])
+>> gpt_gen_time: 0.95 seconds
+>> s2mel_time: 1.40 seconds
+>> bigvgan_time: 0.14 seconds
+>> Total inference time: 2.53 seconds
+>> Generated audio length: 1.35 seconds
+>> RTF: 1.8781
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N083.wav
+tts ok N083 2.5s 暗码就是密码
+>> starting inference...
+text after normalization: 底册里记着名单账户
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 27.07it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 20.35it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 17.58it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 18.15it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 17.57it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 17.86it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 17.64it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 17.42it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 16.33it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 16.96it/s]
+100%|██████████| 25/25 [00:01<00:00, 17.66it/s]
+torch.Size([1, 41728])
+>> gpt_gen_time: 1.26 seconds
+>> s2mel_time: 1.42 seconds
+>> bigvgan_time: 0.15 seconds
+>> Total inference time: 2.88 seconds
+>> Generated audio length: 1.89 seconds
+>> RTF: 1.5202
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N084.wav
+tts ok N084 2.9s 底册里记着名单账户
+>> starting inference...
+text after normalization: 还有军火买卖的路线
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 24.54it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 20.60it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 17.51it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 15.95it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 16.44it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 16.33it/s]
+ 68%|██████▊   | 17/25 [00:01<00:00, 15.79it/s]
+ 76%|███████▌  | 19/25 [00:01<00:00, 14.26it/s]
+ 84%|████████▍ | 21/25 [00:01<00:00, 14.44it/s]
+ 92%|█████████▏| 23/25 [00:01<00:00, 14.70it/s]
+100%|██████████| 25/25 [00:01<00:00, 16.41it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 1.42 seconds
+>> s2mel_time: 1.53 seconds
+>> bigvgan_time: 0.16 seconds
+>> Total inference time: 3.16 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 1.9046
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N085.wav
+tts ok N085 3.2s 还有军火买卖的路线
+>> starting inference...
+text after normalization: 最后在雪地里
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 22.28it/s]
+ 24%|██▍       | 6/25 [00:00<00:01, 17.86it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 18.46it/s]
+ 40%|████      | 10/25 [00:00<00:00, 18.15it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 17.54it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 17.53it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 17.79it/s]
+ 72%|███████▏  | 18/25 [00:01<00:00, 16.73it/s]
+ 80%|████████  | 20/25 [00:01<00:00, 16.50it/s]
+ 88%|████████▊ | 22/25 [00:01<00:00, 16.31it/s]
+ 96%|█████████▌| 24/25 [00:01<00:00, 16.08it/s]
+100%|██████████| 25/25 [00:01<00:00, 17.24it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 1.17 seconds
+>> s2mel_time: 1.46 seconds
+>> bigvgan_time: 0.15 seconds
+>> Total inference time: 2.81 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 1.8487
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N086.wav
+tts ok N086 2.8s 最后在雪地里
+>> starting inference...
+text after normalization: 最信任的搭档背后给了她一枪
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 28.62it/s]
+ 28%|██▊       | 7/25 [00:00<00:00, 25.07it/s]
+ 40%|████      | 10/25 [00:00<00:00, 24.30it/s]
+ 52%|█████▏    | 13/25 [00:00<00:00, 24.10it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 23.07it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 23.28it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 23.11it/s]
+100%|██████████| 25/25 [00:01<00:00, 23.21it/s]
+100%|██████████| 25/25 [00:01<00:00, 23.70it/s]
+torch.Size([1, 52992])
+>> gpt_gen_time: 1.98 seconds
+>> s2mel_time: 1.07 seconds
+>> bigvgan_time: 0.14 seconds
+>> Total inference time: 3.23 seconds
+>> Generated audio length: 2.40 seconds
+>> RTF: 1.3456
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N087.wav
+tts ok N087 3.2s 最信任的搭档背后给了她一枪
+>> starting inference...
+text after normalization: 是丈夫把她捡回来
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 33.45it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 29.92it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 26.94it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 26.74it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 25.95it/s]
+ 84%|████████▍ | 21/25 [00:00<00:00, 26.29it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 25.69it/s]
+100%|██████████| 25/25 [00:00<00:00, 26.75it/s]
+torch.Size([1, 41728])
+>> gpt_gen_time: 1.53 seconds
+>> s2mel_time: 0.94 seconds
+>> bigvgan_time: 0.13 seconds
+>> Total inference time: 2.64 seconds
+>> Generated audio length: 1.89 seconds
+>> RTF: 1.3940
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N088.wav
+tts ok N088 2.6s 是丈夫把她捡回来
+>> starting inference...
+text after normalization: 她以为全家会怕她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 35.42it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 30.13it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 28.79it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 29.80it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 27.14it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 29.28it/s]
+100%|██████████| 25/25 [00:00<00:00, 29.50it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 1.37 seconds
+>> s2mel_time: 0.85 seconds
+>> bigvgan_time: 0.19 seconds
+>> Total inference time: 2.44 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 1.4683
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N089.wav
+tts ok N089 2.4s 她以为全家会怕她
+>> starting inference...
+text after normalization: 结果丈夫第一个开口
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 35.00it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 32.27it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 32.64it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 31.06it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 30.85it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 28.81it/s]
+100%|██████████| 25/25 [00:00<00:00, 29.89it/s]
+torch.Size([1, 38144])
+>> gpt_gen_time: 2.01 seconds
+>> s2mel_time: 0.85 seconds
+>> bigvgan_time: 0.11 seconds
+>> Total inference time: 3.00 seconds
+>> Generated audio length: 1.73 seconds
+>> RTF: 1.7349
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N090.wav
+tts ok N090 3.0s 结果丈夫第一个开口
+>> starting inference...
+text after normalization: 把护卫仓库海外钱庄
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 49.44it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 41.72it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 43.56it/s]
+ 84%|████████▍ | 21/25 [00:00<00:00, 42.37it/s]
+100%|██████████| 25/25 [00:00<00:00, 42.79it/s]
+torch.Size([1, 47872])
+>> gpt_gen_time: 5.72 seconds
+>> s2mel_time: 0.59 seconds
+>> bigvgan_time: 0.08 seconds
+>> Total inference time: 8.90 seconds
+>> Generated audio length: 2.17 seconds
+>> RTF: 4.1008
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N091.wav
+tts ok N091 8.9s 把护卫仓库海外钱庄
+>> starting inference...
+text after normalization: 全交给了她
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 37.80it/s]
+ 40%|████      | 10/25 [00:00<00:00, 47.73it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 46.90it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 47.23it/s]
+100%|██████████| 25/25 [00:00<00:00, 47.49it/s]
+torch.Size([1, 32000])
+>> gpt_gen_time: 3.34 seconds
+>> s2mel_time: 0.54 seconds
+>> bigvgan_time: 0.07 seconds
+>> Total inference time: 3.95 seconds
+>> Generated audio length: 1.45 seconds
+>> RTF: 2.7229
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N092.wav
+tts ok N092 4.0s 全交给了她
+>> starting inference...
+text after normalization: 还说往后你说停就停
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 38.16it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 37.99it/s]
+ 48%|████▊     | 12/25 [00:02<00:03,  3.86it/s]
+ 64%|██████▍   | 16/25 [00:02<00:01,  5.94it/s]
+ 80%|████████  | 20/25 [00:02<00:00,  8.49it/s]
+ 96%|█████████▌| 24/25 [00:02<00:00, 11.45it/s]
+100%|██████████| 25/25 [00:02<00:00,  9.18it/s]
+torch.Size([1, 40960])
+>> gpt_gen_time: 2.99 seconds
+>> s2mel_time: 2.73 seconds
+>> bigvgan_time: 0.07 seconds
+>> Total inference time: 5.81 seconds
+>> Generated audio length: 1.86 seconds
+>> RTF: 3.1283
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N093.wav
+tts ok N093 5.8s 还说往后你说停就停
+>> starting inference...
+text after normalization: 大儿子把调动人手的印章交了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:02<00:23,  1.00s/it]
+ 28%|██▊       | 7/25 [00:02<00:04,  4.19it/s]
+ 40%|████      | 10/25 [00:02<00:02,  6.39it/s]
+ 56%|█████▌    | 14/25 [00:02<00:01,  9.75it/s]
+ 72%|███████▏  | 18/25 [00:02<00:00, 13.17it/s]
+ 84%|████████▍ | 21/25 [00:05<00:01,  2.87it/s]
+ 92%|█████████▏| 23/25 [00:08<00:01,  1.69it/s]
+100%|██████████| 25/25 [00:08<00:00,  2.93it/s]
+torch.Size([1, 55296])
+>> gpt_gen_time: 4.25 seconds
+>> s2mel_time: 8.53 seconds
+>> bigvgan_time: 0.80 seconds
+>> Total inference time: 16.67 seconds
+>> Generated audio length: 2.51 seconds
+>> RTF: 6.6467
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N094.wav
+tts ok N094 16.7s 大儿子把调动人手的印章交了
+>> starting inference...
+text after normalization: 老爷子把玉戒套在她手上
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+  8%|▊         | 2/25 [00:03<00:34,  1.52s/it]
+ 20%|██        | 5/25 [00:06<00:25,  1.25s/it]
+ 32%|███▏      | 8/25 [00:06<00:11,  1.49it/s]
+ 48%|████▊     | 12/25 [00:06<00:04,  2.78it/s]
+ 60%|██████    | 15/25 [00:06<00:02,  4.00it/s]
+ 72%|███████▏  | 18/25 [00:11<00:04,  1.53it/s]
+ 84%|████████▍ | 21/25 [00:14<00:03,  1.29it/s]
+ 96%|█████████▌| 24/25 [00:14<00:00,  1.85it/s]
+100%|██████████| 25/25 [00:14<00:00,  1.72it/s]
+torch.Size([1, 49152])
+>> gpt_gen_time: 37.15 seconds
+>> s2mel_time: 14.58 seconds
+>> bigvgan_time: 0.13 seconds
+>> Total inference time: 51.91 seconds
+>> Generated audio length: 2.23 seconds
+>> RTF: 23.2869
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N095.wav
+tts ok N095 51.9s 老爷子把玉戒套在她手上
+>> starting inference...
+text after normalization: 她问你们不怕我吗
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:03<00:20,  1.01it/s]
+ 28%|██▊       | 7/25 [00:04<00:08,  2.02it/s]
+ 44%|████▍     | 11/25 [00:04<00:03,  3.77it/s]
+ 56%|█████▌    | 14/25 [00:04<00:02,  5.27it/s]
+ 72%|███████▏  | 18/25 [00:04<00:00,  8.02it/s]
+ 88%|████████▊ | 22/25 [00:04<00:00, 10.98it/s]
+100%|██████████| 25/25 [00:04<00:00,  5.39it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 4.76 seconds
+>> s2mel_time: 4.65 seconds
+>> bigvgan_time: 0.08 seconds
+>> Total inference time: 9.50 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 6.2459
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N096.wav
+tts ok N096 9.6s 她问你们不怕我吗
+>> starting inference...
+text after normalization: 老爷子说
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 42.20it/s]
+ 40%|████      | 10/25 [00:00<00:00, 35.09it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 33.98it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 34.95it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 31.84it/s]
+100%|██████████| 25/25 [00:00<00:00, 32.04it/s]
+torch.Size([1, 27648])
+>> gpt_gen_time: 6.19 seconds
+>> s2mel_time: 0.79 seconds
+>> bigvgan_time: 2.72 seconds
+>> Total inference time: 9.69 seconds
+>> Generated audio length: 1.25 seconds
+>> RTF: 7.7320
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N097.wav
+tts ok N097 9.7s 老爷子说
+>> starting inference...
+text after normalization: 她没再客气全收下了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 12%|█▏        | 3/25 [00:00<00:00, 28.46it/s]
+ 24%|██▍       | 6/25 [00:00<00:00, 23.04it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 24.62it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 25.42it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 26.10it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 25.37it/s]
+ 84%|████████▍ | 21/25 [00:00<00:00, 25.55it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00,  2.94it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.54it/s]
+torch.Size([1, 47104])
+>> gpt_gen_time: 7.33 seconds
+>> s2mel_time: 3.83 seconds
+>> bigvgan_time: 0.07 seconds
+>> Total inference time: 11.25 seconds
+>> Generated audio length: 2.14 seconds
+>> RTF: 5.2674
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N098.wav
+tts ok N098 11.3s 她没再客气全收下了
+>> starting inference...
+text after normalization: 可黑月先出手了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:02<00:15,  1.34it/s]
+ 32%|███▏      | 8/25 [00:03<00:05,  3.09it/s]
+ 44%|████▍     | 11/25 [00:03<00:02,  4.71it/s]
+ 56%|█████▌    | 14/25 [00:03<00:01,  6.66it/s]
+ 68%|██████▊   | 17/25 [00:03<00:00,  8.95it/s]
+ 80%|████████  | 20/25 [00:03<00:00, 11.18it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00, 14.76it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.71it/s]
+torch.Size([1, 38144])
+>> gpt_gen_time: 4.66 seconds
+>> s2mel_time: 3.73 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 8.50 seconds
+>> Generated audio length: 1.73 seconds
+>> RTF: 4.9157
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N099.wav
+tts ok N099 8.6s 可黑月先出手了
+>> starting inference...
+text after normalization: 连老爷子住院的病房都摸进去了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 31.96it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 26.95it/s]
+ 44%|████▍     | 11/25 [00:00<00:00, 25.93it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 25.18it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 25.87it/s]
+ 80%|████████  | 20/25 [00:03<00:01,  3.14it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  4.37it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.14it/s]
+torch.Size([1, 51456])
+>> gpt_gen_time: 8.43 seconds
+>> s2mel_time: 3.51 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 14.90 seconds
+>> Generated audio length: 2.33 seconds
+>> RTF: 6.3870
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N100.wav
+tts ok N100 14.9s 连老爷子住院的病房都摸进去了
+>> starting inference...
+text after normalization: 他们扑了个空
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 37.73it/s]
+ 36%|███▌      | 9/25 [00:00<00:00, 40.67it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 36.29it/s]
+ 72%|███████▏  | 18/25 [00:03<00:02,  3.44it/s]
+ 92%|█████████▏| 23/25 [00:03<00:00,  5.36it/s]
+100%|██████████| 25/25 [00:03<00:00,  6.84it/s]
+torch.Size([1, 27648])
+>> gpt_gen_time: 3.78 seconds
+>> s2mel_time: 3.66 seconds
+>> bigvgan_time: 0.06 seconds
+>> Total inference time: 7.51 seconds
+>> Generated audio length: 1.25 seconds
+>> RTF: 5.9872
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N101.wav
+tts ok N101 7.5s 他们扑了个空
+>> starting inference...
+text after normalization: 却在床上留了一颗子弹
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 42.53it/s]
+ 40%|████      | 10/25 [00:00<00:00, 37.72it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 36.45it/s]
+ 72%|███████▏  | 18/25 [00:00<00:00, 35.44it/s]
+ 88%|████████▊ | 22/25 [00:00<00:00, 34.92it/s]
+100%|██████████| 25/25 [00:00<00:00, 36.02it/s]
+torch.Size([1, 44800])
+>> gpt_gen_time: 7.57 seconds
+>> s2mel_time: 0.70 seconds
+>> bigvgan_time: 2.92 seconds
+>> Total inference time: 11.19 seconds
+>> Generated audio length: 2.03 seconds
+>> RTF: 5.5096
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N102.wav
+tts ok N102 11.2s 却在床上留了一颗子弹
+>> starting inference...
+text after normalization: 上面刻着黑月的记号
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 33.40it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 33.23it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 32.41it/s]
+ 64%|██████▍   | 16/25 [00:00<00:00, 32.70it/s]
+ 80%|████████  | 20/25 [00:03<00:01,  3.55it/s]
+ 96%|█████████▌| 24/25 [00:03<00:00,  5.13it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.09it/s]
+torch.Size([1, 36608])
+>> gpt_gen_time: 4.23 seconds
+>> s2mel_time: 3.53 seconds
+>> bigvgan_time: 0.10 seconds
+>> Total inference time: 7.86 seconds
+>> Generated audio length: 1.66 seconds
+>> RTF: 4.7320
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N103.wav
+tts ok N103 7.9s 上面刻着黑月的记号
+>> starting inference...
+text after normalization: 他们又绑走了她的小儿子
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 42.62it/s]
+ 40%|████      | 10/25 [00:00<00:00, 34.19it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 35.02it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 36.79it/s]
+ 96%|█████████▌| 24/25 [00:00<00:00, 36.75it/s]
+100%|██████████| 25/25 [00:00<00:00, 36.39it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 8.05 seconds
+>> s2mel_time: 0.69 seconds
+>> bigvgan_time: 0.08 seconds
+>> Total inference time: 8.83 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 4.2737
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N104.wav
+tts ok N104 8.8s 他们又绑走了她的小儿子
+>> starting inference...
+text after normalization: 就是陆家二少爷
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 16%|█▌        | 4/25 [00:00<00:00, 35.66it/s]
+ 32%|███▏      | 8/25 [00:00<00:00, 37.36it/s]
+ 48%|████▊     | 12/25 [00:00<00:00, 38.28it/s]
+ 68%|██████▊   | 17/25 [00:00<00:00, 39.82it/s]
+ 84%|████████▍ | 21/25 [00:00<00:00, 35.96it/s]
+100%|██████████| 25/25 [00:00<00:00, 36.96it/s]
+100%|██████████| 25/25 [00:00<00:00, 37.22it/s]
+torch.Size([1, 30464])
+>> gpt_gen_time: 6.66 seconds
+>> s2mel_time: 0.68 seconds
+>> bigvgan_time: 0.06 seconds
+>> Total inference time: 7.41 seconds
+>> Generated audio length: 1.38 seconds
+>> RTF: 5.3606
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N105.wav
+tts ok N105 7.4s 就是陆家二少爷
+>> starting inference...
+text after normalization: 电话打到陆家
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 43.39it/s]
+ 40%|████      | 10/25 [00:00<00:00, 39.29it/s]
+ 56%|█████▌    | 14/25 [00:00<00:00, 35.36it/s]
+ 76%|███████▌  | 19/25 [00:00<00:00, 38.84it/s]
+ 92%|█████████▏| 23/25 [00:00<00:00, 36.93it/s]
+100%|██████████| 25/25 [00:00<00:00, 37.52it/s]
+torch.Size([1, 32768])
+>> gpt_gen_time: 6.64 seconds
+>> s2mel_time: 0.68 seconds
+>> bigvgan_time: 0.08 seconds
+>> Total inference time: 7.40 seconds
+>> Generated audio length: 1.49 seconds
+>> RTF: 4.9791
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N106.wav
+tts ok N106 7.4s 电话打到陆家
+>> starting inference...
+text after normalization: 儿子刚喊出一句妈别来
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 41.36it/s]
+ 40%|████      | 10/25 [00:00<00:00, 38.71it/s]
+ 56%|█████▌    | 14/25 [00:03<00:03,  3.34it/s]
+ 72%|███████▏  | 18/25 [00:03<00:01,  5.01it/s]
+ 88%|████████▊ | 22/25 [00:03<00:00,  7.09it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.44it/s]
+torch.Size([1, 45568])
+>> gpt_gen_time: 7.62 seconds
+>> s2mel_time: 3.37 seconds
+>> bigvgan_time: 0.06 seconds
+>> Total inference time: 11.08 seconds
+>> Generated audio length: 2.07 seconds
+>> RTF: 5.3606
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N107.wav
+tts ok N107 11.1s 儿子刚喊出一句妈别来
+>> starting inference...
+text after normalization: 就被一棍打昏了
+Use the specified emotion vector
+
+  0%|          | 0/25 [00:00<?, ?it/s]
+ 20%|██        | 5/25 [00:00<00:00, 49.56it/s]
+ 40%|████      | 10/25 [00:00<00:00, 43.87it/s]
+ 60%|██████    | 15/25 [00:00<00:00, 43.53it/s]
+ 80%|████████  | 20/25 [00:00<00:00, 43.44it/s]
+100%|██████████| 25/25 [00:03<00:00,  4.52it/s]
+100%|██████████| 25/25 [00:03<00:00,  7.53it/s]
+torch.Size([1, 33536])
+>> gpt_gen_time: 3.90 seconds
+>> s2mel_time: 3.33 seconds
+>> bigvgan_time: 0.06 seconds
+>> Total inference time: 7.29 seconds
+>> Generated audio length: 1.52 seconds
+>> RTF: 4.7919
+>> wav file saved to: D:\Code\opencode-workspace\短剧创业\工作区\全家怕我磕碰，对手怕我出山\解说配音\N108.wav
+tts ok N108 7.3s 就被一棍打昏了
+N001  2.07s 头目拿枪顶着丈夫脑门
+N002  1.79s 这个娇气的阔太太
+N003  2.33s 竟从袖口里摸出一把手枪
+N004  1.18s 平时在家
+N005  2.07s 她切颗草莓划破了手
+N006  2.03s 丈夫把厨房的刀全撤了
+N007  2.00s 连切水果的厨子都换了
+N008  2.10s 全家人把她当瓷娃娃护着
+N009  1.38s 可寿宴这天
+N010  2.00s 一伙枪手闯进家门
+N011  1.93s 丈夫把她死死护在怀里
+N012  2.67s 她却从袖口掏出一把小手枪
+N013  1.38s 只说了一句话
+N014  1.73s 他们是冲着北港来的
+N015  1.93s 那是陆家三代人的命脉
+N016  1.15s 他们放了话
+N017  2.14s 今晚十二点前交出北港
+N018  1.66s 不然寿宴变丧宴
+N019  1.35s 可陆家第一件事
+N020  1.32s 不是保生意
+N021  1.56s 是连夜把她送走
+N022  2.33s 丈夫挑了六个最信得过的保镖
+N023  2.26s 儿子把家里的船转到她名下
+N024  1.86s 危险明明冲着陆家来
+N025  1.79s 他们却把保镖好车退路
+N026  1.52s 全塞给了她
+N027  1.62s 她心里直嘀咕
+N028  2.00s 这家人是不是脑子不好
+N029  1.66s 可车刚开出不远
+N030  1.35s 前车就炸了
+N031  1.89s 东面七个人西面五个人
+N032  1.42s 全是装样子
+N033  1.22s 不是要抓她
+N034  1.15s 是要逼丈夫
+N035  2.14s 把最能打的保镖全派出来
+N036  2.10s 她的路线对方一清二楚
+N037  1.25s 家里有人泄密
+N038  1.73s 她当场让司机掉头
+N039  1.15s 回公馆
+N040  2.07s 头目带了至少三十个枪手
+N041  2.23s 公馆里还埋了十二处炸药
+N042  2.44s 丈夫的爸被枪指着也不低头
+N043  1.32s 为了救老爷子
+N044  2.17s 她明知是局还是走了进去
+N045  2.03s 头目以为她是软柿子
+N046  2.17s 当着丈夫的面就要羞辱她
+N047  1.93s 可那头目刚碰到她
+N048  2.30s 他手里那把枪本来就是她的
+N049  1.70s 她三两下拆成零件
+N050  2.26s 再摔翻他一枪送他上路
+N051  1.52s 剩下的打手急了
+N052  1.59s 连手雷都掏出来了
+N053  1.56s 她却只喊了一声
+N054  0.67s 断电
+N055  0.91s 灯一黑
+N056  2.00s 她和丈夫儿子反打了回去
+N057  2.17s 一个打手喊破了她的老底
+N058  2.10s 黑月就是她以前卖命的组织
+N059  1.86s 这个碰不得的阔太太
+N060  2.07s 竟是黑月以前的头号杀手
+N061  2.26s 杀过的人比满屋子枪手都多
+N062  1.66s 黑月找了她三年
+N063  1.52s 抢北港是假
+N064  1.86s 逼她现身才是真
+N065  2.30s 可他们不知道她最护这个家
+N066  2.03s 耳机里传来一个男人的声音
+N067  2.14s 说话的是她当年的搭档
+N068  1.32s 敢动我的家人
+N069  1.70s 我就再灭黑月一次
+N070  2.07s 然后把全家叫到一起
+N071  2.21s 藏了多年的身份她不装了
+N072  1.73s 她从小被黑月带走
+N073  1.32s 说是给口饭吃
+N074  2.21s 后来才知道这饭不能白吃
+N075  1.93s 第一次出任务她才十二岁
+N076  2.71s 身上十七处枪伤三十二处刀伤
+N077  1.38s 后来她发现
+N078  1.56s 黑月还在绑孩子
+N079  1.52s 她跟黑月翻了脸
+N080  1.66s 她杀了七个高层
+N081  1.35s 带走组织的暗码
+N082  1.59s 还有一本机密底册
+N083  1.35s 暗码就是密码
+N084  1.89s 底册里记着名单账户
+N085  1.66s 还有军火买卖的路线
+N086  1.52s 最后在雪地里
+N087  2.40s 最信任的搭档背后给了她一枪
+N088  1.89s 是丈夫把她捡回来
+N089  1.66s 她以为全家会怕她
+N090  1.73s 结果丈夫第一个开口
+N091  2.17s 把护卫仓库海外钱庄
+N092  1.45s 全交给了她
+N093  1.86s 还说往后你说停就停
+N094  2.51s 大儿子把调动人手的印章交了
+N095  2.23s 老爷子把玉戒套在她手上
+N096  1.52s 她问你们不怕我吗
+N097  1.25s 老爷子说
+N098  2.14s 她没再客气全收下了
+N099  1.73s 可黑月先出手了
+N100  2.33s 连老爷子住院的病房都摸进去了
+N101  1.25s 他们扑了个空
+N102  2.03s 却在床上留了一颗子弹
+N103  1.66s 上面刻着黑月的记号
+N104  2.07s 他们又绑走了她的小儿子
+N105  1.38s 就是陆家二少爷
+N106  1.49s 电话打到陆家
+N107  2.07s 儿子刚喊出一句妈别来
+N108  1.52s 就被一棍打昏了
+TOTAL 194.03s  count=108  avg=1.80s

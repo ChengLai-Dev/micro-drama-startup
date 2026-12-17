@@ -1,0 +1,2876 @@
+{
+  "version": "草稿",
+  "fps": 30,
+  "total_frames": 4989,
+  "total_s": 166.3,
+  "segment_count": 115,
+  "frame_ledger": {
+    "N_count": 110,
+    "O_count": 5,
+    "N_frames": 4467,
+    "O_frames": 522,
+    "N_tts_total_s": 133.99
+  },
+  "segments": [
+    {
+      "id": "N001",
+      "type": "N",
+      "text": "集市上一条大黑狗被绑着",
+      "trim_wav": "N001_trim.wav",
+      "trim_s": 1.47,
+      "frames": 48,
+      "out_start_frame": 0,
+      "source": {
+        "ep": 1,
+        "start_frame": 766,
+        "end_frame_excl": 814
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          766,
+          814
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep01，同集无字幕长镜顺序取 48 帧（跨 1 镜）"
+    },
+    {
+      "id": "N002",
+      "type": "N",
+      "text": "旁边的人举着刀就要动手",
+      "trim_wav": "N002_trim.wav",
+      "trim_s": 1.34,
+      "frames": 44,
+      "out_start_frame": 48,
+      "source": {
+        "ep": 1,
+        "start_frame": 814,
+        "end_frame_excl": 858
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          11,
+          814,
+          833
+        ],
+        [
+          12,
+          833,
+          858
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep01，同集无字幕长镜顺序取 44 帧（跨 2 镜）"
+    },
+    {
+      "id": "N003",
+      "type": "N",
+      "text": "围了一圈人没一个肯出价",
+      "trim_wav": "N003_trim.wav",
+      "trim_s": 1.53,
+      "frames": 50,
+      "out_start_frame": 92,
+      "source": {
+        "ep": 1,
+        "start_frame": 1089,
+        "end_frame_excl": 1139
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          15,
+          1089,
+          1139
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep01，同集无字幕长镜顺序取 50 帧（跨 1 镜）"
+    },
+    {
+      "id": "N004",
+      "type": "N",
+      "text": "谁知这狗突然开口说了人话",
+      "trim_wav": "N004_trim.wav",
+      "trim_s": 1.62,
+      "frames": 53,
+      "out_start_frame": 142,
+      "source": {
+        "ep": 1,
+        "start_frame": 1139,
+        "end_frame_excl": 1192
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          15,
+          1139,
+          1148
+        ],
+        [
+          16,
+          1148,
+          1192
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep01，同集无字幕长镜顺序取 53 帧（跨 2 镜）"
+    },
+    {
+      "id": "N005",
+      "type": "N",
+      "text": "要杀就杀别废话",
+      "trim_wav": "N005_trim.wav",
+      "trim_s": 1.1,
+      "frames": 37,
+      "out_start_frame": 195,
+      "source": {
+        "ep": 1,
+        "start_frame": 1192,
+        "end_frame_excl": 1229
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          16,
+          1192,
+          1193
+        ],
+        [
+          17,
+          1193,
+          1229
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep01，同集无字幕长镜顺序取 37 帧（跨 2 镜）"
+    },
+    {
+      "id": "N006",
+      "type": "N",
+      "text": "人群一下子炸了",
+      "trim_wav": "N006_trim.wav",
+      "trim_s": 0.94,
+      "frames": 32,
+      "out_start_frame": 232,
+      "source": {
+        "ep": 2,
+        "start_frame": 77,
+        "end_frame_excl": 109
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          77,
+          109
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep02，同集无字幕长镜顺序取 32 帧（跨 1 镜）"
+    },
+    {
+      "id": "N007",
+      "type": "N",
+      "text": "可一个男人站了出来",
+      "trim_wav": "N007_trim.wav",
+      "trim_s": 0.95,
+      "frames": 33,
+      "out_start_frame": 264,
+      "source": {
+        "ep": 2,
+        "start_frame": 318,
+        "end_frame_excl": 351
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          318,
+          351
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep02，同集无字幕长镜顺序取 33 帧（跨 1 镜）"
+    },
+    {
+      "id": "N008",
+      "type": "N",
+      "text": "他掏了三十二块钱把狗买回了家",
+      "trim_wav": "N008_trim.wav",
+      "trim_s": 2.17,
+      "frames": 69,
+      "out_start_frame": 297,
+      "source": {
+        "ep": 2,
+        "start_frame": 1491,
+        "end_frame_excl": 1560
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          26,
+          1491,
+          1557
+        ],
+        [
+          27,
+          1557,
+          1560
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep02，同集无字幕长镜顺序取 69 帧（跨 2 镜）"
+    },
+    {
+      "id": "N009",
+      "type": "N",
+      "text": "谁知道刚到家打狗令就下来了",
+      "trim_wav": "N009_trim.wav",
+      "trim_s": 1.56,
+      "frames": 51,
+      "out_start_frame": 366,
+      "source": {
+        "ep": 3,
+        "start_frame": 61,
+        "end_frame_excl": 112
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          61,
+          89
+        ],
+        [
+          2,
+          89,
+          112
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep03，同集无字幕长镜顺序取 51 帧（跨 2 镜）"
+    },
+    {
+      "id": "N010",
+      "type": "N",
+      "text": "全公社的狗三天内自己处理",
+      "trim_wav": "N010_trim.wav",
+      "trim_s": 1.58,
+      "frames": 52,
+      "out_start_frame": 417,
+      "source": {
+        "ep": 3,
+        "start_frame": 112,
+        "end_frame_excl": 164
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          2,
+          112,
+          122
+        ],
+        [
+          3,
+          122,
+          164
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep03，同集无字幕长镜顺序取 52 帧（跨 2 镜）"
+    },
+    {
+      "id": "N011",
+      "type": "N",
+      "text": "村里管治安的主任",
+      "trim_wav": "N011_trim.wav",
+      "trim_s": 1.06,
+      "frames": 36,
+      "out_start_frame": 469,
+      "source": {
+        "ep": 4,
+        "start_frame": 507,
+        "end_frame_excl": 543
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          507,
+          543
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep04，同集无字幕长镜顺序取 36 帧（跨 1 镜）"
+    },
+    {
+      "id": "N012",
+      "type": "N",
+      "text": "嘴上喊着打狗",
+      "trim_wav": "N012_trim.wav",
+      "trim_s": 0.84,
+      "frames": 29,
+      "out_start_frame": 505,
+      "source": {
+        "ep": 4,
+        "start_frame": 543,
+        "end_frame_excl": 572
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          543,
+          572
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep04，同集无字幕长镜顺序取 29 帧（跨 1 镜）"
+    },
+    {
+      "id": "N013",
+      "type": "N",
+      "text": "眼睛却盯上了这家的狗场",
+      "trim_wav": "N013_trim.wav",
+      "trim_s": 1.46,
+      "frames": 48,
+      "out_start_frame": 534,
+      "source": {
+        "ep": 4,
+        "start_frame": 847,
+        "end_frame_excl": 895
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          847,
+          895
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep04，同集无字幕长镜顺序取 48 帧（跨 1 镜）"
+    },
+    {
+      "id": "N014",
+      "type": "N",
+      "text": "有人摸到狗场后墙浇上油",
+      "trim_wav": "N014_trim.wav",
+      "trim_s": 1.89,
+      "frames": 61,
+      "out_start_frame": 582,
+      "source": {
+        "ep": 4,
+        "start_frame": 948,
+        "end_frame_excl": 1009
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          14,
+          948,
+          1009
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep04，同集无字幕长镜顺序取 61 帧（跨 1 镜）"
+    },
+    {
+      "id": "N015",
+      "type": "N",
+      "text": "正要放火",
+      "trim_wav": "N015_trim.wav",
+      "trim_s": 0.73,
+      "frames": 26,
+      "out_start_frame": 643,
+      "source": {
+        "ep": 5,
+        "start_frame": 419,
+        "end_frame_excl": 445
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          419,
+          445
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep05，同集无字幕长镜顺序取 26 帧（跨 1 镜）"
+    },
+    {
+      "id": "N016",
+      "type": "N",
+      "text": "可他没料到",
+      "trim_wav": "N016_trim.wav",
+      "trim_s": 0.76,
+      "frames": 27,
+      "out_start_frame": 669,
+      "source": {
+        "ep": 5,
+        "start_frame": 445,
+        "end_frame_excl": 472
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          4,
+          445,
+          459
+        ],
+        [
+          5,
+          459,
+          472
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep05，同集无字幕长镜顺序取 27 帧（跨 2 镜）"
+    },
+    {
+      "id": "N017",
+      "type": "N",
+      "text": "这狗早就绕回来了",
+      "trim_wav": "N017_trim.wav",
+      "trim_s": 1.06,
+      "frames": 36,
+      "out_start_frame": 696,
+      "source": {
+        "ep": 5,
+        "start_frame": 472,
+        "end_frame_excl": 508
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          5,
+          472,
+          491
+        ],
+        [
+          6,
+          491,
+          508
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep05，同集无字幕长镜顺序取 36 帧（跨 2 镜）"
+    },
+    {
+      "id": "N018",
+      "type": "N",
+      "text": "就蹲在暗处看着他",
+      "trim_wav": "N018_trim.wav",
+      "trim_s": 1.1,
+      "frames": 37,
+      "out_start_frame": 732,
+      "source": {
+        "ep": 5,
+        "start_frame": 508,
+        "end_frame_excl": 545
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          508,
+          545
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep05，同集无字幕长镜顺序取 37 帧（跨 1 镜）"
+    },
+    {
+      "id": "O001",
+      "type": "O",
+      "quote": "送进山，赵德贵，你亲眼看见的",
+      "asr_text": "送进山,赵德贵,你亲眼看见的。",
+      "frames": 68,
+      "out_start_frame": 769,
+      "source": {
+        "ep": 5,
+        "start_frame": 755,
+        "end_frame_excl": 823
+      },
+      "note": "粗定位（ASR 段界 25.16-27.44），待三证精修"
+    },
+    {
+      "id": "N019",
+      "type": "N",
+      "text": "事后一查主任裤腿上的油味",
+      "trim_wav": "N019_trim.wav",
+      "trim_s": 1.83,
+      "frames": 59,
+      "out_start_frame": 837,
+      "source": {
+        "ep": 7,
+        "start_frame": 1076,
+        "end_frame_excl": 1135
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          14,
+          1076,
+          1125
+        ],
+        [
+          15,
+          1125,
+          1135
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep07，同集无字幕长镜顺序取 59 帧（跨 2 镜）"
+    },
+    {
+      "id": "N020",
+      "type": "N",
+      "text": "跟狗场后墙的桐油一模一样",
+      "trim_wav": "N020_trim.wav",
+      "trim_s": 1.77,
+      "frames": 57,
+      "out_start_frame": 896,
+      "source": {
+        "ep": 7,
+        "start_frame": 1135,
+        "end_frame_excl": 1192
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          15,
+          1135,
+          1168
+        ],
+        [
+          16,
+          1168,
+          1192
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep07，同集无字幕长镜顺序取 57 帧（跨 2 镜）"
+    },
+    {
+      "id": "N021",
+      "type": "N",
+      "text": "他掉在火场的那只鞋",
+      "trim_wav": "N021_trim.wav",
+      "trim_s": 1.12,
+      "frames": 38,
+      "out_start_frame": 953,
+      "source": {
+        "ep": 6,
+        "start_frame": 0,
+        "end_frame_excl": 38
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          0,
+          35
+        ],
+        [
+          1,
+          35,
+          38
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep06，同集无字幕长镜顺序取 38 帧（跨 2 镜）"
+    },
+    {
+      "id": "N022",
+      "type": "N",
+      "text": "也正对得上他光着的脚",
+      "trim_wav": "N022_trim.wav",
+      "trim_s": 1.17,
+      "frames": 39,
+      "out_start_frame": 991,
+      "source": {
+        "ep": 8,
+        "start_frame": 128,
+        "end_frame_excl": 167
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          4,
+          128,
+          162
+        ],
+        [
+          5,
+          162,
+          167
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep08，同集无字幕长镜顺序取 39 帧（跨 2 镜）"
+    },
+    {
+      "id": "N023",
+      "type": "N",
+      "text": "主任不死心又偷偷下了老鼠药",
+      "trim_wav": "N023_trim.wav",
+      "trim_s": 2.02,
+      "frames": 65,
+      "out_start_frame": 1030,
+      "source": {
+        "ep": 8,
+        "start_frame": 1753,
+        "end_frame_excl": 1818
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          23,
+          1753,
+          1791
+        ],
+        [
+          24,
+          1791,
+          1818
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep08，同集无字幕长镜顺序取 65 帧（跨 2 镜）"
+    },
+    {
+      "id": "N024",
+      "type": "N",
+      "text": "大黑狗闻了闻一口没碰",
+      "trim_wav": "N024_trim.wav",
+      "trim_s": 1.47,
+      "frames": 48,
+      "out_start_frame": 1095,
+      "source": {
+        "ep": 10,
+        "start_frame": 339,
+        "end_frame_excl": 387
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          339,
+          387
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep10，同集无字幕长镜顺序取 48 帧（跨 1 镜）"
+    },
+    {
+      "id": "O002",
+      "type": "O",
+      "quote": "赵德贵，你家的老鼠药，味儿太大了",
+      "asr_text": "赵德贵,你家的老鼠药,味儿太大了。",
+      "frames": 237,
+      "out_start_frame": 1143,
+      "source": {
+        "ep": 10,
+        "start_frame": 1246,
+        "end_frame_excl": 1483
+      },
+      "note": "粗定位（ASR 段界 41.54-49.42），待三证精修"
+    },
+    {
+      "id": "N025",
+      "type": "N",
+      "text": "那块肉被狗叼起来",
+      "trim_wav": "N025_trim.wav",
+      "trim_s": 1.12,
+      "frames": 38,
+      "out_start_frame": 1380,
+      "source": {
+        "ep": 10,
+        "start_frame": 387,
+        "end_frame_excl": 425
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          3,
+          387,
+          400
+        ],
+        [
+          4,
+          400,
+          425
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep10，同集无字幕长镜顺序取 38 帧（跨 2 镜）"
+    },
+    {
+      "id": "N026",
+      "type": "N",
+      "text": "隔着墙扔回去",
+      "trim_wav": "N026_trim.wav",
+      "trim_s": 0.95,
+      "frames": 33,
+      "out_start_frame": 1418,
+      "source": {
+        "ep": 10,
+        "start_frame": 425,
+        "end_frame_excl": 458
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          4,
+          425,
+          445
+        ],
+        [
+          5,
+          445,
+          458
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep10，同集无字幕长镜顺序取 33 帧（跨 2 镜）"
+    },
+    {
+      "id": "N027",
+      "type": "N",
+      "text": "正砸在下药人的脸上",
+      "trim_wav": "N027_trim.wav",
+      "trim_s": 1.29,
+      "frames": 43,
+      "out_start_frame": 1451,
+      "source": {
+        "ep": 10,
+        "start_frame": 458,
+        "end_frame_excl": 501
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          5,
+          458,
+          485
+        ],
+        [
+          6,
+          485,
+          501
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep10，同集无字幕长镜顺序取 43 帧（跨 2 镜）"
+    },
+    {
+      "id": "N028",
+      "type": "N",
+      "text": "主任一计不成又生一计",
+      "trim_wav": "N028_trim.wav",
+      "trim_s": 1.75,
+      "frames": 57,
+      "out_start_frame": 1494,
+      "source": {
+        "ep": 11,
+        "start_frame": 94,
+        "end_frame_excl": 151
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          94,
+          121
+        ],
+        [
+          2,
+          121,
+          151
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep11，同集无字幕长镜顺序取 57 帧（跨 2 镜）"
+    },
+    {
+      "id": "N029",
+      "type": "N",
+      "text": "张口就说这狗咬死了村民家的羊",
+      "trim_wav": "N029_trim.wav",
+      "trim_s": 2.4,
+      "frames": 76,
+      "out_start_frame": 1551,
+      "source": {
+        "ep": 11,
+        "start_frame": 1762,
+        "end_frame_excl": 1838
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          23,
+          1762,
+          1838
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep11，同集无字幕长镜顺序取 76 帧（跨 1 镜）"
+    },
+    {
+      "id": "N030",
+      "type": "N",
+      "text": "狗主人只问了一句羊呢",
+      "trim_wav": "N030_trim.wav",
+      "trim_s": 1.21,
+      "frames": 40,
+      "out_start_frame": 1627,
+      "source": {
+        "ep": 12,
+        "start_frame": 661,
+        "end_frame_excl": 701
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          661,
+          701
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep12，同集无字幕长镜顺序取 40 帧（跨 1 镜）"
+    },
+    {
+      "id": "N031",
+      "type": "N",
+      "text": "到羊跟前一看",
+      "trim_wav": "N031_trim.wav",
+      "trim_s": 0.8,
+      "frames": 28,
+      "out_start_frame": 1667,
+      "source": {
+        "ep": 12,
+        "start_frame": 701,
+        "end_frame_excl": 729
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          7,
+          701,
+          725
+        ],
+        [
+          8,
+          725,
+          729
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep12，同集无字幕长镜顺序取 28 帧（跨 2 镜）"
+    },
+    {
+      "id": "N032",
+      "type": "N",
+      "text": "伤口齐齐整整",
+      "trim_wav": "N032_trim.wav",
+      "trim_s": 1.12,
+      "frames": 38,
+      "out_start_frame": 1695,
+      "source": {
+        "ep": 12,
+        "start_frame": 729,
+        "end_frame_excl": 767
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          8,
+          729,
+          743
+        ],
+        [
+          9,
+          743,
+          767
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep12，同集无字幕长镜顺序取 38 帧（跨 2 镜）"
+    },
+    {
+      "id": "N033",
+      "type": "N",
+      "text": "是刀捅的不是狗咬的",
+      "trim_wav": "N033_trim.wav",
+      "trim_s": 1.47,
+      "frames": 48,
+      "out_start_frame": 1733,
+      "source": {
+        "ep": 12,
+        "start_frame": 867,
+        "end_frame_excl": 915
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          12,
+          867,
+          886
+        ],
+        [
+          13,
+          886,
+          915
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep12，同集无字幕长镜顺序取 48 帧（跨 2 镜）"
+    },
+    {
+      "id": "N034",
+      "type": "N",
+      "text": "顺着羊圈一搜",
+      "trim_wav": "N034_trim.wav",
+      "trim_s": 0.94,
+      "frames": 32,
+      "out_start_frame": 1781,
+      "source": {
+        "ep": 13,
+        "start_frame": 317,
+        "end_frame_excl": 349
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          317,
+          349
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep13，同集无字幕长镜顺序取 32 帧（跨 1 镜）"
+    },
+    {
+      "id": "N035",
+      "type": "N",
+      "text": "还搜出一块布条",
+      "trim_wav": "N035_trim.wav",
+      "trim_s": 0.89,
+      "frames": 31,
+      "out_start_frame": 1813,
+      "source": {
+        "ep": 13,
+        "start_frame": 349,
+        "end_frame_excl": 380
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          349,
+          380
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep13，同集无字幕长镜顺序取 31 帧（跨 1 镜）"
+    },
+    {
+      "id": "N036",
+      "type": "N",
+      "text": "正是主任褂子上缺的那块",
+      "trim_wav": "N036_trim.wav",
+      "trim_s": 1.96,
+      "frames": 63,
+      "out_start_frame": 1844,
+      "source": {
+        "ep": 13,
+        "start_frame": 380,
+        "end_frame_excl": 443
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          5,
+          380,
+          399
+        ],
+        [
+          6,
+          399,
+          443
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep13，同集无字幕长镜顺序取 63 帧（跨 2 镜）"
+    },
+    {
+      "id": "N037",
+      "type": "N",
+      "text": "主任嘴都结巴了",
+      "trim_wav": "N037_trim.wav",
+      "trim_s": 0.91,
+      "frames": 31,
+      "out_start_frame": 1907,
+      "source": {
+        "ep": 13,
+        "start_frame": 443,
+        "end_frame_excl": 474
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          6,
+          443,
+          472
+        ],
+        [
+          7,
+          472,
+          474
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep13，同集无字幕长镜顺序取 31 帧（跨 2 镜）"
+    },
+    {
+      "id": "N038",
+      "type": "N",
+      "text": "只会说这布条是我路过羊圈挂的",
+      "trim_wav": "N038_trim.wav",
+      "trim_s": 2.56,
+      "frames": 81,
+      "out_start_frame": 1938,
+      "source": {
+        "ep": 13,
+        "start_frame": 627,
+        "end_frame_excl": 708
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          9,
+          627,
+          708
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep13，同集无字幕长镜顺序取 81 帧（跨 1 镜）"
+    },
+    {
+      "id": "N039",
+      "type": "N",
+      "text": "硬的不行主任干脆搬来打狗队",
+      "trim_wav": "N039_trim.wav",
+      "trim_s": 2.16,
+      "frames": 69,
+      "out_start_frame": 2019,
+      "source": {
+        "ep": 14,
+        "start_frame": 419,
+        "end_frame_excl": 488
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          5,
+          419,
+          466
+        ],
+        [
+          6,
+          466,
+          488
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep14，同集无字幕长镜顺序取 69 帧（跨 2 镜）"
+    },
+    {
+      "id": "N040",
+      "type": "N",
+      "text": "非要把狗收走",
+      "trim_wav": "N040_trim.wav",
+      "trim_s": 0.69,
+      "frames": 25,
+      "out_start_frame": 2088,
+      "source": {
+        "ep": 15,
+        "start_frame": 61,
+        "end_frame_excl": 86
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          61,
+          86
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep15，同集无字幕长镜顺序取 25 帧（跨 1 镜）"
+    },
+    {
+      "id": "N041",
+      "type": "N",
+      "text": "狗主人不吵不闹",
+      "trim_wav": "N041_trim.wav",
+      "trim_s": 0.98,
+      "frames": 33,
+      "out_start_frame": 2113,
+      "source": {
+        "ep": 15,
+        "start_frame": 86,
+        "end_frame_excl": 119
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          86,
+          119
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep15，同集无字幕长镜顺序取 33 帧（跨 1 镜）"
+    },
+    {
+      "id": "N042",
+      "type": "N",
+      "text": "只提了一条",
+      "trim_wav": "N042_trim.wav",
+      "trim_s": 0.77,
+      "frames": 27,
+      "out_start_frame": 2146,
+      "source": {
+        "ep": 15,
+        "start_frame": 0,
+        "end_frame_excl": 27
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          27
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep15，同集无字幕长镜顺序取 27 帧（跨 1 镜）"
+    },
+    {
+      "id": "N043",
+      "type": "N",
+      "text": "当着全村人的面带走",
+      "trim_wav": "N043_trim.wav",
+      "trim_s": 1.07,
+      "frames": 36,
+      "out_start_frame": 2173,
+      "source": {
+        "ep": 16,
+        "start_frame": 636,
+        "end_frame_excl": 672
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          636,
+          672
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 36 帧（跨 1 镜）"
+    },
+    {
+      "id": "N044",
+      "type": "N",
+      "text": "到了村部",
+      "trim_wav": "N044_trim.wav",
+      "trim_s": 0.55,
+      "frames": 21,
+      "out_start_frame": 2209,
+      "source": {
+        "ep": 16,
+        "start_frame": 1232,
+        "end_frame_excl": 1253
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          22,
+          1232,
+          1253
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 21 帧（跨 1 镜）"
+    },
+    {
+      "id": "N045",
+      "type": "N",
+      "text": "叫坐就坐叫趴就趴",
+      "trim_wav": "N045_trim.wav",
+      "trim_s": 1.11,
+      "frames": 37,
+      "out_start_frame": 2230,
+      "source": {
+        "ep": 16,
+        "start_frame": 1836,
+        "end_frame_excl": 1873
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          29,
+          1836,
+          1873
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 37 帧（跨 1 镜）"
+    },
+    {
+      "id": "N046",
+      "type": "N",
+      "text": "喊它咬它把头一别",
+      "trim_wav": "N046_trim.wav",
+      "trim_s": 1.04,
+      "frames": 35,
+      "out_start_frame": 2267,
+      "source": {
+        "ep": 16,
+        "start_frame": 0,
+        "end_frame_excl": 35
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          35
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 35 帧（跨 1 镜）"
+    },
+    {
+      "id": "N047",
+      "type": "N",
+      "text": "不咬",
+      "trim_wav": "N047_trim.wav",
+      "trim_s": 0.38,
+      "frames": 15,
+      "out_start_frame": 2302,
+      "source": {
+        "ep": 16,
+        "start_frame": 35,
+        "end_frame_excl": 50
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          35,
+          50
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 15 帧（跨 1 镜）"
+    },
+    {
+      "id": "O003",
+      "type": "O",
+      "quote": "我看了半天，这狗训练有素，听命令，不咬人",
+      "asr_text": "赵主任,你跟我说这狗咬羊,见人就扑。",
+      "frames": 68,
+      "out_start_frame": 2317,
+      "source": {
+        "ep": 16,
+        "start_frame": 2216,
+        "end_frame_excl": 2284
+      },
+      "note": "粗定位（ASR 段界 73.88-76.12），待三证精修"
+    },
+    {
+      "id": "N048",
+      "type": "N",
+      "text": "打狗队队长当场把主任晾在那儿",
+      "trim_wav": "N048_trim.wav",
+      "trim_s": 1.88,
+      "frames": 60,
+      "out_start_frame": 2385,
+      "source": {
+        "ep": 16,
+        "start_frame": 50,
+        "end_frame_excl": 110
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          0,
+          50,
+          80
+        ],
+        [
+          1,
+          80,
+          103
+        ],
+        [
+          2,
+          103,
+          110
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep16，同集无字幕长镜顺序取 60 帧（跨 3 镜）"
+    },
+    {
+      "id": "N049",
+      "type": "N",
+      "text": "你连个死羊都拿不出来",
+      "trim_wav": "N049_trim.wav",
+      "trim_s": 1.19,
+      "frames": 40,
+      "out_start_frame": 2445,
+      "source": {
+        "ep": 17,
+        "start_frame": 874,
+        "end_frame_excl": 914
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          874,
+          914
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep17，同集无字幕长镜顺序取 40 帧（跨 1 镜）"
+    },
+    {
+      "id": "N050",
+      "type": "N",
+      "text": "主任只好把死羊拎了出来",
+      "trim_wav": "N050_trim.wav",
+      "trim_s": 1.19,
+      "frames": 40,
+      "out_start_frame": 2485,
+      "source": {
+        "ep": 17,
+        "start_frame": 1270,
+        "end_frame_excl": 1310
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          18,
+          1270,
+          1295
+        ],
+        [
+          19,
+          1295,
+          1310
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep17，同集无字幕长镜顺序取 40 帧（跨 2 镜）"
+    },
+    {
+      "id": "N051",
+      "type": "N",
+      "text": "刀口一眼就看清了",
+      "trim_wav": "N051_trim.wav",
+      "trim_s": 1.09,
+      "frames": 37,
+      "out_start_frame": 2525,
+      "source": {
+        "ep": 17,
+        "start_frame": 0,
+        "end_frame_excl": 37
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          0,
+          28
+        ],
+        [
+          1,
+          28,
+          37
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep17，同集无字幕长镜顺序取 37 帧（跨 2 镜）"
+    },
+    {
+      "id": "N052",
+      "type": "N",
+      "text": "队长回去就跟公社汇报",
+      "trim_wav": "N052_trim.wav",
+      "trim_s": 1.61,
+      "frames": 52,
+      "out_start_frame": 2562,
+      "source": {
+        "ep": 18,
+        "start_frame": 0,
+        "end_frame_excl": 52
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          52
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep18，同集无字幕长镜顺序取 52 帧（跨 1 镜）"
+    },
+    {
+      "id": "N053",
+      "type": "N",
+      "text": "村里人都喊着让他下台",
+      "trim_wav": "N053_trim.wav",
+      "trim_s": 1.8,
+      "frames": 58,
+      "out_start_frame": 2614,
+      "source": {
+        "ep": 18,
+        "start_frame": 52,
+        "end_frame_excl": 110
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          52,
+          82
+        ],
+        [
+          1,
+          82,
+          110
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep18，同集无字幕长镜顺序取 58 帧（跨 2 镜）"
+    },
+    {
+      "id": "N054",
+      "type": "N",
+      "text": "他跑去找靠山",
+      "trim_wav": "N054_trim.wav",
+      "trim_s": 0.81,
+      "frames": 28,
+      "out_start_frame": 2672,
+      "source": {
+        "ep": 19,
+        "start_frame": 0,
+        "end_frame_excl": 28
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          28
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep19，同集无字幕长镜顺序取 28 帧（跨 1 镜）"
+    },
+    {
+      "id": "N055",
+      "type": "N",
+      "text": "靠山只丢下一句",
+      "trim_wav": "N055_trim.wav",
+      "trim_s": 0.99,
+      "frames": 34,
+      "out_start_frame": 2700,
+      "source": {
+        "ep": 19,
+        "start_frame": 28,
+        "end_frame_excl": 62
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          28,
+          62
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep19，同集无字幕长镜顺序取 34 帧（跨 1 镜）"
+    },
+    {
+      "id": "N056",
+      "type": "N",
+      "text": "自个儿办",
+      "trim_wav": "N056_trim.wav",
+      "trim_s": 0.54,
+      "frames": 20,
+      "out_start_frame": 2734,
+      "source": {
+        "ep": 19,
+        "start_frame": 62,
+        "end_frame_excl": 82
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          62,
+          63
+        ],
+        [
+          1,
+          63,
+          82
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep19，同集无字幕长镜顺序取 20 帧（跨 2 镜）"
+    },
+    {
+      "id": "N057",
+      "type": "N",
+      "text": "别闹出人命",
+      "trim_wav": "N057_trim.wav",
+      "trim_s": 0.63,
+      "frames": 23,
+      "out_start_frame": 2754,
+      "source": {
+        "ep": 19,
+        "start_frame": 82,
+        "end_frame_excl": 105
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          82,
+          105
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep19，同集无字幕长镜顺序取 23 帧（跨 1 镜）"
+    },
+    {
+      "id": "N058",
+      "type": "N",
+      "text": "主任急红了眼",
+      "trim_wav": "N058_trim.wav",
+      "trim_s": 0.82,
+      "frames": 29,
+      "out_start_frame": 2777,
+      "source": {
+        "ep": 20,
+        "start_frame": 165,
+        "end_frame_excl": 194
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          165,
+          194
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 29 帧（跨 1 镜）"
+    },
+    {
+      "id": "N059",
+      "type": "N",
+      "text": "掏钱从镇上雇了三个打手",
+      "trim_wav": "N059_trim.wav",
+      "trim_s": 1.46,
+      "frames": 48,
+      "out_start_frame": 2806,
+      "source": {
+        "ep": 20,
+        "start_frame": 0,
+        "end_frame_excl": 48
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          48
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 48 帧（跨 1 镜）"
+    },
+    {
+      "id": "N060",
+      "type": "N",
+      "text": "要抓活的",
+      "trim_wav": "N060_trim.wav",
+      "trim_s": 0.7,
+      "frames": 25,
+      "out_start_frame": 2854,
+      "source": {
+        "ep": 20,
+        "start_frame": 48,
+        "end_frame_excl": 73
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          48,
+          63
+        ],
+        [
+          1,
+          63,
+          73
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 25 帧（跨 2 镜）"
+    },
+    {
+      "id": "N061",
+      "type": "N",
+      "text": "为啥要活的",
+      "trim_wav": "N061_trim.wav",
+      "trim_s": 0.78,
+      "frames": 27,
+      "out_start_frame": 2879,
+      "source": {
+        "ep": 20,
+        "start_frame": 73,
+        "end_frame_excl": 100
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          73,
+          100
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 27 帧（跨 1 镜）"
+    },
+    {
+      "id": "N062",
+      "type": "N",
+      "text": "他自个儿说了",
+      "trim_wav": "N062_trim.wav",
+      "trim_s": 0.74,
+      "frames": 26,
+      "out_start_frame": 2906,
+      "source": {
+        "ep": 20,
+        "start_frame": 100,
+        "end_frame_excl": 126
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          100,
+          126
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 26 帧（跨 1 镜）"
+    },
+    {
+      "id": "N063",
+      "type": "N",
+      "text": "得先把狗弄疯才好赖它咬人",
+      "trim_wav": "N063_trim.wav",
+      "trim_s": 1.62,
+      "frames": 53,
+      "out_start_frame": 2932,
+      "source": {
+        "ep": 20,
+        "start_frame": 225,
+        "end_frame_excl": 278
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          225,
+          278
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep20，同集无字幕长镜顺序取 53 帧（跨 1 镜）"
+    },
+    {
+      "id": "N064",
+      "type": "N",
+      "text": "那天夜里三个人摸到狗场",
+      "trim_wav": "N064_trim.wav",
+      "trim_s": 1.63,
+      "frames": 53,
+      "out_start_frame": 2985,
+      "source": {
+        "ep": 21,
+        "start_frame": 500,
+        "end_frame_excl": 553
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          8,
+          500,
+          540
+        ],
+        [
+          9,
+          540,
+          553
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 53 帧（跨 2 镜）"
+    },
+    {
+      "id": "N065",
+      "type": "N",
+      "text": "扑了个空",
+      "trim_wav": "N065_trim.wav",
+      "trim_s": 0.58,
+      "frames": 21,
+      "out_start_frame": 3038,
+      "source": {
+        "ep": 21,
+        "start_frame": 692,
+        "end_frame_excl": 713
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          692,
+          713
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 21 帧（跨 1 镜）"
+    },
+    {
+      "id": "N066",
+      "type": "N",
+      "text": "转脸就被这狗引进了山沟",
+      "trim_wav": "N066_trim.wav",
+      "trim_s": 1.5,
+      "frames": 49,
+      "out_start_frame": 3059,
+      "source": {
+        "ep": 21,
+        "start_frame": 713,
+        "end_frame_excl": 762
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          12,
+          713,
+          760
+        ],
+        [
+          13,
+          760,
+          762
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 49 帧（跨 2 镜）"
+    },
+    {
+      "id": "N067",
+      "type": "N",
+      "text": "沟越走越窄",
+      "trim_wav": "N067_trim.wav",
+      "trim_s": 0.81,
+      "frames": 28,
+      "out_start_frame": 3108,
+      "source": {
+        "ep": 21,
+        "start_frame": 762,
+        "end_frame_excl": 790
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          13,
+          762,
+          787
+        ],
+        [
+          14,
+          787,
+          790
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 28 帧（跨 2 镜）"
+    },
+    {
+      "id": "N068",
+      "type": "N",
+      "text": "两边崖壁两丈多高",
+      "trim_wav": "N068_trim.wav",
+      "trim_s": 1.41,
+      "frames": 46,
+      "out_start_frame": 3136,
+      "source": {
+        "ep": 21,
+        "start_frame": 790,
+        "end_frame_excl": 836
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          14,
+          790,
+          836
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 46 帧（跨 1 镜）"
+    },
+    {
+      "id": "N069",
+      "type": "N",
+      "text": "几个人挤成一团",
+      "trim_wav": "N069_trim.wav",
+      "trim_s": 0.88,
+      "frames": 30,
+      "out_start_frame": 3182,
+      "source": {
+        "ep": 21,
+        "start_frame": 1036,
+        "end_frame_excl": 1066
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          17,
+          1036,
+          1066
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 30 帧（跨 1 镜）"
+    },
+    {
+      "id": "O004",
+      "type": "O",
+      "quote": "他推石头！",
+      "asr_text": "他推石头!",
+      "frames": 24,
+      "out_start_frame": 3212,
+      "source": {
+        "ep": 21,
+        "start_frame": 1609,
+        "end_frame_excl": 1633
+      },
+      "note": "粗定位（ASR 段界 53.64-54.44），待三证精修"
+    },
+    {
+      "id": "N070",
+      "type": "N",
+      "text": "大石头一块块滚下来",
+      "trim_wav": "N070_trim.wav",
+      "trim_s": 1.19,
+      "frames": 40,
+      "out_start_frame": 3236,
+      "source": {
+        "ep": 21,
+        "start_frame": 1066,
+        "end_frame_excl": 1106
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          17,
+          1066,
+          1072
+        ],
+        [
+          18,
+          1072,
+          1106
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 40 帧（跨 2 镜）"
+    },
+    {
+      "id": "N071",
+      "type": "N",
+      "text": "几个人在沟里直喊",
+      "trim_wav": "N071_trim.wav",
+      "trim_s": 1.02,
+      "frames": 35,
+      "out_start_frame": 3276,
+      "source": {
+        "ep": 21,
+        "start_frame": 1106,
+        "end_frame_excl": 1141
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          18,
+          1106,
+          1116
+        ],
+        [
+          19,
+          1116,
+          1141
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 35 帧（跨 2 镜）"
+    },
+    {
+      "id": "N072",
+      "type": "N",
+      "text": "别推了别推了",
+      "trim_wav": "N072_trim.wav",
+      "trim_s": 0.98,
+      "frames": 33,
+      "out_start_frame": 3311,
+      "source": {
+        "ep": 21,
+        "start_frame": 1475,
+        "end_frame_excl": 1508
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          24,
+          1475,
+          1508
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep21，同集无字幕长镜顺序取 33 帧（跨 1 镜）"
+    },
+    {
+      "id": "N073",
+      "type": "N",
+      "text": "打手回来就撂挑子",
+      "trim_wav": "N073_trim.wav",
+      "trim_s": 0.97,
+      "frames": 33,
+      "out_start_frame": 3344,
+      "source": {
+        "ep": 22,
+        "start_frame": 420,
+        "end_frame_excl": 453
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          5,
+          420,
+          447
+        ],
+        [
+          6,
+          447,
+          453
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep22，同集无字幕长镜顺序取 33 帧（跨 2 镜）"
+    },
+    {
+      "id": "N074",
+      "type": "N",
+      "text": "钱也不要了",
+      "trim_wav": "N074_trim.wav",
+      "trim_s": 0.65,
+      "frames": 24,
+      "out_start_frame": 3377,
+      "source": {
+        "ep": 22,
+        "start_frame": 453,
+        "end_frame_excl": 477
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          453,
+          477
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep22，同集无字幕长镜顺序取 24 帧（跨 1 镜）"
+    },
+    {
+      "id": "N075",
+      "type": "N",
+      "text": "那狗会算计比人都精",
+      "trim_wav": "N075_trim.wav",
+      "trim_s": 1.49,
+      "frames": 49,
+      "out_start_frame": 3401,
+      "source": {
+        "ep": 22,
+        "start_frame": 477,
+        "end_frame_excl": 526
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          6,
+          477,
+          479
+        ],
+        [
+          7,
+          479,
+          496
+        ],
+        [
+          8,
+          496,
+          526
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep22，同集无字幕长镜顺序取 49 帧（跨 3 镜）"
+    },
+    {
+      "id": "N076",
+      "type": "N",
+      "text": "这钱我不挣了",
+      "trim_wav": "N076_trim.wav",
+      "trim_s": 0.67,
+      "frames": 24,
+      "out_start_frame": 3450,
+      "source": {
+        "ep": 22,
+        "start_frame": 526,
+        "end_frame_excl": 550
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          8,
+          526,
+          550
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep22，同集无字幕长镜顺序取 24 帧（跨 1 镜）"
+    },
+    {
+      "id": "N077",
+      "type": "N",
+      "text": "打手跑了",
+      "trim_wav": "N077_trim.wav",
+      "trim_s": 0.62,
+      "frames": 23,
+      "out_start_frame": 3474,
+      "source": {
+        "ep": 22,
+        "start_frame": 550,
+        "end_frame_excl": 573
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          8,
+          550,
+          560
+        ],
+        [
+          9,
+          560,
+          573
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep22，同集无字幕长镜顺序取 23 帧（跨 2 镜）"
+    },
+    {
+      "id": "N078",
+      "type": "N",
+      "text": "主任又换一副面孔",
+      "trim_wav": "N078_trim.wav",
+      "trim_s": 0.97,
+      "frames": 33,
+      "out_start_frame": 3497,
+      "source": {
+        "ep": 23,
+        "start_frame": 895,
+        "end_frame_excl": 928
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          8,
+          895,
+          928
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep23，同集无字幕长镜顺序取 33 帧（跨 1 镜）"
+    },
+    {
+      "id": "N079",
+      "type": "N",
+      "text": "跑去林业站举报狗主人偷猎",
+      "trim_wav": "N079_trim.wav",
+      "trim_s": 1.88,
+      "frames": 60,
+      "out_start_frame": 3530,
+      "source": {
+        "ep": 23,
+        "start_frame": 0,
+        "end_frame_excl": 60
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          60
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep23，同集无字幕长镜顺序取 60 帧（跨 1 镜）"
+    },
+    {
+      "id": "N080",
+      "type": "N",
+      "text": "林业站的人一来",
+      "trim_wav": "N080_trim.wav",
+      "trim_s": 0.91,
+      "frames": 31,
+      "out_start_frame": 3590,
+      "source": {
+        "ep": 24,
+        "start_frame": 1548,
+        "end_frame_excl": 1579
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          21,
+          1548,
+          1579
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep24，同集无字幕长镜顺序取 31 帧（跨 1 镜）"
+    },
+    {
+      "id": "N081",
+      "type": "N",
+      "text": "狗主人也不慌",
+      "trim_wav": "N081_trim.wav",
+      "trim_s": 0.88,
+      "frames": 30,
+      "out_start_frame": 3621,
+      "source": {
+        "ep": 24,
+        "start_frame": 1918,
+        "end_frame_excl": 1948
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          26,
+          1918,
+          1948
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep24，同集无字幕长镜顺序取 30 帧（跨 1 镜）"
+    },
+    {
+      "id": "N082",
+      "type": "N",
+      "text": "你查我家那也查查主任家",
+      "trim_wav": "N082_trim.wav",
+      "trim_s": 1.66,
+      "frames": 54,
+      "out_start_frame": 3651,
+      "source": {
+        "ep": 24,
+        "start_frame": 1948,
+        "end_frame_excl": 2002
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          26,
+          1948,
+          1951
+        ],
+        [
+          27,
+          1951,
+          2002
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep24，同集无字幕长镜顺序取 54 帧（跨 2 镜）"
+    },
+    {
+      "id": "N083",
+      "type": "N",
+      "text": "后山老松树底下一挖",
+      "trim_wav": "N083_trim.wav",
+      "trim_s": 1.33,
+      "frames": 44,
+      "out_start_frame": 3705,
+      "source": {
+        "ep": 24,
+        "start_frame": 2002,
+        "end_frame_excl": 2046
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          27,
+          2002,
+          2018
+        ],
+        [
+          28,
+          2018,
+          2046
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep24，同集无字幕长镜顺序取 44 帧（跨 2 镜）"
+    },
+    {
+      "id": "N084",
+      "type": "N",
+      "text": "三只狍子腿全埋在那儿",
+      "trim_wav": "N084_trim.wav",
+      "trim_s": 1.59,
+      "frames": 52,
+      "out_start_frame": 3749,
+      "source": {
+        "ep": 24,
+        "start_frame": 0,
+        "end_frame_excl": 52
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          52
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep24，同集无字幕长镜顺序取 52 帧（跨 1 镜）"
+    },
+    {
+      "id": "N085",
+      "type": "N",
+      "text": "主任还嘴硬说狍子腿是路上捡的",
+      "trim_wav": "N085_trim.wav",
+      "trim_s": 2.22,
+      "frames": 71,
+      "out_start_frame": 3801,
+      "source": {
+        "ep": 25,
+        "start_frame": 31,
+        "end_frame_excl": 102
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          31,
+          55
+        ],
+        [
+          2,
+          55,
+          102
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep25，同集无字幕长镜顺序取 71 帧（跨 2 镜）"
+    },
+    {
+      "id": "N086",
+      "type": "N",
+      "text": "人家一句话就问住了",
+      "trim_wav": "N086_trim.wav",
+      "trim_s": 1.35,
+      "frames": 45,
+      "out_start_frame": 3872,
+      "source": {
+        "ep": 25,
+        "start_frame": 102,
+        "end_frame_excl": 147
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          2,
+          102,
+          112
+        ],
+        [
+          3,
+          112,
+          147
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep25，同集无字幕长镜顺序取 45 帧（跨 2 镜）"
+    },
+    {
+      "id": "N087",
+      "type": "N",
+      "text": "风干成这样得三四天",
+      "trim_wav": "N087_trim.wav",
+      "trim_s": 1.13,
+      "frames": 38,
+      "out_start_frame": 3917,
+      "source": {
+        "ep": 25,
+        "start_frame": 147,
+        "end_frame_excl": 185
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          3,
+          147,
+          180
+        ],
+        [
+          4,
+          180,
+          185
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep25，同集无字幕长镜顺序取 38 帧（跨 2 镜）"
+    },
+    {
+      "id": "N088",
+      "type": "N",
+      "text": "真是捡的为啥揣兜里三四天",
+      "trim_wav": "N088_trim.wav",
+      "trim_s": 2.06,
+      "frames": 66,
+      "out_start_frame": 3955,
+      "source": {
+        "ep": 25,
+        "start_frame": 185,
+        "end_frame_excl": 251
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          4,
+          185,
+          243
+        ],
+        [
+          5,
+          243,
+          251
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep25，同集无字幕长镜顺序取 66 帧（跨 2 镜）"
+    },
+    {
+      "id": "N089",
+      "type": "N",
+      "text": "最后罚款五百",
+      "trim_wav": "N089_trim.wav",
+      "trim_s": 0.9,
+      "frames": 31,
+      "out_start_frame": 4021,
+      "source": {
+        "ep": 26,
+        "start_frame": 0,
+        "end_frame_excl": 31
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          31
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep26，同集无字幕长镜顺序取 31 帧（跨 1 镜）"
+    },
+    {
+      "id": "N090",
+      "type": "N",
+      "text": "全公社通报",
+      "trim_wav": "N090_trim.wav",
+      "trim_s": 0.86,
+      "frames": 30,
+      "out_start_frame": 4052,
+      "source": {
+        "ep": 26,
+        "start_frame": 31,
+        "end_frame_excl": 61
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          31,
+          59
+        ],
+        [
+          1,
+          59,
+          61
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep26，同集无字幕长镜顺序取 30 帧（跨 2 镜）"
+    },
+    {
+      "id": "N091",
+      "type": "N",
+      "text": "脸面彻底丢光",
+      "trim_wav": "N091_trim.wav",
+      "trim_s": 1.19,
+      "frames": 40,
+      "out_start_frame": 4082,
+      "source": {
+        "ep": 26,
+        "start_frame": 61,
+        "end_frame_excl": 101
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          61,
+          90
+        ],
+        [
+          2,
+          90,
+          101
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep26，同集无字幕长镜顺序取 40 帧（跨 2 镜）"
+    },
+    {
+      "id": "N092",
+      "type": "N",
+      "text": "公社下文免去主任职务",
+      "trim_wav": "N092_trim.wav",
+      "trim_s": 1.83,
+      "frames": 59,
+      "out_start_frame": 4122,
+      "source": {
+        "ep": 27,
+        "start_frame": 115,
+        "end_frame_excl": 174
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          115,
+          174
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep27，同集无字幕长镜顺序取 59 帧（跨 1 镜）"
+    },
+    {
+      "id": "N093",
+      "type": "N",
+      "text": "主任当场把文件撕了",
+      "trim_wav": "N093_trim.wav",
+      "trim_s": 1.24,
+      "frames": 41,
+      "out_start_frame": 4181,
+      "source": {
+        "ep": 27,
+        "start_frame": 0,
+        "end_frame_excl": 41
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          41
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep27，同集无字幕长镜顺序取 41 帧（跨 1 镜）"
+    },
+    {
+      "id": "N094",
+      "type": "N",
+      "text": "还嚷着要去公社问清楚",
+      "trim_wav": "N094_trim.wav",
+      "trim_s": 1.31,
+      "frames": 43,
+      "out_start_frame": 4222,
+      "source": {
+        "ep": 27,
+        "start_frame": 186,
+        "end_frame_excl": 229
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          186,
+          229
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep27，同集无字幕长镜顺序取 43 帧（跨 1 镜）"
+    },
+    {
+      "id": "N095",
+      "type": "N",
+      "text": "这下村里要重新选主任",
+      "trim_wav": "N095_trim.wav",
+      "trim_s": 1.92,
+      "frames": 62,
+      "out_start_frame": 4265,
+      "source": {
+        "ep": 28,
+        "start_frame": 0,
+        "end_frame_excl": 62
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          62
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 62 帧（跨 1 镜）"
+    },
+    {
+      "id": "N096",
+      "type": "N",
+      "text": "大伙一合计",
+      "trim_wav": "N096_trim.wav",
+      "trim_s": 0.81,
+      "frames": 28,
+      "out_start_frame": 4327,
+      "source": {
+        "ep": 28,
+        "start_frame": 62,
+        "end_frame_excl": 90
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          62,
+          70
+        ],
+        [
+          1,
+          70,
+          90
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 28 帧（跨 2 镜）"
+    },
+    {
+      "id": "N097",
+      "type": "N",
+      "text": "全都推举狗主人",
+      "trim_wav": "N097_trim.wav",
+      "trim_s": 1.17,
+      "frames": 39,
+      "out_start_frame": 4355,
+      "source": {
+        "ep": 28,
+        "start_frame": 90,
+        "end_frame_excl": 129
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          90,
+          129
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 39 帧（跨 1 镜）"
+    },
+    {
+      "id": "N098",
+      "type": "N",
+      "text": "老人上门劝他",
+      "trim_wav": "N098_trim.wav",
+      "trim_s": 1.0,
+      "frames": 34,
+      "out_start_frame": 4394,
+      "source": {
+        "ep": 28,
+        "start_frame": 129,
+        "end_frame_excl": 163
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          1,
+          129,
+          147
+        ],
+        [
+          2,
+          147,
+          163
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 34 帧（跨 2 镜）"
+    },
+    {
+      "id": "N099",
+      "type": "N",
+      "text": "你人正派村里人服你",
+      "trim_wav": "N099_trim.wav",
+      "trim_s": 1.16,
+      "frames": 39,
+      "out_start_frame": 4428,
+      "source": {
+        "ep": 28,
+        "start_frame": 163,
+        "end_frame_excl": 202
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          163,
+          202
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 39 帧（跨 1 镜）"
+    },
+    {
+      "id": "N100",
+      "type": "N",
+      "text": "家里还有这条大狗",
+      "trim_wav": "N100_trim.wav",
+      "trim_s": 0.9,
+      "frames": 31,
+      "out_start_frame": 4467,
+      "source": {
+        "ep": 28,
+        "start_frame": 202,
+        "end_frame_excl": 233
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          202,
+          233
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 31 帧（跨 1 镜）"
+    },
+    {
+      "id": "N101",
+      "type": "N",
+      "text": "外村人都不敢来闹事",
+      "trim_wav": "N101_trim.wav",
+      "trim_s": 1.08,
+      "frames": 37,
+      "out_start_frame": 4498,
+      "source": {
+        "ep": 28,
+        "start_frame": 233,
+        "end_frame_excl": 270
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          233,
+          270
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 37 帧（跨 1 镜）"
+    },
+    {
+      "id": "N102",
+      "type": "N",
+      "text": "狗主人说我没想过当干部",
+      "trim_wav": "N102_trim.wav",
+      "trim_s": 1.54,
+      "frames": 50,
+      "out_start_frame": 4535,
+      "source": {
+        "ep": 28,
+        "start_frame": 270,
+        "end_frame_excl": 320
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          2,
+          270,
+          272
+        ],
+        [
+          3,
+          272,
+          320
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 50 帧（跨 2 镜）"
+    },
+    {
+      "id": "N103",
+      "type": "N",
+      "text": "老人一句话把他堵回去",
+      "trim_wav": "N103_trim.wav",
+      "trim_s": 1.55,
+      "frames": 51,
+      "out_start_frame": 4585,
+      "source": {
+        "ep": 28,
+        "start_frame": 320,
+        "end_frame_excl": 371
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          320,
+          371
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 51 帧（跨 1 镜）"
+    },
+    {
+      "id": "N104",
+      "type": "N",
+      "text": "管人不用学",
+      "trim_wav": "N104_trim.wav",
+      "trim_s": 0.86,
+      "frames": 30,
+      "out_start_frame": 4636,
+      "source": {
+        "ep": 28,
+        "start_frame": 371,
+        "end_frame_excl": 401
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          371,
+          401
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 30 帧（跨 1 镜）"
+    },
+    {
+      "id": "N105",
+      "type": "N",
+      "text": "做到一条就够",
+      "trim_wav": "N105_trim.wav",
+      "trim_s": 0.75,
+      "frames": 27,
+      "out_start_frame": 4666,
+      "source": {
+        "ep": 28,
+        "start_frame": 401,
+        "end_frame_excl": 428
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          3,
+          401,
+          421
+        ],
+        [
+          4,
+          421,
+          428
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 27 帧（跨 2 镜）"
+    },
+    {
+      "id": "N106",
+      "type": "N",
+      "text": "不欺负人",
+      "trim_wav": "N106_trim.wav",
+      "trim_s": 0.58,
+      "frames": 21,
+      "out_start_frame": 4693,
+      "source": {
+        "ep": 28,
+        "start_frame": 428,
+        "end_frame_excl": 449
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          428,
+          449
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 21 帧（跨 1 镜）"
+    },
+    {
+      "id": "N107",
+      "type": "N",
+      "text": "也不让人欺负",
+      "trim_wav": "N107_trim.wav",
+      "trim_s": 0.65,
+      "frames": 24,
+      "out_start_frame": 4714,
+      "source": {
+        "ep": 28,
+        "start_frame": 449,
+        "end_frame_excl": 473
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          4,
+          449,
+          461
+        ],
+        [
+          5,
+          461,
+          473
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 24 帧（跨 2 镜）"
+    },
+    {
+      "id": "N108",
+      "type": "N",
+      "text": "狗主人又问那主任呢",
+      "trim_wav": "N108_trim.wav",
+      "trim_s": 1.17,
+      "frames": 39,
+      "out_start_frame": 4738,
+      "source": {
+        "ep": 28,
+        "start_frame": 473,
+        "end_frame_excl": 512
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          473,
+          512
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 39 帧（跨 1 镜）"
+    },
+    {
+      "id": "N109",
+      "type": "N",
+      "text": "老人说主任他干不成了",
+      "trim_wav": "N109_trim.wav",
+      "trim_s": 1.72,
+      "frames": 56,
+      "out_start_frame": 4777,
+      "source": {
+        "ep": 28,
+        "start_frame": 512,
+        "end_frame_excl": 568
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          512,
+          568
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 56 帧（跨 1 镜）"
+    },
+    {
+      "id": "N110",
+      "type": "N",
+      "text": "接着又问了一句",
+      "trim_wav": "N110_trim.wav",
+      "trim_s": 0.91,
+      "frames": 31,
+      "out_start_frame": 4833,
+      "source": {
+        "ep": 28,
+        "start_frame": 568,
+        "end_frame_excl": 599
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          568,
+          599
+        ]
+      ],
+      "selected_reason": "句→剧情集 ep28，同集无字幕长镜顺序取 31 帧（跨 1 镜）"
+    },
+    {
+      "id": "O005",
+      "type": "O",
+      "quote": "你先说你干不干",
+      "asr_text": "他干不成了,会不会找他爱咋咋地,你先说你干不干。",
+      "frames": 125,
+      "out_start_frame": 4864,
+      "source": {
+        "ep": 28,
+        "start_frame": 1779,
+        "end_frame_excl": 1904
+      },
+      "note": "粗定位（ASR 段界 59.30-63.46），待三证精修"
+    }
+  ]
+}

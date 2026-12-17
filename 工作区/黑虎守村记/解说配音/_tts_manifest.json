@@ -1,0 +1,552 @@
+{
+  "N002": {
+    "text": "旁边的人举着刀就要动手",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N005": {
+    "text": "要杀就杀别废话",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N008": {
+    "text": "他掏了三十二块钱把狗买回了家",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N007": {
+    "text": "可一个男人站了出来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N004": {
+    "text": "谁知这狗突然开口说了人话",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N001": {
+    "text": "集市上一条大黑狗被绑着",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N003": {
+    "text": "围了一圈人没一个肯出价",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N006": {
+    "text": "人群一下子炸了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N009": {
+    "text": "谁知道刚到家打狗令就下来了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N013": {
+    "text": "眼睛却盯上了这家的狗场",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N014": {
+    "text": "有人摸到狗场后墙浇上油",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N010": {
+    "text": "全公社的狗三天内自己处理",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N012": {
+    "text": "嘴上喊着打狗",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N011": {
+    "text": "村里管治安的主任",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N015": {
+    "text": "正要放火",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N018": {
+    "text": "就蹲在暗处看着他",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N021": {
+    "text": "他掉在火场的那只鞋",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N020": {
+    "text": "跟狗场后墙的桐油一模一样",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N019": {
+    "text": "事后一查主任裤腿上的油味",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N016": {
+    "text": "可他没料到",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N017": {
+    "text": "这狗早就绕回来了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N024": {
+    "text": "大黑狗闻了闻一口没碰",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N026": {
+    "text": "隔着墙扔回去",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N023": {
+    "text": "主任不死心又偷偷下了老鼠药",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N027": {
+    "text": "正砸在下药人的脸上",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N028": {
+    "text": "主任一计不成又生一计",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N030": {
+    "text": "狗主人只问了一句羊呢",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N025": {
+    "text": "那块肉被狗叼起来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N029": {
+    "text": "张口就说这狗咬死了村民家的羊",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N031": {
+    "text": "到羊跟前一看",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N034": {
+    "text": "顺着羊圈一搜",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N033": {
+    "text": "是刀捅的不是狗咬的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N032": {
+    "text": "伤口齐齐整整",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N022": {
+    "text": "也正对得上他光着的脚",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N035": {
+    "text": "还搜出一块布条",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N036": {
+    "text": "正是主任褂子上缺的那块",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N037": {
+    "text": "主任嘴都结巴了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N040": {
+    "text": "非要把狗收走",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N042": {
+    "text": "只提了一条",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N038": {
+    "text": "只会说这布条是我路过羊圈挂的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N041": {
+    "text": "狗主人不吵不闹",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N039": {
+    "text": "硬的不行主任干脆搬来打狗队",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N045": {
+    "text": "叫坐就坐叫趴就趴",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N043": {
+    "text": "当着全村人的面带走",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N044": {
+    "text": "到了村部",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N048": {
+    "text": "打狗队队长当场把主任晾在那儿",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N047": {
+    "text": "不咬",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N046": {
+    "text": "喊它咬它把头一别",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N049": {
+    "text": "你连个死羊都拿不出来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N050": {
+    "text": "主任只好把死羊拎了出来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N054": {
+    "text": "他跑去找靠山",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N055": {
+    "text": "靠山只丢下一句",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N056": {
+    "text": "自个儿办",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N052": {
+    "text": "队长回去就跟公社汇报",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N053": {
+    "text": "村里人都喊着让他下台",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N057": {
+    "text": "别闹出人命",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N051": {
+    "text": "刀口一眼就看清了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N058": {
+    "text": "主任急红了眼",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N059": {
+    "text": "掏钱从镇上雇了三个打手",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N061": {
+    "text": "为啥要活的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N062": {
+    "text": "他自个儿说了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N064": {
+    "text": "那天夜里三个人摸到狗场",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N063": {
+    "text": "得先把狗弄疯才好赖它咬人",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N067": {
+    "text": "沟越走越窄",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N065": {
+    "text": "扑了个空",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N060": {
+    "text": "要抓活的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N069": {
+    "text": "几个人挤成一团",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N068": {
+    "text": "两边崖壁两丈多高",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N066": {
+    "text": "转脸就被这狗引进了山沟",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N070": {
+    "text": "大石头一块块滚下来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N071": {
+    "text": "几个人在沟里直喊",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N072": {
+    "text": "别推了别推了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N073": {
+    "text": "打手回来就撂挑子",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N075": {
+    "text": "那狗会算计比人都精",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N074": {
+    "text": "钱也不要了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N077": {
+    "text": "打手跑了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N076": {
+    "text": "这钱我不挣了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N078": {
+    "text": "主任又换一副面孔",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N081": {
+    "text": "狗主人也不慌",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N079": {
+    "text": "跑去林业站举报狗主人偷猎",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N082": {
+    "text": "你查我家那也查查主任家",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N086": {
+    "text": "人家一句话就问住了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N084": {
+    "text": "三只狍子腿全埋在那儿",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N085": {
+    "text": "主任还嘴硬说狍子腿是路上捡的",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N083": {
+    "text": "后山老松树底下一挖",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N080": {
+    "text": "林业站的人一来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N087": {
+    "text": "风干成这样得三四天",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N088": {
+    "text": "真是捡的为啥揣兜里三四天",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N093": {
+    "text": "主任当场把文件撕了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N091": {
+    "text": "脸面彻底丢光",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N089": {
+    "text": "最后罚款五百",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N090": {
+    "text": "全公社通报",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N095": {
+    "text": "这下村里要重新选主任",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N096": {
+    "text": "大伙一合计",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N094": {
+    "text": "还嚷着要去公社问清楚",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N097": {
+    "text": "全都推举狗主人",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N101": {
+    "text": "外村人都不敢来闹事",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N092": {
+    "text": "公社下文免去主任职务",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N099": {
+    "text": "你人正派村里人服你",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N098": {
+    "text": "老人上门劝他",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N102": {
+    "text": "狗主人说我没想过当干部",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N100": {
+    "text": "家里还有这条大狗",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N103": {
+    "text": "老人一句话把他堵回去",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N108": {
+    "text": "狗主人又问那主任呢",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N110": {
+    "text": "接着又问了一句",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N107": {
+    "text": "也不让人欺负",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N106": {
+    "text": "不欺负人",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N105": {
+    "text": "做到一条就够",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N104": {
+    "text": "管人不用学",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N109": {
+    "text": "老人说主任他干不成了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  }
+}

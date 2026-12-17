@@ -1,0 +1,101 @@
+{
+  "file": "解说词\\解说词定稿_V1.md",
+  "sentences": 89,
+  "chars": 619,
+  "est_total_s": 140.7,
+  "est_total_min": 2.34,
+  "avg_len": 7.0,
+  "max_len": 12,
+  "over13": [],
+  "name_hits": {},
+  "hook_ratio": 0.04,
+  "regions_over20": [
+    {
+      "first": 1,
+      "last": 16,
+      "n": 16,
+      "est_s": 27.93
+    }
+  ],
+  "watch_hits": [],
+  "regions": [
+    {
+      "first": 1,
+      "last": 16,
+      "n": 16,
+      "est_s": 27.93
+    },
+    {
+      "first": 17,
+      "last": 28,
+      "n": 12,
+      "est_s": 19.21
+    },
+    {
+      "first": 29,
+      "last": 37,
+      "n": 9,
+      "est_s": 15.13
+    },
+    {
+      "first": 38,
+      "last": 39,
+      "n": 2,
+      "est_s": 2.83
+    },
+    {
+      "first": 40,
+      "last": 41,
+      "n": 2,
+      "est_s": 2.66
+    },
+    {
+      "first": 42,
+      "last": 46,
+      "n": 5,
+      "est_s": 8.95
+    },
+    {
+      "first": 47,
+      "last": 56,
+      "n": 10,
+      "est_s": 15.53
+    },
+    {
+      "first": 57,
+      "last": 60,
+      "n": 4,
+      "est_s": 7.36
+    },
+    {
+      "first": 61,
+      "last": 69,
+      "n": 9,
+      "est_s": 13.26
+    },
+    {
+      "first": 70,
+      "last": 74,
+      "n": 5,
+      "est_s": 8.44
+    },
+    {
+      "first": 75,
+      "last": 76,
+      "n": 2,
+      "est_s": 1.82
+    },
+    {
+      "first": 77,
+      "last": 82,
+      "n": 6,
+      "est_s": 8.33
+    },
+    {
+      "first": 83,
+      "last": 89,
+      "n": 7,
+      "est_s": 9.07
+    }
+  ]
+}

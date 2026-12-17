@@ -1,5 +1,6 @@
 # -*- coding: utf-8 -*-
-# TTS 裁剪：去掉 edge-tts 自带首尾静音（lead ~0.2s / tail ~0.9s），输出有效语音 wav + 实测时长
+# TTS 裁剪：去掉 TTS 自带首尾静音（IndexTTS/edge-tts 通用），输出有效语音 wav + 实测时长 + 句内停顿实测
+# 2026-12-17 对标参考片语速节奏：句内 ≥0.08s 停顿计数/总时长、≥0.3s/≥0.4s 长停顿单列，写入 json 供阶段 7 机检
 # 用法: python script\阶段5_TTS裁剪.py --ver V2
 # 输入: 解说配音\tts_实测_<ver>.json + Nxxx_norm.wav
 # 输出: 解说配音\Nxxx_trim.wav（48k stereo）、解说配音\tts_裁剪_<ver>.json
@@ -16,6 +17,28 @@ THR_DB = -40.0
 WIN_S = 0.01
 KEEP_HEAD_S = 0.04
 KEEP_TAIL_S = 0.07
+EDGE_IGNORE_S = 0.09
+
+
+def measure_inner_pauses(db, head_s, tail_s, min_s=0.08):
+    """统计裁剪后语音内部（去掉首尾 EDGE_IGNORE_S）连续静音段：返回按 min_s 阈值过滤的时长列表（秒）。"""
+    quiet = db < THR_DB
+    runs = []
+    i = 0
+    n = len(quiet)
+    while i < n:
+        if quiet[i]:
+            j = i
+            while j < n and quiet[j]:
+                j += 1
+            a = i * WIN_S
+            b = j * WIN_S
+            if a > head_s + EDGE_IGNORE_S and b < tail_s - EDGE_IGNORE_S and (b - a) >= min_s:
+                runs.append(round(b - a, 3))
+            i = j
+        else:
+            i += 1
+    return runs
 
 
 def main():
@@ -57,6 +80,9 @@ def main():
         trim_s = round(len(seg) / sr, 3)
         total_trim += trim_s
         total_raw += s["dur_s"]
+        pauses_08 = measure_inner_pauses(db, head_s, tail_s, 0.08)
+        pauses_03 = [p for p in pauses_08 if p >= 0.3]
+        pauses_04 = [p for p in pauses_08 if p >= 0.4]
         out.append({
             "id": s["id"], "num": s["num"], "text": s["text"], "chars": s["chars"],
             "raw_dur_s": s["dur_s"],
@@ -65,14 +91,27 @@ def main():
             "trim_s": trim_s,
             "trim_wav": out_wav,
             "chars_per_s": round(s["chars"] / max(trim_s, 0.01), 2),
+            "inner_pause_count": len(pauses_08),
+            "inner_pause_s": round(sum(pauses_08), 3),
+            "long_pause_ge_0_3_count": len(pauses_03),
+            "long_pause_ge_0_3_s": round(sum(pauses_03), 3),
+            "long_pause_ge_0_4_count": len(pauses_04),
+            "long_pause_ge_0_4_s": round(sum(pauses_04), 3),
         })
-        print("%s raw=%.2f trim=%.2f cps=%.2f %s" % (
-            s["id"], s["dur_s"], trim_s, out[-1]["chars_per_s"], s["text"]), flush=True)
+        print("%s raw=%.2f trim=%.2f cps=%.2f pauses=%d/%.2fs long>=0.4=%d %s" % (
+            s["id"], s["dur_s"], trim_s, out[-1]["chars_per_s"], len(pauses_08), sum(pauses_08),
+            len(pauses_04), s["text"]), flush=True)
     res = {
         "ver": ver, "count": len(out),
         "raw_total_s": round(total_raw, 2),
         "trim_total_s": round(total_trim, 2),
         "avg_chars_per_s": round(sum(x["chars"] for x in out) / total_trim, 2),
+        "inner_pause_count_total": sum(x["inner_pause_count"] for x in out),
+        "inner_pause_s_total": round(sum(x["inner_pause_s"] for x in out), 3),
+        "long_pause_ge_0_3_count_total": sum(x["long_pause_ge_0_3_count"] for x in out),
+        "long_pause_ge_0_3_s_total": round(sum(x["long_pause_ge_0_3_s"] for x in out), 3),
+        "long_pause_ge_0_4_count_total": sum(x["long_pause_ge_0_4_count"] for x in out),
+        "long_pause_ge_0_4_s_total": round(sum(x["long_pause_ge_0_4_s"] for x in out), 3),
         "sentences": out,
     }
     with open(os.path.join(VOICE_DIR, "tts_裁剪_%s.json" % ver), "w", encoding="utf-8") as f:

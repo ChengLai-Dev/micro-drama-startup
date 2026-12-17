@@ -1,0 +1,1837 @@
+{
+  "version": "V4",
+  "fps": 24,
+  "total_frames": 3892,
+  "total_s": 162.17,
+  "segment_count": 50,
+  "spec": "《我靠囤货救全家》解说版 V4：19集/24fps/1080x1920 原片；N=43 O=7；先词后画、原声4簇7段定帧；解说云溪默认 25%（不靠调语速，V4 内容编排压进 3 分钟）。",
+  "segments": [
+    {
+      "id": "N001",
+      "type": "N",
+      "tts_id": "N001",
+      "text": "千亿豪门的小女儿 打小只有一样怕的 就是饿",
+      "trim_s": 2.46,
+      "source": {
+        "ep": 2,
+        "start_frame": 282,
+        "end_frame_excl": 344
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        7
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N001_trim.wav",
+      "frames": 62,
+      "out_start_frame": 0,
+      "exit_frame_excl": 62,
+      "shot_frames": [
+        [
+          7,
+          282,
+          344
+        ]
+      ]
+    },
+    {
+      "id": "N002",
+      "type": "N",
+      "tts_id": "N002",
+      "text": "别人家千金有钱买车买包 她有钱只往家里搬吃的",
+      "trim_s": 3.09,
+      "source": {
+        "ep": 1,
+        "start_frame": 985,
+        "end_frame_excl": 1063
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        26,
+        27
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N002_trim.wav",
+      "frames": 78,
+      "out_start_frame": 62,
+      "exit_frame_excl": 140,
+      "shot_frames": [
+        [
+          26,
+          985,
+          1050
+        ],
+        [
+          27,
+          1050,
+          1063
+        ]
+      ]
+    },
+    {
+      "id": "N003",
+      "type": "N",
+      "tts_id": "N003",
+      "text": "买岛她用来种菜 买地她用来种粮 建冷库她用来囤肉",
+      "trim_s": 3.37,
+      "source": {
+        "ep": 16,
+        "start_frame": 0,
+        "end_frame_excl": 84
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        0,
+        1
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N003_trim.wav",
+      "frames": 84,
+      "out_start_frame": 140,
+      "exit_frame_excl": 224,
+      "shot_frames": [
+        [
+          0,
+          0,
+          65
+        ],
+        [
+          1,
+          65,
+          84
+        ]
+      ]
+    },
+    {
+      "id": "N004",
+      "type": "N",
+      "tts_id": "N004",
+      "text": "整个圈子都笑她 好好一个千金 养成个饭桶",
+      "trim_s": 2.66,
+      "source": {
+        "ep": 2,
+        "start_frame": 359,
+        "end_frame_excl": 426
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        8,
+        9
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N004_trim.wav",
+      "frames": 67,
+      "out_start_frame": 224,
+      "exit_frame_excl": 291,
+      "shot_frames": [
+        [
+          8,
+          359,
+          388
+        ],
+        [
+          9,
+          388,
+          426
+        ]
+      ]
+    },
+    {
+      "id": "N005",
+      "type": "N",
+      "tts_id": "N005",
+      "text": "家里人护着她 也只当她是个啥都不懂的小吃货",
+      "trim_s": 2.73,
+      "source": {
+        "ep": 2,
+        "start_frame": 879,
+        "end_frame_excl": 948
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        22,
+        23
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N005_trim.wav",
+      "frames": 69,
+      "out_start_frame": 291,
+      "exit_frame_excl": 360,
+      "shot_frames": [
+        [
+          22,
+          879,
+          930
+        ],
+        [
+          23,
+          930,
+          948
+        ]
+      ]
+    },
+    {
+      "id": "N006",
+      "type": "N",
+      "tts_id": "N006",
+      "text": "可谁也没想到 末世真的来了",
+      "trim_s": 1.79,
+      "source": {
+        "ep": 4,
+        "start_frame": 398,
+        "end_frame_excl": 444
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        12
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N006_trim.wav",
+      "frames": 46,
+      "out_start_frame": 360,
+      "exit_frame_excl": 406,
+      "shot_frames": [
+        [
+          12,
+          398,
+          444
+        ]
+      ]
+    },
+    {
+      "id": "N007",
+      "type": "N",
+      "tts_id": "N007",
+      "text": "一夜之间 千亿家产 全成了废纸",
+      "trim_s": 1.95,
+      "source": {
+        "ep": 5,
+        "start_frame": 0,
+        "end_frame_excl": 50
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        0
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N007_trim.wav",
+      "frames": 50,
+      "out_start_frame": 406,
+      "exit_frame_excl": 456,
+      "shot_frames": [
+        [
+          0,
+          0,
+          50
+        ]
+      ]
+    },
+    {
+      "id": "N008",
+      "type": "N",
+      "tts_id": "N008",
+      "text": "外面丧尸成群 有钱也换不来一口粮",
+      "trim_s": 2.2,
+      "source": {
+        "ep": 2,
+        "start_frame": 1314,
+        "end_frame_excl": 1370
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        37
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N008_trim.wav",
+      "frames": 56,
+      "out_start_frame": 456,
+      "exit_frame_excl": 512,
+      "shot_frames": [
+        [
+          37,
+          1314,
+          1370
+        ]
+      ]
+    },
+    {
+      "id": "N009",
+      "type": "N",
+      "tts_id": "N009",
+      "text": "家里存的粮 只够全家再撑一天",
+      "trim_s": 2.12,
+      "source": {
+        "ep": 5,
+        "start_frame": 322,
+        "end_frame_excl": 376
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        7
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N009_trim.wav",
+      "frames": 54,
+      "out_start_frame": 512,
+      "exit_frame_excl": 566,
+      "shot_frames": [
+        [
+          7,
+          322,
+          376
+        ]
+      ]
+    },
+    {
+      "id": "N010",
+      "type": "N",
+      "tts_id": "N010",
+      "text": "一家人饿着肚子 却争着把口粮让给她",
+      "trim_s": 2.4,
+      "source": {
+        "ep": 5,
+        "start_frame": 572,
+        "end_frame_excl": 633
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        13
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N010_trim.wav",
+      "frames": 61,
+      "out_start_frame": 566,
+      "exit_frame_excl": 627,
+      "shot_frames": [
+        [
+          13,
+          572,
+          633
+        ]
+      ]
+    },
+    {
+      "id": "O001",
+      "type": "O",
+      "text": "我平时吃的少，把我那份匀出来让给贝贝 / 不行，要省也该从我这个当大哥的开始",
+      "source": {
+        "ep": 5,
+        "start_frame": 422,
+        "end_frame_excl": 547
+      },
+      "reason": "让粮原声：入点 f422=镜头边界(shot09起=17.583s，字幕亮f424前2帧，起音17.80，预卷0.22s)；出点 f546(22.75s)，字幕落f531(22.13)+声落谷底22.4–22.85，下一声22.88起，余量受限至2帧(谷底末端)",
+      "frames": 125,
+      "out_start_frame": 627,
+      "exit_frame_excl": 752,
+      "shot_count": 4,
+      "shot_frames": [
+        [
+          9,
+          422,
+          478
+        ],
+        [
+          10,
+          478,
+          501
+        ],
+        [
+          11,
+          501,
+          531
+        ],
+        [
+          12,
+          531,
+          547
+        ]
+      ]
+    },
+    {
+      "id": "N011",
+      "type": "N",
+      "tts_id": "N011",
+      "text": "这些话 全被身后的小女儿听见了",
+      "trim_s": 2.12,
+      "source": {
+        "ep": 5,
+        "start_frame": 702,
+        "end_frame_excl": 756
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        15
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N011_trim.wav",
+      "frames": 54,
+      "out_start_frame": 752,
+      "exit_frame_excl": 806,
+      "shot_frames": [
+        [
+          15,
+          702,
+          756
+        ]
+      ]
+    },
+    {
+      "id": "N012",
+      "type": "N",
+      "tts_id": "N012",
+      "text": "她端着叉子 只问了一句 爸 你们在说什么",
+      "trim_s": 2.47,
+      "source": {
+        "ep": 5,
+        "start_frame": 770,
+        "end_frame_excl": 833
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        16,
+        17
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头；手动改选：避开 f841 白闪，取贝贝端叉入画段",
+      "trim_wav": "N012_trim.wav",
+      "frames": 63,
+      "out_start_frame": 806,
+      "exit_frame_excl": 869,
+      "shot_frames": [
+        [
+          16,
+          770,
+          786
+        ],
+        [
+          17,
+          786,
+          833
+        ]
+      ]
+    },
+    {
+      "id": "N013",
+      "type": "N",
+      "tts_id": "N013",
+      "text": "末世刚爆发那晚 爸爸把她护在身后 说天塌下来他顶着",
+      "trim_s": 3.11,
+      "source": {
+        "ep": 4,
+        "start_frame": 918,
+        "end_frame_excl": 996
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        24,
+        25
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N013_trim.wav",
+      "frames": 78,
+      "out_start_frame": 869,
+      "exit_frame_excl": 947,
+      "shot_frames": [
+        [
+          24,
+          918,
+          966
+        ],
+        [
+          25,
+          966,
+          996
+        ]
+      ]
+    },
+    {
+      "id": "N014",
+      "type": "N",
+      "tts_id": "N014",
+      "text": "这样的一家人 值得她亮出底牌",
+      "trim_s": 1.95,
+      "source": {
+        "ep": 4,
+        "start_frame": 1183,
+        "end_frame_excl": 1233
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        31
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N014_trim.wav",
+      "frames": 50,
+      "out_start_frame": 947,
+      "exit_frame_excl": 997,
+      "shot_frames": [
+        [
+          31,
+          1183,
+          1233
+        ]
+      ]
+    },
+    {
+      "id": "N015",
+      "type": "N",
+      "tts_id": "N015",
+      "text": "谁知没等全家喘口气 门外就来了个老冤家",
+      "trim_s": 2.37,
+      "source": {
+        "ep": 8,
+        "start_frame": 684,
+        "end_frame_excl": 744
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        18,
+        19
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N015_trim.wav",
+      "frames": 60,
+      "out_start_frame": 997,
+      "exit_frame_excl": 1057,
+      "shot_frames": [
+        [
+          18,
+          684,
+          730
+        ],
+        [
+          19,
+          730,
+          744
+        ]
+      ]
+    },
+    {
+      "id": "N016",
+      "type": "N",
+      "tts_id": "N016",
+      "text": "当年他追二姐不成 背地里给二姐下药 被爸爸撞见 当场打断了他双腿",
+      "trim_s": 4.39,
+      "source": {
+        "ep": 9,
+        "start_frame": 292,
+        "end_frame_excl": 401
+      },
+      "shot_count": 3,
+      "shot_idx": [
+        6,
+        7,
+        8
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N016_trim.wav",
+      "frames": 109,
+      "out_start_frame": 1057,
+      "exit_frame_excl": 1166,
+      "shot_frames": [
+        [
+          6,
+          292,
+          328
+        ],
+        [
+          7,
+          328,
+          385
+        ],
+        [
+          8,
+          385,
+          401
+        ]
+      ]
+    },
+    {
+      "id": "N017",
+      "type": "N",
+      "tts_id": "N017",
+      "text": "末世一来 他提前囤了粮 带着武装堵上门",
+      "trim_s": 2.57,
+      "source": {
+        "ep": 8,
+        "start_frame": 605,
+        "end_frame_excl": 670
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        16,
+        17
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N017_trim.wav",
+      "frames": 65,
+      "out_start_frame": 1166,
+      "exit_frame_excl": 1231,
+      "shot_frames": [
+        [
+          16,
+          605,
+          648
+        ],
+        [
+          17,
+          648,
+          670
+        ]
+      ]
+    },
+    {
+      "id": "N018",
+      "type": "N",
+      "tts_id": "N018",
+      "text": "他搬出两箱发霉泡面 要二姐拿身子陪他几天 才肯赏口吃的",
+      "trim_s": 3.86,
+      "source": {
+        "ep": 8,
+        "start_frame": 816,
+        "end_frame_excl": 912
+      },
+      "shot_count": 3,
+      "shot_idx": [
+        22,
+        23,
+        24
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N018_trim.wav",
+      "frames": 96,
+      "out_start_frame": 1231,
+      "exit_frame_excl": 1327,
+      "shot_frames": [
+        [
+          22,
+          816,
+          865
+        ],
+        [
+          23,
+          865,
+          900
+        ],
+        [
+          24,
+          900,
+          912
+        ]
+      ]
+    },
+    {
+      "id": "N019",
+      "type": "N",
+      "tts_id": "N019",
+      "text": "爸爸宁可全家饿死也不低头 二姐含泪说 我跟你走",
+      "trim_s": 2.81,
+      "source": {
+        "ep": 11,
+        "start_frame": 1087,
+        "end_frame_excl": 1158
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        23
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N019_trim.wav",
+      "frames": 71,
+      "out_start_frame": 1327,
+      "exit_frame_excl": 1398,
+      "shot_frames": [
+        [
+          23,
+          1087,
+          1158
+        ]
+      ]
+    },
+    {
+      "id": "N020",
+      "type": "N",
+      "tts_id": "N020",
+      "text": "富少却得寸进尺 指着爸爸说 跪下 当众认错",
+      "trim_s": 3.03,
+      "source": {
+        "ep": 10,
+        "start_frame": 586,
+        "end_frame_excl": 662
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        15,
+        16
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N020_trim.wav",
+      "frames": 76,
+      "out_start_frame": 1398,
+      "exit_frame_excl": 1474,
+      "shot_frames": [
+        [
+          15,
+          586,
+          658
+        ],
+        [
+          16,
+          658,
+          662
+        ]
+      ]
+    },
+    {
+      "id": "O002",
+      "type": "O",
+      "text": "好啊，楚董事长想当英雄，可以，现在立刻给老子跪下！当着所有人的面跟我说，爸爸我错了，我就考虑考虑放了你们！",
+      "source": {
+        "ep": 12,
+        "start_frame": 595,
+        "end_frame_excl": 798
+      },
+      "reason": "逼跪原声：入点 f595=24.79s(新镜shot10 f593起，字幕亮f597=24.875前2帧)；出点 f798=33.25s=镜头边界(shot11尾)且字幕落f797后1帧，下一声「你！」33.35起，余量回调至0帧避免撞声",
+      "frames": 203,
+      "out_start_frame": 1474,
+      "exit_frame_excl": 1677,
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          10,
+          595,
+          702
+        ],
+        [
+          11,
+          702,
+          798
+        ]
+      ]
+    },
+    {
+      "id": "N021",
+      "type": "N",
+      "tts_id": "N021",
+      "text": "爸爸红着眼说 打断你腿的是我 跟二姐没关系",
+      "trim_s": 2.78,
+      "source": {
+        "ep": 12,
+        "start_frame": 360,
+        "end_frame_excl": 430
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        8
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N021_trim.wav",
+      "frames": 70,
+      "out_start_frame": 1677,
+      "exit_frame_excl": 1747,
+      "shot_frames": [
+        [
+          8,
+          360,
+          430
+        ]
+      ]
+    },
+    {
+      "id": "N022",
+      "type": "N",
+      "tts_id": "N022",
+      "text": "说完他闭上眼 膝盖一弯 就要跪下去",
+      "trim_s": 2.06,
+      "source": {
+        "ep": 12,
+        "start_frame": 479,
+        "end_frame_excl": 532
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        9
+      ],
+      "reason": "依词选画面：无烧录字幕镜头；手动改选：避开 O003 源帧重叠，取 ep12 楚父同镜 f479–542",
+      "trim_wav": "N022_trim.wav",
+      "frames": 53,
+      "out_start_frame": 1747,
+      "exit_frame_excl": 1800,
+      "shot_frames": [
+        [
+          9,
+          479,
+          532
+        ]
+      ]
+    },
+    {
+      "id": "O003",
+      "type": "O",
+      "text": "好…我跪",
+      "source": {
+        "ep": 12,
+        "start_frame": 855,
+        "end_frame_excl": 926
+      },
+      "reason": "楚父「好…我跪」：入点 f855=35.625s(shot14内，字幕「好」亮f862=35.92前7帧预卷0.29s，起声36.05)；段内「好」36.05–36.35、「我跪」37.70–38.0(f899字幕亮，「我跪」字幕f899–911)；出点 f925=38.542s(声落38.0+谷底至38.6，景川反应镜头f911起同段保留)，下一声「爸你不能跪」39.25起，余量17帧≥15帧",
+      "frames": 71,
+      "out_start_frame": 1800,
+      "exit_frame_excl": 1871,
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          14,
+          855,
+          911
+        ],
+        [
+          15,
+          911,
+          926
+        ]
+      ]
+    },
+    {
+      "id": "N023",
+      "type": "N",
+      "tts_id": "N023",
+      "text": "就在这一刻 一个懒洋洋的声音 从门里飘了出来",
+      "trim_s": 3.08,
+      "source": {
+        "ep": 13,
+        "start_frame": 1103,
+        "end_frame_excl": 1180
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        25,
+        26
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N023_trim.wav",
+      "frames": 77,
+      "out_start_frame": 1871,
+      "exit_frame_excl": 1948,
+      "shot_frames": [
+        [
+          25,
+          1103,
+          1137
+        ],
+        [
+          26,
+          1137,
+          1180
+        ]
+      ]
+    },
+    {
+      "id": "O004",
+      "type": "O",
+      "text": "逼我爸向你下跪，还要我二姐拿身子换你这几口猪食？李耀祖，就凭你也配！",
+      "source": {
+        "ep": 13,
+        "start_frame": 842,
+        "end_frame_excl": 997
+      },
+      "reason": "画外反杀原声：入点 f842=35.083s(字幕亮f849=35.375前7帧，起音约35.2)；出点 f997=41.542s(字幕落f982=40.92+15帧余量，41.5安静)，下一声「等等」42.7后",
+      "frames": 155,
+      "out_start_frame": 1948,
+      "exit_frame_excl": 2103,
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          19,
+          842,
+          905
+        ],
+        [
+          20,
+          905,
+          978
+        ],
+        [
+          21,
+          978,
+          997
+        ]
+      ]
+    },
+    {
+      "id": "N024",
+      "type": "N",
+      "tts_id": "N024",
+      "text": "正是那个饭桶小女儿 叼着棒棒糖走了出来",
+      "trim_s": 2.45,
+      "source": {
+        "ep": 13,
+        "start_frame": 1228,
+        "end_frame_excl": 1290
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        28,
+        29
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N024_trim.wav",
+      "frames": 62,
+      "out_start_frame": 2103,
+      "exit_frame_excl": 2165,
+      "shot_frames": [
+        [
+          28,
+          1228,
+          1276
+        ],
+        [
+          29,
+          1276,
+          1290
+        ]
+      ]
+    },
+    {
+      "id": "N025",
+      "type": "N",
+      "tts_id": "N025",
+      "text": "富少笑她 一个光知道吃的废物小傻子也敢嘴硬",
+      "trim_s": 2.97,
+      "source": {
+        "ep": 14,
+        "start_frame": 426,
+        "end_frame_excl": 501
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        11
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N025_trim.wav",
+      "frames": 75,
+      "out_start_frame": 2165,
+      "exit_frame_excl": 2240,
+      "shot_frames": [
+        [
+          11,
+          426,
+          501
+        ]
+      ]
+    },
+    {
+      "id": "N026",
+      "type": "N",
+      "tts_id": "N026",
+      "text": "她只回了一句 可我们家的粮食 吃都吃不完啊",
+      "trim_s": 2.52,
+      "source": {
+        "ep": 14,
+        "start_frame": 515,
+        "end_frame_excl": 579
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        12
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N026_trim.wav",
+      "frames": 64,
+      "out_start_frame": 2240,
+      "exit_frame_excl": 2304,
+      "shot_frames": [
+        [
+          12,
+          515,
+          579
+        ]
+      ]
+    },
+    {
+      "id": "N027",
+      "type": "N",
+      "tts_id": "N027",
+      "text": "她掰着手指头 当众报出一串数字",
+      "trim_s": 2.07,
+      "source": {
+        "ep": 14,
+        "start_frame": 655,
+        "end_frame_excl": 708
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        14
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N027_trim.wav",
+      "frames": 53,
+      "out_start_frame": 2304,
+      "exit_frame_excl": 2357,
+      "shot_frames": [
+        [
+          14,
+          655,
+          708
+        ]
+      ]
+    },
+    {
+      "id": "O005",
+      "type": "O",
+      "text": "爸，我那1万吨五常大米，50个海岛的大白菜，还有80个冷库的黑猪肉，还不够咱家吃一辈子。",
+      "source": {
+        "ep": 14,
+        "start_frame": 1010,
+        "end_frame_excl": 1210
+      },
+      "reason": "报家底原声：入点 f1010=42.083s=镜头边界(shot23起，字幕亮f1012=42.17前2帧，起音42.45)；出点 f1210=50.42s(字幕落f1195=49.79+15帧余量)",
+      "frames": 200,
+      "out_start_frame": 2357,
+      "exit_frame_excl": 2557,
+      "shot_count": 5,
+      "shot_frames": [
+        [
+          23,
+          1010,
+          1048
+        ],
+        [
+          24,
+          1048,
+          1111
+        ],
+        [
+          25,
+          1111,
+          1157
+        ],
+        [
+          26,
+          1157,
+          1196
+        ],
+        [
+          27,
+          1196,
+          1210
+        ]
+      ]
+    },
+    {
+      "id": "N028",
+      "type": "N",
+      "tts_id": "N028",
+      "text": "富少笑容僵在脸上 还嘴硬说楚家仓库连老鼠都没有",
+      "trim_s": 3.63,
+      "source": {
+        "ep": 15,
+        "start_frame": 120,
+        "end_frame_excl": 210
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        3,
+        4
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N028_trim.wav",
+      "frames": 90,
+      "out_start_frame": 2557,
+      "exit_frame_excl": 2647,
+      "shot_frames": [
+        [
+          3,
+          120,
+          166
+        ],
+        [
+          4,
+          166,
+          210
+        ]
+      ]
+    },
+    {
+      "id": "N029",
+      "type": "N",
+      "tts_id": "N029",
+      "text": "她笑笑说 谁说我家只有一个仓库啊",
+      "trim_s": 2.29,
+      "source": {
+        "ep": 15,
+        "start_frame": 357,
+        "end_frame_excl": 415
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        8
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N029_trim.wav",
+      "frames": 58,
+      "out_start_frame": 2647,
+      "exit_frame_excl": 2705,
+      "shot_frames": [
+        [
+          8,
+          357,
+          415
+        ]
+      ]
+    },
+    {
+      "id": "N030",
+      "type": "N",
+      "tts_id": "N030",
+      "text": "掏出遥控器一按 草坪裂开 地下大仓库升起",
+      "trim_s": 2.88,
+      "source": {
+        "ep": 15,
+        "start_frame": 618,
+        "end_frame_excl": 690
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        14
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N030_trim.wav",
+      "frames": 72,
+      "out_start_frame": 2705,
+      "exit_frame_excl": 2777,
+      "shot_frames": [
+        [
+          14,
+          618,
+          690
+        ]
+      ]
+    },
+    {
+      "id": "N031",
+      "type": "N",
+      "tts_id": "N031",
+      "text": "仓门一开冷气直冒 满仓货架望不到头",
+      "trim_s": 2.49,
+      "source": {
+        "ep": 15,
+        "start_frame": 519,
+        "end_frame_excl": 582
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        12,
+        13
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N031_trim.wav",
+      "frames": 63,
+      "out_start_frame": 2777,
+      "exit_frame_excl": 2840,
+      "shot_frames": [
+        [
+          12,
+          519,
+          573
+        ],
+        [
+          13,
+          573,
+          582
+        ]
+      ]
+    },
+    {
+      "id": "N032",
+      "type": "N",
+      "tts_id": "N032",
+      "text": "她一脸无辜 就囤了亿点点而已",
+      "trim_s": 1.73,
+      "source": {
+        "ep": 15,
+        "start_frame": 936,
+        "end_frame_excl": 981
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        20
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N032_trim.wav",
+      "frames": 45,
+      "out_start_frame": 2840,
+      "exit_frame_excl": 2885,
+      "shot_frames": [
+        [
+          20,
+          936,
+          981
+        ]
+      ]
+    },
+    {
+      "id": "N033",
+      "type": "N",
+      "tts_id": "N033",
+      "text": "这样的仓库她有80多个 还有海岛 有农场 还有发电站",
+      "trim_s": 3.37,
+      "source": {
+        "ep": 16,
+        "start_frame": 322,
+        "end_frame_excl": 406
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        5
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N033_trim.wav",
+      "frames": 84,
+      "out_start_frame": 2885,
+      "exit_frame_excl": 2969,
+      "shot_frames": [
+        [
+          5,
+          322,
+          406
+        ]
+      ]
+    },
+    {
+      "id": "N034",
+      "type": "N",
+      "tts_id": "N034",
+      "text": "富少急红了眼 拔枪就喊抢 装甲车猛撞向大门",
+      "trim_s": 3.24,
+      "source": {
+        "ep": 17,
+        "start_frame": 25,
+        "end_frame_excl": 106
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        1,
+        2
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N034_trim.wav",
+      "frames": 81,
+      "out_start_frame": 2969,
+      "exit_frame_excl": 3050,
+      "shot_frames": [
+        [
+          1,
+          25,
+          81
+        ],
+        [
+          2,
+          81,
+          106
+        ]
+      ]
+    },
+    {
+      "id": "N035",
+      "type": "N",
+      "tts_id": "N035",
+      "text": "她再按一下 门口升起合金墙 装甲车当场撞瘪",
+      "trim_s": 2.92,
+      "source": {
+        "ep": 17,
+        "start_frame": 342,
+        "end_frame_excl": 415
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        7,
+        8
+      ],
+      "reason": "依词选画面：无烧录字幕镜头",
+      "trim_wav": "N035_trim.wav",
+      "frames": 73,
+      "out_start_frame": 3050,
+      "exit_frame_excl": 3123,
+      "shot_frames": [
+        [
+          7,
+          342,
+          404
+        ],
+        [
+          8,
+          404,
+          415
+        ]
+      ]
+    },
+    {
+      "id": "N036",
+      "type": "N",
+      "tts_id": "N036",
+      "text": "这墙是她花大价钱定做的 撞不烂 炮轰不穿 撞坏了还能自己修好",
+      "trim_s": 3.94,
+      "source": {
+        "ep": 17,
+        "start_frame": 449,
+        "end_frame_excl": 547
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        9,
+        10
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N036_trim.wav",
+      "frames": 98,
+      "out_start_frame": 3123,
+      "exit_frame_excl": 3221,
+      "shot_frames": [
+        [
+          9,
+          449,
+          492
+        ],
+        [
+          10,
+          492,
+          547
+        ]
+      ]
+    },
+    {
+      "id": "N037",
+      "type": "N",
+      "tts_id": "N037",
+      "text": "她站上墙头喊 都怪你太吵 把丧尸全引来了 快逃命吧",
+      "trim_s": 3.18,
+      "source": {
+        "ep": 18,
+        "start_frame": 182,
+        "end_frame_excl": 262
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        4,
+        5
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N037_trim.wav",
+      "frames": 80,
+      "out_start_frame": 3221,
+      "exit_frame_excl": 3301,
+      "shot_frames": [
+        [
+          4,
+          182,
+          224
+        ],
+        [
+          5,
+          224,
+          262
+        ]
+      ]
+    },
+    {
+      "id": "N038",
+      "type": "N",
+      "tts_id": "N038",
+      "text": "手下都慌了 车废了 路断了 跟着他抢粮分物资的指望也泡汤了",
+      "trim_s": 3.66,
+      "source": {
+        "ep": 18,
+        "start_frame": 389,
+        "end_frame_excl": 480
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        9,
+        10
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N038_trim.wav",
+      "frames": 91,
+      "out_start_frame": 3301,
+      "exit_frame_excl": 3392,
+      "shot_frames": [
+        [
+          9,
+          389,
+          449
+        ],
+        [
+          10,
+          449,
+          480
+        ]
+      ]
+    },
+    {
+      "id": "N039",
+      "type": "N",
+      "tts_id": "N039",
+      "text": "富少骂退手下 不就是一面破墙 架梯子翻进去",
+      "trim_s": 2.83,
+      "source": {
+        "ep": 18,
+        "start_frame": 669,
+        "end_frame_excl": 740
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        16,
+        17
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N039_trim.wav",
+      "frames": 71,
+      "out_start_frame": 3392,
+      "exit_frame_excl": 3463,
+      "shot_frames": [
+        [
+          16,
+          669,
+          702
+        ],
+        [
+          17,
+          702,
+          740
+        ]
+      ]
+    },
+    {
+      "id": "N040",
+      "type": "N",
+      "tts_id": "N040",
+      "text": "手下刚架上梯子 富少爬到一半",
+      "trim_s": 2.17,
+      "source": {
+        "ep": 19,
+        "start_frame": 247,
+        "end_frame_excl": 302
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        6
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N040_trim.wav",
+      "frames": 55,
+      "out_start_frame": 3463,
+      "exit_frame_excl": 3518,
+      "shot_frames": [
+        [
+          6,
+          247,
+          302
+        ]
+      ]
+    },
+    {
+      "id": "O006",
+      "type": "O",
+      "text": "（无台词动作原声：高压电劈中李少，弹飞摔地抽搐）",
+      "source": {
+        "ep": 19,
+        "start_frame": 467,
+        "end_frame_excl": 564
+      },
+      "reason": "电击动作原声（无台词）：入点 f467=19.458s=镜头边界(shot10起，电击声19.75起，预卷0.3s)；出点 f564=23.5s=shot11尾/字幕无，下一声贝贝23.95起，气口11帧",
+      "frames": 97,
+      "out_start_frame": 3518,
+      "exit_frame_excl": 3615,
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          10,
+          467,
+          517
+        ],
+        [
+          11,
+          517,
+          564
+        ]
+      ]
+    },
+    {
+      "id": "N041",
+      "type": "N",
+      "tts_id": "N041",
+      "text": "她探出头笑眯眯说 忘了提醒 这墙还自带高压电网",
+      "trim_s": 3.5,
+      "source": {
+        "ep": 19,
+        "start_frame": 603,
+        "end_frame_excl": 690
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        13,
+        14
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N041_trim.wav",
+      "frames": 87,
+      "out_start_frame": 3615,
+      "exit_frame_excl": 3702,
+      "shot_frames": [
+        [
+          13,
+          603,
+          650
+        ],
+        [
+          14,
+          650,
+          690
+        ]
+      ]
+    },
+    {
+      "id": "N042",
+      "type": "N",
+      "tts_id": "N042",
+      "text": "刚才那下只是小电疗 给各位开开胃",
+      "trim_s": 2.21,
+      "source": {
+        "ep": 19,
+        "start_frame": 697,
+        "end_frame_excl": 753
+      },
+      "shot_count": 2,
+      "shot_idx": [
+        15,
+        16
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N042_trim.wav",
+      "frames": 56,
+      "out_start_frame": 3702,
+      "exit_frame_excl": 3758,
+      "shot_frames": [
+        [
+          15,
+          697,
+          730
+        ],
+        [
+          16,
+          730,
+          753
+        ]
+      ]
+    },
+    {
+      "id": "N043",
+      "type": "N",
+      "tts_id": "N043",
+      "text": "丧尸已经压到墙下 她慢悠悠补了一句",
+      "trim_s": 2.04,
+      "source": {
+        "ep": 19,
+        "start_frame": 72,
+        "end_frame_excl": 124
+      },
+      "shot_count": 1,
+      "shot_idx": [
+        2
+      ],
+      "reason": "依词选画面：剧本语义窗口镜头",
+      "trim_wav": "N043_trim.wav",
+      "frames": 52,
+      "out_start_frame": 3758,
+      "exit_frame_excl": 3810,
+      "shot_frames": [
+        [
+          2,
+          72,
+          124
+        ]
+      ]
+    },
+    {
+      "id": "O007",
+      "type": "O",
+      "text": "下一次通的，可是220伏的高压电",
+      "source": {
+        "ep": 19,
+        "start_frame": 763,
+        "end_frame_excl": 845
+      },
+      "reason": "停点原声：入点 f763=31.79s(字幕亮f770=32.083前7帧预卷0.3s，起音32.20，镜头shot17 f761起)；出点 f845=35.208s(字幕落f830=34.583+15帧余量，片尾音乐无气口，成片片尾淡出0.3s)",
+      "frames": 82,
+      "out_start_frame": 3810,
+      "exit_frame_excl": 3892,
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          17,
+          763,
+          845
+        ]
+      ]
+    }
+  ],
+  "deletion_registry": [
+    {
+      "candidate": "ep02 宴会打脸(掌掴红裙女/黑卡)、ep03 封庄园查伤、ep04 电视新闻前段",
+      "type": "整集删",
+      "reason": "三分钟内只留怕饿囤货→断粮让粮→仇人逼跪→亮底牌打脸的因果主线，宴会支线与查伤支线不承载主线因果"
+    },
+    {
+      "candidate": "ep06–07 兄妹饭桌对话（「你那的粮还有多少」「就囤了亿点点」）",
+      "type": "整段删",
+      "reason": "信息并入解说第 6/12/15 句与后文报家底原声，避免重复"
+    },
+    {
+      "candidate": "ep08–11 护卫表忠/丧尸大军一小时/李少泡面利诱等长段",
+      "type": "压缩为解说",
+      "reason": "只保留旧仇、堵门、逼陪、逼跪的因果链，原声只留情绪顶点"
+    },
+    {
+      "candidate": "ep16 王猛表忠、ep17 撞墙后自愈细节、ep18 手下内讧长段",
+      "type": "压缩为解说",
+      "reason": "三分钟体量内保留撞墙/翻墙/电击的连续动作线即可"
+    },
+    {
+      "candidate": "ep19 35.0 后白茫淡出镜头",
+      "type": "删尾",
+      "reason": "停点原声字幕落 34.58+15帧余量 f845 收尾，片尾 0.3s 淡出"
+    }
+  ],
+  "frame_ledger": {
+    "N_count": 43,
+    "O_count": 7,
+    "N_frames": 2959,
+    "O_frames": 933,
+    "total_frames": 3892,
+    "total_s": 162.17,
+    "tts_trim_total_s": 117.46,
+    "O_total_s": 38.88,
+    "O_share": 0.2397,
+    "narration_chars": 793,
+    "narration_speed_cps": 6.43,
+    "n_to_n_gaps": [
+      {
+        "from": "N001",
+        "to": "N002",
+        "gap_frames": 0,
+        "silence_s": 0.123
+      },
+      {
+        "from": "N002",
+        "to": "N003",
+        "gap_frames": 0,
+        "silence_s": 0.16
+      },
+      {
+        "from": "N003",
+        "to": "N004",
+        "gap_frames": 0,
+        "silence_s": 0.13
+      },
+      {
+        "from": "N004",
+        "to": "N005",
+        "gap_frames": 0,
+        "silence_s": 0.132
+      },
+      {
+        "from": "N005",
+        "to": "N006",
+        "gap_frames": 0,
+        "silence_s": 0.145
+      },
+      {
+        "from": "N006",
+        "to": "N007",
+        "gap_frames": 0,
+        "silence_s": 0.127
+      },
+      {
+        "from": "N007",
+        "to": "N008",
+        "gap_frames": 0,
+        "silence_s": 0.133
+      },
+      {
+        "from": "N008",
+        "to": "N009",
+        "gap_frames": 0,
+        "silence_s": 0.133
+      },
+      {
+        "from": "N009",
+        "to": "N010",
+        "gap_frames": 0,
+        "silence_s": 0.13
+      },
+      {
+        "from": "N011",
+        "to": "N012",
+        "gap_frames": 0,
+        "silence_s": 0.13
+      },
+      {
+        "from": "N012",
+        "to": "N013",
+        "gap_frames": 0,
+        "silence_s": 0.155
+      },
+      {
+        "from": "N013",
+        "to": "N014",
+        "gap_frames": 0,
+        "silence_s": 0.14
+      },
+      {
+        "from": "N014",
+        "to": "N015",
+        "gap_frames": 0,
+        "silence_s": 0.133
+      },
+      {
+        "from": "N015",
+        "to": "N016",
+        "gap_frames": 0,
+        "silence_s": 0.13
+      },
+      {
+        "from": "N016",
+        "to": "N017",
+        "gap_frames": 0,
+        "silence_s": 0.152
+      },
+      {
+        "from": "N017",
+        "to": "N018",
+        "gap_frames": 0,
+        "silence_s": 0.138
+      },
+      {
+        "from": "N018",
+        "to": "N019",
+        "gap_frames": 0,
+        "silence_s": 0.14
+      },
+      {
+        "from": "N019",
+        "to": "N020",
+        "gap_frames": 0,
+        "silence_s": 0.148
+      },
+      {
+        "from": "N021",
+        "to": "N022",
+        "gap_frames": 0,
+        "silence_s": 0.137
+      },
+      {
+        "from": "N024",
+        "to": "N025",
+        "gap_frames": 0,
+        "silence_s": 0.133
+      },
+      {
+        "from": "N025",
+        "to": "N026",
+        "gap_frames": 0,
+        "silence_s": 0.155
+      },
+      {
+        "from": "N026",
+        "to": "N027",
+        "gap_frames": 0,
+        "silence_s": 0.147
+      },
+      {
+        "from": "N028",
+        "to": "N029",
+        "gap_frames": 0,
+        "silence_s": 0.12
+      },
+      {
+        "from": "N029",
+        "to": "N030",
+        "gap_frames": 0,
+        "silence_s": 0.127
+      },
+      {
+        "from": "N030",
+        "to": "N031",
+        "gap_frames": 0,
+        "silence_s": 0.12
+      },
+      {
+        "from": "N031",
+        "to": "N032",
+        "gap_frames": 0,
+        "silence_s": 0.135
+      },
+      {
+        "from": "N032",
+        "to": "N033",
+        "gap_frames": 0,
+        "silence_s": 0.145
+      },
+      {
+        "from": "N033",
+        "to": "N034",
+        "gap_frames": 0,
+        "silence_s": 0.13
+      },
+      {
+        "from": "N034",
+        "to": "N035",
+        "gap_frames": 0,
+        "silence_s": 0.135
+      },
+      {
+        "from": "N035",
+        "to": "N036",
+        "gap_frames": 0,
+        "silence_s": 0.122
+      },
+      {
+        "from": "N036",
+        "to": "N037",
+        "gap_frames": 0,
+        "silence_s": 0.143
+      },
+      {
+        "from": "N037",
+        "to": "N038",
+        "gap_frames": 0,
+        "silence_s": 0.153
+      },
+      {
+        "from": "N038",
+        "to": "N039",
+        "gap_frames": 0,
+        "silence_s": 0.132
+      },
+      {
+        "from": "N039",
+        "to": "N040",
+        "gap_frames": 0,
+        "silence_s": 0.128
+      },
+      {
+        "from": "N041",
+        "to": "N042",
+        "gap_frames": 0,
+        "silence_s": 0.125
+      },
+      {
+        "from": "N042",
+        "to": "N043",
+        "gap_frames": 0,
+        "silence_s": 0.123
+      }
+    ]
+  },
+  "errors": []
+}

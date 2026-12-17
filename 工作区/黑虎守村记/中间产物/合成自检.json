@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\成片\\审核片_V1.mp4",
+  "encoder": "nvenc",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1922,
+    "fps": "30/1",
+    "nb_frames": 4862,
+    "duration": "162.066667"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate": "181861"
+  },
+  "container_duration": 162.066667,
+  "expected_frames": 4862,
+  "frames_match": true,
+  "duration_diff_s": 0.0,
+  "audible": true
+}

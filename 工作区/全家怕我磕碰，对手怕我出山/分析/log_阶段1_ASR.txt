@@ -1,0 +1,80 @@
+[�׶�1_ASRתд] init elapsed=0.0s
+GPU_OK device=cuda
+[�׶�1_ASRתд] model_loaded elapsed=15.6s
+[�׶�1_ASRתд] decode_ep82 elapsed=15.6s
+[�׶�1_ASRתд] asr_ep82 elapsed=15.9s
+ep82 done segs=48 dur=208.6s elapsed=18.5s
+[�׶�1_ASRתд] decode_ep83 elapsed=34.1s
+[�׶�1_ASRתд] asr_ep83 elapsed=34.3s
+ep83 done segs=33 dur=124.3s elapsed=10.1s
+[�׶�1_ASRתд] decode_ep84 elapsed=44.2s
+[�׶�1_ASRתд] asr_ep84 elapsed=44.4s
+ep84 done segs=36 dur=130.6s elapsed=10.7s
+[�׶�1_ASRתд] decode_ep85 elapsed=54.9s
+[�׶�1_ASRתд] asr_ep85 elapsed=55.1s
+ep85 done segs=37 dur=102.5s elapsed=6.7s
+[�׶�1_ASRתд] decode_ep86 elapsed=61.6s
+[�׶�1_ASRתд] asr_ep86 elapsed=61.7s
+ep86 done segs=23 dur=114.9s elapsed=5.5s
+[�׶�1_ASRתд] decode_ep87 elapsed=67.1s
+[�׶�1_ASRתд] asr_ep87 elapsed=67.2s
+ep87 done segs=21 dur=103.6s elapsed=4.4s
+[�׶�1_ASRתд] decode_ep88 elapsed=71.5s
+[�׶�1_ASRתд] asr_ep88 elapsed=71.6s
+ep88 done segs=11 dur=72.5s elapsed=1.7s
+[�׶�1_ASRתд] decode_ep89 elapsed=73.2s
+[�׶�1_ASRתд] asr_ep89 elapsed=73.3s
+ep89 done segs=12 dur=67.5s elapsed=8.5s
+[�׶�1_ASRתд] decode_ep90 elapsed=81.7s
+[�׶�1_ASRתд] asr_ep90 elapsed=81.8s
+ep90 done segs=11 dur=62.1s elapsed=2.3s
+[�׶�1_ASRתд] decode_ep91 elapsed=83.9s
+[�׶�1_ASRתд] asr_ep91 elapsed=84.0s
+ep91 done segs=4 dur=63.0s elapsed=2.2s
+[�׶�1_ASRתд] decode_ep92 elapsed=86.1s
+[�׶�1_ASRתд] asr_ep92 elapsed=86.2s
+ep92 done segs=10 dur=75.8s elapsed=1.7s
+[�׶�1_ASRתд] decode_ep93 elapsed=87.8s
+[�׶�1_ASRתд] asr_ep93 elapsed=87.9s
+ep93 done segs=5 dur=81.3s elapsed=16.3s
+[�׶�1_ASRתд] decode_ep94 elapsed=104.1s
+[�׶�1_ASRתд] asr_ep94 elapsed=104.2s
+ep94 done segs=17 dur=84.9s elapsed=10.9s
+[�׶�1_ASRתд] decode_ep95 elapsed=115.0s
+[�׶�1_ASRתд] asr_ep95 elapsed=115.0s
+ep95 done segs=3 dur=83.0s elapsed=1.2s
+[�׶�1_ASRתд] decode_ep96 elapsed=116.1s
+[�׶�1_ASRתд] asr_ep96 elapsed=116.2s
+ep96 done segs=18 dur=68.6s elapsed=9.5s
+[�׶�1_ASRתд] decode_ep97 elapsed=125.7s
+[�׶�1_ASRתд] asr_ep97 elapsed=125.7s
+ep97 done segs=18 dur=74.8s elapsed=4.7s
+[�׶�1_ASRתд] decode_ep98 elapsed=130.4s
+[�׶�1_ASRתд] asr_ep98 elapsed=130.5s
+ep98 done segs=20 dur=96.4s elapsed=6.2s
+[�׶�1_ASRתд] decode_ep99 elapsed=136.6s
+[�׶�1_ASRתд] asr_ep99 elapsed=136.7s
+ep99 done segs=14 dur=87.0s elapsed=4.1s
+[�׶�1_ASRתд] decode_ep100 elapsed=140.7s
+[�׶�1_ASRתд] asr_ep100 elapsed=140.8s
+ep100 done segs=18 dur=64.4s elapsed=5.9s
+[�׶�1_ASRתд] decode_ep101 elapsed=146.7s
+[�׶�1_ASRתд] asr_ep101 elapsed=146.8s
+ep101 done segs=13 dur=61.8s elapsed=4.8s
+[�׶�1_ASRתд] decode_ep102 elapsed=151.5s
+[�׶�1_ASRתд] asr_ep102 elapsed=151.6s
+ep102 done segs=15 dur=70.2s elapsed=3.8s
+[�׶�1_ASRתд] decode_ep103 elapsed=155.3s
+[�׶�1_ASRתд] asr_ep103 elapsed=155.4s
+ep103 done segs=10 dur=65.0s elapsed=4.4s
+[�׶�1_ASRתд] decode_ep104 elapsed=159.7s
+[�׶�1_ASRתд] asr_ep104 elapsed=159.8s
+ep104 done segs=3 dur=61.5s elapsed=2.3s
+[�׶�1_ASRתд] decode_ep105 elapsed=162.0s
+[�׶�1_ASRתд] asr_ep105 elapsed=162.1s
+ep105 done segs=11 dur=70.6s elapsed=14.2s
+[�׶�1_ASRתд] decode_ep106 elapsed=176.3s
+[�׶�1_ASRתд] asr_ep106 elapsed=176.4s
+ep106 done segs=14 dur=87.5s elapsed=15.6s
+[�׶�1_ASRתд] done elapsed=191.9s
+ALL DONE

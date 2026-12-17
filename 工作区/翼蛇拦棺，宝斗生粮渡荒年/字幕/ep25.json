@@ -1,0 +1,661 @@
+{
+  "ep": 25,
+  "source": "第25集.mp4",
+  "duration": 55.519,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.88,
+      "end": 3.0,
+      "text": "车找到了吗?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 1.88,
+          "end": 2.36,
+          "word": "车"
+        },
+        {
+          "start": 2.36,
+          "end": 2.6,
+          "word": "找"
+        },
+        {
+          "start": 2.6,
+          "end": 2.88,
+          "word": "到了"
+        },
+        {
+          "start": 2.88,
+          "end": 3.12,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.54,
+      "end": 5.88,
+      "text": "怎么?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 5.54,
+          "end": 5.88,
+          "word": "怎么?"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.86,
+      "end": 7.82,
+      "text": "秦家全包了。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 6.86,
+          "end": 7.02,
+          "word": "秦"
+        },
+        {
+          "start": 7.02,
+          "end": 7.1,
+          "word": "家"
+        },
+        {
+          "start": 7.1,
+          "end": 7.3,
+          "word": "全"
+        },
+        {
+          "start": 7.3,
+          "end": 7.4,
+          "word": "包"
+        },
+        {
+          "start": 7.4,
+          "end": 7.82,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 8.16,
+      "end": 9.06,
+      "text": "那怎么办?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 8.16,
+          "end": 8.28,
+          "word": "那"
+        },
+        {
+          "start": 8.28,
+          "end": 8.52,
+          "word": "怎么"
+        },
+        {
+          "start": 8.52,
+          "end": 9.06,
+          "word": "办?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 10.36,
+      "end": 11.28,
+      "text": "先把粮变出来。",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 10.36,
+          "end": 10.46,
+          "word": "先"
+        },
+        {
+          "start": 10.46,
+          "end": 10.58,
+          "word": "把"
+        },
+        {
+          "start": 10.58,
+          "end": 10.68,
+          "word": "粮"
+        },
+        {
+          "start": 10.68,
+          "end": 10.84,
+          "word": "变"
+        },
+        {
+          "start": 10.84,
+          "end": 11.28,
+          "word": "出来。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.94,
+      "end": 13.16,
+      "text": "明早三百单钥匙都没有,",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 11.94,
+          "end": 11.98,
+          "word": "明"
+        },
+        {
+          "start": 11.98,
+          "end": 12.12,
+          "word": "早"
+        },
+        {
+          "start": 12.12,
+          "end": 12.26,
+          "word": "三"
+        },
+        {
+          "start": 12.26,
+          "end": 12.34,
+          "word": "百"
+        },
+        {
+          "start": 12.34,
+          "end": 12.44,
+          "word": "单"
+        },
+        {
+          "start": 12.44,
+          "end": 12.58,
+          "word": "钥"
+        },
+        {
+          "start": 12.58,
+          "end": 12.6,
+          "word": "匙"
+        },
+        {
+          "start": 12.6,
+          "end": 12.8,
+          "word": "都"
+        },
+        {
+          "start": 12.8,
+          "end": 13.16,
+          "word": "没有,"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.42,
+      "end": 14.22,
+      "text": "响车有什么用?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 13.42,
+          "end": 13.5,
+          "word": "响"
+        },
+        {
+          "start": 13.5,
+          "end": 13.58,
+          "word": "车"
+        },
+        {
+          "start": 13.58,
+          "end": 13.76,
+          "word": "有"
+        },
+        {
+          "start": 13.76,
+          "end": 13.86,
+          "word": "什么"
+        },
+        {
+          "start": 13.86,
+          "end": 14.22,
+          "word": "用?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 15.08,
+      "end": 17.0,
+      "text": "那有了粮以后呢?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 15.08,
+          "end": 15.26,
+          "word": "那"
+        },
+        {
+          "start": 15.26,
+          "end": 15.42,
+          "word": "有"
+        },
+        {
+          "start": 15.42,
+          "end": 15.54,
+          "word": "了"
+        },
+        {
+          "start": 15.54,
+          "end": 15.64,
+          "word": "粮"
+        },
+        {
+          "start": 15.64,
+          "end": 15.92,
+          "word": "以"
+        },
+        {
+          "start": 15.92,
+          "end": 16.08,
+          "word": "后"
+        },
+        {
+          "start": 16.08,
+          "end": 17.0,
+          "word": "呢?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 23.36,
+      "end": 24.64,
+      "text": "粮是有了,",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 23.36,
+          "end": 23.6,
+          "word": "粮"
+        },
+        {
+          "start": 23.6,
+          "end": 23.78,
+          "word": "是"
+        },
+        {
+          "start": 23.78,
+          "end": 24.06,
+          "word": "有"
+        },
+        {
+          "start": 24.06,
+          "end": 24.64,
+          "word": "了,"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 24.92,
+      "end": 26.66,
+      "text": "可这么多,怎么送?",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.14,
+      "words": [
+        {
+          "start": 24.92,
+          "end": 25.12,
+          "word": "可"
+        },
+        {
+          "start": 25.12,
+          "end": 25.38,
+          "word": "这么"
+        },
+        {
+          "start": 25.38,
+          "end": 25.88,
+          "word": "多,"
+        },
+        {
+          "start": 26.18,
+          "end": 26.36,
+          "word": "怎么"
+        },
+        {
+          "start": 26.36,
+          "end": 26.66,
+          "word": "送?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 29.12,
+      "end": 31.46,
+      "text": "还在想车的事?",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 29.12,
+          "end": 29.52,
+          "word": "还"
+        },
+        {
+          "start": 29.52,
+          "end": 29.72,
+          "word": "在"
+        },
+        {
+          "start": 29.72,
+          "end": 29.82,
+          "word": "想"
+        },
+        {
+          "start": 29.82,
+          "end": 30.02,
+          "word": "车"
+        },
+        {
+          "start": 30.02,
+          "end": 31.46,
+          "word": "的"
+        },
+        {
+          "start": 31.46,
+          "end": 31.46,
+          "word": "事?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 33.74,
+      "end": 36.66,
+      "text": "镇上的车全让秦家包了。",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 33.74,
+          "end": 34.14,
+          "word": "镇"
+        },
+        {
+          "start": 34.14,
+          "end": 34.34,
+          "word": "上"
+        },
+        {
+          "start": 34.34,
+          "end": 34.52,
+          "word": "的"
+        },
+        {
+          "start": 34.52,
+          "end": 34.7,
+          "word": "车"
+        },
+        {
+          "start": 34.7,
+          "end": 34.94,
+          "word": "全"
+        },
+        {
+          "start": 34.94,
+          "end": 35.06,
+          "word": "让"
+        },
+        {
+          "start": 35.06,
+          "end": 35.32,
+          "word": "秦"
+        },
+        {
+          "start": 35.32,
+          "end": 35.42,
+          "word": "家"
+        },
+        {
+          "start": 35.42,
+          "end": 35.66,
+          "word": "包"
+        },
+        {
+          "start": 35.66,
+          "end": 36.66,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 37.3,
+      "end": 39.0,
+      "text": "一辆没给我剩。",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 37.3,
+          "end": 37.48,
+          "word": "一"
+        },
+        {
+          "start": 37.48,
+          "end": 37.54,
+          "word": "辆"
+        },
+        {
+          "start": 37.54,
+          "end": 37.76,
+          "word": "没"
+        },
+        {
+          "start": 37.76,
+          "end": 37.98,
+          "word": "给我"
+        },
+        {
+          "start": 37.98,
+          "end": 39.0,
+          "word": "剩。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 39.66,
+      "end": 42.26,
+      "text": "有粮运不出去,这可怎么办?",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 39.66,
+          "end": 39.78,
+          "word": "有"
+        },
+        {
+          "start": 39.78,
+          "end": 39.92,
+          "word": "粮"
+        },
+        {
+          "start": 39.92,
+          "end": 40.08,
+          "word": "运"
+        },
+        {
+          "start": 40.08,
+          "end": 40.3,
+          "word": "不"
+        },
+        {
+          "start": 40.3,
+          "end": 40.78,
+          "word": "出去,"
+        },
+        {
+          "start": 41.08,
+          "end": 41.28,
+          "word": "这"
+        },
+        {
+          "start": 41.28,
+          "end": 41.42,
+          "word": "可"
+        },
+        {
+          "start": 41.42,
+          "end": 41.68,
+          "word": "怎么"
+        },
+        {
+          "start": 41.68,
+          "end": 42.26,
+          "word": "办?"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 49.72,
+      "end": 51.24,
+      "text": "娘,我出去一趟。",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 49.72,
+          "end": 50.12,
+          "word": "娘,"
+        },
+        {
+          "start": 50.54,
+          "end": 50.74,
+          "word": "我"
+        },
+        {
+          "start": 50.74,
+          "end": 50.9,
+          "word": "出去"
+        },
+        {
+          "start": 50.9,
+          "end": 51.06,
+          "word": "一"
+        },
+        {
+          "start": 51.06,
+          "end": 51.24,
+          "word": "趟。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 51.38,
+      "end": 52.5,
+      "text": "去哪儿?找谁?",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 51.38,
+          "end": 51.56,
+          "word": "去"
+        },
+        {
+          "start": 51.56,
+          "end": 51.82,
+          "word": "哪"
+        },
+        {
+          "start": 51.82,
+          "end": 52.08,
+          "word": "儿?"
+        },
+        {
+          "start": 52.08,
+          "end": 52.18,
+          "word": "找"
+        },
+        {
+          "start": 52.18,
+          "end": 52.5,
+          "word": "谁?"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 52.7,
+      "end": 54.52,
+      "text": "找人,谁缺粮,我就找谁。",
+      "avg_logprob": -0.152,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 52.7,
+          "end": 52.84,
+          "word": "找"
+        },
+        {
+          "start": 52.84,
+          "end": 53.2,
+          "word": "人,"
+        },
+        {
+          "start": 53.34,
+          "end": 53.5,
+          "word": "谁"
+        },
+        {
+          "start": 53.5,
+          "end": 53.6,
+          "word": "缺"
+        },
+        {
+          "start": 53.6,
+          "end": 53.78,
+          "word": "粮,"
+        },
+        {
+          "start": 53.96,
+          "end": 54.08,
+          "word": "我就"
+        },
+        {
+          "start": 54.08,
+          "end": 54.22,
+          "word": "找"
+        },
+        {
+          "start": 54.22,
+          "end": 54.52,
+          "word": "谁。"
+        }
+      ]
+    }
+  ]
+}

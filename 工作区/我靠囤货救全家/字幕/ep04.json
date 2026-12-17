@@ -1,0 +1,1601 @@
+{
+  "ep": 4,
+  "source": "第4集.mp4",
+  "duration": 57.643,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.0,
+      "text": "噏 噏 噏 噏",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": "噏"
+        },
+        {
+          "start": 0.06,
+          "end": 0.86,
+          "word": " 噏"
+        },
+        {
+          "start": 0.86,
+          "end": 1.82,
+          "word": " 噏"
+        },
+        {
+          "start": 1.82,
+          "end": 2.0,
+          "word": " 噏"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.88,
+      "end": 4.66,
+      "text": "董事长",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 3.88,
+          "end": 4.16,
+          "word": "董"
+        },
+        {
+          "start": 4.16,
+          "end": 4.28,
+          "word": "事"
+        },
+        {
+          "start": 4.28,
+          "end": 4.66,
+          "word": "长"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.66,
+      "end": 5.68,
+      "text": "不是被丧尸咬伤",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 4.66,
+          "end": 4.9,
+          "word": "不是"
+        },
+        {
+          "start": 4.9,
+          "end": 5.1,
+          "word": "被"
+        },
+        {
+          "start": 5.1,
+          "end": 5.2,
+          "word": "丧"
+        },
+        {
+          "start": 5.2,
+          "end": 5.22,
+          "word": "尸"
+        },
+        {
+          "start": 5.22,
+          "end": 5.4,
+          "word": "咬"
+        },
+        {
+          "start": 5.4,
+          "end": 5.68,
+          "word": "伤"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.68,
+      "end": 6.94,
+      "text": "是车褪时撞破了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 5.68,
+          "end": 5.92,
+          "word": "是"
+        },
+        {
+          "start": 5.92,
+          "end": 6.06,
+          "word": "车"
+        },
+        {
+          "start": 6.06,
+          "end": 6.18,
+          "word": "褪"
+        },
+        {
+          "start": 6.18,
+          "end": 6.24,
+          "word": "时"
+        },
+        {
+          "start": 6.24,
+          "end": 6.42,
+          "word": "撞"
+        },
+        {
+          "start": 6.42,
+          "end": 6.6,
+          "word": "破"
+        },
+        {
+          "start": 6.6,
+          "end": 6.94,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 6.94,
+      "end": 7.66,
+      "text": "人受了惊吓",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 6.94,
+          "end": 7.06,
+          "word": "人"
+        },
+        {
+          "start": 7.06,
+          "end": 7.2,
+          "word": "受"
+        },
+        {
+          "start": 7.2,
+          "end": 7.3,
+          "word": "了"
+        },
+        {
+          "start": 7.3,
+          "end": 7.5,
+          "word": "惊"
+        },
+        {
+          "start": 7.5,
+          "end": 7.66,
+          "word": "吓"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 7.66,
+      "end": 8.68,
+      "text": "失心疯扑过来",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 7.66,
+          "end": 7.84,
+          "word": "失"
+        },
+        {
+          "start": 7.84,
+          "end": 7.94,
+          "word": "心"
+        },
+        {
+          "start": 7.94,
+          "end": 8.04,
+          "word": "疯"
+        },
+        {
+          "start": 8.04,
+          "end": 8.18,
+          "word": "扑"
+        },
+        {
+          "start": 8.18,
+          "end": 8.36,
+          "word": "过"
+        },
+        {
+          "start": 8.36,
+          "end": 8.68,
+          "word": "来"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 8.68,
+      "end": 9.46,
+      "text": "现在晕倒了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 8.68,
+          "end": 9.0,
+          "word": "现在"
+        },
+        {
+          "start": 9.0,
+          "end": 9.14,
+          "word": "晕"
+        },
+        {
+          "start": 9.14,
+          "end": 9.3,
+          "word": "倒"
+        },
+        {
+          "start": 9.3,
+          "end": 9.46,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 9.46,
+      "end": 10.16,
+      "text": "拘惊一场",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 9.46,
+          "end": 9.64,
+          "word": "拘"
+        },
+        {
+          "start": 9.64,
+          "end": 9.66,
+          "word": "惊"
+        },
+        {
+          "start": 9.66,
+          "end": 9.86,
+          "word": "一"
+        },
+        {
+          "start": 9.86,
+          "end": 10.16,
+          "word": "场"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 10.16,
+      "end": 11.14,
+      "text": "先把他带下去",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 10.16,
+          "end": 10.4,
+          "word": "先"
+        },
+        {
+          "start": 10.4,
+          "end": 10.48,
+          "word": "把"
+        },
+        {
+          "start": 10.48,
+          "end": 10.6,
+          "word": "他"
+        },
+        {
+          "start": 10.6,
+          "end": 10.78,
+          "word": "带"
+        },
+        {
+          "start": 10.78,
+          "end": 11.14,
+          "word": "下去"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 11.14,
+      "end": 12.22,
+      "text": "单独关起来",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 11.14,
+          "end": 11.7,
+          "word": "单"
+        },
+        {
+          "start": 11.7,
+          "end": 11.76,
+          "word": "独"
+        },
+        {
+          "start": 11.76,
+          "end": 11.92,
+          "word": "关"
+        },
+        {
+          "start": 11.92,
+          "end": 12.1,
+          "word": "起"
+        },
+        {
+          "start": 12.1,
+          "end": 12.22,
+          "word": "来"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 12.22,
+      "end": 13.68,
+      "text": "观察24小时了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 12.22,
+          "end": 12.44,
+          "word": "观"
+        },
+        {
+          "start": 12.44,
+          "end": 12.48,
+          "word": "察"
+        },
+        {
+          "start": 12.48,
+          "end": 12.86,
+          "word": "24"
+        },
+        {
+          "start": 12.86,
+          "end": 13.18,
+          "word": "小"
+        },
+        {
+          "start": 13.18,
+          "end": 13.46,
+          "word": "时"
+        },
+        {
+          "start": 13.46,
+          "end": 13.68,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 13.68,
+      "end": 14.3,
+      "text": "饭菜别断了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 13.68,
+          "end": 13.74,
+          "word": "饭"
+        },
+        {
+          "start": 13.74,
+          "end": 13.82,
+          "word": "菜"
+        },
+        {
+          "start": 13.82,
+          "end": 13.96,
+          "word": "别"
+        },
+        {
+          "start": 13.96,
+          "end": 14.1,
+          "word": "断"
+        },
+        {
+          "start": 14.1,
+          "end": 14.3,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 14.3,
+      "end": 14.96,
+      "text": "没出问题",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 14.3,
+          "end": 14.44,
+          "word": "没"
+        },
+        {
+          "start": 14.44,
+          "end": 14.54,
+          "word": "出"
+        },
+        {
+          "start": 14.54,
+          "end": 14.96,
+          "word": "问题"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 14.96,
+      "end": 15.78,
+      "text": "先放出来",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 14.96,
+          "end": 15.16,
+          "word": "先"
+        },
+        {
+          "start": 15.16,
+          "end": 15.3,
+          "word": "放"
+        },
+        {
+          "start": 15.3,
+          "end": 15.78,
+          "word": "出来"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 16.24,
+      "end": 16.6,
+      "text": "是",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 16.24,
+          "end": 16.6,
+          "word": "是"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 16.6,
+      "end": 17.7,
+      "text": "插播紧急通知",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 16.6,
+          "end": 16.9,
+          "word": "插"
+        },
+        {
+          "start": 16.9,
+          "end": 17.02,
+          "word": "播"
+        },
+        {
+          "start": 17.02,
+          "end": 17.2,
+          "word": "紧"
+        },
+        {
+          "start": 17.2,
+          "end": 17.3,
+          "word": "急"
+        },
+        {
+          "start": 17.3,
+          "end": 17.52,
+          "word": "通"
+        },
+        {
+          "start": 17.52,
+          "end": 17.7,
+          "word": "知"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 17.7,
+      "end": 19.54,
+      "text": "未知生化病毒全面爆发",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 17.7,
+          "end": 17.94,
+          "word": "未"
+        },
+        {
+          "start": 17.94,
+          "end": 18.02,
+          "word": "知"
+        },
+        {
+          "start": 18.02,
+          "end": 18.24,
+          "word": "生"
+        },
+        {
+          "start": 18.24,
+          "end": 18.34,
+          "word": "化"
+        },
+        {
+          "start": 18.34,
+          "end": 18.54,
+          "word": "病"
+        },
+        {
+          "start": 18.54,
+          "end": 18.66,
+          "word": "毒"
+        },
+        {
+          "start": 18.66,
+          "end": 18.86,
+          "word": "全"
+        },
+        {
+          "start": 18.86,
+          "end": 18.98,
+          "word": "面"
+        },
+        {
+          "start": 18.98,
+          "end": 19.22,
+          "word": "爆"
+        },
+        {
+          "start": 19.22,
+          "end": 19.54,
+          "word": "发"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 19.54,
+      "end": 20.98,
+      "text": "请广大市民保持冷静",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 19.54,
+          "end": 19.78,
+          "word": "请"
+        },
+        {
+          "start": 19.78,
+          "end": 19.94,
+          "word": "广"
+        },
+        {
+          "start": 19.94,
+          "end": 20.1,
+          "word": "大"
+        },
+        {
+          "start": 20.1,
+          "end": 20.24,
+          "word": "市"
+        },
+        {
+          "start": 20.24,
+          "end": 20.36,
+          "word": "民"
+        },
+        {
+          "start": 20.36,
+          "end": 20.56,
+          "word": "保"
+        },
+        {
+          "start": 20.56,
+          "end": 20.64,
+          "word": "持"
+        },
+        {
+          "start": 20.64,
+          "end": 20.9,
+          "word": "冷"
+        },
+        {
+          "start": 20.9,
+          "end": 20.98,
+          "word": "静"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 20.98,
+      "end": 21.34,
+      "text": "多好问",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 20.98,
+          "end": 21.18,
+          "word": "多"
+        },
+        {
+          "start": 21.18,
+          "end": 21.28,
+          "word": "好"
+        },
+        {
+          "start": 21.28,
+          "end": 21.34,
+          "word": "问"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 21.34,
+      "end": 22.38,
+      "text": "怎么会这样",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 21.34,
+          "end": 21.52,
+          "word": "怎么"
+        },
+        {
+          "start": 21.52,
+          "end": 21.76,
+          "word": "会"
+        },
+        {
+          "start": 21.76,
+          "end": 22.38,
+          "word": "这样"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 22.38,
+      "end": 24.54,
+      "text": "没想到末市真的爆发了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 22.38,
+          "end": 22.8,
+          "word": "没"
+        },
+        {
+          "start": 22.8,
+          "end": 22.96,
+          "word": "想"
+        },
+        {
+          "start": 22.96,
+          "end": 23.08,
+          "word": "到"
+        },
+        {
+          "start": 23.08,
+          "end": 23.28,
+          "word": "末"
+        },
+        {
+          "start": 23.28,
+          "end": 23.36,
+          "word": "市"
+        },
+        {
+          "start": 23.36,
+          "end": 23.6,
+          "word": "真的"
+        },
+        {
+          "start": 23.6,
+          "end": 23.9,
+          "word": "爆"
+        },
+        {
+          "start": 23.9,
+          "end": 24.06,
+          "word": "发"
+        },
+        {
+          "start": 24.06,
+          "end": 24.54,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 24.54,
+      "end": 26.1,
+      "text": "看来我前世恶怕了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 24.54,
+          "end": 24.76,
+          "word": "看"
+        },
+        {
+          "start": 24.76,
+          "end": 24.84,
+          "word": "来"
+        },
+        {
+          "start": 24.84,
+          "end": 25.06,
+          "word": "我"
+        },
+        {
+          "start": 25.06,
+          "end": 25.18,
+          "word": "前"
+        },
+        {
+          "start": 25.18,
+          "end": 25.28,
+          "word": "世"
+        },
+        {
+          "start": 25.28,
+          "end": 25.6,
+          "word": "恶"
+        },
+        {
+          "start": 25.6,
+          "end": 25.74,
+          "word": "怕"
+        },
+        {
+          "start": 25.74,
+          "end": 26.1,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 26.1,
+      "end": 27.78,
+      "text": "疯狂囤的那些物资",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 26.1,
+          "end": 26.36,
+          "word": "疯"
+        },
+        {
+          "start": 26.36,
+          "end": 26.52,
+          "word": "狂"
+        },
+        {
+          "start": 26.52,
+          "end": 26.62,
+          "word": "囤"
+        },
+        {
+          "start": 26.62,
+          "end": 26.78,
+          "word": "的"
+        },
+        {
+          "start": 26.78,
+          "end": 26.96,
+          "word": "那"
+        },
+        {
+          "start": 26.96,
+          "end": 27.04,
+          "word": "些"
+        },
+        {
+          "start": 27.04,
+          "end": 27.4,
+          "word": "物"
+        },
+        {
+          "start": 27.4,
+          "end": 27.78,
+          "word": "资"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 27.78,
+      "end": 29.08,
+      "text": "终于派上弄场了",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 27.78,
+          "end": 28.1,
+          "word": "终"
+        },
+        {
+          "start": 28.1,
+          "end": 28.18,
+          "word": "于"
+        },
+        {
+          "start": 28.18,
+          "end": 28.36,
+          "word": "派"
+        },
+        {
+          "start": 28.36,
+          "end": 28.48,
+          "word": "上"
+        },
+        {
+          "start": 28.48,
+          "end": 28.72,
+          "word": "弄"
+        },
+        {
+          "start": 28.72,
+          "end": 28.9,
+          "word": "场"
+        },
+        {
+          "start": 28.9,
+          "end": 29.08,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 29.08,
+      "end": 29.44,
+      "text": "曼妮",
+      "avg_logprob": -0.276,
+      "no_speech_prob": 0.202,
+      "words": [
+        {
+          "start": 29.08,
+          "end": 29.3,
+          "word": "曼"
+        },
+        {
+          "start": 29.3,
+          "end": 29.44,
+          "word": "妮"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 30.0,
+      "end": 31.34,
+      "text": "你马上去盘点庄园人数",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "你"
+        },
+        {
+          "start": 30.0,
+          "end": 30.12,
+          "word": "马"
+        },
+        {
+          "start": 30.12,
+          "end": 30.3,
+          "word": "上"
+        },
+        {
+          "start": 30.3,
+          "end": 30.46,
+          "word": "去"
+        },
+        {
+          "start": 30.46,
+          "end": 30.56,
+          "word": "盘"
+        },
+        {
+          "start": 30.56,
+          "end": 30.66,
+          "word": "点"
+        },
+        {
+          "start": 30.66,
+          "end": 30.88,
+          "word": "庄"
+        },
+        {
+          "start": 30.88,
+          "end": 30.98,
+          "word": "园"
+        },
+        {
+          "start": 30.98,
+          "end": 31.22,
+          "word": "人"
+        },
+        {
+          "start": 31.22,
+          "end": 31.34,
+          "word": "数"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 31.34,
+      "end": 32.36,
+      "text": "还有仓库余粮",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 31.34,
+          "end": 31.56,
+          "word": "还有"
+        },
+        {
+          "start": 31.56,
+          "end": 31.78,
+          "word": "仓"
+        },
+        {
+          "start": 31.78,
+          "end": 31.82,
+          "word": "库"
+        },
+        {
+          "start": 31.82,
+          "end": 32.04,
+          "word": "余"
+        },
+        {
+          "start": 32.04,
+          "end": 32.36,
+          "word": "粮"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 32.36,
+      "end": 34.08,
+      "text": "看一下还够我们吃多久",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 32.36,
+          "end": 32.84,
+          "word": "看一下"
+        },
+        {
+          "start": 32.84,
+          "end": 33.16,
+          "word": "还"
+        },
+        {
+          "start": 33.16,
+          "end": 33.24,
+          "word": "够"
+        },
+        {
+          "start": 33.24,
+          "end": 33.4,
+          "word": "我们"
+        },
+        {
+          "start": 33.4,
+          "end": 33.56,
+          "word": "吃"
+        },
+        {
+          "start": 33.56,
+          "end": 33.74,
+          "word": "多"
+        },
+        {
+          "start": 33.74,
+          "end": 34.08,
+          "word": "久"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 34.08,
+      "end": 34.58,
+      "text": "金川",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 34.08,
+          "end": 34.36,
+          "word": "金"
+        },
+        {
+          "start": 34.36,
+          "end": 34.58,
+          "word": "川"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 34.58,
+      "end": 36.58,
+      "text": "想尽一切办法联系外界",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 34.58,
+          "end": 35.0,
+          "word": "想"
+        },
+        {
+          "start": 35.0,
+          "end": 35.14,
+          "word": "尽"
+        },
+        {
+          "start": 35.14,
+          "end": 35.36,
+          "word": "一"
+        },
+        {
+          "start": 35.36,
+          "end": 35.48,
+          "word": "切"
+        },
+        {
+          "start": 35.48,
+          "end": 35.66,
+          "word": "办"
+        },
+        {
+          "start": 35.66,
+          "end": 35.74,
+          "word": "法"
+        },
+        {
+          "start": 35.74,
+          "end": 35.94,
+          "word": "联"
+        },
+        {
+          "start": 35.94,
+          "end": 36.0,
+          "word": "系"
+        },
+        {
+          "start": 36.0,
+          "end": 36.2,
+          "word": "外"
+        },
+        {
+          "start": 36.2,
+          "end": 36.58,
+          "word": "界"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 36.58,
+      "end": 37.76,
+      "text": "尽快获取信息",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 36.58,
+          "end": 36.86,
+          "word": "尽"
+        },
+        {
+          "start": 36.86,
+          "end": 37.02,
+          "word": "快"
+        },
+        {
+          "start": 37.02,
+          "end": 37.2,
+          "word": "获"
+        },
+        {
+          "start": 37.2,
+          "end": 37.3,
+          "word": "取"
+        },
+        {
+          "start": 37.3,
+          "end": 37.54,
+          "word": "信"
+        },
+        {
+          "start": 37.54,
+          "end": 37.76,
+          "word": "息"
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "start": 37.76,
+      "end": 38.36,
+      "text": "是",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 37.76,
+          "end": 38.36,
+          "word": "是"
+        }
+      ]
+    },
+    {
+      "id": 32,
+      "start": 38.94,
+      "end": 39.66,
+      "text": "贝贝",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 38.94,
+          "end": 39.34,
+          "word": "贝"
+        },
+        {
+          "start": 39.34,
+          "end": 39.66,
+          "word": "贝"
+        }
+      ]
+    },
+    {
+      "id": 33,
+      "start": 39.66,
+      "end": 40.3,
+      "text": "别怕",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 39.66,
+          "end": 39.94,
+          "word": "别"
+        },
+        {
+          "start": 39.94,
+          "end": 40.3,
+          "word": "怕"
+        }
+      ]
+    },
+    {
+      "id": 34,
+      "start": 40.3,
+      "end": 41.94,
+      "text": "天塌下来有爸爸顶着",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 40.3,
+          "end": 40.58,
+          "word": "天"
+        },
+        {
+          "start": 40.58,
+          "end": 40.76,
+          "word": "塌"
+        },
+        {
+          "start": 40.76,
+          "end": 40.92,
+          "word": "下"
+        },
+        {
+          "start": 40.92,
+          "end": 41.0,
+          "word": "来"
+        },
+        {
+          "start": 41.0,
+          "end": 41.16,
+          "word": "有"
+        },
+        {
+          "start": 41.16,
+          "end": 41.36,
+          "word": "爸爸"
+        },
+        {
+          "start": 41.36,
+          "end": 41.6,
+          "word": "顶"
+        },
+        {
+          "start": 41.6,
+          "end": 41.94,
+          "word": "着"
+        }
+      ]
+    },
+    {
+      "id": 35,
+      "start": 41.94,
+      "end": 43.48,
+      "text": "你乖乖在房间里待着",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 41.94,
+          "end": 42.16,
+          "word": "你"
+        },
+        {
+          "start": 42.16,
+          "end": 42.3,
+          "word": "乖"
+        },
+        {
+          "start": 42.3,
+          "end": 42.36,
+          "word": "乖"
+        },
+        {
+          "start": 42.36,
+          "end": 42.5,
+          "word": "在"
+        },
+        {
+          "start": 42.5,
+          "end": 42.7,
+          "word": "房"
+        },
+        {
+          "start": 42.7,
+          "end": 42.8,
+          "word": "间"
+        },
+        {
+          "start": 42.8,
+          "end": 42.92,
+          "word": "里"
+        },
+        {
+          "start": 42.92,
+          "end": 43.08,
+          "word": "待"
+        },
+        {
+          "start": 43.08,
+          "end": 43.48,
+          "word": "着"
+        }
+      ]
+    },
+    {
+      "id": 36,
+      "start": 43.48,
+      "end": 44.96,
+      "text": "从我出生到现在",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 43.48,
+          "end": 43.78,
+          "word": "从"
+        },
+        {
+          "start": 43.78,
+          "end": 44.0,
+          "word": "我"
+        },
+        {
+          "start": 44.0,
+          "end": 44.12,
+          "word": "出"
+        },
+        {
+          "start": 44.12,
+          "end": 44.2,
+          "word": "生"
+        },
+        {
+          "start": 44.2,
+          "end": 44.44,
+          "word": "到"
+        },
+        {
+          "start": 44.44,
+          "end": 44.96,
+          "word": "现在"
+        }
+      ]
+    },
+    {
+      "id": 37,
+      "start": 44.96,
+      "end": 46.56,
+      "text": "不管外面多大的风浪",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 44.96,
+          "end": 45.26,
+          "word": "不管"
+        },
+        {
+          "start": 45.26,
+          "end": 45.46,
+          "word": "外"
+        },
+        {
+          "start": 45.46,
+          "end": 45.56,
+          "word": "面"
+        },
+        {
+          "start": 45.56,
+          "end": 45.7,
+          "word": "多"
+        },
+        {
+          "start": 45.7,
+          "end": 45.96,
+          "word": "大的"
+        },
+        {
+          "start": 45.96,
+          "end": 46.22,
+          "word": "风"
+        },
+        {
+          "start": 46.22,
+          "end": 46.56,
+          "word": "浪"
+        }
+      ]
+    },
+    {
+      "id": 38,
+      "start": 46.56,
+      "end": 48.32,
+      "text": "他们永远把我护在身后",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 46.56,
+          "end": 46.84,
+          "word": "他们"
+        },
+        {
+          "start": 46.84,
+          "end": 47.06,
+          "word": "永"
+        },
+        {
+          "start": 47.06,
+          "end": 47.18,
+          "word": "远"
+        },
+        {
+          "start": 47.18,
+          "end": 47.28,
+          "word": "把"
+        },
+        {
+          "start": 47.28,
+          "end": 47.42,
+          "word": "我"
+        },
+        {
+          "start": 47.42,
+          "end": 47.6,
+          "word": "护"
+        },
+        {
+          "start": 47.6,
+          "end": 47.78,
+          "word": "在"
+        },
+        {
+          "start": 47.78,
+          "end": 48.08,
+          "word": "身"
+        },
+        {
+          "start": 48.08,
+          "end": 48.32,
+          "word": "后"
+        }
+      ]
+    },
+    {
+      "id": 39,
+      "start": 48.32,
+      "end": 49.36,
+      "text": "莫示动荡",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 48.32,
+          "end": 48.58,
+          "word": "莫"
+        },
+        {
+          "start": 48.58,
+          "end": 48.72,
+          "word": "示"
+        },
+        {
+          "start": 48.72,
+          "end": 49.0,
+          "word": "动"
+        },
+        {
+          "start": 49.0,
+          "end": 49.36,
+          "word": "荡"
+        }
+      ]
+    },
+    {
+      "id": 40,
+      "start": 49.36,
+      "end": 51.3,
+      "text": "我那些物资还是先藏起来",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 49.36,
+          "end": 49.6,
+          "word": "我"
+        },
+        {
+          "start": 49.6,
+          "end": 49.76,
+          "word": "那"
+        },
+        {
+          "start": 49.76,
+          "end": 49.84,
+          "word": "些"
+        },
+        {
+          "start": 49.84,
+          "end": 50.06,
+          "word": "物"
+        },
+        {
+          "start": 50.06,
+          "end": 50.18,
+          "word": "资"
+        },
+        {
+          "start": 50.18,
+          "end": 50.38,
+          "word": "还是"
+        },
+        {
+          "start": 50.38,
+          "end": 50.54,
+          "word": "先"
+        },
+        {
+          "start": 50.54,
+          "end": 50.78,
+          "word": "藏"
+        },
+        {
+          "start": 50.78,
+          "end": 51.0,
+          "word": "起"
+        },
+        {
+          "start": 51.0,
+          "end": 51.3,
+          "word": "来"
+        }
+      ]
+    },
+    {
+      "id": 41,
+      "start": 51.3,
+      "end": 52.22,
+      "text": "留着保密",
+      "avg_logprob": -0.188,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 51.3,
+          "end": 51.48,
+          "word": "留"
+        },
+        {
+          "start": 51.48,
+          "end": 51.6,
+          "word": "着"
+        },
+        {
+          "start": 51.6,
+          "end": 51.76,
+          "word": "保"
+        },
+        {
+          "start": 51.76,
+          "end": 52.22,
+          "word": "密"
+        }
+      ]
+    }
+  ]
+}

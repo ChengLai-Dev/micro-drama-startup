@@ -1,0 +1,761 @@
+{
+  "ep": 18,
+  "source": "第18集.mp4",
+  "duration": 45.65,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.08,
+      "text": "昨日一株灵芝,你都能弄出三株。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.68,
+          "word": "昨"
+        },
+        {
+          "start": 0.68,
+          "end": 0.82,
+          "word": "日"
+        },
+        {
+          "start": 0.82,
+          "end": 1.0,
+          "word": "一"
+        },
+        {
+          "start": 1.0,
+          "end": 1.06,
+          "word": "株"
+        },
+        {
+          "start": 1.06,
+          "end": 1.34,
+          "word": "灵"
+        },
+        {
+          "start": 1.34,
+          "end": 1.56,
+          "word": "芝,"
+        },
+        {
+          "start": 1.96,
+          "end": 2.04,
+          "word": "你"
+        },
+        {
+          "start": 2.04,
+          "end": 2.14,
+          "word": "都"
+        },
+        {
+          "start": 2.14,
+          "end": 2.26,
+          "word": "能"
+        },
+        {
+          "start": 2.26,
+          "end": 2.34,
+          "word": "弄"
+        },
+        {
+          "start": 2.34,
+          "end": 2.52,
+          "word": "出"
+        },
+        {
+          "start": 2.52,
+          "end": 2.84,
+          "word": "三"
+        },
+        {
+          "start": 2.84,
+          "end": 3.08,
+          "word": "株。"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.78,
+      "end": 7.22,
+      "text": "现在苏家缺三百石粮,你怎么不也想想办法。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 3.78,
+          "end": 3.92,
+          "word": "现在"
+        },
+        {
+          "start": 3.92,
+          "end": 4.1,
+          "word": "苏"
+        },
+        {
+          "start": 4.1,
+          "end": 4.24,
+          "word": "家"
+        },
+        {
+          "start": 4.24,
+          "end": 4.44,
+          "word": "缺"
+        },
+        {
+          "start": 4.44,
+          "end": 4.64,
+          "word": "三"
+        },
+        {
+          "start": 4.64,
+          "end": 4.76,
+          "word": "百"
+        },
+        {
+          "start": 4.76,
+          "end": 4.9,
+          "word": "石"
+        },
+        {
+          "start": 4.9,
+          "end": 5.12,
+          "word": "粮,"
+        },
+        {
+          "start": 5.58,
+          "end": 5.78,
+          "word": "你"
+        },
+        {
+          "start": 5.78,
+          "end": 5.92,
+          "word": "怎么"
+        },
+        {
+          "start": 5.92,
+          "end": 6.08,
+          "word": "不"
+        },
+        {
+          "start": 6.08,
+          "end": 6.22,
+          "word": "也"
+        },
+        {
+          "start": 6.22,
+          "end": 6.34,
+          "word": "想"
+        },
+        {
+          "start": 6.34,
+          "end": 6.44,
+          "word": "想"
+        },
+        {
+          "start": 6.44,
+          "end": 6.66,
+          "word": "办"
+        },
+        {
+          "start": 6.66,
+          "end": 7.22,
+          "word": "法。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 7.42,
+      "end": 9.94,
+      "text": "只要三百石粮三天后能出现在镇上,就行。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 7.42,
+          "end": 7.58,
+          "word": "只"
+        },
+        {
+          "start": 7.58,
+          "end": 7.66,
+          "word": "要"
+        },
+        {
+          "start": 7.66,
+          "end": 7.82,
+          "word": "三"
+        },
+        {
+          "start": 7.82,
+          "end": 7.96,
+          "word": "百"
+        },
+        {
+          "start": 7.96,
+          "end": 8.06,
+          "word": "石"
+        },
+        {
+          "start": 8.06,
+          "end": 8.16,
+          "word": "粮"
+        },
+        {
+          "start": 8.16,
+          "end": 8.34,
+          "word": "三"
+        },
+        {
+          "start": 8.34,
+          "end": 8.46,
+          "word": "天"
+        },
+        {
+          "start": 8.46,
+          "end": 8.56,
+          "word": "后"
+        },
+        {
+          "start": 8.56,
+          "end": 8.72,
+          "word": "能"
+        },
+        {
+          "start": 8.72,
+          "end": 8.86,
+          "word": "出"
+        },
+        {
+          "start": 8.86,
+          "end": 8.98,
+          "word": "现在"
+        },
+        {
+          "start": 8.98,
+          "end": 9.2,
+          "word": "镇"
+        },
+        {
+          "start": 9.2,
+          "end": 9.52,
+          "word": "上,"
+        },
+        {
+          "start": 9.58,
+          "end": 9.74,
+          "word": "就"
+        },
+        {
+          "start": 9.74,
+          "end": 9.94,
+          "word": "行。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.34,
+      "end": 10.74,
+      "text": "当然。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 10.34,
+          "end": 10.74,
+          "word": "当然。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 11.78,
+      "end": 14.56,
+      "text": "你有?现在没有。没有你问什么。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 11.78,
+          "end": 12.18,
+          "word": "你有?"
+        },
+        {
+          "start": 12.7,
+          "end": 13.0,
+          "word": "现在"
+        },
+        {
+          "start": 13.0,
+          "end": 13.3,
+          "word": "没有。"
+        },
+        {
+          "start": 13.68,
+          "end": 13.88,
+          "word": "没有"
+        },
+        {
+          "start": 13.88,
+          "end": 14.0,
+          "word": "你"
+        },
+        {
+          "start": 14.0,
+          "end": 14.14,
+          "word": "问"
+        },
+        {
+          "start": 14.14,
+          "end": 14.56,
+          "word": "什么。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 19.36,
+      "end": 20.28,
+      "text": "三天后有。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 19.36,
+          "end": 19.76,
+          "word": "三"
+        },
+        {
+          "start": 19.76,
+          "end": 19.92,
+          "word": "天"
+        },
+        {
+          "start": 19.92,
+          "end": 20.06,
+          "word": "后"
+        },
+        {
+          "start": 20.06,
+          "end": 20.28,
+          "word": "有。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 20.58,
+      "end": 23.62,
+      "text": "满沧,这不是三斗,是三百石。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 20.58,
+          "end": 20.78,
+          "word": "满"
+        },
+        {
+          "start": 20.78,
+          "end": 20.96,
+          "word": "沧,"
+        },
+        {
+          "start": 21.62,
+          "end": 21.8,
+          "word": "这"
+        },
+        {
+          "start": 21.8,
+          "end": 22.04,
+          "word": "不是"
+        },
+        {
+          "start": 22.04,
+          "end": 22.32,
+          "word": "三"
+        },
+        {
+          "start": 22.32,
+          "end": 22.46,
+          "word": "斗,"
+        },
+        {
+          "start": 22.86,
+          "end": 23.06,
+          "word": "是"
+        },
+        {
+          "start": 23.06,
+          "end": 23.26,
+          "word": "三"
+        },
+        {
+          "start": 23.26,
+          "end": 23.46,
+          "word": "百"
+        },
+        {
+          "start": 23.46,
+          "end": 23.62,
+          "word": "石。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 23.84,
+      "end": 24.76,
+      "text": "我听清了。",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 23.84,
+          "end": 24.0,
+          "word": "我"
+        },
+        {
+          "start": 24.0,
+          "end": 24.18,
+          "word": "听"
+        },
+        {
+          "start": 24.18,
+          "end": 24.34,
+          "word": "清"
+        },
+        {
+          "start": 24.34,
+          "end": 24.76,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 25.28,
+      "end": 26.1,
+      "text": "真的能弄到?",
+      "avg_logprob": -0.15,
+      "no_speech_prob": 0.133,
+      "words": [
+        {
+          "start": 25.28,
+          "end": 25.5,
+          "word": "真的"
+        },
+        {
+          "start": 25.5,
+          "end": 25.7,
+          "word": "能"
+        },
+        {
+          "start": 25.7,
+          "end": 25.84,
+          "word": "弄"
+        },
+        {
+          "start": 25.84,
+          "end": 26.1,
+          "word": "到?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 27.44,
+      "end": 30.1,
+      "text": "三天后,我给你送来。",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 27.44,
+          "end": 27.84,
+          "word": "三"
+        },
+        {
+          "start": 27.84,
+          "end": 28.04,
+          "word": "天"
+        },
+        {
+          "start": 28.04,
+          "end": 28.66,
+          "word": "后,"
+        },
+        {
+          "start": 29.26,
+          "end": 29.34,
+          "word": "我"
+        },
+        {
+          "start": 29.34,
+          "end": 29.44,
+          "word": "给"
+        },
+        {
+          "start": 29.44,
+          "end": 29.54,
+          "word": "你"
+        },
+        {
+          "start": 29.54,
+          "end": 29.68,
+          "word": "送"
+        },
+        {
+          "start": 29.68,
+          "end": 30.1,
+          "word": "来。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 32.1,
+      "end": 33.24,
+      "text": "今天怎么这么晚?",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 32.1,
+          "end": 32.18,
+          "word": "今天"
+        },
+        {
+          "start": 32.18,
+          "end": 32.38,
+          "word": "怎么"
+        },
+        {
+          "start": 32.38,
+          "end": 32.62,
+          "word": "这么"
+        },
+        {
+          "start": 32.62,
+          "end": 33.24,
+          "word": "晚?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 34.62,
+      "end": 37.34,
+      "text": "娘,我答应了人家一件事。",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 34.62,
+          "end": 35.02,
+          "word": "娘,"
+        },
+        {
+          "start": 35.9,
+          "end": 36.0,
+          "word": "我"
+        },
+        {
+          "start": 36.0,
+          "end": 36.14,
+          "word": "答"
+        },
+        {
+          "start": 36.14,
+          "end": 36.26,
+          "word": "应"
+        },
+        {
+          "start": 36.26,
+          "end": 36.36,
+          "word": "了"
+        },
+        {
+          "start": 36.36,
+          "end": 36.4,
+          "word": "人"
+        },
+        {
+          "start": 36.4,
+          "end": 36.56,
+          "word": "家"
+        },
+        {
+          "start": 36.56,
+          "end": 36.7,
+          "word": "一"
+        },
+        {
+          "start": 36.7,
+          "end": 36.84,
+          "word": "件"
+        },
+        {
+          "start": 36.84,
+          "end": 37.34,
+          "word": "事。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 37.68,
+      "end": 38.32,
+      "text": "什么事?",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 37.68,
+          "end": 37.82,
+          "word": "什么"
+        },
+        {
+          "start": 37.82,
+          "end": 38.32,
+          "word": "事?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 39.08,
+      "end": 41.56,
+      "text": "三天后弄三百石粮进镇。",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 39.08,
+          "end": 39.26,
+          "word": "三"
+        },
+        {
+          "start": 39.26,
+          "end": 39.42,
+          "word": "天"
+        },
+        {
+          "start": 39.42,
+          "end": 39.98,
+          "word": "后"
+        },
+        {
+          "start": 39.98,
+          "end": 40.46,
+          "word": "弄"
+        },
+        {
+          "start": 40.46,
+          "end": 40.72,
+          "word": "三"
+        },
+        {
+          "start": 40.72,
+          "end": 40.8,
+          "word": "百"
+        },
+        {
+          "start": 40.8,
+          "end": 40.94,
+          "word": "石"
+        },
+        {
+          "start": 40.94,
+          "end": 41.06,
+          "word": "粮"
+        },
+        {
+          "start": 41.06,
+          "end": 41.26,
+          "word": "进"
+        },
+        {
+          "start": 41.26,
+          "end": 41.56,
+          "word": "镇。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 41.88,
+      "end": 42.22,
+      "text": "多少?",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 41.88,
+          "end": 42.22,
+          "word": "多少?"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 43.0,
+      "end": 43.44,
+      "text": "三百石。",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 43.0,
+          "end": 43.16,
+          "word": "三"
+        },
+        {
+          "start": 43.16,
+          "end": 43.28,
+          "word": "百"
+        },
+        {
+          "start": 43.28,
+          "end": 43.44,
+          "word": "石。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 44.4,
+      "end": 45.2,
+      "text": "三百石。",
+      "avg_logprob": -0.094,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 44.4,
+          "end": 44.8,
+          "word": "三"
+        },
+        {
+          "start": 44.8,
+          "end": 45.02,
+          "word": "百"
+        },
+        {
+          "start": 45.02,
+          "end": 45.2,
+          "word": "石。"
+        }
+      ]
+    }
+  ]
+}

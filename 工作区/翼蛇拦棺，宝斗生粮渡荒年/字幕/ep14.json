@@ -1,0 +1,821 @@
+{
+  "ep": 14,
+  "source": "第14集.mp4",
+  "duration": 47.113,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.78,
+      "text": "苏家上个月买的那批粮,是不是明早装船?",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.7,
+          "word": "苏"
+        },
+        {
+          "start": 0.7,
+          "end": 0.86,
+          "word": "家"
+        },
+        {
+          "start": 0.86,
+          "end": 1.06,
+          "word": "上"
+        },
+        {
+          "start": 1.06,
+          "end": 1.2,
+          "word": "个"
+        },
+        {
+          "start": 1.2,
+          "end": 1.3,
+          "word": "月"
+        },
+        {
+          "start": 1.3,
+          "end": 1.5,
+          "word": "买"
+        },
+        {
+          "start": 1.5,
+          "end": 1.64,
+          "word": "的"
+        },
+        {
+          "start": 1.64,
+          "end": 1.78,
+          "word": "那"
+        },
+        {
+          "start": 1.78,
+          "end": 1.86,
+          "word": "批"
+        },
+        {
+          "start": 1.86,
+          "end": 2.24,
+          "word": "粮,"
+        },
+        {
+          "start": 2.62,
+          "end": 2.76,
+          "word": "是不是"
+        },
+        {
+          "start": 2.76,
+          "end": 3.0,
+          "word": "明"
+        },
+        {
+          "start": 3.0,
+          "end": 3.12,
+          "word": "早"
+        },
+        {
+          "start": 3.12,
+          "end": 3.28,
+          "word": "装"
+        },
+        {
+          "start": 3.28,
+          "end": 3.78,
+          "word": "船?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.06,
+      "end": 8.46,
+      "text": "三百档,银子已经付清,原定明早从上游装船,两天能到镇上。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 4.06,
+          "end": 4.14,
+          "word": "三"
+        },
+        {
+          "start": 4.14,
+          "end": 4.26,
+          "word": "百"
+        },
+        {
+          "start": 4.26,
+          "end": 4.54,
+          "word": "档,"
+        },
+        {
+          "start": 4.7,
+          "end": 4.86,
+          "word": "银"
+        },
+        {
+          "start": 4.86,
+          "end": 4.92,
+          "word": "子"
+        },
+        {
+          "start": 4.92,
+          "end": 5.12,
+          "word": "已经"
+        },
+        {
+          "start": 5.12,
+          "end": 5.28,
+          "word": "付"
+        },
+        {
+          "start": 5.28,
+          "end": 5.6,
+          "word": "清,"
+        },
+        {
+          "start": 5.82,
+          "end": 5.9,
+          "word": "原"
+        },
+        {
+          "start": 5.9,
+          "end": 5.98,
+          "word": "定"
+        },
+        {
+          "start": 5.98,
+          "end": 6.2,
+          "word": "明"
+        },
+        {
+          "start": 6.2,
+          "end": 6.32,
+          "word": "早"
+        },
+        {
+          "start": 6.32,
+          "end": 6.48,
+          "word": "从"
+        },
+        {
+          "start": 6.48,
+          "end": 6.64,
+          "word": "上"
+        },
+        {
+          "start": 6.64,
+          "end": 6.72,
+          "word": "游"
+        },
+        {
+          "start": 6.72,
+          "end": 6.86,
+          "word": "装"
+        },
+        {
+          "start": 6.86,
+          "end": 7.18,
+          "word": "船,"
+        },
+        {
+          "start": 7.38,
+          "end": 7.52,
+          "word": "两"
+        },
+        {
+          "start": 7.52,
+          "end": 7.58,
+          "word": "天"
+        },
+        {
+          "start": 7.58,
+          "end": 7.7,
+          "word": "能"
+        },
+        {
+          "start": 7.7,
+          "end": 7.8,
+          "word": "到"
+        },
+        {
+          "start": 7.8,
+          "end": 7.98,
+          "word": "镇"
+        },
+        {
+          "start": 7.98,
+          "end": 8.46,
+          "word": "上。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 8.78,
+      "end": 10.76,
+      "text": "告诉码头,先别装。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 8.78,
+          "end": 8.98,
+          "word": "告诉"
+        },
+        {
+          "start": 8.98,
+          "end": 9.22,
+          "word": "码"
+        },
+        {
+          "start": 9.22,
+          "end": 9.74,
+          "word": "头,"
+        },
+        {
+          "start": 10.0,
+          "end": 10.16,
+          "word": "先"
+        },
+        {
+          "start": 10.16,
+          "end": 10.38,
+          "word": "别"
+        },
+        {
+          "start": 10.38,
+          "end": 10.76,
+          "word": "装。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 11.4,
+      "end": 11.76,
+      "text": "爹!",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 11.4,
+          "end": 11.76,
+          "word": "爹!"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.12,
+      "end": 17.08,
+      "text": "苏家既然看不上咱们,那咱们秦家的船也没必要替他苏家跑。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 12.12,
+          "end": 12.34,
+          "word": "苏"
+        },
+        {
+          "start": 12.34,
+          "end": 12.48,
+          "word": "家"
+        },
+        {
+          "start": 12.48,
+          "end": 12.68,
+          "word": "既"
+        },
+        {
+          "start": 12.68,
+          "end": 12.78,
+          "word": "然"
+        },
+        {
+          "start": 12.78,
+          "end": 13.02,
+          "word": "看"
+        },
+        {
+          "start": 13.02,
+          "end": 13.16,
+          "word": "不"
+        },
+        {
+          "start": 13.16,
+          "end": 13.26,
+          "word": "上"
+        },
+        {
+          "start": 13.26,
+          "end": 13.5,
+          "word": "咱"
+        },
+        {
+          "start": 13.5,
+          "end": 13.84,
+          "word": "们,"
+        },
+        {
+          "start": 14.08,
+          "end": 14.22,
+          "word": "那"
+        },
+        {
+          "start": 14.22,
+          "end": 14.36,
+          "word": "咱"
+        },
+        {
+          "start": 14.36,
+          "end": 14.48,
+          "word": "们"
+        },
+        {
+          "start": 14.48,
+          "end": 14.66,
+          "word": "秦"
+        },
+        {
+          "start": 14.66,
+          "end": 14.8,
+          "word": "家"
+        },
+        {
+          "start": 14.8,
+          "end": 14.96,
+          "word": "的"
+        },
+        {
+          "start": 14.96,
+          "end": 15.38,
+          "word": "船"
+        },
+        {
+          "start": 15.38,
+          "end": 15.72,
+          "word": "也"
+        },
+        {
+          "start": 15.72,
+          "end": 15.92,
+          "word": "没"
+        },
+        {
+          "start": 15.92,
+          "end": 16.02,
+          "word": "必"
+        },
+        {
+          "start": 16.02,
+          "end": 16.1,
+          "word": "要"
+        },
+        {
+          "start": 16.1,
+          "end": 16.28,
+          "word": "替"
+        },
+        {
+          "start": 16.28,
+          "end": 16.44,
+          "word": "他"
+        },
+        {
+          "start": 16.44,
+          "end": 16.58,
+          "word": "苏"
+        },
+        {
+          "start": 16.58,
+          "end": 16.7,
+          "word": "家"
+        },
+        {
+          "start": 16.7,
+          "end": 17.08,
+          "word": "跑。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 18.26,
+      "end": 19.6,
+      "text": "老爷,出事了。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 18.26,
+          "end": 18.38,
+          "word": "老"
+        },
+        {
+          "start": 18.38,
+          "end": 18.76,
+          "word": "爷,"
+        },
+        {
+          "start": 18.96,
+          "end": 19.18,
+          "word": "出"
+        },
+        {
+          "start": 19.18,
+          "end": 19.34,
+          "word": "事"
+        },
+        {
+          "start": 19.34,
+          "end": 19.6,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 20.9,
+      "end": 21.48,
+      "text": "什么事?",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 20.9,
+          "end": 21.04,
+          "word": "什么"
+        },
+        {
+          "start": 21.04,
+          "end": 21.48,
+          "word": "事?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 22.5,
+      "end": 24.9,
+      "text": "上游那三百揽粮,没装船。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 22.5,
+          "end": 22.68,
+          "word": "上"
+        },
+        {
+          "start": 22.68,
+          "end": 22.78,
+          "word": "游"
+        },
+        {
+          "start": 22.78,
+          "end": 22.96,
+          "word": "那"
+        },
+        {
+          "start": 22.96,
+          "end": 23.12,
+          "word": "三"
+        },
+        {
+          "start": 23.12,
+          "end": 23.2,
+          "word": "百"
+        },
+        {
+          "start": 23.2,
+          "end": 23.32,
+          "word": "揽"
+        },
+        {
+          "start": 23.32,
+          "end": 23.64,
+          "word": "粮,"
+        },
+        {
+          "start": 23.92,
+          "end": 24.08,
+          "word": "没"
+        },
+        {
+          "start": 24.08,
+          "end": 24.22,
+          "word": "装"
+        },
+        {
+          "start": 24.22,
+          "end": 24.9,
+          "word": "船。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 25.66,
+      "end": 26.02,
+      "text": "为什么?",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 25.66,
+          "end": 26.02,
+          "word": "为什么?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 27.2,
+      "end": 28.54,
+      "text": "秦家说船坏了。",
+      "avg_logprob": -0.165,
+      "no_speech_prob": 0.169,
+      "words": [
+        {
+          "start": 27.2,
+          "end": 27.46,
+          "word": "秦"
+        },
+        {
+          "start": 27.46,
+          "end": 27.58,
+          "word": "家"
+        },
+        {
+          "start": 27.58,
+          "end": 27.7,
+          "word": "说"
+        },
+        {
+          "start": 27.7,
+          "end": 27.88,
+          "word": "船"
+        },
+        {
+          "start": 27.88,
+          "end": 28.16,
+          "word": "坏"
+        },
+        {
+          "start": 28.16,
+          "end": 28.54,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 29.7,
+      "end": 30.5,
+      "text": "几条?",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 29.7,
+          "end": 30.1,
+          "word": "几"
+        },
+        {
+          "start": 30.1,
+          "end": 30.5,
+          "word": "条?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 31.06,
+      "end": 33.0,
+      "text": "四条都坏了。",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 31.06,
+          "end": 31.1,
+          "word": "四"
+        },
+        {
+          "start": 31.1,
+          "end": 31.22,
+          "word": "条"
+        },
+        {
+          "start": 31.22,
+          "end": 31.44,
+          "word": "都"
+        },
+        {
+          "start": 31.44,
+          "end": 31.62,
+          "word": "坏"
+        },
+        {
+          "start": 31.62,
+          "end": 33.0,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 34.72,
+      "end": 36.08,
+      "text": "四条一起坏?",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 34.72,
+          "end": 34.78,
+          "word": "四"
+        },
+        {
+          "start": 34.78,
+          "end": 35.12,
+          "word": "条"
+        },
+        {
+          "start": 35.12,
+          "end": 35.58,
+          "word": "一起"
+        },
+        {
+          "start": 35.58,
+          "end": 36.08,
+          "word": "坏?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 37.62,
+      "end": 40.52,
+      "text": "我去码头看过,船好好的。",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 37.62,
+          "end": 37.78,
+          "word": "我"
+        },
+        {
+          "start": 37.78,
+          "end": 37.92,
+          "word": "去"
+        },
+        {
+          "start": 37.92,
+          "end": 38.04,
+          "word": "码"
+        },
+        {
+          "start": 38.04,
+          "end": 38.12,
+          "word": "头"
+        },
+        {
+          "start": 38.12,
+          "end": 38.34,
+          "word": "看"
+        },
+        {
+          "start": 38.34,
+          "end": 38.76,
+          "word": "过,"
+        },
+        {
+          "start": 39.06,
+          "end": 39.16,
+          "word": "船"
+        },
+        {
+          "start": 39.16,
+          "end": 39.42,
+          "word": "好"
+        },
+        {
+          "start": 39.42,
+          "end": 40.52,
+          "word": "好的。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 42.38,
+      "end": 43.56,
+      "text": "秦家故意扣粮。",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 42.38,
+          "end": 42.5,
+          "word": "秦"
+        },
+        {
+          "start": 42.5,
+          "end": 42.64,
+          "word": "家"
+        },
+        {
+          "start": 42.64,
+          "end": 42.82,
+          "word": "故"
+        },
+        {
+          "start": 42.82,
+          "end": 42.92,
+          "word": "意"
+        },
+        {
+          "start": 42.92,
+          "end": 43.1,
+          "word": "扣"
+        },
+        {
+          "start": 43.1,
+          "end": 43.56,
+          "word": "粮。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 44.36,
+      "end": 44.88,
+      "text": "八成是。",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 44.36,
+          "end": 44.44,
+          "word": "八"
+        },
+        {
+          "start": 44.44,
+          "end": 44.6,
+          "word": "成"
+        },
+        {
+          "start": 44.6,
+          "end": 44.88,
+          "word": "是。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 46.08,
+      "end": 46.92,
+      "text": "找别家的船!",
+      "avg_logprob": -0.175,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 46.08,
+          "end": 46.26,
+          "word": "找"
+        },
+        {
+          "start": 46.26,
+          "end": 46.48,
+          "word": "别"
+        },
+        {
+          "start": 46.48,
+          "end": 46.6,
+          "word": "家"
+        },
+        {
+          "start": 46.6,
+          "end": 46.76,
+          "word": "的"
+        },
+        {
+          "start": 46.76,
+          "end": 46.92,
+          "word": "船!"
+        }
+      ]
+    }
+  ]
+}

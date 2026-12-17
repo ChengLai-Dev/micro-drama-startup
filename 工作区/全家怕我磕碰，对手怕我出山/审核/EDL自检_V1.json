@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "errors": [],
+  "total_frames": 4395,
+  "total_s": 175.8,
+  "N": 114,
+  "O": 5,
+  "T": 1,
+  "N_frames": 3626,
+  "O_frames": 739,
+  "T_frames": 30,
+  "N_s": 145.04,
+  "O_s": 29.56,
+  "O_share": 0.1681,
+  "chars": 953,
+  "overall_cps": 6.57,
+  "long_pause_ge_0_4": 0,
+  "tts_trim_total_s": 129.3
+}

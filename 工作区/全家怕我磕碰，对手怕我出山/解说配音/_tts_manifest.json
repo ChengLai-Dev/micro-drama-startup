@@ -1,0 +1,788 @@
+{
+  "N004": {
+    "tts_text": "平时在家",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N003": {
+    "tts_text": "竟从袖口里摸出一把手枪",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N006": {
+    "tts_text": "丈夫把厨房的刀全撤了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N002": {
+    "tts_text": "这个娇气的阔太太",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N001": {
+    "tts_text": "头目拿枪顶着丈夫脑门",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N007": {
+    "tts_text": "连切水果的厨子都换了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N009": {
+    "tts_text": "可寿宴这天",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N010": {
+    "tts_text": "一伙枪手闯进家门",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N008": {
+    "tts_text": "全家人把她当瓷娃娃护着",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N011": {
+    "tts_text": "丈夫把她死死护在怀里",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N013": {
+    "tts_text": "只说了一句话",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N014": {
+    "tts_text": "他们是冲着北港来的",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N015": {
+    "tts_text": "那是陆家三代人的命脉",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N016": {
+    "tts_text": "他们放了话",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N012": {
+    "tts_text": "她却从袖口掏出一把小手枪",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N021": {
+    "tts_text": "是连夜把她送走",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N018": {
+    "tts_text": "不然寿宴变丧宴",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N019": {
+    "tts_text": "可陆家第一件事",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N020": {
+    "tts_text": "不是保生意",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N017": {
+    "tts_text": "今晚十二点前交出北港",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N023": {
+    "tts_text": "儿子把家里的船转到她名下",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N024": {
+    "tts_text": "危险明明冲着陆家来",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N025": {
+    "tts_text": "他们却把保镖好车退路",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N026": {
+    "tts_text": "全塞给了她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N022": {
+    "tts_text": "丈夫挑了六个最信得过的保镖",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N005": {
+    "tts_text": "她切颗草莓划破了手",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N027": {
+    "tts_text": "她心里直嘀咕",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N031": {
+    "tts_text": "东面七个人西面五个人",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N029": {
+    "tts_text": "可车刚开出不远",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N028": {
+    "tts_text": "这家人是不是脑子不好",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N030": {
+    "tts_text": "前车就炸了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N033": {
+    "tts_text": "不是要抓她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N034": {
+    "tts_text": "是要逼丈夫",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N035": {
+    "tts_text": "把最能打的保镖全派出来",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N037": {
+    "tts_text": "家里有人泄密",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N036": {
+    "tts_text": "她的路线对方一清二楚",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N038": {
+    "tts_text": "她当场让司机掉头",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N039": {
+    "tts_text": "回公馆",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N040": {
+    "tts_text": "头目带了至少三十个枪手",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N043": {
+    "tts_text": "为了救老爷子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N044": {
+    "tts_text": "她明知是局还是走了进去",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N041": {
+    "tts_text": "公馆里还埋了十二处炸药",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N042": {
+    "tts_text": "丈夫的爸被枪指着也不低头",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N046": {
+    "tts_text": "当着丈夫的面就要羞辱她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N045": {
+    "tts_text": "头目以为她是软柿子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N048": {
+    "tts_text": "他手里那把枪本来就是她的",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N050": {
+    "tts_text": "再摔翻他一枪送他上路",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N051": {
+    "tts_text": "剩下的打手急了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N049": {
+    "tts_text": "她三两下拆成零件",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N052": {
+    "tts_text": "连手雷都掏出来了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N053": {
+    "tts_text": "她却只喊了一声",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N032": {
+    "tts_text": "全是装样子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N055": {
+    "tts_text": "灯一黑",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N056": {
+    "tts_text": "她和丈夫儿子反打了回去",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N047": {
+    "tts_text": "可那头目刚碰到她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N057": {
+    "tts_text": "一个打手喊破了她的老底",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N054": {
+    "tts_text": "断电",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N058": {
+    "tts_text": "黑月就是她以前卖命的组织",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N060": {
+    "tts_text": "竟是黑月以前的头号杀手",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N062": {
+    "tts_text": "黑月找了她三年",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N061": {
+    "tts_text": "杀过的人比满屋子枪手都多",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N063": {
+    "tts_text": "抢北港是假",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N064": {
+    "tts_text": "逼她现身才是真",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N059": {
+    "tts_text": "这个碰不得的阔太太",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N065": {
+    "tts_text": "可他们不知道她最护这个家",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N066": {
+    "tts_text": "耳机里传来一个男人的声音",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N069": {
+    "tts_text": "我就再灭黑月一次",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N070": {
+    "tts_text": "然后把全家叫到一起",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N067": {
+    "tts_text": "说话的是她当年的搭档",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N068": {
+    "tts_text": "敢动我的家人",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N072": {
+    "tts_text": "她从小被黑月带走",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N071": {
+    "tts_text": "藏了多年的身份她不装了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N074": {
+    "tts_text": "后来才知道这饭不能白吃",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N076": {
+    "tts_text": "身上十七处枪伤三十二处刀伤",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N075": {
+    "tts_text": "第一次出任务她才十二岁",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N077": {
+    "tts_text": "后来她发现",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N079": {
+    "tts_text": "她跟黑月翻了脸",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N073": {
+    "tts_text": "说是给口饭吃",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N081": {
+    "tts_text": "带走组织的暗码",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N082": {
+    "tts_text": "还有一本机密底册",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N080": {
+    "tts_text": "她杀了七个高层",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N083": {
+    "tts_text": "暗码就是密码",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N084": {
+    "tts_text": "底册里记着名单账户",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N085": {
+    "tts_text": "还有军火买卖的路线",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N086": {
+    "tts_text": "最后在雪地里",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N088": {
+    "tts_text": "是丈夫把她捡回来",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N087": {
+    "tts_text": "最信任的搭档背后给了她一枪",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N090": {
+    "tts_text": "结果丈夫第一个开口",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N089": {
+    "tts_text": "她以为全家会怕她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N092": {
+    "tts_text": "全交给了她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N091": {
+    "tts_text": "把护卫仓库海外钱庄",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N093": {
+    "tts_text": "还说往后你说停就停",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N094": {
+    "tts_text": "大儿子把调动人手的印章交了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N096": {
+    "tts_text": "她问你们不怕我吗",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N098": {
+    "tts_text": "她没再客气全收下了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N078": {
+    "tts_text": "黑月还在绑孩子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N097": {
+    "tts_text": "老爷子说",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N101": {
+    "tts_text": "他们扑了个空",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N099": {
+    "tts_text": "可黑月先出手了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N100": {
+    "tts_text": "连老爷子住院的病房都摸进去了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N102": {
+    "tts_text": "却在床上留了一颗子弹",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N104": {
+    "tts_text": "他们又绑走了她的小儿子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N103": {
+    "tts_text": "上面刻着黑月的记号",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N105": {
+    "tts_text": "就是陆家二少爷",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N108": {
+    "tts_text": "就被一棍打昏了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N106": {
+    "tts_text": "电话打到陆家",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N107": {
+    "tts_text": "儿子刚喊出一句妈别来",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N095": {
+    "tts_text": "老爷子把玉戒套在她手上",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.85
+  },
+  "N109": {
+    "tts_text": "他们又绑走了她的小儿子",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N110": {
+    "tts_text": "就是陆家二少爷",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N111": {
+    "tts_text": "电话打到陆家",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N112": {
+    "tts_text": "儿子刚喊出一句妈别来",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N113": {
+    "tts_text": "就被一棍打昏了",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  },
+  "N114": {
+    "tts_text": "绑匪开出了条件",
+    "voice": "zh-CN-YunxiNeural",
+    "rate": "+25%"
+  }
+}

@@ -1,0 +1,636 @@
+{
+  "ep": 15,
+  "source": "第15集.mp4",
+  "duration": 43.05,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3.56,
+      "end": 3.96,
+      "text": "怎么样?",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 3.56,
+          "end": 3.96,
+          "word": "怎么样?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.28,
+      "end": 5.28,
+      "text": "凑不到。",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 4.28,
+          "end": 4.68,
+          "word": "凑"
+        },
+        {
+          "start": 4.68,
+          "end": 5.28,
+          "word": "不到。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.02,
+      "end": 6.22,
+      "text": "为什么?",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 6.02,
+          "end": 6.22,
+          "word": "为什么?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.9,
+      "end": 8.88,
+      "text": "大船大半都是秦家的。",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 6.9,
+          "end": 7.12,
+          "word": "大"
+        },
+        {
+          "start": 7.12,
+          "end": 7.2,
+          "word": "船"
+        },
+        {
+          "start": 7.2,
+          "end": 7.44,
+          "word": "大"
+        },
+        {
+          "start": 7.44,
+          "end": 7.52,
+          "word": "半"
+        },
+        {
+          "start": 7.52,
+          "end": 7.76,
+          "word": "都是"
+        },
+        {
+          "start": 7.76,
+          "end": 8.04,
+          "word": "秦"
+        },
+        {
+          "start": 8.04,
+          "end": 8.14,
+          "word": "家"
+        },
+        {
+          "start": 8.14,
+          "end": 8.88,
+          "word": "的。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.0,
+      "end": 10.66,
+      "text": "剩下几家有的已经接了活,",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 9.0,
+          "end": 9.12,
+          "word": "剩"
+        },
+        {
+          "start": 9.12,
+          "end": 9.28,
+          "word": "下"
+        },
+        {
+          "start": 9.28,
+          "end": 9.44,
+          "word": "几"
+        },
+        {
+          "start": 9.44,
+          "end": 9.64,
+          "word": "家"
+        },
+        {
+          "start": 9.64,
+          "end": 9.82,
+          "word": "有"
+        },
+        {
+          "start": 9.82,
+          "end": 9.92,
+          "word": "的"
+        },
+        {
+          "start": 9.92,
+          "end": 10.12,
+          "word": "已经"
+        },
+        {
+          "start": 10.12,
+          "end": 10.28,
+          "word": "接"
+        },
+        {
+          "start": 10.28,
+          "end": 10.46,
+          "word": "了"
+        },
+        {
+          "start": 10.46,
+          "end": 10.66,
+          "word": "活,"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 10.98,
+      "end": 12.34,
+      "text": "有的不愿得罪秦家。",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 10.98,
+          "end": 11.18,
+          "word": "有"
+        },
+        {
+          "start": 11.18,
+          "end": 11.26,
+          "word": "的"
+        },
+        {
+          "start": 11.26,
+          "end": 11.4,
+          "word": "不"
+        },
+        {
+          "start": 11.4,
+          "end": 11.48,
+          "word": "愿"
+        },
+        {
+          "start": 11.48,
+          "end": 11.66,
+          "word": "得"
+        },
+        {
+          "start": 11.66,
+          "end": 11.74,
+          "word": "罪"
+        },
+        {
+          "start": 11.74,
+          "end": 11.96,
+          "word": "秦"
+        },
+        {
+          "start": 11.96,
+          "end": 12.34,
+          "word": "家。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 12.88,
+      "end": 13.76,
+      "text": "用小船呢?",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 12.88,
+          "end": 13.06,
+          "word": "用"
+        },
+        {
+          "start": 13.06,
+          "end": 13.3,
+          "word": "小"
+        },
+        {
+          "start": 13.3,
+          "end": 13.38,
+          "word": "船"
+        },
+        {
+          "start": 13.38,
+          "end": 13.76,
+          "word": "呢?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 14.04,
+      "end": 15.16,
+      "text": "来回得跑好几趟,",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 14.04,
+          "end": 14.26,
+          "word": "来"
+        },
+        {
+          "start": 14.26,
+          "end": 14.36,
+          "word": "回"
+        },
+        {
+          "start": 14.36,
+          "end": 14.48,
+          "word": "得"
+        },
+        {
+          "start": 14.48,
+          "end": 14.62,
+          "word": "跑"
+        },
+        {
+          "start": 14.62,
+          "end": 14.84,
+          "word": "好"
+        },
+        {
+          "start": 14.84,
+          "end": 14.92,
+          "word": "几"
+        },
+        {
+          "start": 14.92,
+          "end": 15.16,
+          "word": "趟,"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 15.72,
+      "end": 16.94,
+      "text": "最快也得七八天。",
+      "avg_logprob": -0.162,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 15.72,
+          "end": 15.92,
+          "word": "最"
+        },
+        {
+          "start": 15.92,
+          "end": 16.04,
+          "word": "快"
+        },
+        {
+          "start": 16.04,
+          "end": 16.16,
+          "word": "也"
+        },
+        {
+          "start": 16.16,
+          "end": 16.24,
+          "word": "得"
+        },
+        {
+          "start": 16.24,
+          "end": 16.36,
+          "word": "七"
+        },
+        {
+          "start": 16.36,
+          "end": 16.54,
+          "word": "八"
+        },
+        {
+          "start": 16.54,
+          "end": 16.94,
+          "word": "天。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 30.84,
+      "end": 32.64,
+      "text": "怎么都堵这儿?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 30.84,
+          "end": 31.16,
+          "word": "怎么"
+        },
+        {
+          "start": 31.16,
+          "end": 31.32,
+          "word": "都"
+        },
+        {
+          "start": 31.32,
+          "end": 31.42,
+          "word": "堵"
+        },
+        {
+          "start": 31.42,
+          "end": 32.2,
+          "word": "这"
+        },
+        {
+          "start": 32.2,
+          "end": 32.64,
+          "word": "儿?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 32.68,
+      "end": 33.5,
+      "text": "等粮啊。",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 32.68,
+          "end": 32.8,
+          "word": "等"
+        },
+        {
+          "start": 32.8,
+          "end": 33.2,
+          "word": "粮"
+        },
+        {
+          "start": 33.2,
+          "end": 33.5,
+          "word": "啊。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 34.1,
+      "end": 35.5,
+      "text": "苏家不是说五天后才开仓吗?",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 34.1,
+          "end": 34.26,
+          "word": "苏"
+        },
+        {
+          "start": 34.26,
+          "end": 34.36,
+          "word": "家"
+        },
+        {
+          "start": 34.36,
+          "end": 34.54,
+          "word": "不是"
+        },
+        {
+          "start": 34.54,
+          "end": 34.68,
+          "word": "说"
+        },
+        {
+          "start": 34.68,
+          "end": 34.84,
+          "word": "五"
+        },
+        {
+          "start": 34.84,
+          "end": 34.96,
+          "word": "天"
+        },
+        {
+          "start": 34.96,
+          "end": 35.1,
+          "word": "后"
+        },
+        {
+          "start": 35.1,
+          "end": 35.22,
+          "word": "才"
+        },
+        {
+          "start": 35.22,
+          "end": 35.38,
+          "word": "开"
+        },
+        {
+          "start": 35.38,
+          "end": 35.48,
+          "word": "仓"
+        },
+        {
+          "start": 35.48,
+          "end": 35.64,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 36.66,
+      "end": 37.94,
+      "text": "哎,五天后,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 36.66,
+          "end": 36.66,
+          "word": "哎,"
+        },
+        {
+          "start": 37.06,
+          "end": 37.18,
+          "word": "五"
+        },
+        {
+          "start": 37.18,
+          "end": 37.48,
+          "word": "天"
+        },
+        {
+          "start": 37.48,
+          "end": 37.94,
+          "word": "后,"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 38.32,
+      "end": 39.8,
+      "text": "我家缸里就剩两碗米,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 38.32,
+          "end": 38.42,
+          "word": "我"
+        },
+        {
+          "start": 38.42,
+          "end": 38.58,
+          "word": "家"
+        },
+        {
+          "start": 38.58,
+          "end": 38.72,
+          "word": "缸"
+        },
+        {
+          "start": 38.72,
+          "end": 38.86,
+          "word": "里"
+        },
+        {
+          "start": 38.86,
+          "end": 39.04,
+          "word": "就"
+        },
+        {
+          "start": 39.04,
+          "end": 39.16,
+          "word": "剩"
+        },
+        {
+          "start": 39.16,
+          "end": 39.32,
+          "word": "两"
+        },
+        {
+          "start": 39.32,
+          "end": 39.46,
+          "word": "碗"
+        },
+        {
+          "start": 39.46,
+          "end": 39.8,
+          "word": "米,"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 40.38,
+      "end": 41.76,
+      "text": "这两天先过来问问,",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 40.38,
+          "end": 40.48,
+          "word": "这"
+        },
+        {
+          "start": 40.48,
+          "end": 40.64,
+          "word": "两"
+        },
+        {
+          "start": 40.64,
+          "end": 40.8,
+          "word": "天"
+        },
+        {
+          "start": 40.8,
+          "end": 40.96,
+          "word": "先"
+        },
+        {
+          "start": 40.96,
+          "end": 41.12,
+          "word": "过"
+        },
+        {
+          "start": 41.12,
+          "end": 41.24,
+          "word": "来"
+        },
+        {
+          "start": 41.24,
+          "end": 41.46,
+          "word": "问"
+        },
+        {
+          "start": 41.46,
+          "end": 41.76,
+          "word": "问,"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 41.98,
+      "end": 42.86,
+      "text": "心里也踏实。",
+      "avg_logprob": -0.102,
+      "no_speech_prob": 0.007,
+      "words": [
+        {
+          "start": 41.98,
+          "end": 42.16,
+          "word": "心"
+        },
+        {
+          "start": 42.16,
+          "end": 42.34,
+          "word": "里"
+        },
+        {
+          "start": 42.34,
+          "end": 42.52,
+          "word": "也"
+        },
+        {
+          "start": 42.52,
+          "end": 42.74,
+          "word": "踏"
+        },
+        {
+          "start": 42.74,
+          "end": 42.86,
+          "word": "实。"
+        }
+      ]
+    }
+  ]
+}

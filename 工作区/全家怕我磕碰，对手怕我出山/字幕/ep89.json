@@ -1,0 +1,341 @@
+{
+  "ep": 89,
+  "source": "第89集.mp4",
+  "duration": 67.456,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.02,
+      "text": "……",
+      "avg_logprob": -1.184,
+      "no_speech_prob": 0.068,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.02,
+          "word": "……"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 4.4,
+      "end": 5.5,
+      "text": "习惯了。",
+      "avg_logprob": -1.184,
+      "no_speech_prob": 0.068,
+      "words": [
+        {
+          "start": 4.4,
+          "end": 5.0,
+          "word": "习"
+        },
+        {
+          "start": 5.0,
+          "end": 5.14,
+          "word": "惯"
+        },
+        {
+          "start": 5.14,
+          "end": 5.5,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 9.74,
+      "end": 10.38,
+      "text": "那就改调。",
+      "avg_logprob": -1.184,
+      "no_speech_prob": 0.068,
+      "words": [
+        {
+          "start": 9.74,
+          "end": 9.84,
+          "word": "那就"
+        },
+        {
+          "start": 9.84,
+          "end": 10.02,
+          "word": "改"
+        },
+        {
+          "start": 10.02,
+          "end": 10.38,
+          "word": "调。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.58,
+      "end": 12.7,
+      "text": "从现在开始,听我的。",
+      "avg_logprob": -1.184,
+      "no_speech_prob": 0.068,
+      "words": [
+        {
+          "start": 10.58,
+          "end": 10.74,
+          "word": "从"
+        },
+        {
+          "start": 10.74,
+          "end": 10.98,
+          "word": "现在"
+        },
+        {
+          "start": 10.98,
+          "end": 11.48,
+          "word": "开始,"
+        },
+        {
+          "start": 11.72,
+          "end": 11.86,
+          "word": "听"
+        },
+        {
+          "start": 11.86,
+          "end": 12.7,
+          "word": "我的。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 18.4,
+      "end": 19.0,
+      "text": "好。",
+      "avg_logprob": -1.184,
+      "no_speech_prob": 0.068,
+      "words": [
+        {
+          "start": 18.4,
+          "end": 19.0,
+          "word": "好。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 36.82,
+      "end": 41.2,
+      "text": "都别动",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 36.82,
+          "end": 37.36,
+          "word": "都"
+        },
+        {
+          "start": 37.36,
+          "end": 37.52,
+          "word": "别"
+        },
+        {
+          "start": 37.52,
+          "end": 41.2,
+          "word": "动"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 43.5,
+      "end": 45.36,
+      "text": "宫管里十二处炸药",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 43.5,
+          "end": 44.04,
+          "word": "宫"
+        },
+        {
+          "start": 44.04,
+          "end": 44.2,
+          "word": "管"
+        },
+        {
+          "start": 44.2,
+          "end": 44.32,
+          "word": "里"
+        },
+        {
+          "start": 44.32,
+          "end": 44.5,
+          "word": "十"
+        },
+        {
+          "start": 44.5,
+          "end": 44.6,
+          "word": "二"
+        },
+        {
+          "start": 44.6,
+          "end": 44.68,
+          "word": "处"
+        },
+        {
+          "start": 44.68,
+          "end": 44.9,
+          "word": "炸"
+        },
+        {
+          "start": 44.9,
+          "end": 45.36,
+          "word": "药"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 45.36,
+      "end": 46.66,
+      "text": "都接着这个",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 45.36,
+          "end": 45.78,
+          "word": "都"
+        },
+        {
+          "start": 45.78,
+          "end": 45.92,
+          "word": "接"
+        },
+        {
+          "start": 45.92,
+          "end": 46.02,
+          "word": "着"
+        },
+        {
+          "start": 46.02,
+          "end": 46.66,
+          "word": "这个"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 46.66,
+      "end": 48.32,
+      "text": "谁敢杀我",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 46.66,
+          "end": 47.3,
+          "word": "谁"
+        },
+        {
+          "start": 47.3,
+          "end": 47.46,
+          "word": "敢"
+        },
+        {
+          "start": 47.46,
+          "end": 47.7,
+          "word": "杀"
+        },
+        {
+          "start": 47.7,
+          "end": 48.32,
+          "word": "我"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 48.32,
+      "end": 50.38,
+      "text": "咱们一起来",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 48.32,
+          "end": 48.74,
+          "word": "咱"
+        },
+        {
+          "start": 48.74,
+          "end": 48.88,
+          "word": "们"
+        },
+        {
+          "start": 48.88,
+          "end": 49.26,
+          "word": "一起"
+        },
+        {
+          "start": 49.26,
+          "end": 50.38,
+          "word": "来"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 52.8,
+      "end": 53.82,
+      "text": "别开枪",
+      "avg_logprob": -0.311,
+      "no_speech_prob": 0.006,
+      "words": [
+        {
+          "start": 52.8,
+          "end": 53.34,
+          "word": "别"
+        },
+        {
+          "start": 53.34,
+          "end": 53.52,
+          "word": "开"
+        },
+        {
+          "start": 53.52,
+          "end": 53.82,
+          "word": "枪"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 63.92,
+      "end": 64.94,
+      "text": "认出来了",
+      "avg_logprob": -0.14,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 63.92,
+          "end": 64.48,
+          "word": "认"
+        },
+        {
+          "start": 64.48,
+          "end": 64.66,
+          "word": "出"
+        },
+        {
+          "start": 64.66,
+          "end": 64.94,
+          "word": "来了"
+        }
+      ]
+    }
+  ]
+}

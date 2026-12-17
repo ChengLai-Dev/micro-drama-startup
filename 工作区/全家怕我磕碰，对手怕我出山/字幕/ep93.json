@@ -1,0 +1,171 @@
+{
+  "ep": 93,
+  "source": "第93集.mp4",
+  "duration": 81.28,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 30.0,
+      "end": 30.8,
+      "text": "准备准备!",
+      "avg_logprob": -1.319,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "准"
+        },
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "备"
+        },
+        {
+          "start": 30.0,
+          "end": 30.0,
+          "word": "准"
+        },
+        {
+          "start": 30.0,
+          "end": 30.8,
+          "word": "备!"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 49.64,
+      "end": 50.44,
+      "text": "没事儿",
+      "avg_logprob": -1.319,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 49.64,
+          "end": 50.04,
+          "word": "没事"
+        },
+        {
+          "start": 50.04,
+          "end": 50.44,
+          "word": "儿"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 50.44,
+      "end": 51.62,
+      "text": "枪法不错",
+      "avg_logprob": -1.319,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 50.44,
+          "end": 50.56,
+          "word": "枪"
+        },
+        {
+          "start": 50.56,
+          "end": 50.66,
+          "word": "法"
+        },
+        {
+          "start": 50.66,
+          "end": 50.94,
+          "word": "不"
+        },
+        {
+          "start": 50.94,
+          "end": 51.62,
+          "word": "错"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 52.98,
+      "end": 54.34,
+      "text": "陆夫人教得好",
+      "avg_logprob": -1.319,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 52.98,
+          "end": 53.38,
+          "word": "陆"
+        },
+        {
+          "start": 53.38,
+          "end": 53.52,
+          "word": "夫"
+        },
+        {
+          "start": 53.52,
+          "end": 53.58,
+          "word": "人"
+        },
+        {
+          "start": 53.58,
+          "end": 53.74,
+          "word": "教"
+        },
+        {
+          "start": 53.74,
+          "end": 53.94,
+          "word": "得"
+        },
+        {
+          "start": 53.94,
+          "end": 54.34,
+          "word": "好"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 55.0,
+      "end": 56.48,
+      "text": "都什么时候了,海皮",
+      "avg_logprob": -1.319,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 55.0,
+          "end": 55.4,
+          "word": "都"
+        },
+        {
+          "start": 55.4,
+          "end": 55.6,
+          "word": "什么"
+        },
+        {
+          "start": 55.6,
+          "end": 55.9,
+          "word": "时候"
+        },
+        {
+          "start": 55.9,
+          "end": 56.02,
+          "word": "了,"
+        },
+        {
+          "start": 56.1,
+          "end": 56.32,
+          "word": "海"
+        },
+        {
+          "start": 56.32,
+          "end": 56.48,
+          "word": "皮"
+        }
+      ]
+    }
+  ]
+}

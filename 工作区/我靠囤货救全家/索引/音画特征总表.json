@@ -1,0 +1,468 @@
+{
+  "ep01": {
+    "duration": 93.845,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 8.0,
+        "gap_end": 10.98,
+        "gap_len": 2.98,
+        "loudest_at": 11.2,
+        "loudest_rms_db": -7.2
+      },
+      {
+        "gap_start": 18.98,
+        "gap_end": 20.82,
+        "gap_len": 1.84,
+        "loudest_at": 21.75,
+        "loudest_rms_db": -6.8
+      },
+      {
+        "gap_start": 60.7,
+        "gap_end": 62.64,
+        "gap_len": 1.94,
+        "loudest_at": 61.4,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 81.42,
+        "gap_end": 86.18,
+        "gap_len": 4.76,
+        "loudest_at": 88.3,
+        "loudest_rms_db": -2.8
+      },
+      {
+        "gap_start": 91.96,
+        "gap_end": 93.84,
+        "gap_len": 1.89,
+        "loudest_at": 92.65,
+        "loudest_rms_db": -5.4
+      }
+    ]
+  },
+  "ep02": {
+    "duration": 65.173,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 24.62,
+        "gap_len": 24.62,
+        "loudest_at": 11.95,
+        "loudest_rms_db": -3.1
+      },
+      {
+        "gap_start": 27.72,
+        "gap_end": 31.42,
+        "gap_len": 3.7,
+        "loudest_at": 28.6,
+        "loudest_rms_db": -6.3
+      },
+      {
+        "gap_start": 33.0,
+        "gap_end": 60.0,
+        "gap_len": 27.0,
+        "loudest_at": 42.5,
+        "loudest_rms_db": -2.6
+      }
+    ]
+  },
+  "ep03": {
+    "duration": 44.544,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 3.42,
+        "gap_len": 3.42,
+        "loudest_at": 3.45,
+        "loudest_rms_db": -4.7
+      },
+      {
+        "gap_start": 5.24,
+        "gap_end": 10.48,
+        "gap_len": 5.24,
+        "loudest_at": 11.45,
+        "loudest_rms_db": -4.0
+      },
+      {
+        "gap_start": 15.84,
+        "gap_end": 20.78,
+        "gap_len": 4.94,
+        "loudest_at": 21.4,
+        "loudest_rms_db": -2.9
+      },
+      {
+        "gap_start": 27.88,
+        "gap_end": 34.14,
+        "gap_len": 6.26,
+        "loudest_at": 34.8,
+        "loudest_rms_db": -2.8
+      },
+      {
+        "gap_start": 37.44,
+        "gap_end": 44.54,
+        "gap_len": 7.1,
+        "loudest_at": 41.1,
+        "loudest_rms_db": -3.7
+      }
+    ]
+  },
+  "ep04": {
+    "duration": 57.643,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 2.0,
+        "gap_end": 3.88,
+        "gap_len": 1.88,
+        "loudest_at": 4.95,
+        "loudest_rms_db": -5.6
+      },
+      {
+        "gap_start": 52.22,
+        "gap_end": 57.64,
+        "gap_len": 5.42,
+        "loudest_at": 56.05,
+        "loudest_rms_db": -5.4
+      }
+    ]
+  },
+  "ep05": {
+    "duration": 36.267,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 34.2,
+        "gap_end": 36.27,
+        "gap_len": 2.07,
+        "loudest_at": 35.05,
+        "loudest_rms_db": -5.5
+      }
+    ]
+  },
+  "ep06": {
+    "duration": 30.016,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 2.5,
+        "gap_end": 15.98,
+        "gap_len": 13.48,
+        "loudest_at": 16.05,
+        "loudest_rms_db": -3.8
+      },
+      {
+        "gap_start": 22.1,
+        "gap_end": 30.02,
+        "gap_len": 7.92,
+        "loudest_at": 28.8,
+        "loudest_rms_db": -5.4
+      }
+    ]
+  },
+  "ep07": {
+    "duration": 36.501,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 19.76,
+        "gap_end": 23.38,
+        "gap_len": 3.62,
+        "loudest_at": 23.35,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 34.76,
+        "gap_end": 36.5,
+        "gap_len": 1.74,
+        "loudest_at": 35.3,
+        "loudest_rms_db": -4.9
+      }
+    ]
+  },
+  "ep08": {
+    "duration": 43.093,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 13.58,
+        "gap_end": 15.56,
+        "gap_len": 1.98,
+        "loudest_at": 15.55,
+        "loudest_rms_db": -3.6
+      },
+      {
+        "gap_start": 17.94,
+        "gap_end": 20.2,
+        "gap_len": 2.26,
+        "loudest_at": 23.05,
+        "loudest_rms_db": -5.1
+      },
+      {
+        "gap_start": 24.48,
+        "gap_end": 27.06,
+        "gap_len": 2.58,
+        "loudest_at": 26.05,
+        "loudest_rms_db": -3.7
+      },
+      {
+        "gap_start": 28.4,
+        "gap_end": 30.86,
+        "gap_len": 2.46,
+        "loudest_at": 30.55,
+        "loudest_rms_db": -3.8
+      },
+      {
+        "gap_start": 40.44,
+        "gap_end": 43.09,
+        "gap_len": 2.65,
+        "loudest_at": 41.5,
+        "loudest_rms_db": -5.5
+      }
+    ]
+  },
+  "ep09": {
+    "duration": 35.477,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 2.0,
+        "gap_len": 2.0,
+        "loudest_at": 0.8,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 32.64,
+        "gap_end": 35.48,
+        "gap_len": 2.84,
+        "loudest_at": 34.25,
+        "loudest_rms_db": -4.8
+      }
+    ]
+  },
+  "ep10": {
+    "duration": 56.725,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 14.34,
+        "gap_end": 18.02,
+        "gap_len": 3.68,
+        "loudest_at": 15.15,
+        "loudest_rms_db": -3.6
+      },
+      {
+        "gap_start": 53.6,
+        "gap_end": 56.73,
+        "gap_len": 3.12,
+        "loudest_at": 55.15,
+        "loudest_rms_db": -4.3
+      }
+    ]
+  },
+  "ep11": {
+    "duration": 55.851,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 45.28,
+        "gap_end": 47.24,
+        "gap_len": 1.96,
+        "loudest_at": 49.05,
+        "loudest_rms_db": -4.6
+      },
+      {
+        "gap_start": 49.54,
+        "gap_end": 52.34,
+        "gap_len": 2.8,
+        "loudest_at": 50.15,
+        "loudest_rms_db": -3.9
+      },
+      {
+        "gap_start": 53.0,
+        "gap_end": 55.85,
+        "gap_len": 2.85,
+        "loudest_at": 54.25,
+        "loudest_rms_db": -5.3
+      }
+    ]
+  },
+  "ep12": {
+    "duration": 42.005,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 14.22,
+        "gap_end": 16.5,
+        "gap_len": 2.28,
+        "loudest_at": 19.1,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 33.72,
+        "gap_end": 35.98,
+        "gap_len": 2.26,
+        "loudest_at": 37.9,
+        "loudest_rms_db": -2.1
+      },
+      {
+        "gap_start": 40.08,
+        "gap_end": 42.01,
+        "gap_len": 1.93,
+        "loudest_at": 40.8,
+        "loudest_rms_db": -4.9
+      }
+    ]
+  },
+  "ep13": {
+    "duration": 58.709,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 26.34,
+        "gap_end": 28.12,
+        "gap_len": 1.78,
+        "loudest_at": 28.25,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 41.12,
+        "gap_end": 42.74,
+        "gap_len": 1.62,
+        "loudest_at": 42.9,
+        "loudest_rms_db": -5.6
+      },
+      {
+        "gap_start": 43.06,
+        "gap_end": 48.96,
+        "gap_len": 5.9,
+        "loudest_at": 50.9,
+        "loudest_rms_db": -4.7
+      },
+      {
+        "gap_start": 57.18,
+        "gap_end": 58.71,
+        "gap_len": 1.53,
+        "loudest_at": 57.5,
+        "loudest_rms_db": -5.1
+      }
+    ]
+  },
+  "ep14": {
+    "duration": 52.672,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 49.8,
+        "gap_end": 52.67,
+        "gap_len": 2.87,
+        "loudest_at": 49.9,
+        "loudest_rms_db": -4.7
+      }
+    ]
+  },
+  "ep15": {
+    "duration": 45.184,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 15.08,
+        "gap_end": 20.24,
+        "gap_len": 5.16,
+        "loudest_at": 20.1,
+        "loudest_rms_db": -4.5
+      },
+      {
+        "gap_start": 20.96,
+        "gap_end": 31.7,
+        "gap_len": 10.74,
+        "loudest_at": 33.1,
+        "loudest_rms_db": -2.4
+      },
+      {
+        "gap_start": 34.0,
+        "gap_end": 35.88,
+        "gap_len": 1.88,
+        "loudest_at": 36.9,
+        "loudest_rms_db": -2.7
+      },
+      {
+        "gap_start": 43.34,
+        "gap_end": 45.18,
+        "gap_len": 1.84,
+        "loudest_at": 43.85,
+        "loudest_rms_db": -5.3
+      }
+    ]
+  },
+  "ep16": {
+    "duration": 49.963,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 6.46,
+        "gap_len": 6.46,
+        "loudest_at": 6.65,
+        "loudest_rms_db": -2.6
+      }
+    ]
+  },
+  "ep17": {
+    "duration": 31.936,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 1.0,
+        "gap_end": 5.64,
+        "gap_len": 4.64,
+        "loudest_at": 5.65,
+        "loudest_rms_db": -4.6
+      },
+      {
+        "gap_start": 10.12,
+        "gap_end": 17.36,
+        "gap_len": 7.24,
+        "loudest_at": 18.05,
+        "loudest_rms_db": -4.1
+      },
+      {
+        "gap_start": 28.8,
+        "gap_end": 31.94,
+        "gap_len": 3.14,
+        "loudest_at": 30.7,
+        "loudest_rms_db": -5.2
+      }
+    ]
+  },
+  "ep18": {
+    "duration": 36.352,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 34.66,
+        "gap_end": 36.35,
+        "gap_len": 1.69,
+        "loudest_at": 35.15,
+        "loudest_rms_db": -5.3
+      }
+    ]
+  },
+  "ep19": {
+    "duration": 36.459,
+    "gaps_gt_1.2s": [
+      {
+        "gap_start": 0.0,
+        "gap_end": 3.6,
+        "gap_len": 3.6,
+        "loudest_at": 5.35,
+        "loudest_rms_db": -3.5
+      },
+      {
+        "gap_start": 7.0,
+        "gap_end": 10.78,
+        "gap_len": 3.78,
+        "loudest_at": 11.5,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 16.0,
+        "gap_end": 23.98,
+        "gap_len": 7.98,
+        "loudest_at": 21.95,
+        "loudest_rms_db": -3.8
+      },
+      {
+        "gap_start": 34.58,
+        "gap_end": 36.46,
+        "gap_len": 1.88,
+        "loudest_at": 35.25,
+        "loudest_rms_db": -4.8
+      }
+    ]
+  }
+}

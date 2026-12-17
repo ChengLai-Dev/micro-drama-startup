@@ -1,0 +1,441 @@
+{
+  "ep": 3,
+  "source": "第3集.mp4",
+  "duration": 44.544,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 3.42,
+      "end": 5.24,
+      "text": "关门!快!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 3.42,
+          "end": 3.78,
+          "word": "关"
+        },
+        {
+          "start": 3.78,
+          "end": 4.14,
+          "word": "门!"
+        },
+        {
+          "start": 4.88,
+          "end": 5.24,
+          "word": "快!"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 10.48,
+      "end": 12.44,
+      "text": "立刻开启庄园,全部安防系统!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 10.48,
+          "end": 10.72,
+          "word": "立"
+        },
+        {
+          "start": 10.72,
+          "end": 10.8,
+          "word": "刻"
+        },
+        {
+          "start": 10.8,
+          "end": 11.0,
+          "word": "开"
+        },
+        {
+          "start": 11.0,
+          "end": 11.08,
+          "word": "启"
+        },
+        {
+          "start": 11.08,
+          "end": 11.28,
+          "word": "庄"
+        },
+        {
+          "start": 11.28,
+          "end": 11.34,
+          "word": "园,"
+        },
+        {
+          "start": 11.42,
+          "end": 11.7,
+          "word": "全部"
+        },
+        {
+          "start": 11.7,
+          "end": 11.88,
+          "word": "安"
+        },
+        {
+          "start": 11.88,
+          "end": 11.94,
+          "word": "防"
+        },
+        {
+          "start": 11.94,
+          "end": 12.16,
+          "word": "系"
+        },
+        {
+          "start": 12.16,
+          "end": 12.44,
+          "word": "统!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 12.68,
+      "end": 15.84,
+      "text": "大门通上高压电,务必确保一只苍蝇也飞不进来!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 12.68,
+          "end": 12.76,
+          "word": "大"
+        },
+        {
+          "start": 12.76,
+          "end": 12.84,
+          "word": "门"
+        },
+        {
+          "start": 12.84,
+          "end": 13.04,
+          "word": "通"
+        },
+        {
+          "start": 13.04,
+          "end": 13.18,
+          "word": "上"
+        },
+        {
+          "start": 13.18,
+          "end": 13.34,
+          "word": "高"
+        },
+        {
+          "start": 13.34,
+          "end": 13.48,
+          "word": "压"
+        },
+        {
+          "start": 13.48,
+          "end": 13.7,
+          "word": "电,"
+        },
+        {
+          "start": 14.0,
+          "end": 14.08,
+          "word": "务"
+        },
+        {
+          "start": 14.08,
+          "end": 14.18,
+          "word": "必"
+        },
+        {
+          "start": 14.18,
+          "end": 14.38,
+          "word": "确"
+        },
+        {
+          "start": 14.38,
+          "end": 14.46,
+          "word": "保"
+        },
+        {
+          "start": 14.46,
+          "end": 14.66,
+          "word": "一"
+        },
+        {
+          "start": 14.66,
+          "end": 14.72,
+          "word": "只"
+        },
+        {
+          "start": 14.72,
+          "end": 14.98,
+          "word": "苍"
+        },
+        {
+          "start": 14.98,
+          "end": 14.98,
+          "word": "蝇"
+        },
+        {
+          "start": 14.98,
+          "end": 15.12,
+          "word": "也"
+        },
+        {
+          "start": 15.12,
+          "end": 15.28,
+          "word": "飞"
+        },
+        {
+          "start": 15.28,
+          "end": 15.44,
+          "word": "不"
+        },
+        {
+          "start": 15.44,
+          "end": 15.54,
+          "word": "进"
+        },
+        {
+          "start": 15.54,
+          "end": 15.84,
+          "word": "来!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 20.78,
+      "end": 22.08,
+      "text": "所有人原地站好!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 20.78,
+          "end": 20.96,
+          "word": "所有"
+        },
+        {
+          "start": 20.96,
+          "end": 21.1,
+          "word": "人"
+        },
+        {
+          "start": 21.1,
+          "end": 21.24,
+          "word": "原"
+        },
+        {
+          "start": 21.24,
+          "end": 21.36,
+          "word": "地"
+        },
+        {
+          "start": 21.36,
+          "end": 21.56,
+          "word": "站"
+        },
+        {
+          "start": 21.56,
+          "end": 22.08,
+          "word": "好!"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 22.56,
+      "end": 24.98,
+      "text": "仔细检查有没有人被抓伤咬伤!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 22.56,
+          "end": 22.68,
+          "word": "仔"
+        },
+        {
+          "start": 22.68,
+          "end": 22.76,
+          "word": "细"
+        },
+        {
+          "start": 22.76,
+          "end": 23.04,
+          "word": "检"
+        },
+        {
+          "start": 23.04,
+          "end": 23.16,
+          "word": "查"
+        },
+        {
+          "start": 23.16,
+          "end": 23.4,
+          "word": "有"
+        },
+        {
+          "start": 23.4,
+          "end": 23.54,
+          "word": "没有"
+        },
+        {
+          "start": 23.54,
+          "end": 23.72,
+          "word": "人"
+        },
+        {
+          "start": 23.72,
+          "end": 23.96,
+          "word": "被"
+        },
+        {
+          "start": 23.96,
+          "end": 24.18,
+          "word": "抓"
+        },
+        {
+          "start": 24.18,
+          "end": 24.28,
+          "word": "伤"
+        },
+        {
+          "start": 24.28,
+          "end": 24.48,
+          "word": "咬"
+        },
+        {
+          "start": 24.48,
+          "end": 24.98,
+          "word": "伤!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 25.44,
+      "end": 26.36,
+      "text": "一个也不许漏!",
+      "avg_logprob": -0.227,
+      "no_speech_prob": 0.076,
+      "words": [
+        {
+          "start": 25.44,
+          "end": 25.6,
+          "word": "一个"
+        },
+        {
+          "start": 25.6,
+          "end": 25.78,
+          "word": "也"
+        },
+        {
+          "start": 25.78,
+          "end": 25.96,
+          "word": "不"
+        },
+        {
+          "start": 25.96,
+          "end": 26.04,
+          "word": "许"
+        },
+        {
+          "start": 26.04,
+          "end": 26.36,
+          "word": "漏!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 27.36,
+      "end": 27.88,
+      "text": "拿近点",
+      "avg_logprob": -0.347,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 27.0,
+          "end": 27.48,
+          "word": "拿"
+        },
+        {
+          "start": 27.48,
+          "end": 27.64,
+          "word": "近"
+        },
+        {
+          "start": 27.64,
+          "end": 27.88,
+          "word": "点"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 34.14,
+      "end": 35.1,
+      "text": "等等!",
+      "avg_logprob": -0.347,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 34.14,
+          "end": 35.1,
+          "word": "等等!"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 35.1,
+      "end": 36.36,
+      "text": "你的手!",
+      "avg_logprob": -0.347,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 35.1,
+          "end": 35.88,
+          "word": "你的"
+        },
+        {
+          "start": 35.88,
+          "end": 36.36,
+          "word": "手!"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 36.62,
+      "end": 37.44,
+      "text": "受伤了!",
+      "avg_logprob": -0.347,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 36.62,
+          "end": 36.72,
+          "word": "受"
+        },
+        {
+          "start": 36.72,
+          "end": 36.86,
+          "word": "伤"
+        },
+        {
+          "start": 36.86,
+          "end": 37.44,
+          "word": "了!"
+        }
+      ]
+    }
+  ]
+}

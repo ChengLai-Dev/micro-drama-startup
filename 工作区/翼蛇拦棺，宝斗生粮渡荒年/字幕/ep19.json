@@ -1,0 +1,626 @@
+{
+  "ep": 19,
+  "source": "第19集.mp4",
+  "duration": 49.087,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 2.4,
+      "text": "你知道三百蛋是多少吗?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.68,
+          "word": "你知道"
+        },
+        {
+          "start": 0.68,
+          "end": 0.94,
+          "word": "三"
+        },
+        {
+          "start": 0.94,
+          "end": 1.02,
+          "word": "百"
+        },
+        {
+          "start": 1.02,
+          "end": 1.14,
+          "word": "蛋"
+        },
+        {
+          "start": 1.14,
+          "end": 1.32,
+          "word": "是"
+        },
+        {
+          "start": 1.32,
+          "end": 1.6,
+          "word": "多少"
+        },
+        {
+          "start": 1.6,
+          "end": 2.4,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 2.72,
+      "end": 3.12,
+      "text": "知道。",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 2.72,
+          "end": 3.12,
+          "word": "知道。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.96,
+      "end": 5.3,
+      "text": "知道你还敢答应?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 3.96,
+          "end": 4.12,
+          "word": "知道"
+        },
+        {
+          "start": 4.12,
+          "end": 4.28,
+          "word": "你"
+        },
+        {
+          "start": 4.28,
+          "end": 4.4,
+          "word": "还"
+        },
+        {
+          "start": 4.4,
+          "end": 4.58,
+          "word": "敢"
+        },
+        {
+          "start": 4.58,
+          "end": 4.86,
+          "word": "答"
+        },
+        {
+          "start": 4.86,
+          "end": 5.3,
+          "word": "应?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.62,
+      "end": 7.1,
+      "text": "这东西一晚上才变一斗!",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 5.62,
+          "end": 5.74,
+          "word": "这"
+        },
+        {
+          "start": 5.74,
+          "end": 5.96,
+          "word": "东"
+        },
+        {
+          "start": 5.96,
+          "end": 5.98,
+          "word": "西"
+        },
+        {
+          "start": 5.98,
+          "end": 6.18,
+          "word": "一"
+        },
+        {
+          "start": 6.18,
+          "end": 6.38,
+          "word": "晚上"
+        },
+        {
+          "start": 6.38,
+          "end": 6.64,
+          "word": "才"
+        },
+        {
+          "start": 6.64,
+          "end": 6.72,
+          "word": "变"
+        },
+        {
+          "start": 6.72,
+          "end": 6.98,
+          "word": "一"
+        },
+        {
+          "start": 6.98,
+          "end": 7.1,
+          "word": "斗!"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 7.68,
+      "end": 10.8,
+      "text": "一旦十斗,三百蛋就是三千斗!",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 7.68,
+          "end": 7.9,
+          "word": "一"
+        },
+        {
+          "start": 7.9,
+          "end": 8.12,
+          "word": "旦"
+        },
+        {
+          "start": 8.12,
+          "end": 8.38,
+          "word": "十"
+        },
+        {
+          "start": 8.38,
+          "end": 8.76,
+          "word": "斗,"
+        },
+        {
+          "start": 9.18,
+          "end": 9.42,
+          "word": "三"
+        },
+        {
+          "start": 9.42,
+          "end": 9.58,
+          "word": "百"
+        },
+        {
+          "start": 9.58,
+          "end": 9.82,
+          "word": "蛋"
+        },
+        {
+          "start": 9.82,
+          "end": 10.12,
+          "word": "就是"
+        },
+        {
+          "start": 10.12,
+          "end": 10.42,
+          "word": "三"
+        },
+        {
+          "start": 10.42,
+          "end": 10.54,
+          "word": "千"
+        },
+        {
+          "start": 10.54,
+          "end": 10.8,
+          "word": "斗!"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.28,
+      "end": 14.14,
+      "text": "你这斗就算夜夜不睡,也得变多少年!",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 11.28,
+          "end": 11.44,
+          "word": "你"
+        },
+        {
+          "start": 11.44,
+          "end": 11.5,
+          "word": "这"
+        },
+        {
+          "start": 11.5,
+          "end": 11.62,
+          "word": "斗"
+        },
+        {
+          "start": 11.62,
+          "end": 11.86,
+          "word": "就"
+        },
+        {
+          "start": 11.86,
+          "end": 11.94,
+          "word": "算"
+        },
+        {
+          "start": 11.94,
+          "end": 12.14,
+          "word": "夜"
+        },
+        {
+          "start": 12.14,
+          "end": 12.24,
+          "word": "夜"
+        },
+        {
+          "start": 12.24,
+          "end": 12.52,
+          "word": "不"
+        },
+        {
+          "start": 12.52,
+          "end": 12.72,
+          "word": "睡,"
+        },
+        {
+          "start": 13.02,
+          "end": 13.1,
+          "word": "也"
+        },
+        {
+          "start": 13.1,
+          "end": 13.22,
+          "word": "得"
+        },
+        {
+          "start": 13.22,
+          "end": 13.36,
+          "word": "变"
+        },
+        {
+          "start": 13.36,
+          "end": 13.74,
+          "word": "多少"
+        },
+        {
+          "start": 13.74,
+          "end": 14.14,
+          "word": "年!"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.8,
+      "end": 15.74,
+      "text": "现在怎么办?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 14.8,
+          "end": 15.1,
+          "word": "现在"
+        },
+        {
+          "start": 15.1,
+          "end": 15.4,
+          "word": "怎么"
+        },
+        {
+          "start": 15.4,
+          "end": 15.74,
+          "word": "办?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 17.5,
+      "end": 18.16,
+      "text": "先试。",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 17.5,
+          "end": 17.68,
+          "word": "先"
+        },
+        {
+          "start": 17.68,
+          "end": 18.16,
+          "word": "试。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 22.68,
+      "end": 23.8,
+      "text": "以前不是只放一粒?",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 22.68,
+          "end": 22.86,
+          "word": "以前"
+        },
+        {
+          "start": 22.86,
+          "end": 23.08,
+          "word": "不是"
+        },
+        {
+          "start": 23.08,
+          "end": 23.26,
+          "word": "只"
+        },
+        {
+          "start": 23.26,
+          "end": 23.38,
+          "word": "放"
+        },
+        {
+          "start": 23.38,
+          "end": 23.68,
+          "word": "一"
+        },
+        {
+          "start": 23.68,
+          "end": 23.8,
+          "word": "粒?"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 24.78,
+      "end": 26.8,
+      "text": "也许以前放得少,所以只变一斗。",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 24.78,
+          "end": 24.94,
+          "word": "也"
+        },
+        {
+          "start": 24.94,
+          "end": 25.0,
+          "word": "许"
+        },
+        {
+          "start": 25.0,
+          "end": 25.22,
+          "word": "以前"
+        },
+        {
+          "start": 25.22,
+          "end": 25.36,
+          "word": "放"
+        },
+        {
+          "start": 25.36,
+          "end": 25.56,
+          "word": "得"
+        },
+        {
+          "start": 25.56,
+          "end": 25.76,
+          "word": "少,"
+        },
+        {
+          "start": 26.06,
+          "end": 26.24,
+          "word": "所以"
+        },
+        {
+          "start": 26.24,
+          "end": 26.4,
+          "word": "只"
+        },
+        {
+          "start": 26.4,
+          "end": 26.46,
+          "word": "变"
+        },
+        {
+          "start": 26.46,
+          "end": 26.68,
+          "word": "一"
+        },
+        {
+          "start": 26.68,
+          "end": 26.8,
+          "word": "斗。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 27.38,
+      "end": 28.32,
+      "text": "这回多放点试试。",
+      "avg_logprob": -0.119,
+      "no_speech_prob": 0.062,
+      "words": [
+        {
+          "start": 27.38,
+          "end": 27.54,
+          "word": "这"
+        },
+        {
+          "start": 27.54,
+          "end": 27.58,
+          "word": "回"
+        },
+        {
+          "start": 27.58,
+          "end": 27.74,
+          "word": "多"
+        },
+        {
+          "start": 27.74,
+          "end": 27.82,
+          "word": "放"
+        },
+        {
+          "start": 27.82,
+          "end": 27.98,
+          "word": "点"
+        },
+        {
+          "start": 27.98,
+          "end": 28.18,
+          "word": "试"
+        },
+        {
+          "start": 28.18,
+          "end": 28.32,
+          "word": "试。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 30.88,
+      "end": 33.0,
+      "text": "万一明早还是这些呢?",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 30.88,
+          "end": 31.24,
+          "word": "万"
+        },
+        {
+          "start": 31.24,
+          "end": 31.6,
+          "word": "一"
+        },
+        {
+          "start": 31.6,
+          "end": 31.78,
+          "word": "明"
+        },
+        {
+          "start": 31.78,
+          "end": 31.88,
+          "word": "早"
+        },
+        {
+          "start": 31.88,
+          "end": 32.16,
+          "word": "还是"
+        },
+        {
+          "start": 32.16,
+          "end": 32.4,
+          "word": "这"
+        },
+        {
+          "start": 32.4,
+          "end": 32.92,
+          "word": "些"
+        },
+        {
+          "start": 32.92,
+          "end": 33.1,
+          "word": "呢?"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 33.9,
+      "end": 35.0,
+      "text": "那再想别的办法。",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 33.9,
+          "end": 34.0,
+          "word": "那"
+        },
+        {
+          "start": 34.0,
+          "end": 34.08,
+          "word": "再"
+        },
+        {
+          "start": 34.08,
+          "end": 34.16,
+          "word": "想"
+        },
+        {
+          "start": 34.16,
+          "end": 34.32,
+          "word": "别"
+        },
+        {
+          "start": 34.32,
+          "end": 34.42,
+          "word": "的"
+        },
+        {
+          "start": 34.42,
+          "end": 34.56,
+          "word": "办"
+        },
+        {
+          "start": 34.56,
+          "end": 35.0,
+          "word": "法。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 38.3,
+      "end": 46.08,
+      "text": "还是一斗。",
+      "avg_logprob": -0.087,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 38.3,
+          "end": 38.3,
+          "word": "还是"
+        },
+        {
+          "start": 38.3,
+          "end": 38.3,
+          "word": "一"
+        },
+        {
+          "start": 38.3,
+          "end": 46.08,
+          "word": "斗。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sentences": 108,
+  "chars": 916,
+  "avg_len": 8.48,
+  "max_len": 14,
+  "over13": [
+    {
+      "num": 100,
+      "len": 14,
+      "text": "连老爷子住院的病房都摸进去了"
+    }
+  ],
+  "punct_hits": [],
+  "name_hits": {},
+  "est_narration_s_6.5": 140.9,
+  "est_narration_s_7.0": 130.9,
+  "o_count": 5,
+  "o_durs": [
+    5.199999999999989,
+    3.3,
+    5.0,
+    2.4000000000000057,
+    11.0
+  ],
+  "o_total_s": 26.9,
+  "est_total_s_6.5": 182.9,
+  "est_total_s_7.0": 172.9,
+  "last_is_O": true
+}

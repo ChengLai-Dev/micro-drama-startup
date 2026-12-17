@@ -1,0 +1,431 @@
+{
+  "ep": 106,
+  "source": "第106集.mp4",
+  "duration": 87.531,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 21.38,
+      "text": "疑似一笔浮雾",
+      "avg_logprob": -2.201,
+      "no_speech_prob": 0.164,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.04,
+          "word": "疑"
+        },
+        {
+          "start": 0.04,
+          "end": 16.4,
+          "word": "似"
+        },
+        {
+          "start": 16.4,
+          "end": 16.58,
+          "word": "一"
+        },
+        {
+          "start": 16.58,
+          "end": 17.3,
+          "word": "笔"
+        },
+        {
+          "start": 17.3,
+          "end": 17.66,
+          "word": "浮"
+        },
+        {
+          "start": 17.66,
+          "end": 21.38,
+          "word": "雾"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 24.82,
+      "end": 27.24,
+      "text": "低头",
+      "avg_logprob": -2.201,
+      "no_speech_prob": 0.164,
+      "words": [
+        {
+          "start": 24.82,
+          "end": 26.22,
+          "word": "低"
+        },
+        {
+          "start": 26.22,
+          "end": 27.24,
+          "word": "头"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 28.56,
+      "end": 29.32,
+      "text": "妈,上面",
+      "avg_logprob": -2.201,
+      "no_speech_prob": 0.164,
+      "words": [
+        {
+          "start": 28.16,
+          "end": 28.86,
+          "word": "妈,"
+        },
+        {
+          "start": 29.14,
+          "end": 29.32,
+          "word": "上面"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 39.52,
+      "end": 46.32,
+      "text": "我按你的方式跟进来的",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 39.52,
+          "end": 39.94,
+          "word": "我"
+        },
+        {
+          "start": 39.94,
+          "end": 40.28,
+          "word": "按"
+        },
+        {
+          "start": 40.28,
+          "end": 40.82,
+          "word": "你的"
+        },
+        {
+          "start": 40.82,
+          "end": 40.82,
+          "word": "方"
+        },
+        {
+          "start": 40.82,
+          "end": 44.78,
+          "word": "式"
+        },
+        {
+          "start": 44.78,
+          "end": 44.92,
+          "word": "跟"
+        },
+        {
+          "start": 44.92,
+          "end": 45.1,
+          "word": "进"
+        },
+        {
+          "start": 45.1,
+          "end": 45.22,
+          "word": "来"
+        },
+        {
+          "start": 45.22,
+          "end": 46.32,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 46.32,
+      "end": 47.6,
+      "text": "混在自己人里",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 46.32,
+          "end": 46.46,
+          "word": "混"
+        },
+        {
+          "start": 46.46,
+          "end": 46.58,
+          "word": "在"
+        },
+        {
+          "start": 46.58,
+          "end": 46.82,
+          "word": "自己"
+        },
+        {
+          "start": 46.82,
+          "end": 46.98,
+          "word": "人"
+        },
+        {
+          "start": 46.98,
+          "end": 47.6,
+          "word": "里"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 47.6,
+      "end": 51.8,
+      "text": "又没开路加的车",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 47.6,
+          "end": 47.9,
+          "word": "又"
+        },
+        {
+          "start": 47.9,
+          "end": 47.98,
+          "word": "没"
+        },
+        {
+          "start": 47.98,
+          "end": 48.08,
+          "word": "开"
+        },
+        {
+          "start": 48.08,
+          "end": 48.24,
+          "word": "路"
+        },
+        {
+          "start": 48.24,
+          "end": 48.3,
+          "word": "加"
+        },
+        {
+          "start": 48.3,
+          "end": 48.44,
+          "word": "的"
+        },
+        {
+          "start": 48.44,
+          "end": 51.8,
+          "word": "车"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 56.14,
+      "end": 57.42,
+      "text": "放下枪",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 56.14,
+          "end": 56.56,
+          "word": "放"
+        },
+        {
+          "start": 56.56,
+          "end": 56.72,
+          "word": "下"
+        },
+        {
+          "start": 56.72,
+          "end": 57.42,
+          "word": "枪"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 57.42,
+      "end": 58.52,
+      "text": "出口都有人",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 57.42,
+          "end": 57.76,
+          "word": "出"
+        },
+        {
+          "start": 57.76,
+          "end": 57.9,
+          "word": "口"
+        },
+        {
+          "start": 57.9,
+          "end": 58.08,
+          "word": "都"
+        },
+        {
+          "start": 58.08,
+          "end": 58.52,
+          "word": "有人"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 59.56,
+      "end": 59.98,
+      "text": "放下枪",
+      "avg_logprob": -0.72,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 59.56,
+          "end": 59.98,
+          "word": "放"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "下"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "枪"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 79.28,
+      "end": 80.78,
+      "text": "哪儿疼",
+      "avg_logprob": -0.759,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 79.28,
+          "end": 79.96,
+          "word": "哪"
+        },
+        {
+          "start": 79.96,
+          "end": 80.0,
+          "word": "儿"
+        },
+        {
+          "start": 80.0,
+          "end": 80.78,
+          "word": "疼"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 81.6,
+      "end": 82.88,
+      "text": "都疼",
+      "avg_logprob": -0.759,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 81.6,
+          "end": 82.28,
+          "word": "都"
+        },
+        {
+          "start": 82.28,
+          "end": 82.88,
+          "word": "疼"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 82.88,
+      "end": 83.84,
+      "text": "不过还能走",
+      "avg_logprob": -0.759,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 82.88,
+          "end": 83.16,
+          "word": "不"
+        },
+        {
+          "start": 83.16,
+          "end": 83.22,
+          "word": "过"
+        },
+        {
+          "start": 83.22,
+          "end": 83.34,
+          "word": "还"
+        },
+        {
+          "start": 83.34,
+          "end": 83.5,
+          "word": "能"
+        },
+        {
+          "start": 83.5,
+          "end": 83.84,
+          "word": "走"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 83.84,
+      "end": 84.22,
+      "text": "妈",
+      "avg_logprob": -0.759,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 83.84,
+          "end": 84.22,
+          "word": "妈"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 84.22,
+      "end": 85.4,
+      "text": "您别松手",
+      "avg_logprob": -0.759,
+      "no_speech_prob": 0.0,
+      "words": [
+        {
+          "start": 84.22,
+          "end": 84.72,
+          "word": "您"
+        },
+        {
+          "start": 84.72,
+          "end": 84.82,
+          "word": "别"
+        },
+        {
+          "start": 84.82,
+          "end": 85.02,
+          "word": "松"
+        },
+        {
+          "start": 85.02,
+          "end": 85.4,
+          "word": "手"
+        }
+      ]
+    }
+  ]
+}

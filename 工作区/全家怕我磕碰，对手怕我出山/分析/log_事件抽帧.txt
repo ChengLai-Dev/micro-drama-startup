@@ -1,0 +1,26 @@
+ep82 events=90 done
+ep83 events=90 done
+ep84 events=90 done
+ep85 events=90 done
+ep86 events=90 done
+ep87 events=90 done
+ep88 events=90 done
+ep89 events=83 done
+ep90 events=89 done
+ep91 events=90 done
+ep92 events=90 done
+ep93 events=90 done
+ep94 events=90 done
+ep95 events=79 done
+ep96 events=64 done
+ep97 events=90 done
+ep98 events=86 done
+ep99 events=90 done
+ep100 events=72 done
+ep101 events=71 done
+ep102 events=81 done
+ep103 events=79 done
+ep104 events=49 done
+ep105 events=89 done
+ep106 events=90 done
+DONE

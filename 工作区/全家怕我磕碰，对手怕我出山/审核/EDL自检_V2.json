@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "errors": [],
+  "total_frames": 4473,
+  "total_s": 178.92,
+  "N_count": 108,
+  "O_count": 5,
+  "T_count": 1,
+  "N_s": 148.16,
+  "O_s": 29.56,
+  "T_frames": 30,
+  "chars": 916,
+  "overall_cps": 6.18,
+  "rate": "+25%"
+}

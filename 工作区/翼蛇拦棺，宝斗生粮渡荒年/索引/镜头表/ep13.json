@@ -1,0 +1,114 @@
+{
+  "ep": 13,
+  "fps": 30.0,
+  "threshold": 27,
+  "total_frames": 1242,
+  "shot_count": 13,
+  "short_shots_lt8": [],
+  "shots": [
+    {
+      "index": 0,
+      "start_frame": 0,
+      "end_frame_excl": 132,
+      "start_s": 0.0,
+      "end_s": 4.4,
+      "len_frames": 132
+    },
+    {
+      "index": 1,
+      "start_frame": 132,
+      "end_frame_excl": 207,
+      "start_s": 4.4,
+      "end_s": 6.9,
+      "len_frames": 75
+    },
+    {
+      "index": 2,
+      "start_frame": 207,
+      "end_frame_excl": 282,
+      "start_s": 6.9,
+      "end_s": 9.4,
+      "len_frames": 75
+    },
+    {
+      "index": 3,
+      "start_frame": 282,
+      "end_frame_excl": 437,
+      "start_s": 9.4,
+      "end_s": 14.567,
+      "len_frames": 155
+    },
+    {
+      "index": 4,
+      "start_frame": 437,
+      "end_frame_excl": 513,
+      "start_s": 14.567,
+      "end_s": 17.1,
+      "len_frames": 76
+    },
+    {
+      "index": 5,
+      "start_frame": 513,
+      "end_frame_excl": 572,
+      "start_s": 17.1,
+      "end_s": 19.067,
+      "len_frames": 59
+    },
+    {
+      "index": 6,
+      "start_frame": 572,
+      "end_frame_excl": 781,
+      "start_s": 19.067,
+      "end_s": 26.033,
+      "len_frames": 209
+    },
+    {
+      "index": 7,
+      "start_frame": 781,
+      "end_frame_excl": 811,
+      "start_s": 26.033,
+      "end_s": 27.033,
+      "len_frames": 30
+    },
+    {
+      "index": 8,
+      "start_frame": 811,
+      "end_frame_excl": 839,
+      "start_s": 27.033,
+      "end_s": 27.967,
+      "len_frames": 28
+    },
+    {
+      "index": 9,
+      "start_frame": 839,
+      "end_frame_excl": 977,
+      "start_s": 27.967,
+      "end_s": 32.567,
+      "len_frames": 138
+    },
+    {
+      "index": 10,
+      "start_frame": 977,
+      "end_frame_excl": 1077,
+      "start_s": 32.567,
+      "end_s": 35.9,
+      "len_frames": 100
+    },
+    {
+      "index": 11,
+      "start_frame": 1077,
+      "end_frame_excl": 1188,
+      "start_s": 35.9,
+      "end_s": 39.6,
+      "len_frames": 111
+    },
+    {
+      "index": 12,
+      "start_frame": 1188,
+      "end_frame_excl": 1242,
+      "start_s": 39.6,
+      "end_s": 41.4,
+      "len_frames": 54
+    }
+  ]
+}

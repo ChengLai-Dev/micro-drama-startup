@@ -1,0 +1,1156 @@
+{
+  "ep": 2,
+  "source": "第2集.mp4",
+  "duration": 77.903,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 0.92,
+      "text": "哭也没用!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.22,
+          "word": "哭"
+        },
+        {
+          "start": 0.22,
+          "end": 0.48,
+          "word": "也"
+        },
+        {
+          "start": 0.48,
+          "end": 0.66,
+          "word": "没"
+        },
+        {
+          "start": 0.66,
+          "end": 0.92,
+          "word": "用!"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.36,
+      "end": 1.8,
+      "text": "等一下!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 1.36,
+          "end": 1.8,
+          "word": "等一下!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 3.86,
+      "end": 5.34,
+      "text": "这狗,你卖多少钱?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 3.86,
+          "end": 3.9,
+          "word": "这"
+        },
+        {
+          "start": 3.9,
+          "end": 4.2,
+          "word": "狗,"
+        },
+        {
+          "start": 4.58,
+          "end": 4.68,
+          "word": "你"
+        },
+        {
+          "start": 4.68,
+          "end": 4.78,
+          "word": "卖"
+        },
+        {
+          "start": 4.78,
+          "end": 4.98,
+          "word": "多少"
+        },
+        {
+          "start": 4.98,
+          "end": 5.34,
+          "word": "钱?"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 5.96,
+      "end": 6.92,
+      "text": "你是哪个村的?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 5.96,
+          "end": 6.06,
+          "word": "你是"
+        },
+        {
+          "start": 6.06,
+          "end": 6.28,
+          "word": "哪"
+        },
+        {
+          "start": 6.28,
+          "end": 6.42,
+          "word": "个"
+        },
+        {
+          "start": 6.42,
+          "end": 6.5,
+          "word": "村"
+        },
+        {
+          "start": 6.5,
+          "end": 6.92,
+          "word": "的?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 8.54,
+      "end": 10.86,
+      "text": "柳河屯,沈山。",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 8.54,
+          "end": 8.72,
+          "word": "柳"
+        },
+        {
+          "start": 8.72,
+          "end": 8.92,
+          "word": "河"
+        },
+        {
+          "start": 8.92,
+          "end": 9.6,
+          "word": "屯,"
+        },
+        {
+          "start": 9.94,
+          "end": 10.08,
+          "word": "沈"
+        },
+        {
+          "start": 10.08,
+          "end": 10.86,
+          "word": "山。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 11.78,
+      "end": 13.08,
+      "text": "沈山,没听过。",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 11.78,
+          "end": 11.94,
+          "word": "沈"
+        },
+        {
+          "start": 11.94,
+          "end": 12.3,
+          "word": "山,"
+        },
+        {
+          "start": 12.54,
+          "end": 12.66,
+          "word": "没"
+        },
+        {
+          "start": 12.66,
+          "end": 12.86,
+          "word": "听"
+        },
+        {
+          "start": 12.86,
+          "end": 13.08,
+          "word": "过。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.52,
+      "end": 14.08,
+      "text": "你要买?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 13.52,
+          "end": 13.7,
+          "word": "你要"
+        },
+        {
+          "start": 13.7,
+          "end": 14.08,
+          "word": "买?"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 14.52,
+      "end": 15.26,
+      "text": "多少钱?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 14.52,
+          "end": 14.76,
+          "word": "多少"
+        },
+        {
+          "start": 14.76,
+          "end": 15.26,
+          "word": "钱?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 15.54,
+      "end": 16.12,
+      "text": "五十!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 15.54,
+          "end": 15.7,
+          "word": "五"
+        },
+        {
+          "start": 15.7,
+          "end": 16.12,
+          "word": "十!"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 16.42,
+      "end": 16.92,
+      "text": "三十!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 16.42,
+          "end": 16.64,
+          "word": "三"
+        },
+        {
+          "start": 16.64,
+          "end": 16.92,
+          "word": "十!"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 18.9,
+      "end": 19.12,
+      "text": "呸!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 18.9,
+          "end": 19.12,
+          "word": "呸!"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 19.74,
+      "end": 20.3,
+      "text": "三十?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 19.74,
+          "end": 20.06,
+          "word": "三"
+        },
+        {
+          "start": 20.06,
+          "end": 20.3,
+          "word": "十?"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 20.56,
+      "end": 21.58,
+      "text": "你打发叫花子?",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 20.56,
+          "end": 20.76,
+          "word": "你"
+        },
+        {
+          "start": 20.76,
+          "end": 20.92,
+          "word": "打"
+        },
+        {
+          "start": 20.92,
+          "end": 20.98,
+          "word": "发"
+        },
+        {
+          "start": 20.98,
+          "end": 21.14,
+          "word": "叫"
+        },
+        {
+          "start": 21.14,
+          "end": 21.34,
+          "word": "花"
+        },
+        {
+          "start": 21.34,
+          "end": 21.58,
+          "word": "子?"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 21.92,
+      "end": 24.94,
+      "text": "三十你收来二十,赚十块,不少了。",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 21.92,
+          "end": 22.26,
+          "word": "三"
+        },
+        {
+          "start": 22.26,
+          "end": 22.32,
+          "word": "十"
+        },
+        {
+          "start": 22.32,
+          "end": 22.48,
+          "word": "你"
+        },
+        {
+          "start": 22.48,
+          "end": 22.66,
+          "word": "收"
+        },
+        {
+          "start": 22.66,
+          "end": 22.76,
+          "word": "来"
+        },
+        {
+          "start": 22.76,
+          "end": 23.0,
+          "word": "二"
+        },
+        {
+          "start": 23.0,
+          "end": 23.3,
+          "word": "十,"
+        },
+        {
+          "start": 23.42,
+          "end": 23.6,
+          "word": "赚"
+        },
+        {
+          "start": 23.6,
+          "end": 23.8,
+          "word": "十"
+        },
+        {
+          "start": 23.8,
+          "end": 24.1,
+          "word": "块,"
+        },
+        {
+          "start": 24.22,
+          "end": 24.42,
+          "word": "不"
+        },
+        {
+          "start": 24.42,
+          "end": 24.54,
+          "word": "少"
+        },
+        {
+          "start": 24.54,
+          "end": 24.94,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 25.7,
+      "end": 26.94,
+      "text": "我说五十就五十!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 25.7,
+          "end": 25.96,
+          "word": "我"
+        },
+        {
+          "start": 25.96,
+          "end": 26.06,
+          "word": "说"
+        },
+        {
+          "start": 26.06,
+          "end": 26.24,
+          "word": "五"
+        },
+        {
+          "start": 26.24,
+          "end": 26.32,
+          "word": "十"
+        },
+        {
+          "start": 26.32,
+          "end": 26.44,
+          "word": "就"
+        },
+        {
+          "start": 26.44,
+          "end": 26.6,
+          "word": "五"
+        },
+        {
+          "start": 26.6,
+          "end": 26.94,
+          "word": "十!"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 27.1,
+      "end": 28.88,
+      "text": "少一分,我今天就宰了他!",
+      "avg_logprob": -0.262,
+      "no_speech_prob": 0.476,
+      "words": [
+        {
+          "start": 27.1,
+          "end": 27.28,
+          "word": "少"
+        },
+        {
+          "start": 27.28,
+          "end": 27.48,
+          "word": "一"
+        },
+        {
+          "start": 27.48,
+          "end": 27.64,
+          "word": "分,"
+        },
+        {
+          "start": 27.88,
+          "end": 28.04,
+          "word": "我"
+        },
+        {
+          "start": 28.04,
+          "end": 28.2,
+          "word": "今天"
+        },
+        {
+          "start": 28.2,
+          "end": 28.46,
+          "word": "就"
+        },
+        {
+          "start": 28.46,
+          "end": 28.54,
+          "word": "宰"
+        },
+        {
+          "start": 28.54,
+          "end": 28.7,
+          "word": "了"
+        },
+        {
+          "start": 28.7,
+          "end": 28.88,
+          "word": "他!"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 28.88,
+      "end": 30.86,
+      "text": "你收他的时候,给养主家二十块。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 28.88,
+          "end": 29.24,
+          "word": "你"
+        },
+        {
+          "start": 29.24,
+          "end": 29.36,
+          "word": "收"
+        },
+        {
+          "start": 29.36,
+          "end": 29.58,
+          "word": "他的"
+        },
+        {
+          "start": 29.58,
+          "end": 29.9,
+          "word": "时候,"
+        },
+        {
+          "start": 29.98,
+          "end": 30.06,
+          "word": "给"
+        },
+        {
+          "start": 30.06,
+          "end": 30.22,
+          "word": "养"
+        },
+        {
+          "start": 30.22,
+          "end": 30.3,
+          "word": "主"
+        },
+        {
+          "start": 30.3,
+          "end": 30.38,
+          "word": "家"
+        },
+        {
+          "start": 30.38,
+          "end": 30.56,
+          "word": "二"
+        },
+        {
+          "start": 30.56,
+          "end": 30.62,
+          "word": "十"
+        },
+        {
+          "start": 30.62,
+          "end": 30.86,
+          "word": "块。"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 31.14,
+      "end": 32.42,
+      "text": "你宰了他,狗肉卖给谁?",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 31.14,
+          "end": 31.26,
+          "word": "你"
+        },
+        {
+          "start": 31.26,
+          "end": 31.3,
+          "word": "宰"
+        },
+        {
+          "start": 31.3,
+          "end": 31.48,
+          "word": "了"
+        },
+        {
+          "start": 31.48,
+          "end": 31.7,
+          "word": "他,"
+        },
+        {
+          "start": 31.8,
+          "end": 31.9,
+          "word": "狗"
+        },
+        {
+          "start": 31.9,
+          "end": 31.96,
+          "word": "肉"
+        },
+        {
+          "start": 31.96,
+          "end": 32.08,
+          "word": "卖"
+        },
+        {
+          "start": 32.08,
+          "end": 32.22,
+          "word": "给"
+        },
+        {
+          "start": 32.22,
+          "end": 32.42,
+          "word": "谁?"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 32.62,
+      "end": 34.48,
+      "text": "当天卖不出去,臭了,你亏二十。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 32.62,
+          "end": 32.72,
+          "word": "当"
+        },
+        {
+          "start": 32.72,
+          "end": 32.84,
+          "word": "天"
+        },
+        {
+          "start": 32.84,
+          "end": 32.96,
+          "word": "卖"
+        },
+        {
+          "start": 32.96,
+          "end": 33.12,
+          "word": "不"
+        },
+        {
+          "start": 33.12,
+          "end": 33.34,
+          "word": "出去,"
+        },
+        {
+          "start": 33.54,
+          "end": 33.64,
+          "word": "臭"
+        },
+        {
+          "start": 33.64,
+          "end": 33.84,
+          "word": "了,"
+        },
+        {
+          "start": 33.92,
+          "end": 34.02,
+          "word": "你"
+        },
+        {
+          "start": 34.02,
+          "end": 34.08,
+          "word": "亏"
+        },
+        {
+          "start": 34.08,
+          "end": 34.28,
+          "word": "二"
+        },
+        {
+          "start": 34.28,
+          "end": 34.48,
+          "word": "十。"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 34.64,
+      "end": 35.98,
+      "text": "活着卖给我,你赚十块。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 34.64,
+          "end": 34.82,
+          "word": "活"
+        },
+        {
+          "start": 34.82,
+          "end": 34.94,
+          "word": "着"
+        },
+        {
+          "start": 34.94,
+          "end": 35.04,
+          "word": "卖"
+        },
+        {
+          "start": 35.04,
+          "end": 35.36,
+          "word": "给我,"
+        },
+        {
+          "start": 35.42,
+          "end": 35.52,
+          "word": "你"
+        },
+        {
+          "start": 35.52,
+          "end": 35.62,
+          "word": "赚"
+        },
+        {
+          "start": 35.62,
+          "end": 35.8,
+          "word": "十"
+        },
+        {
+          "start": 35.8,
+          "end": 35.98,
+          "word": "块。"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 36.2,
+      "end": 37.46,
+      "text": "这笔账,你算不过来。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 36.2,
+          "end": 36.38,
+          "word": "这"
+        },
+        {
+          "start": 36.38,
+          "end": 36.46,
+          "word": "笔"
+        },
+        {
+          "start": 36.46,
+          "end": 36.7,
+          "word": "账,"
+        },
+        {
+          "start": 36.94,
+          "end": 37.0,
+          "word": "你"
+        },
+        {
+          "start": 37.0,
+          "end": 37.1,
+          "word": "算"
+        },
+        {
+          "start": 37.1,
+          "end": 37.24,
+          "word": "不"
+        },
+        {
+          "start": 37.24,
+          "end": 37.32,
+          "word": "过"
+        },
+        {
+          "start": 37.32,
+          "end": 37.46,
+          "word": "来。"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 37.82,
+      "end": 38.78,
+      "text": "这算的对。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 37.82,
+          "end": 37.98,
+          "word": "这"
+        },
+        {
+          "start": 37.98,
+          "end": 38.12,
+          "word": "算"
+        },
+        {
+          "start": 38.12,
+          "end": 38.36,
+          "word": "的"
+        },
+        {
+          "start": 38.36,
+          "end": 38.78,
+          "word": "对。"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 40.38,
+      "end": 42.32,
+      "text": "三十五,少一分都不行!",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 40.38,
+          "end": 40.52,
+          "word": "三"
+        },
+        {
+          "start": 40.52,
+          "end": 40.68,
+          "word": "十"
+        },
+        {
+          "start": 40.68,
+          "end": 41.02,
+          "word": "五,"
+        },
+        {
+          "start": 41.34,
+          "end": 41.54,
+          "word": "少"
+        },
+        {
+          "start": 41.54,
+          "end": 41.72,
+          "word": "一"
+        },
+        {
+          "start": 41.72,
+          "end": 41.78,
+          "word": "分"
+        },
+        {
+          "start": 41.78,
+          "end": 41.96,
+          "word": "都"
+        },
+        {
+          "start": 41.96,
+          "end": 42.32,
+          "word": "不行!"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 42.9,
+      "end": 45.14,
+      "text": "三十二,我兜里就三十二。",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 42.9,
+          "end": 43.02,
+          "word": "三"
+        },
+        {
+          "start": 43.02,
+          "end": 43.2,
+          "word": "十"
+        },
+        {
+          "start": 43.2,
+          "end": 43.48,
+          "word": "二,"
+        },
+        {
+          "start": 43.96,
+          "end": 44.08,
+          "word": "我"
+        },
+        {
+          "start": 44.08,
+          "end": 44.16,
+          "word": "兜"
+        },
+        {
+          "start": 44.16,
+          "end": 44.28,
+          "word": "里"
+        },
+        {
+          "start": 44.28,
+          "end": 44.42,
+          "word": "就"
+        },
+        {
+          "start": 44.42,
+          "end": 44.6,
+          "word": "三"
+        },
+        {
+          "start": 44.6,
+          "end": 44.74,
+          "word": "十"
+        },
+        {
+          "start": 44.74,
+          "end": 45.14,
+          "word": "二。"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 47.42,
+      "end": 49.62,
+      "text": "行,三十二就三十二,拿钱!",
+      "avg_logprob": -0.139,
+      "no_speech_prob": 0.001,
+      "words": [
+        {
+          "start": 47.42,
+          "end": 47.74,
+          "word": "行,"
+        },
+        {
+          "start": 48.1,
+          "end": 48.28,
+          "word": "三"
+        },
+        {
+          "start": 48.28,
+          "end": 48.42,
+          "word": "十"
+        },
+        {
+          "start": 48.42,
+          "end": 48.48,
+          "word": "二"
+        },
+        {
+          "start": 48.48,
+          "end": 48.58,
+          "word": "就"
+        },
+        {
+          "start": 48.58,
+          "end": 48.72,
+          "word": "三"
+        },
+        {
+          "start": 48.72,
+          "end": 48.84,
+          "word": "十"
+        },
+        {
+          "start": 48.84,
+          "end": 49.1,
+          "word": "二,"
+        },
+        {
+          "start": 49.28,
+          "end": 49.4,
+          "word": "拿"
+        },
+        {
+          "start": 49.4,
+          "end": 49.62,
+          "word": "钱!"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 62.94,
+      "end": 66.78,
+      "text": "滚吧,算你命大。",
+      "avg_logprob": -0.37,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 62.94,
+          "end": 63.26,
+          "word": "滚"
+        },
+        {
+          "start": 63.26,
+          "end": 63.58,
+          "word": "吧,"
+        },
+        {
+          "start": 63.68,
+          "end": 63.76,
+          "word": "算"
+        },
+        {
+          "start": 63.76,
+          "end": 63.88,
+          "word": "你"
+        },
+        {
+          "start": 63.88,
+          "end": 64.02,
+          "word": "命"
+        },
+        {
+          "start": 64.02,
+          "end": 66.78,
+          "word": "大。"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 70.1,
+      "end": 71.22,
+      "text": "能走不?",
+      "avg_logprob": -0.37,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 70.1,
+          "end": 70.14,
+          "word": "能"
+        },
+        {
+          "start": 70.14,
+          "end": 70.36,
+          "word": "走"
+        },
+        {
+          "start": 70.36,
+          "end": 71.22,
+          "word": "不?"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 75.68,
+      "end": 77.88,
+      "text": "沈山,你买条咬羊的狗,早晚倒霉!",
+      "avg_logprob": -0.37,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 75.68,
+          "end": 75.74,
+          "word": "沈"
+        },
+        {
+          "start": 75.74,
+          "end": 75.98,
+          "word": "山,"
+        },
+        {
+          "start": 76.16,
+          "end": 76.34,
+          "word": "你"
+        },
+        {
+          "start": 76.34,
+          "end": 76.44,
+          "word": "买"
+        },
+        {
+          "start": 76.44,
+          "end": 76.56,
+          "word": "条"
+        },
+        {
+          "start": 76.56,
+          "end": 76.68,
+          "word": "咬"
+        },
+        {
+          "start": 76.68,
+          "end": 76.84,
+          "word": "羊"
+        },
+        {
+          "start": 76.84,
+          "end": 76.96,
+          "word": "的"
+        },
+        {
+          "start": 76.96,
+          "end": 77.22,
+          "word": "狗,"
+        },
+        {
+          "start": 77.4,
+          "end": 77.46,
+          "word": "早"
+        },
+        {
+          "start": 77.46,
+          "end": 77.58,
+          "word": "晚"
+        },
+        {
+          "start": 77.58,
+          "end": 77.74,
+          "word": "倒"
+        },
+        {
+          "start": 77.74,
+          "end": 77.88,
+          "word": "霉!"
+        }
+      ]
+    }
+  ]
+}

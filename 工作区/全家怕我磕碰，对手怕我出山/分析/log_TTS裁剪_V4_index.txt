@@ -1,0 +1,109 @@
+N001 raw=2.07 trim=1.49 cps=6.71 pauses=1/0.08s long>=0.4=0 头目拿枪顶着丈夫脑门
+N002 raw=1.79 trim=1.23 cps=6.50 pauses=0/0.00s long>=0.4=0 这个娇气的阔太太
+N003 raw=2.33 trim=1.69 cps=6.51 pauses=2/0.19s long>=0.4=0 竟从袖口里摸出一把手枪
+N004 raw=1.18 trim=0.76 cps=5.26 pauses=0/0.00s long>=0.4=0 平时在家
+N005 raw=2.07 trim=1.48 cps=6.08 pauses=1/0.20s long>=0.4=0 她切颗草莓划破了手
+N006 raw=2.03 trim=1.46 cps=6.85 pauses=0/0.00s long>=0.4=0 丈夫把厨房的刀全撤了
+N007 raw=2.00 trim=1.33 cps=7.52 pauses=0/0.00s long>=0.4=0 连切水果的厨子都换了
+N008 raw=2.10 trim=1.55 cps=7.10 pauses=0/0.00s long>=0.4=0 全家人把她当瓷娃娃护着
+N009 raw=1.38 trim=0.90 cps=5.56 pauses=0/0.00s long>=0.4=0 可寿宴这天
+N010 raw=2.00 trim=1.37 cps=5.84 pauses=0/0.00s long>=0.4=0 一伙枪手闯进家门
+N011 raw=1.93 trim=1.32 cps=7.58 pauses=0/0.00s long>=0.4=0 丈夫把她死死护在怀里
+N012 raw=2.67 trim=2.12 cps=5.66 pauses=1/0.23s long>=0.4=0 她却从袖口掏出一把小手枪
+N013 raw=1.38 trim=0.84 cps=7.14 pauses=0/0.00s long>=0.4=0 只说了一句话
+N014 raw=1.73 trim=1.21 cps=7.44 pauses=0/0.00s long>=0.4=0 他们是冲着北港来的
+N015 raw=1.93 trim=1.38 cps=7.25 pauses=0/0.00s long>=0.4=0 那是陆家三代人的命脉
+N016 raw=1.15 trim=0.77 cps=6.49 pauses=0/0.00s long>=0.4=0 他们放了话
+N017 raw=2.14 trim=1.49 cps=6.71 pauses=0/0.00s long>=0.4=0 今晚十二点前交出北港
+N018 raw=1.66 trim=1.15 cps=6.09 pauses=0/0.00s long>=0.4=0 不然寿宴变丧宴
+N019 raw=1.35 trim=1.30 cps=5.38 pauses=1/0.25s long>=0.4=0 可陆家第一件事
+N020 raw=1.32 trim=0.82 cps=6.10 pauses=0/0.00s long>=0.4=0 不是保生意
+N021 raw=1.56 trim=1.11 cps=6.31 pauses=0/0.00s long>=0.4=0 是连夜把她送走
+N022 raw=2.33 trim=1.68 cps=7.74 pauses=0/0.00s long>=0.4=0 丈夫挑了六个最信得过的保镖
+N023 raw=2.26 trim=1.64 cps=7.32 pauses=0/0.00s long>=0.4=0 儿子把家里的船转到她名下
+N024 raw=1.86 trim=1.27 cps=7.09 pauses=0/0.00s long>=0.4=0 危险明明冲着陆家来
+N025 raw=1.79 trim=1.32 cps=7.58 pauses=0/0.00s long>=0.4=0 他们却把保镖 好车 退路
+N026 raw=1.52 trim=0.89 cps=5.62 pauses=0/0.00s long>=0.4=0 全塞给了她
+N027 raw=1.62 trim=1.07 cps=5.61 pauses=0/0.00s long>=0.4=0 她心里直嘀咕
+N028 raw=2.00 trim=1.35 cps=7.41 pauses=0/0.00s long>=0.4=0 这家人是不是脑子不好
+N029 raw=1.66 trim=0.99 cps=7.07 pauses=0/0.00s long>=0.4=0 可车刚开出不远
+N030 raw=1.35 trim=0.83 cps=6.02 pauses=0/0.00s long>=0.4=0 前车就炸了
+N031 raw=1.89 trim=1.41 cps=7.09 pauses=0/0.00s long>=0.4=0 东面七个人 西面五个人
+N032 raw=1.42 trim=0.86 cps=5.81 pauses=0/0.00s long>=0.4=0 全是装样子
+N033 raw=1.22 trim=0.81 cps=6.17 pauses=0/0.00s long>=0.4=0 不是要抓她
+N034 raw=1.15 trim=0.81 cps=6.17 pauses=0/0.00s long>=0.4=0 是要逼丈夫
+N035 raw=2.14 trim=1.60 cps=6.88 pauses=0/0.00s long>=0.4=0 把最能打的保镖全派出来
+N036 raw=2.10 trim=1.57 cps=6.37 pauses=1/0.11s long>=0.4=0 她的路线 对方一清二楚
+N037 raw=1.25 trim=0.82 cps=7.32 pauses=0/0.00s long>=0.4=0 家里有人泄密
+N038 raw=1.73 trim=1.24 cps=6.45 pauses=0/0.00s long>=0.4=0 她当场让司机掉头
+N039 raw=1.15 trim=0.66 cps=4.55 pauses=0/0.00s long>=0.4=0 回公馆
+N040 raw=2.07 trim=1.48 cps=7.43 pauses=0/0.00s long>=0.4=0 头目带了至少三十个枪手
+N041 raw=2.23 trim=1.55 cps=7.10 pauses=0/0.00s long>=0.4=0 公馆里还埋了十二处炸药
+N042 raw=2.44 trim=1.70 cps=7.06 pauses=0/0.00s long>=0.4=0 丈夫的爸被枪指着也不低头
+N043 raw=1.32 trim=0.88 cps=6.82 pauses=1/0.08s long>=0.4=0 为了救老爷子
+N044 raw=2.17 trim=1.68 cps=6.55 pauses=0/0.00s long>=0.4=0 她明知是局 还是走了进去
+N045 raw=2.03 trim=1.54 cps=5.84 pauses=1/0.19s long>=0.4=0 头目以为她是软柿子
+N046 raw=2.17 trim=1.63 cps=6.75 pauses=1/0.13s long>=0.4=0 当着丈夫的面就要羞辱她
+N047 raw=1.93 trim=1.27 cps=6.30 pauses=1/0.10s long>=0.4=0 可那头目刚碰到她
+N048 raw=2.30 trim=1.70 cps=7.06 pauses=1/0.09s long>=0.4=0 他手里那把枪 本来就是她的
+N049 raw=1.70 trim=1.33 cps=6.02 pauses=0/0.00s long>=0.4=0 她三两下拆成零件
+N050 raw=2.26 trim=1.66 cps=6.02 pauses=1/0.11s long>=0.4=0 再摔翻他 一枪送他上路
+N051 raw=1.52 trim=0.99 cps=7.07 pauses=0/0.00s long>=0.4=0 剩下的打手急了
+N052 raw=1.59 trim=1.08 cps=7.41 pauses=0/0.00s long>=0.4=0 连手雷都掏出来了
+N053 raw=1.56 trim=1.07 cps=6.54 pauses=0/0.00s long>=0.4=0 她却只喊了一声
+N054 raw=0.67 trim=0.48 cps=4.17 pauses=0/0.00s long>=0.4=0 断电
+N055 raw=0.91 trim=0.57 cps=5.26 pauses=0/0.00s long>=0.4=0 灯一黑
+N056 raw=2.00 trim=1.52 cps=7.24 pauses=0/0.00s long>=0.4=0 她和丈夫儿子反打了回去
+N057 raw=2.17 trim=1.60 cps=6.88 pauses=1/0.16s long>=0.4=0 一个打手喊破了她的老底
+N058 raw=2.10 trim=1.59 cps=7.55 pauses=0/0.00s long>=0.4=0 黑月就是她以前卖命的组织
+N059 raw=1.86 trim=1.31 cps=6.87 pauses=0/0.00s long>=0.4=0 这个碰不得的阔太太
+N060 raw=2.07 trim=1.50 cps=7.33 pauses=0/0.00s long>=0.4=0 竟是黑月以前的头号杀手
+N061 raw=2.26 trim=1.71 cps=7.02 pauses=1/0.08s long>=0.4=0 杀过的人比满屋子枪手都多
+N062 raw=1.66 trim=0.98 cps=7.14 pauses=0/0.00s long>=0.4=0 黑月找了她三年
+N063 raw=1.52 trim=1.00 cps=5.00 pauses=0/0.00s long>=0.4=0 抢北港是假
+N064 raw=1.86 trim=1.27 cps=5.51 pauses=0/0.00s long>=0.4=0 逼她现身才是真
+N065 raw=2.30 trim=1.75 cps=6.86 pauses=1/0.11s long>=0.4=0 可他们不知道 她最护这个家
+N066 raw=2.03 trim=1.45 cps=8.28 pauses=0/0.00s long>=0.4=0 耳机里传来一个男人的声音
+N067 raw=2.14 trim=1.56 cps=6.41 pauses=1/0.18s long>=0.4=0 说话的是她当年的搭档
+N068 raw=1.32 trim=0.81 cps=7.41 pauses=0/0.00s long>=0.4=0 敢动我的家人
+N069 raw=1.70 trim=1.20 cps=6.67 pauses=0/0.00s long>=0.4=0 我就再灭黑月一次
+N070 raw=2.07 trim=1.33 cps=6.77 pauses=0/0.00s long>=0.4=0 然后把全家叫到一起
+N071 raw=2.21 trim=1.58 cps=6.96 pauses=0/0.00s long>=0.4=0 藏了多年的身份 她不装了
+N072 raw=1.73 trim=1.25 cps=6.40 pauses=0/0.00s long>=0.4=0 她从小被黑月带走
+N073 raw=1.32 trim=0.99 cps=6.06 pauses=0/0.00s long>=0.4=0 说是给口饭吃
+N074 raw=2.21 trim=1.64 cps=6.71 pauses=0/0.00s long>=0.4=0 后来才知道 这饭不能白吃
+N075 raw=1.93 trim=1.44 cps=7.64 pauses=0/0.00s long>=0.4=0 第一次出任务 她才十二岁
+N076 raw=2.71 trim=2.12 cps=6.13 pauses=1/0.13s long>=0.4=0 身上十七处枪伤 三十二处刀伤
+N077 raw=1.38 trim=0.85 cps=5.88 pauses=0/0.00s long>=0.4=0 后来她发现
+N078 raw=1.56 trim=1.09 cps=6.42 pauses=0/0.00s long>=0.4=0 黑月还在绑孩子
+N079 raw=1.52 trim=1.10 cps=6.36 pauses=1/0.09s long>=0.4=0 她跟黑月翻了脸
+N080 raw=1.66 trim=1.16 cps=6.03 pauses=0/0.00s long>=0.4=0 她杀了七个高层
+N081 raw=1.35 trim=0.97 cps=7.22 pauses=0/0.00s long>=0.4=0 带走组织的暗码
+N082 raw=1.59 trim=1.07 cps=7.48 pauses=0/0.00s long>=0.4=0 还有一本机密底册
+N083 raw=1.35 trim=0.91 cps=6.59 pauses=0/0.00s long>=0.4=0 暗码就是密码
+N084 raw=1.89 trim=1.29 cps=6.98 pauses=0/0.00s long>=0.4=0 底册里记着名单 账户
+N085 raw=1.66 trim=1.19 cps=7.56 pauses=0/0.00s long>=0.4=0 还有军火买卖的路线
+N086 raw=1.52 trim=0.94 cps=6.38 pauses=0/0.00s long>=0.4=0 最后在雪地里
+N087 raw=2.40 trim=1.69 cps=7.69 pauses=1/0.09s long>=0.4=0 最信任的搭档 背后给了她一枪
+N088 raw=1.89 trim=1.35 cps=5.93 pauses=1/0.12s long>=0.4=0 是丈夫把她捡回来
+N089 raw=1.66 trim=1.15 cps=6.96 pauses=0/0.00s long>=0.4=0 她以为全家会怕她
+N090 raw=1.73 trim=1.26 cps=7.14 pauses=0/0.00s long>=0.4=0 结果丈夫第一个开口
+N091 raw=2.17 trim=1.44 cps=6.25 pauses=0/0.00s long>=0.4=0 把护卫 仓库 海外钱庄
+N092 raw=1.45 trim=0.89 cps=5.62 pauses=0/0.00s long>=0.4=0 全交给了她
+N093 raw=1.86 trim=1.42 cps=6.34 pauses=1/0.10s long>=0.4=0 还说 往后你说停就停
+N094 raw=2.51 trim=1.99 cps=6.53 pauses=1/0.21s long>=0.4=0 大儿子把调动人手的印章交了
+N095 raw=2.23 trim=1.66 cps=6.63 pauses=0/0.00s long>=0.4=0 老爷子把玉戒套在她手上
+N096 raw=1.52 trim=1.06 cps=7.55 pauses=0/0.00s long>=0.4=0 她问 你们不怕我吗
+N097 raw=1.25 trim=0.77 cps=5.19 pauses=0/0.00s long>=0.4=0 老爷子说
+N098 raw=2.14 trim=1.47 cps=6.12 pauses=1/0.10s long>=0.4=0 她没再客气 全收下了
+N099 raw=1.73 trim=1.09 cps=6.42 pauses=0/0.00s long>=0.4=0 可黑月先出手了
+N100 raw=2.33 trim=1.76 cps=7.95 pauses=0/0.00s long>=0.4=0 连老爷子住院的病房都摸进去了
+N101 raw=1.25 trim=0.88 cps=6.82 pauses=0/0.00s long>=0.4=0 他们扑了个空
+N102 raw=2.03 trim=1.43 cps=6.99 pauses=1/0.10s long>=0.4=0 却在床上留了一颗子弹
+N103 raw=1.66 trim=1.18 cps=7.63 pauses=0/0.00s long>=0.4=0 上面刻着黑月的记号
+N104 raw=2.07 trim=1.55 cps=7.10 pauses=0/0.00s long>=0.4=0 他们又绑走了她的小儿子
+N105 raw=1.38 trim=0.90 cps=7.78 pauses=0/0.00s long>=0.4=0 就是陆家二少爷
+N106 raw=1.49 trim=0.90 cps=6.67 pauses=0/0.00s long>=0.4=0 电话打到陆家
+N107 raw=2.07 trim=1.69 cps=5.92 pauses=1/0.22s long>=0.4=0 儿子刚喊出一句 妈别来
+N108 raw=1.52 trim=0.98 cps=7.14 pauses=0/0.00s long>=0.4=0 就被一棍打昏了
+TOTAL raw=194.0s trim=136.9s avg_cps=6.69 count=108

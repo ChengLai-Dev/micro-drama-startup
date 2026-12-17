@@ -1,0 +1,576 @@
+{
+  "ep": 10,
+  "source": "第10集.mp4",
+  "duration": 72.678,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 1.66,
+      "text": "那狗不会在院子里吧?",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.18,
+          "word": "那"
+        },
+        {
+          "start": 0.18,
+          "end": 0.32,
+          "word": "狗"
+        },
+        {
+          "start": 0.32,
+          "end": 0.58,
+          "word": "不会"
+        },
+        {
+          "start": 0.58,
+          "end": 0.72,
+          "word": "在"
+        },
+        {
+          "start": 0.72,
+          "end": 0.92,
+          "word": "院"
+        },
+        {
+          "start": 0.92,
+          "end": 1.06,
+          "word": "子"
+        },
+        {
+          "start": 1.06,
+          "end": 1.22,
+          "word": "里"
+        },
+        {
+          "start": 1.22,
+          "end": 1.66,
+          "word": "吧?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 1.86,
+      "end": 4.86,
+      "text": "再有咋的,肉扔进去,它闻着香味自己就吃了。",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 1.86,
+          "end": 1.9,
+          "word": "再"
+        },
+        {
+          "start": 1.9,
+          "end": 2.08,
+          "word": "有"
+        },
+        {
+          "start": 2.08,
+          "end": 2.26,
+          "word": "咋"
+        },
+        {
+          "start": 2.26,
+          "end": 2.52,
+          "word": "的,"
+        },
+        {
+          "start": 2.64,
+          "end": 2.8,
+          "word": "肉"
+        },
+        {
+          "start": 2.8,
+          "end": 2.96,
+          "word": "扔"
+        },
+        {
+          "start": 2.96,
+          "end": 3.18,
+          "word": "进"
+        },
+        {
+          "start": 3.18,
+          "end": 3.34,
+          "word": "去,"
+        },
+        {
+          "start": 3.46,
+          "end": 3.5,
+          "word": "它"
+        },
+        {
+          "start": 3.5,
+          "end": 3.64,
+          "word": "闻"
+        },
+        {
+          "start": 3.64,
+          "end": 3.78,
+          "word": "着"
+        },
+        {
+          "start": 3.78,
+          "end": 3.88,
+          "word": "香"
+        },
+        {
+          "start": 3.88,
+          "end": 3.98,
+          "word": "味"
+        },
+        {
+          "start": 3.98,
+          "end": 4.2,
+          "word": "自己"
+        },
+        {
+          "start": 4.2,
+          "end": 4.4,
+          "word": "就"
+        },
+        {
+          "start": 4.4,
+          "end": 4.54,
+          "word": "吃"
+        },
+        {
+          "start": 4.54,
+          "end": 4.86,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 5.04,
+      "end": 6.54,
+      "text": "明天早上过来看,死狗一条。",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 5.04,
+          "end": 5.04,
+          "word": "明"
+        },
+        {
+          "start": 5.04,
+          "end": 5.16,
+          "word": "天"
+        },
+        {
+          "start": 5.16,
+          "end": 5.28,
+          "word": "早"
+        },
+        {
+          "start": 5.28,
+          "end": 5.32,
+          "word": "上"
+        },
+        {
+          "start": 5.32,
+          "end": 5.48,
+          "word": "过"
+        },
+        {
+          "start": 5.48,
+          "end": 5.6,
+          "word": "来"
+        },
+        {
+          "start": 5.6,
+          "end": 5.82,
+          "word": "看,"
+        },
+        {
+          "start": 5.98,
+          "end": 6.04,
+          "word": "死"
+        },
+        {
+          "start": 6.04,
+          "end": 6.14,
+          "word": "狗"
+        },
+        {
+          "start": 6.14,
+          "end": 6.36,
+          "word": "一"
+        },
+        {
+          "start": 6.36,
+          "end": 6.54,
+          "word": "条。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.72,
+      "end": 9.12,
+      "text": "赵主任说了,办成了,一人给五块。",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 6.72,
+          "end": 6.88,
+          "word": "赵"
+        },
+        {
+          "start": 6.88,
+          "end": 7.04,
+          "word": "主"
+        },
+        {
+          "start": 7.04,
+          "end": 7.06,
+          "word": "任"
+        },
+        {
+          "start": 7.06,
+          "end": 7.3,
+          "word": "说"
+        },
+        {
+          "start": 7.3,
+          "end": 7.54,
+          "word": "了,"
+        },
+        {
+          "start": 7.54,
+          "end": 7.74,
+          "word": "办"
+        },
+        {
+          "start": 7.74,
+          "end": 7.92,
+          "word": "成"
+        },
+        {
+          "start": 7.92,
+          "end": 8.12,
+          "word": "了,"
+        },
+        {
+          "start": 8.18,
+          "end": 8.32,
+          "word": "一"
+        },
+        {
+          "start": 8.32,
+          "end": 8.38,
+          "word": "人"
+        },
+        {
+          "start": 8.38,
+          "end": 8.54,
+          "word": "给"
+        },
+        {
+          "start": 8.54,
+          "end": 8.68,
+          "word": "五"
+        },
+        {
+          "start": 8.68,
+          "end": 9.12,
+          "word": "块。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 19.82,
+      "end": 20.46,
+      "text": "行了,走。",
+      "avg_logprob": -0.209,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 19.82,
+          "end": 20.14,
+          "word": "行了,"
+        },
+        {
+          "start": 20.14,
+          "end": 20.46,
+          "word": "走。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 38.22,
+      "end": 41.46,
+      "text": "哼,药味,苦的。",
+      "avg_logprob": -0.437,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 38.22,
+          "end": 38.62,
+          "word": "哼,"
+        },
+        {
+          "start": 39.36,
+          "end": 39.46,
+          "word": "药"
+        },
+        {
+          "start": 39.46,
+          "end": 40.04,
+          "word": "味,"
+        },
+        {
+          "start": 40.42,
+          "end": 40.62,
+          "word": "苦"
+        },
+        {
+          "start": 40.62,
+          "end": 41.46,
+          "word": "的。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 41.54,
+      "end": 49.42,
+      "text": "赵德贵,你家的老鼠药,味儿太大了。",
+      "avg_logprob": -0.437,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 41.54,
+          "end": 41.64,
+          "word": "赵"
+        },
+        {
+          "start": 41.64,
+          "end": 41.88,
+          "word": "德"
+        },
+        {
+          "start": 41.88,
+          "end": 41.96,
+          "word": "贵,"
+        },
+        {
+          "start": 42.64,
+          "end": 42.82,
+          "word": "你"
+        },
+        {
+          "start": 42.82,
+          "end": 42.96,
+          "word": "家"
+        },
+        {
+          "start": 42.96,
+          "end": 43.08,
+          "word": "的"
+        },
+        {
+          "start": 43.08,
+          "end": 43.24,
+          "word": "老"
+        },
+        {
+          "start": 43.24,
+          "end": 43.4,
+          "word": "鼠"
+        },
+        {
+          "start": 43.4,
+          "end": 43.82,
+          "word": "药,"
+        },
+        {
+          "start": 44.14,
+          "end": 44.26,
+          "word": "味"
+        },
+        {
+          "start": 44.26,
+          "end": 44.3,
+          "word": "儿"
+        },
+        {
+          "start": 44.3,
+          "end": 44.6,
+          "word": "太"
+        },
+        {
+          "start": 44.6,
+          "end": 44.8,
+          "word": "大"
+        },
+        {
+          "start": 44.8,
+          "end": 49.42,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 58.78,
+      "end": 59.98,
+      "text": "狗,狗大爷。",
+      "avg_logprob": -0.437,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 58.78,
+          "end": 59.18,
+          "word": "狗,"
+        },
+        {
+          "start": 59.54,
+          "end": 59.88,
+          "word": "狗"
+        },
+        {
+          "start": 59.88,
+          "end": 59.98,
+          "word": "大"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "爷。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 62.32,
+      "end": 65.1,
+      "text": "拿回去,还给赵德贵。",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.034,
+      "words": [
+        {
+          "start": 62.32,
+          "end": 62.96,
+          "word": "拿"
+        },
+        {
+          "start": 62.96,
+          "end": 63.52,
+          "word": "回去,"
+        },
+        {
+          "start": 63.98,
+          "end": 64.0,
+          "word": "还"
+        },
+        {
+          "start": 64.0,
+          "end": 64.18,
+          "word": "给"
+        },
+        {
+          "start": 64.18,
+          "end": 64.36,
+          "word": "赵"
+        },
+        {
+          "start": 64.36,
+          "end": 64.54,
+          "word": "德"
+        },
+        {
+          "start": 64.54,
+          "end": 65.1,
+          "word": "贵。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 65.44,
+      "end": 67.68,
+      "text": "告诉他,我不吃。",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.034,
+      "words": [
+        {
+          "start": 65.44,
+          "end": 65.56,
+          "word": "告诉"
+        },
+        {
+          "start": 65.56,
+          "end": 66.08,
+          "word": "他,"
+        },
+        {
+          "start": 66.4,
+          "end": 66.76,
+          "word": "我不"
+        },
+        {
+          "start": 66.76,
+          "end": 67.68,
+          "word": "吃。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 70.22,
+      "end": 72.38,
+      "text": "拿回去,这就拿回去。",
+      "avg_logprob": -0.151,
+      "no_speech_prob": 0.034,
+      "words": [
+        {
+          "start": 70.22,
+          "end": 70.4,
+          "word": "拿"
+        },
+        {
+          "start": 70.4,
+          "end": 70.74,
+          "word": "回去,"
+        },
+        {
+          "start": 71.66,
+          "end": 71.86,
+          "word": "这"
+        },
+        {
+          "start": 71.86,
+          "end": 71.92,
+          "word": "就"
+        },
+        {
+          "start": 71.92,
+          "end": 72.14,
+          "word": "拿"
+        },
+        {
+          "start": 72.14,
+          "end": 72.38,
+          "word": "回去。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,28 +1,55 @@
 # -*- coding: utf-8 -*-
-# 阶段5-TTS 逐句生成（edge-tts 云溪 zh-CN-YunxiNeural，rate +10%）+ loudnorm + 实测时长
-# 用法: python script\阶段5_TTS生成.py [--ver V2] [--para 4]
+# 阶段5-TTS 逐句生成（本地 IndexTTS-2.5，零样本克隆参考音色；字幕显示无标点，送读文本把空格/标点转逗号做停顿点，保留 <字|PINYIN> 标音）
+# 2026-12-17 用户定版：用本地 IndexTTS-2.5 替换 edge-tts；默认 duration_factor=0.85（成品整体目标 6.0–7.0 字/秒）
+# 用法: <index-tts>\.venv\Scripts\python.exe script\阶段5_TTS生成.py --ver V2 --ref-audio 解说配音\参考音色.wav
 # 输入: 解说词\解说词定稿_<ver>.md 第 3 节逐句表（跳过 [O] 行）
 # 输出:
-#   解说词\解说词句子_<ver>.json   [{id, text, chars}]
-#   解说配音\N01.mp3               逐句 TTS 缓存（manifest 按文本+voice+rate 判定失效）
+#   解说词\解说词句子_<ver>.json   [{id, text, tts_text, chars}]  text=字幕显示文本，tts_text=去标点去空格送读文本
+#   解说配音\N01.wav               逐句 IndexTTS 原始输出缓存（manifest 按 tts_text+engine+ref+lang+duration_factor 判定失效）
 #   解说配音\N01_norm.wav          loudnorm I=-13:TP=-2:LRA=11（48k 立体声）
-#   解说配音\tts_实测_<ver>.json   [{id,text,chars,mp3,norm_wav,dur_s}]
-import asyncio
+#   解说配音\tts_实测_<ver>.json   [{id,text,tts_text,chars,wav,norm_wav,dur_s}]
+import argparse
 import hashlib
 import json
 import os
 import re
 import subprocess
 import sys
-
-import edge_tts
+import time
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT_DIR = os.path.join(ROOT, "解说词")
 VOICE_DIR = os.path.join(ROOT, "解说配音")
-VOICE = "zh-CN-YunxiNeural"
-RATE = "+10%"
+ENGINE_ROOT = r"D:\Code\downloads\index-tts"
+MODEL_DIR = os.path.join(ENGINE_ROOT, "checkpoints_25")
+ENGINE = "IndexTTS-2.5"
 LOUDNORM = "loudnorm=I=-13:TP=-2:LRA=11"
+TTS_SPLIT_RE = re.compile(r"[\s，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+")
+PRON_RE = re.compile(r"<([^|>\n]+)\|([^>\n]+)>")
+
+
+def make_tts_text(text):
+    """送读文本：字幕里的空格/标点转成逗号作为停顿点（IndexTTS 按标点停顿），保留 <字|PINYIN> 标音。"""
+    t = TTS_SPLIT_RE.sub("，", text)
+    t = re.sub(r"，+", "，", t).strip("，")
+    return t
+
+
+def make_display_text(text):
+    """字幕显示文本：去掉 <字|PINYIN> 标音只留汉字；去掉所有标点，保留空格供字幕分行。"""
+    t = PRON_RE.sub(r"\1", text)
+    t = re.sub(r"[，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+", "", t)
+    return t.strip()
+
+
+def split_cells(line):
+    inner = line.strip()
+    if inner.startswith("|"):
+        inner = inner[1:]
+    if inner.endswith("|"):
+        inner = inner[:-1]
+    protected = re.sub(r"<[^<>\n]*>", lambda m: m.group(0).replace("|", "\x00"), inner)
+    return [c.replace("\x00", "|").strip() for c in protected.split("|")]
 
 
 def parse_md(md_path):
@@ -38,34 +65,23 @@ def parse_md(md_path):
                 break
             if not in_sec or not s.startswith("|"):
                 continue
-            cells = [c.strip() for c in s.strip("|").split("|")]
+            cells = split_cells(s)
             if len(cells) < 2 or not re.fullmatch(r"\d{1,3}", cells[0]):
                 continue
             num = int(cells[0])
-            text = cells[1].strip()
-            rows.append({"id": "N%03d" % num, "num": num, "text": text})
+            raw = cells[1].strip()
+            text = make_display_text(raw)
+            tts_text = make_tts_text(raw)
+            rows.append({"id": "N%03d" % num, "num": num, "text": text, "tts_text": tts_text})
     return rows
 
 
-async def gen_one(sem, sid, text, mp3, manifest_path, manifest, force):
-    key = {"text": text, "voice": VOICE, "rate": RATE}
-    if not force and os.path.exists(mp3) and manifest.get(sid) == key:
-        return
-    async with sem:
-        for attempt in range(4):
-            try:
-                comm = edge_tts.Communicate(text, voice=VOICE, rate=RATE)
-                await comm.save(mp3)
-                if os.path.exists(mp3) and os.path.getsize(mp3) > 800:
-                    manifest[sid] = key
-                    with open(manifest_path, "w", encoding="utf-8") as f:
-                        json.dump(manifest, f, ensure_ascii=False, indent=2)
-                    print("tts ok", sid, text, flush=True)
-                    return
-            except Exception as e:  # 工具脚本允许异常处理（重试）
-                print("tts retry", sid, attempt, repr(e)[:120], flush=True)
-                await asyncio.sleep(1.5 * (attempt + 1))
-        raise RuntimeError("edge-tts failed for %s: %s" % (sid, text))
+def sha256_file(path):
+    h = hashlib.sha256()
+    with open(path, "rb") as f:
+        for chunk in iter(lambda: f.read(1 << 20), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 def probe_dur(path):
@@ -74,54 +90,98 @@ def probe_dur(path):
     return round(float(r.stdout.strip()), 3)
 
 
-def loudnorm_to_wav(mp3, wav):
-    cmd = ["ffmpeg", "-v", "error", "-i", mp3, "-af", LOUDNORM,
+def loudnorm_to_wav(src, wav):
+    cmd = ["ffmpeg", "-v", "error", "-i", src, "-af", LOUDNORM,
            "-ar", "48000", "-ac", "2", "-c:a", "pcm_s16le", "-y", wav]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="ignore")
     if r.returncode != 0:
-        raise RuntimeError("loudnorm failed: %s\n%s" % (mp3, r.stderr[:400]))
+        raise RuntimeError("loudnorm failed: %s\n%s" % (src, r.stderr[:400]))
 
 
-async def main_async(args):
-    ver = args[args.index("--ver") + 1] if "--ver" in args else "V2"
-    para = int(args[args.index("--para") + 1]) if "--para" in args else 4
-    force = "--force" in args
-    md = os.path.join(SCRIPT_DIR, "解说词定稿_%s.md" % ver)
+def resolve_ref_audio(arg):
+    cand = arg or os.environ.get("INDEXTTS_REF_AUDIO") or os.path.join(VOICE_DIR, "参考音色.wav")
+    if not os.path.isfile(cand):
+        raise SystemExit(
+            "缺少参考音频：%s\n"
+            "请用 --ref-audio 指定本人录音或已获授权的声音（5-10 秒干净人声 wav）。" % cand)
+    return os.path.abspath(cand)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--ver", default="V2")
+    ap.add_argument("--ref-audio", default=None, help="参考音色 wav（本人录音或已授权声音）；默认 解说配音\\参考音色.wav")
+    ap.add_argument("--duration-factor", type=float, default=0.85, help=">1 变慢，<1 变快，0.5-2.0；默认 0.85")
+    ap.add_argument("--lang", default="ZH")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--engine-root", default=ENGINE_ROOT)
+    ap.add_argument("--model-dir", default=MODEL_DIR)
+    ap.add_argument("--cfg", default=None)
+    args = ap.parse_args()
+
+    md = os.path.join(SCRIPT_DIR, "解说词定稿_%s.md" % args.ver)
     rows = parse_md(md)
     print("parsed sentences:", len(rows), flush=True)
-    with open(os.path.join(SCRIPT_DIR, "解说词句子_%s.json" % ver), "w", encoding="utf-8") as f:
+    with open(os.path.join(SCRIPT_DIR, "解说词句子_%s.json" % args.ver), "w", encoding="utf-8") as f:
         json.dump(rows, f, ensure_ascii=False, indent=2)
+
+    ref_audio = resolve_ref_audio(args.ref_audio)
+    ref_hash = sha256_file(ref_audio)
     os.makedirs(VOICE_DIR, exist_ok=True)
     manifest_path = os.path.join(VOICE_DIR, "_tts_manifest.json")
     manifest = {}
     if os.path.exists(manifest_path):
         with open(manifest_path, encoding="utf-8") as f:
             manifest = json.load(f)
-    sem = asyncio.Semaphore(para)
-    await asyncio.gather(*[gen_one(sem, r["id"], r["text"], os.path.join(VOICE_DIR, r["id"] + ".mp3"),
-                                   manifest_path, manifest, force) for r in rows])
+
+    def key_of(r):
+        return {"tts_text": r["tts_text"], "engine": ENGINE, "ref_sha256": ref_hash,
+                "lang": args.lang, "duration_factor": args.duration_factor}
+
+    todo = []
+    for r in rows:
+        wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
+        if (not args.force) and os.path.exists(wav) and manifest.get(r["id"]) == key_of(r):
+            continue
+        todo.append(r)
+
+    if todo:
+        sys.path.insert(0, args.engine_root)
+        os.environ.setdefault("USE_MODELSCOPE", "true")
+        from indextts.infer_v2_5 import IndexTTS2
+        cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
+        t0 = time.time()
+        tts = IndexTTS2(cfg_path=cfg, model_dir=args.model_dir, use_bf16=True,
+                        use_cuda_kernel=False, use_torch_compile=False, use_qwen_emo=False)
+        print("model loaded %.1fs (todo=%d)" % (time.time() - t0, len(todo)), flush=True)
+        for r in todo:
+            wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
+            t1 = time.time()
+            tts.infer(spk_audio_prompt=ref_audio, text=r["tts_text"], lang=args.lang,
+                      output_path=wav, duration_factor=args.duration_factor, verbose=False)
+            manifest[r["id"]] = key_of(r)
+            with open(manifest_path, "w", encoding="utf-8") as f:
+                json.dump(manifest, f, ensure_ascii=False, indent=2)
+            print("tts ok %s %.1fs %s" % (r["id"], time.time() - t1, r["tts_text"]), flush=True)
 
     out = []
     for r in rows:
-        mp3 = os.path.join(VOICE_DIR, r["id"] + ".mp3")
-        wav = os.path.join(VOICE_DIR, r["id"] + "_norm.wav")
-        loudnorm_to_wav(mp3, wav)
-        dur = probe_dur(wav)
-        chars = len([c for c in r["text"] if not c.isspace()])
-        out.append({"id": r["id"], "num": r["num"], "text": r["text"], "chars": chars,
-                    "mp3": r["id"] + ".mp3", "norm_wav": r["id"] + "_norm.wav", "dur_s": dur})
-        print("%s %5.2fs %s" % (r["id"], dur, r["text"]), flush=True)
+        wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
+        norm = os.path.join(VOICE_DIR, r["id"] + "_norm.wav")
+        loudnorm_to_wav(wav, norm)
+        dur = probe_dur(norm)
+        chars = len(r["text"].replace(" ", ""))
+        out.append({"id": r["id"], "num": r["num"], "text": r["text"], "tts_text": r["tts_text"], "chars": chars,
+                    "wav": r["id"] + ".wav", "norm_wav": r["id"] + "_norm.wav", "dur_s": dur})
+        print("%s %5.2fs %s" % (r["id"], dur, r["tts_text"]), flush=True)
     total = round(sum(x["dur_s"] for x in out), 2)
-    res = {"ver": ver, "voice": VOICE, "rate": RATE, "loudnorm": LOUDNORM,
+    res = {"ver": args.ver, "engine": ENGINE, "ref_audio": ref_audio, "lang": args.lang,
+           "duration_factor": args.duration_factor, "loudnorm": LOUDNORM,
            "count": len(out), "total_dur_s": total, "sentences": out}
-    with open(os.path.join(VOICE_DIR, "tts_实测_%s.json" % ver), "w", encoding="utf-8") as f:
+    with open(os.path.join(VOICE_DIR, "tts_实测_%s.json" % args.ver), "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
     print("TOTAL %.2fs  count=%d  avg=%.2fs" % (total, len(out), total / max(1, len(out))))
     return 0
-
-
-def main():
-    return asyncio.run(main_async(sys.argv[1:]))
 
 
 if __name__ == "__main__":

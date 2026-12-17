@@ -1,0 +1,1201 @@
+{
+  "ep": 10,
+  "source": "第10集.mp4",
+  "duration": 70.037,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 10.52,
+      "text": "叫我老公 ya yo yo yo",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": " 叫"
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": "我"
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": "老"
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": "公"
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": " ya"
+        },
+        {
+          "start": 0.0,
+          "end": 0.0,
+          "word": " yo"
+        },
+        {
+          "start": 0.0,
+          "end": 4.26,
+          "word": " yo"
+        },
+        {
+          "start": 4.26,
+          "end": 10.52,
+          "word": " yo"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 19.46,
+      "end": 21.64,
+      "text": "他还说咱们没素质 站着超车道",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 19.46,
+          "end": 19.78,
+          "word": "他"
+        },
+        {
+          "start": 19.78,
+          "end": 20.04,
+          "word": "还"
+        },
+        {
+          "start": 20.04,
+          "end": 20.1,
+          "word": "说"
+        },
+        {
+          "start": 20.1,
+          "end": 20.26,
+          "word": "咱"
+        },
+        {
+          "start": 20.26,
+          "end": 20.32,
+          "word": "们"
+        },
+        {
+          "start": 20.32,
+          "end": 20.52,
+          "word": "没"
+        },
+        {
+          "start": 20.52,
+          "end": 20.74,
+          "word": "素"
+        },
+        {
+          "start": 20.74,
+          "end": 20.88,
+          "word": "质"
+        },
+        {
+          "start": 21.04,
+          "end": 21.08,
+          "word": " 站"
+        },
+        {
+          "start": 21.08,
+          "end": 21.18,
+          "word": "着"
+        },
+        {
+          "start": 21.18,
+          "end": 21.32,
+          "word": "超"
+        },
+        {
+          "start": 21.32,
+          "end": 21.46,
+          "word": "车"
+        },
+        {
+          "start": 21.46,
+          "end": 21.64,
+          "word": "道"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 21.64,
+      "end": 22.9,
+      "text": "后面堵成这样也不管",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 21.64,
+          "end": 21.9,
+          "word": "后"
+        },
+        {
+          "start": 21.9,
+          "end": 21.96,
+          "word": "面"
+        },
+        {
+          "start": 21.96,
+          "end": 22.06,
+          "word": "堵"
+        },
+        {
+          "start": 22.06,
+          "end": 22.18,
+          "word": "成"
+        },
+        {
+          "start": 22.18,
+          "end": 22.32,
+          "word": "这样"
+        },
+        {
+          "start": 22.32,
+          "end": 22.44,
+          "word": "也"
+        },
+        {
+          "start": 22.44,
+          "end": 22.9,
+          "word": "不管"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 23.32,
+      "end": 24.72,
+      "text": "不行 我得再打过去",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 23.32,
+          "end": 23.64,
+          "word": "不行"
+        },
+        {
+          "start": 23.64,
+          "end": 23.96,
+          "word": " 我"
+        },
+        {
+          "start": 23.96,
+          "end": 24.0,
+          "word": "得"
+        },
+        {
+          "start": 24.0,
+          "end": 24.12,
+          "word": "再"
+        },
+        {
+          "start": 24.12,
+          "end": 24.24,
+          "word": "打"
+        },
+        {
+          "start": 24.24,
+          "end": 24.4,
+          "word": "过"
+        },
+        {
+          "start": 24.4,
+          "end": 24.72,
+          "word": "去"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 24.72,
+      "end": 25.42,
+      "text": "真气人",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 24.72,
+          "end": 25.02,
+          "word": "真"
+        },
+        {
+          "start": 25.02,
+          "end": 25.28,
+          "word": "气"
+        },
+        {
+          "start": 25.28,
+          "end": 25.42,
+          "word": "人"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 25.42,
+      "end": 26.0,
+      "text": "先别打",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 25.42,
+          "end": 25.56,
+          "word": "先"
+        },
+        {
+          "start": 25.56,
+          "end": 25.72,
+          "word": "别"
+        },
+        {
+          "start": 25.72,
+          "end": 26.0,
+          "word": "打"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 28.26,
+      "end": 29.18,
+      "text": "前面要过弯",
+      "avg_logprob": -1.162,
+      "no_speech_prob": 0.116,
+      "words": [
+        {
+          "start": 28.26,
+          "end": 28.58,
+          "word": "前"
+        },
+        {
+          "start": 28.58,
+          "end": 28.68,
+          "word": "面"
+        },
+        {
+          "start": 28.68,
+          "end": 28.8,
+          "word": "要"
+        },
+        {
+          "start": 28.8,
+          "end": 28.94,
+          "word": "过"
+        },
+        {
+          "start": 28.94,
+          "end": 29.18,
+          "word": "弯"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 31.96,
+      "end": 33.78,
+      "text": "他旁边还贴着大车",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 31.96,
+          "end": 32.36,
+          "word": "他"
+        },
+        {
+          "start": 32.36,
+          "end": 32.76,
+          "word": "旁"
+        },
+        {
+          "start": 32.76,
+          "end": 32.92,
+          "word": "边"
+        },
+        {
+          "start": 32.92,
+          "end": 33.06,
+          "word": "还"
+        },
+        {
+          "start": 33.06,
+          "end": 33.16,
+          "word": "贴"
+        },
+        {
+          "start": 33.16,
+          "end": 33.32,
+          "word": "着"
+        },
+        {
+          "start": 33.32,
+          "end": 33.56,
+          "word": "大"
+        },
+        {
+          "start": 33.56,
+          "end": 33.78,
+          "word": "车"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 33.78,
+      "end": 35.18,
+      "text": "别让他接电话分审",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 33.78,
+          "end": 34.12,
+          "word": "别"
+        },
+        {
+          "start": 34.12,
+          "end": 34.22,
+          "word": "让"
+        },
+        {
+          "start": 34.22,
+          "end": 34.36,
+          "word": "他"
+        },
+        {
+          "start": 34.36,
+          "end": 34.44,
+          "word": "接"
+        },
+        {
+          "start": 34.44,
+          "end": 34.6,
+          "word": "电"
+        },
+        {
+          "start": 34.6,
+          "end": 34.68,
+          "word": "话"
+        },
+        {
+          "start": 34.68,
+          "end": 34.92,
+          "word": "分"
+        },
+        {
+          "start": 34.92,
+          "end": 35.18,
+          "word": "审"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 35.18,
+      "end": 37.22,
+      "text": "等过了弯再说",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 35.18,
+          "end": 35.42,
+          "word": "等"
+        },
+        {
+          "start": 35.42,
+          "end": 35.56,
+          "word": "过"
+        },
+        {
+          "start": 35.56,
+          "end": 35.66,
+          "word": "了"
+        },
+        {
+          "start": 35.66,
+          "end": 35.72,
+          "word": "弯"
+        },
+        {
+          "start": 35.72,
+          "end": 35.92,
+          "word": "再"
+        },
+        {
+          "start": 35.92,
+          "end": 37.22,
+          "word": "说"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 41.54,
+      "end": 42.32,
+      "text": "青青",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 41.54,
+          "end": 41.94,
+          "word": "青"
+        },
+        {
+          "start": 41.94,
+          "end": 42.32,
+          "word": "青"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 42.32,
+      "end": 43.8,
+      "text": "你想啊",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 42.32,
+          "end": 43.02,
+          "word": "你想"
+        },
+        {
+          "start": 43.02,
+          "end": 43.8,
+          "word": "啊"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 43.8,
+      "end": 45.06,
+      "text": "他为什么非得让咱们",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 43.8,
+          "end": 44.04,
+          "word": "他"
+        },
+        {
+          "start": 44.04,
+          "end": 44.38,
+          "word": "为什么"
+        },
+        {
+          "start": 44.38,
+          "end": 44.58,
+          "word": "非"
+        },
+        {
+          "start": 44.58,
+          "end": 44.7,
+          "word": "得"
+        },
+        {
+          "start": 44.7,
+          "end": 44.84,
+          "word": "让"
+        },
+        {
+          "start": 44.84,
+          "end": 45.02,
+          "word": "咱"
+        },
+        {
+          "start": 45.02,
+          "end": 45.06,
+          "word": "们"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 45.06,
+      "end": 46.24,
+      "text": "跟大车错开",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 45.06,
+          "end": 45.2,
+          "word": "跟"
+        },
+        {
+          "start": 45.2,
+          "end": 45.44,
+          "word": "大"
+        },
+        {
+          "start": 45.44,
+          "end": 45.5,
+          "word": "车"
+        },
+        {
+          "start": 45.5,
+          "end": 45.72,
+          "word": "错"
+        },
+        {
+          "start": 45.72,
+          "end": 46.24,
+          "word": "开"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 46.24,
+      "end": 48.9,
+      "text": "不是说他过不去吗",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 46.24,
+          "end": 46.88,
+          "word": "不是"
+        },
+        {
+          "start": 46.88,
+          "end": 47.04,
+          "word": "说"
+        },
+        {
+          "start": 47.04,
+          "end": 47.24,
+          "word": "他"
+        },
+        {
+          "start": 47.24,
+          "end": 47.36,
+          "word": "过"
+        },
+        {
+          "start": 47.36,
+          "end": 47.56,
+          "word": "不"
+        },
+        {
+          "start": 47.56,
+          "end": 47.68,
+          "word": "去"
+        },
+        {
+          "start": 47.68,
+          "end": 48.9,
+          "word": "吗"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 49.68,
+      "end": 50.48,
+      "text": "我看",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 49.68,
+          "end": 50.08,
+          "word": "我"
+        },
+        {
+          "start": 50.08,
+          "end": 50.48,
+          "word": "看"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 50.48,
+      "end": 52.84,
+      "text": "他就是瞧上这片阴凉了",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 50.48,
+          "end": 50.78,
+          "word": "他"
+        },
+        {
+          "start": 50.78,
+          "end": 51.06,
+          "word": "就是"
+        },
+        {
+          "start": 51.06,
+          "end": 51.3,
+          "word": "瞧"
+        },
+        {
+          "start": 51.3,
+          "end": 51.44,
+          "word": "上"
+        },
+        {
+          "start": 51.44,
+          "end": 51.66,
+          "word": "这"
+        },
+        {
+          "start": 51.66,
+          "end": 51.74,
+          "word": "片"
+        },
+        {
+          "start": 51.74,
+          "end": 52.04,
+          "word": "阴"
+        },
+        {
+          "start": 52.04,
+          "end": 52.1,
+          "word": "凉"
+        },
+        {
+          "start": 52.1,
+          "end": 52.84,
+          "word": "了"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 52.84,
+      "end": 54.24,
+      "text": "想把咱们支走",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 52.84,
+          "end": 53.0,
+          "word": "想"
+        },
+        {
+          "start": 53.0,
+          "end": 53.2,
+          "word": "把"
+        },
+        {
+          "start": 53.2,
+          "end": 53.36,
+          "word": "咱"
+        },
+        {
+          "start": 53.36,
+          "end": 53.44,
+          "word": "们"
+        },
+        {
+          "start": 53.44,
+          "end": 53.66,
+          "word": "支"
+        },
+        {
+          "start": 53.66,
+          "end": 54.24,
+          "word": "走"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 54.24,
+      "end": 56.02,
+      "text": "自己站着",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 54.24,
+          "end": 54.82,
+          "word": "自己"
+        },
+        {
+          "start": 54.82,
+          "end": 55.16,
+          "word": "站"
+        },
+        {
+          "start": 55.16,
+          "end": 56.02,
+          "word": "着"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 56.02,
+      "end": 57.54,
+      "text": "我说怎么又按喇叭",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 56.02,
+          "end": 56.7,
+          "word": "我"
+        },
+        {
+          "start": 56.7,
+          "end": 56.78,
+          "word": "说"
+        },
+        {
+          "start": 56.78,
+          "end": 56.98,
+          "word": "怎么"
+        },
+        {
+          "start": 56.98,
+          "end": 57.16,
+          "word": "又"
+        },
+        {
+          "start": 57.16,
+          "end": 57.32,
+          "word": "按"
+        },
+        {
+          "start": 57.32,
+          "end": 57.5,
+          "word": "喇"
+        },
+        {
+          "start": 57.5,
+          "end": 57.54,
+          "word": "叭"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "start": 57.54,
+      "end": 58.46,
+      "text": "又打电话",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 57.54,
+          "end": 57.68,
+          "word": "又"
+        },
+        {
+          "start": 57.68,
+          "end": 57.82,
+          "word": "打"
+        },
+        {
+          "start": 57.82,
+          "end": 58.06,
+          "word": "电"
+        },
+        {
+          "start": 58.06,
+          "end": 58.46,
+          "word": "话"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "start": 58.46,
+      "end": 59.66,
+      "text": "原来打这个主意",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 58.46,
+          "end": 58.64,
+          "word": "原"
+        },
+        {
+          "start": 58.64,
+          "end": 58.72,
+          "word": "来"
+        },
+        {
+          "start": 58.72,
+          "end": 58.86,
+          "word": "打"
+        },
+        {
+          "start": 58.86,
+          "end": 59.08,
+          "word": "这个"
+        },
+        {
+          "start": 59.08,
+          "end": 59.34,
+          "word": "主"
+        },
+        {
+          "start": 59.34,
+          "end": 59.66,
+          "word": "意"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "start": 59.66,
+      "end": 59.98,
+      "text": "他就是想把我们",
+      "avg_logprob": -0.55,
+      "no_speech_prob": 0.004,
+      "words": [
+        {
+          "start": 59.66,
+          "end": 59.98,
+          "word": "他"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "就是"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "想"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "把"
+        },
+        {
+          "start": 59.98,
+          "end": 59.98,
+          "word": "我们"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "start": 59.98,
+      "end": 62.3,
+      "text": "还说什么影响别人",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 59.98,
+          "end": 60.56,
+          "word": "还"
+        },
+        {
+          "start": 60.56,
+          "end": 60.76,
+          "word": "说"
+        },
+        {
+          "start": 60.76,
+          "end": 60.92,
+          "word": "什么"
+        },
+        {
+          "start": 60.92,
+          "end": 61.2,
+          "word": "影"
+        },
+        {
+          "start": 61.2,
+          "end": 61.34,
+          "word": "响"
+        },
+        {
+          "start": 61.34,
+          "end": 61.64,
+          "word": "别"
+        },
+        {
+          "start": 61.64,
+          "end": 62.3,
+          "word": "人"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "start": 62.3,
+      "end": 63.54,
+      "text": "讲得倒好听",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 62.3,
+          "end": 62.54,
+          "word": "讲"
+        },
+        {
+          "start": 62.54,
+          "end": 62.68,
+          "word": "得"
+        },
+        {
+          "start": 62.68,
+          "end": 62.82,
+          "word": "倒"
+        },
+        {
+          "start": 62.82,
+          "end": 63.1,
+          "word": "好"
+        },
+        {
+          "start": 63.1,
+          "end": 63.54,
+          "word": "听"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "start": 63.54,
+      "end": 64.7,
+      "text": "想得美",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 63.54,
+          "end": 64.08,
+          "word": "想"
+        },
+        {
+          "start": 64.08,
+          "end": 64.28,
+          "word": "得"
+        },
+        {
+          "start": 64.28,
+          "end": 64.7,
+          "word": "美"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "start": 64.7,
+      "end": 66.28,
+      "text": "什么都得讲个先来后到",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 64.7,
+          "end": 65.0,
+          "word": "什么"
+        },
+        {
+          "start": 65.0,
+          "end": 65.16,
+          "word": "都"
+        },
+        {
+          "start": 65.16,
+          "end": 65.28,
+          "word": "得"
+        },
+        {
+          "start": 65.28,
+          "end": 65.4,
+          "word": "讲"
+        },
+        {
+          "start": 65.4,
+          "end": 65.56,
+          "word": "个"
+        },
+        {
+          "start": 65.56,
+          "end": 65.62,
+          "word": "先"
+        },
+        {
+          "start": 65.62,
+          "end": 65.78,
+          "word": "来"
+        },
+        {
+          "start": 65.78,
+          "end": 66.0,
+          "word": "后"
+        },
+        {
+          "start": 66.0,
+          "end": 66.28,
+          "word": "到"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "start": 66.28,
+      "end": 67.3,
+      "text": "咱们先找到的",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 66.28,
+          "end": 66.52,
+          "word": "咱"
+        },
+        {
+          "start": 66.52,
+          "end": 66.66,
+          "word": "们"
+        },
+        {
+          "start": 66.66,
+          "end": 66.76,
+          "word": "先"
+        },
+        {
+          "start": 66.76,
+          "end": 67.02,
+          "word": "找"
+        },
+        {
+          "start": 67.02,
+          "end": 67.14,
+          "word": "到"
+        },
+        {
+          "start": 67.14,
+          "end": 67.3,
+          "word": "的"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "start": 67.3,
+      "end": 68.22,
+      "text": "凭什么让给他",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 67.3,
+          "end": 67.46,
+          "word": "凭"
+        },
+        {
+          "start": 67.46,
+          "end": 67.58,
+          "word": "什么"
+        },
+        {
+          "start": 67.58,
+          "end": 67.7,
+          "word": "让"
+        },
+        {
+          "start": 67.7,
+          "end": 67.8,
+          "word": "给"
+        },
+        {
+          "start": 67.8,
+          "end": 68.22,
+          "word": "他"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "start": 68.22,
+      "end": 68.76,
+      "text": "就是",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 68.22,
+          "end": 68.76,
+          "word": "就是"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "start": 68.76,
+      "end": 70.0,
+      "text": "别让他占这个便宜",
+      "avg_logprob": -0.302,
+      "no_speech_prob": 0.003,
+      "words": [
+        {
+          "start": 68.76,
+          "end": 69.1,
+          "word": "别"
+        },
+        {
+          "start": 69.1,
+          "end": 69.2,
+          "word": "让"
+        },
+        {
+          "start": 69.2,
+          "end": 69.34,
+          "word": "他"
+        },
+        {
+          "start": 69.34,
+          "end": 69.46,
+          "word": "占"
+        },
+        {
+          "start": 69.46,
+          "end": 69.66,
+          "word": "这个"
+        },
+        {
+          "start": 69.66,
+          "end": 69.88,
+          "word": "便"
+        },
+        {
+          "start": 69.88,
+          "end": 70.0,
+          "word": "宜"
+        }
+      ]
+    }
+  ]
+}

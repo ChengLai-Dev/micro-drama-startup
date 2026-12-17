@@ -1,0 +1,811 @@
+{
+  "ep": 27,
+  "source": "第27集.mp4",
+  "duration": 47.136,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.58,
+      "end": 4.84,
+      "text": "满仓,听说你有活儿,帮你备粮,真给粮!",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 1.58,
+          "end": 1.94,
+          "word": "满"
+        },
+        {
+          "start": 1.94,
+          "end": 2.3,
+          "word": "仓,"
+        },
+        {
+          "start": 2.32,
+          "end": 2.52,
+          "word": "听"
+        },
+        {
+          "start": 2.52,
+          "end": 2.66,
+          "word": "说"
+        },
+        {
+          "start": 2.66,
+          "end": 2.86,
+          "word": "你有"
+        },
+        {
+          "start": 2.86,
+          "end": 3.18,
+          "word": "活"
+        },
+        {
+          "start": 3.18,
+          "end": 3.34,
+          "word": "儿,"
+        },
+        {
+          "start": 3.42,
+          "end": 3.44,
+          "word": "帮"
+        },
+        {
+          "start": 3.44,
+          "end": 3.6,
+          "word": "你"
+        },
+        {
+          "start": 3.6,
+          "end": 3.7,
+          "word": "备"
+        },
+        {
+          "start": 3.7,
+          "end": 4.02,
+          "word": "粮,"
+        },
+        {
+          "start": 4.22,
+          "end": 4.26,
+          "word": "真"
+        },
+        {
+          "start": 4.26,
+          "end": 4.44,
+          "word": "给"
+        },
+        {
+          "start": 4.44,
+          "end": 4.84,
+          "word": "粮!"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 5.32,
+      "end": 6.64,
+      "text": "真给粮啊!",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 5.32,
+          "end": 5.52,
+          "word": "真"
+        },
+        {
+          "start": 5.52,
+          "end": 6.28,
+          "word": "给"
+        },
+        {
+          "start": 6.28,
+          "end": 6.5,
+          "word": "粮"
+        },
+        {
+          "start": 6.5,
+          "end": 6.64,
+          "word": "啊!"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 6.76,
+      "end": 6.92,
+      "text": "真给!",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 6.76,
+          "end": 6.76,
+          "word": "真"
+        },
+        {
+          "start": 6.76,
+          "end": 6.92,
+          "word": "给!"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 10.52,
+      "end": 11.24,
+      "text": "什么时候?",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 10.52,
+          "end": 10.88,
+          "word": "什么"
+        },
+        {
+          "start": 10.88,
+          "end": 11.24,
+          "word": "时候?"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 12.18,
+      "end": 12.78,
+      "text": "明早。",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 12.18,
+          "end": 12.3,
+          "word": "明"
+        },
+        {
+          "start": 12.3,
+          "end": 12.78,
+          "word": "早。"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 13.22,
+      "end": 14.8,
+      "text": "送到哪儿?",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 13.22,
+          "end": 13.4,
+          "word": "送"
+        },
+        {
+          "start": 13.4,
+          "end": 13.58,
+          "word": "到"
+        },
+        {
+          "start": 13.58,
+          "end": 13.74,
+          "word": "哪"
+        },
+        {
+          "start": 13.74,
+          "end": 14.8,
+          "word": "儿?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 14.86,
+      "end": 15.76,
+      "text": "镇上苏家粮行。",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 14.86,
+          "end": 15.02,
+          "word": "镇"
+        },
+        {
+          "start": 15.02,
+          "end": 15.12,
+          "word": "上"
+        },
+        {
+          "start": 15.12,
+          "end": 15.28,
+          "word": "苏"
+        },
+        {
+          "start": 15.28,
+          "end": 15.36,
+          "word": "家"
+        },
+        {
+          "start": 15.36,
+          "end": 15.52,
+          "word": "粮"
+        },
+        {
+          "start": 15.52,
+          "end": 15.76,
+          "word": "行。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 16.38,
+      "end": 18.7,
+      "text": "我家有独轮车,我家驴还能拖两袋。",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 16.38,
+          "end": 16.5,
+          "word": "我"
+        },
+        {
+          "start": 16.5,
+          "end": 16.58,
+          "word": "家"
+        },
+        {
+          "start": 16.58,
+          "end": 16.74,
+          "word": "有"
+        },
+        {
+          "start": 16.74,
+          "end": 16.88,
+          "word": "独"
+        },
+        {
+          "start": 16.88,
+          "end": 16.96,
+          "word": "轮"
+        },
+        {
+          "start": 16.96,
+          "end": 17.18,
+          "word": "车,"
+        },
+        {
+          "start": 17.48,
+          "end": 17.62,
+          "word": "我"
+        },
+        {
+          "start": 17.62,
+          "end": 17.74,
+          "word": "家"
+        },
+        {
+          "start": 17.74,
+          "end": 17.88,
+          "word": "驴"
+        },
+        {
+          "start": 17.88,
+          "end": 18.02,
+          "word": "还"
+        },
+        {
+          "start": 18.02,
+          "end": 18.18,
+          "word": "能"
+        },
+        {
+          "start": 18.18,
+          "end": 18.26,
+          "word": "拖"
+        },
+        {
+          "start": 18.26,
+          "end": 18.48,
+          "word": "两"
+        },
+        {
+          "start": 18.48,
+          "end": 18.7,
+          "word": "袋。"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 18.9,
+      "end": 20.56,
+      "text": "我没车,我有贬单!",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 18.9,
+          "end": 19.02,
+          "word": "我"
+        },
+        {
+          "start": 19.02,
+          "end": 19.18,
+          "word": "没"
+        },
+        {
+          "start": 19.18,
+          "end": 19.42,
+          "word": "车,"
+        },
+        {
+          "start": 19.6,
+          "end": 19.82,
+          "word": "我有"
+        },
+        {
+          "start": 19.82,
+          "end": 20.08,
+          "word": "贬"
+        },
+        {
+          "start": 20.08,
+          "end": 20.56,
+          "word": "单!"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 22.42,
+      "end": 23.5,
+      "text": "还得再找些人。",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 22.42,
+          "end": 22.52,
+          "word": "还"
+        },
+        {
+          "start": 22.52,
+          "end": 22.64,
+          "word": "得"
+        },
+        {
+          "start": 22.64,
+          "end": 22.82,
+          "word": "再"
+        },
+        {
+          "start": 22.82,
+          "end": 22.86,
+          "word": "找"
+        },
+        {
+          "start": 22.86,
+          "end": 23.02,
+          "word": "些"
+        },
+        {
+          "start": 23.02,
+          "end": 23.5,
+          "word": "人。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 24.1,
+      "end": 24.98,
+      "text": "这还用你找?",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 24.1,
+          "end": 24.24,
+          "word": "这"
+        },
+        {
+          "start": 24.24,
+          "end": 24.34,
+          "word": "还"
+        },
+        {
+          "start": 24.34,
+          "end": 24.46,
+          "word": "用"
+        },
+        {
+          "start": 24.46,
+          "end": 24.68,
+          "word": "你"
+        },
+        {
+          "start": 24.68,
+          "end": 24.98,
+          "word": "找?"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 25.32,
+      "end": 28.48,
+      "text": "你一句有粮当工钱,今晚整个村儿都能知道。",
+      "avg_logprob": -0.196,
+      "no_speech_prob": 0.122,
+      "words": [
+        {
+          "start": 25.32,
+          "end": 25.52,
+          "word": "你"
+        },
+        {
+          "start": 25.52,
+          "end": 25.64,
+          "word": "一"
+        },
+        {
+          "start": 25.64,
+          "end": 25.7,
+          "word": "句"
+        },
+        {
+          "start": 25.7,
+          "end": 25.9,
+          "word": "有"
+        },
+        {
+          "start": 25.9,
+          "end": 26.02,
+          "word": "粮"
+        },
+        {
+          "start": 26.02,
+          "end": 26.22,
+          "word": "当"
+        },
+        {
+          "start": 26.22,
+          "end": 26.5,
+          "word": "工"
+        },
+        {
+          "start": 26.5,
+          "end": 26.82,
+          "word": "钱,"
+        },
+        {
+          "start": 27.24,
+          "end": 27.36,
+          "word": "今"
+        },
+        {
+          "start": 27.36,
+          "end": 27.44,
+          "word": "晚"
+        },
+        {
+          "start": 27.44,
+          "end": 27.64,
+          "word": "整"
+        },
+        {
+          "start": 27.64,
+          "end": 27.78,
+          "word": "个"
+        },
+        {
+          "start": 27.78,
+          "end": 27.88,
+          "word": "村"
+        },
+        {
+          "start": 27.88,
+          "end": 27.94,
+          "word": "儿"
+        },
+        {
+          "start": 27.94,
+          "end": 28.08,
+          "word": "都"
+        },
+        {
+          "start": 28.08,
+          "end": 28.24,
+          "word": "能"
+        },
+        {
+          "start": 28.24,
+          "end": 28.48,
+          "word": "知道。"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 32.14,
+      "end": 33.9,
+      "text": "满仓,算我一个!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 32.14,
+          "end": 32.54,
+          "word": "满"
+        },
+        {
+          "start": 32.54,
+          "end": 32.94,
+          "word": "仓,"
+        },
+        {
+          "start": 33.14,
+          "end": 33.22,
+          "word": "算"
+        },
+        {
+          "start": 33.22,
+          "end": 33.42,
+          "word": "我"
+        },
+        {
+          "start": 33.42,
+          "end": 33.9,
+          "word": "一个!"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 34.88,
+      "end": 36.06,
+      "text": "我跟我儿子都去!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 34.88,
+          "end": 34.9,
+          "word": "我"
+        },
+        {
+          "start": 34.9,
+          "end": 35.1,
+          "word": "跟我"
+        },
+        {
+          "start": 35.1,
+          "end": 35.28,
+          "word": "儿"
+        },
+        {
+          "start": 35.28,
+          "end": 35.36,
+          "word": "子"
+        },
+        {
+          "start": 35.36,
+          "end": 35.5,
+          "word": "都"
+        },
+        {
+          "start": 35.5,
+          "end": 36.06,
+          "word": "去!"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 37.06,
+      "end": 38.54,
+      "text": "我家两头骡子也能用!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 37.06,
+          "end": 37.12,
+          "word": "我"
+        },
+        {
+          "start": 37.12,
+          "end": 37.24,
+          "word": "家"
+        },
+        {
+          "start": 37.24,
+          "end": 37.44,
+          "word": "两"
+        },
+        {
+          "start": 37.44,
+          "end": 37.52,
+          "word": "头"
+        },
+        {
+          "start": 37.52,
+          "end": 37.68,
+          "word": "骡"
+        },
+        {
+          "start": 37.68,
+          "end": 37.8,
+          "word": "子"
+        },
+        {
+          "start": 37.8,
+          "end": 37.94,
+          "word": "也"
+        },
+        {
+          "start": 37.94,
+          "end": 38.08,
+          "word": "能"
+        },
+        {
+          "start": 38.08,
+          "end": 38.54,
+          "word": "用!"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 39.24,
+      "end": 40.38,
+      "text": "我有板车!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 39.24,
+          "end": 39.36,
+          "word": "我有"
+        },
+        {
+          "start": 39.36,
+          "end": 39.56,
+          "word": "板"
+        },
+        {
+          "start": 39.56,
+          "end": 40.38,
+          "word": "车!"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 41.72,
+      "end": 42.02,
+      "text": "是啊!",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 41.72,
+          "end": 42.02,
+          "word": "是啊!"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 43.4,
+      "end": 44.74,
+      "text": "只有十几二十人。",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 43.4,
+          "end": 43.64,
+          "word": "只有"
+        },
+        {
+          "start": 43.64,
+          "end": 43.86,
+          "word": "十"
+        },
+        {
+          "start": 43.86,
+          "end": 43.98,
+          "word": "几"
+        },
+        {
+          "start": 43.98,
+          "end": 44.18,
+          "word": "二"
+        },
+        {
+          "start": 44.18,
+          "end": 44.3,
+          "word": "十"
+        },
+        {
+          "start": 44.3,
+          "end": 44.74,
+          "word": "人。"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 45.08,
+      "end": 46.0,
+      "text": "介绍点劲儿。",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 45.08,
+          "end": 45.22,
+          "word": "介"
+        },
+        {
+          "start": 45.22,
+          "end": 45.34,
+          "word": "绍"
+        },
+        {
+          "start": 45.34,
+          "end": 45.5,
+          "word": "点"
+        },
+        {
+          "start": 45.5,
+          "end": 45.74,
+          "word": "劲"
+        },
+        {
+          "start": 45.74,
+          "end": 46.0,
+          "word": "儿。"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "start": 46.1,
+      "end": 46.76,
+      "text": "这么多人?",
+      "avg_logprob": -0.155,
+      "no_speech_prob": 0.098,
+      "words": [
+        {
+          "start": 46.1,
+          "end": 46.22,
+          "word": "这么"
+        },
+        {
+          "start": 46.22,
+          "end": 46.46,
+          "word": "多"
+        },
+        {
+          "start": 46.46,
+          "end": 46.76,
+          "word": "人?"
+        }
+      ]
+    }
+  ]
+}

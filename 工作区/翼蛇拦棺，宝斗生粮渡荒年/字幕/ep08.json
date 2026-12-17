@@ -1,0 +1,661 @@
+{
+  "ep": 8,
+  "source": "第8集.mp4",
+  "duration": 43.119,
+  "language": "zh",
+  "language_probability": 1,
+  "model": "faster-whisper-medium",
+  "device": "cuda",
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.92,
+      "end": 2.0,
+      "text": "你受伤了?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 0.92,
+          "end": 1.4,
+          "word": "你"
+        },
+        {
+          "start": 1.4,
+          "end": 1.6,
+          "word": "受"
+        },
+        {
+          "start": 1.6,
+          "end": 1.86,
+          "word": "伤"
+        },
+        {
+          "start": 1.86,
+          "end": 2.1,
+          "word": "了?"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "start": 3.3,
+      "end": 4.04,
+      "text": "撞了一下。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 3.3,
+          "end": 3.36,
+          "word": "撞"
+        },
+        {
+          "start": 3.36,
+          "end": 3.54,
+          "word": "了"
+        },
+        {
+          "start": 3.54,
+          "end": 4.04,
+          "word": "一下。"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "start": 4.36,
+      "end": 5.12,
+      "text": "娘看看。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 4.36,
+          "end": 4.38,
+          "word": "娘"
+        },
+        {
+          "start": 4.38,
+          "end": 5.12,
+          "word": "看看。"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "start": 6.38,
+      "end": 6.62,
+      "text": "没事。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 6.38,
+          "end": 6.62,
+          "word": "没事。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "start": 9.3,
+      "end": 10.04,
+      "text": "真摘到了?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 9.3,
+          "end": 9.52,
+          "word": "真"
+        },
+        {
+          "start": 9.52,
+          "end": 9.7,
+          "word": "摘"
+        },
+        {
+          "start": 9.7,
+          "end": 10.04,
+          "word": "到了?"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "start": 12.26,
+      "end": 13.22,
+      "text": "有人买吗?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 12.26,
+          "end": 12.42,
+          "word": "有人"
+        },
+        {
+          "start": 12.42,
+          "end": 12.64,
+          "word": "买"
+        },
+        {
+          "start": 12.64,
+          "end": 13.22,
+          "word": "吗?"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "start": 13.6,
+      "end": 14.78,
+      "text": "秦家少爷出三十两。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 13.6,
+          "end": 13.82,
+          "word": "秦"
+        },
+        {
+          "start": 13.82,
+          "end": 13.92,
+          "word": "家"
+        },
+        {
+          "start": 13.92,
+          "end": 14.08,
+          "word": "少"
+        },
+        {
+          "start": 14.08,
+          "end": 14.16,
+          "word": "爷"
+        },
+        {
+          "start": 14.16,
+          "end": 14.32,
+          "word": "出"
+        },
+        {
+          "start": 14.32,
+          "end": 14.52,
+          "word": "三"
+        },
+        {
+          "start": 14.52,
+          "end": 14.6,
+          "word": "十"
+        },
+        {
+          "start": 14.6,
+          "end": 14.78,
+          "word": "两。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "start": 15.1,
+      "end": 16.82,
+      "text": "三十两?你没卖?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 15.1,
+          "end": 15.42,
+          "word": "三"
+        },
+        {
+          "start": 15.42,
+          "end": 15.54,
+          "word": "十"
+        },
+        {
+          "start": 15.54,
+          "end": 15.8,
+          "word": "两?"
+        },
+        {
+          "start": 16.28,
+          "end": 16.44,
+          "word": "你"
+        },
+        {
+          "start": 16.44,
+          "end": 16.62,
+          "word": "没"
+        },
+        {
+          "start": 16.62,
+          "end": 16.82,
+          "word": "卖?"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "start": 17.56,
+      "end": 18.04,
+      "text": "没有。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 17.56,
+          "end": 18.04,
+          "word": "没有。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "start": 18.36,
+      "end": 19.2,
+      "text": "为什么不卖?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 18.36,
+          "end": 18.72,
+          "word": "为什么"
+        },
+        {
+          "start": 18.72,
+          "end": 18.92,
+          "word": "不"
+        },
+        {
+          "start": 18.92,
+          "end": 19.2,
+          "word": "卖?"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "start": 22.82,
+      "end": 23.96,
+      "text": "我想试试。",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 22.82,
+          "end": 23.3,
+          "word": "我想"
+        },
+        {
+          "start": 23.3,
+          "end": 23.52,
+          "word": "试"
+        },
+        {
+          "start": 23.52,
+          "end": 23.96,
+          "word": "试。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "start": 26.72,
+      "end": 27.98,
+      "text": "你要拿三十两试?",
+      "avg_logprob": -0.123,
+      "no_speech_prob": 0.301,
+      "words": [
+        {
+          "start": 26.72,
+          "end": 26.92,
+          "word": "你要"
+        },
+        {
+          "start": 26.92,
+          "end": 27.14,
+          "word": "拿"
+        },
+        {
+          "start": 27.14,
+          "end": 27.42,
+          "word": "三"
+        },
+        {
+          "start": 27.42,
+          "end": 27.56,
+          "word": "十"
+        },
+        {
+          "start": 27.56,
+          "end": 27.7,
+          "word": "两"
+        },
+        {
+          "start": 27.7,
+          "end": 27.98,
+          "word": "试?"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "start": 28.6,
+      "end": 30.78,
+      "text": "要是成了,就不止三十两。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 28.6,
+          "end": 28.92,
+          "word": "要"
+        },
+        {
+          "start": 28.92,
+          "end": 29.1,
+          "word": "是"
+        },
+        {
+          "start": 29.1,
+          "end": 29.22,
+          "word": "成"
+        },
+        {
+          "start": 29.22,
+          "end": 29.84,
+          "word": "了,"
+        },
+        {
+          "start": 29.92,
+          "end": 30.0,
+          "word": "就"
+        },
+        {
+          "start": 30.0,
+          "end": 30.1,
+          "word": "不"
+        },
+        {
+          "start": 30.1,
+          "end": 30.24,
+          "word": "止"
+        },
+        {
+          "start": 30.24,
+          "end": 30.4,
+          "word": "三"
+        },
+        {
+          "start": 30.4,
+          "end": 30.5,
+          "word": "十"
+        },
+        {
+          "start": 30.5,
+          "end": 30.78,
+          "word": "两。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "start": 31.3,
+      "end": 32.2,
+      "text": "要是不成呢?",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 31.3,
+          "end": 31.34,
+          "word": "要"
+        },
+        {
+          "start": 31.34,
+          "end": 31.42,
+          "word": "是"
+        },
+        {
+          "start": 31.42,
+          "end": 31.62,
+          "word": "不"
+        },
+        {
+          "start": 31.62,
+          "end": 31.74,
+          "word": "成"
+        },
+        {
+          "start": 31.74,
+          "end": 32.2,
+          "word": "呢?"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "start": 32.82,
+      "end": 33.92,
+      "text": "那就认了。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 32.82,
+          "end": 32.96,
+          "word": "那就"
+        },
+        {
+          "start": 32.96,
+          "end": 33.12,
+          "word": "认"
+        },
+        {
+          "start": 33.12,
+          "end": 33.92,
+          "word": "了。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "start": 34.28,
+      "end": 36.28,
+      "text": "三十两可够咱娘俩过好几年。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 34.28,
+          "end": 34.32,
+          "word": "三"
+        },
+        {
+          "start": 34.32,
+          "end": 34.46,
+          "word": "十"
+        },
+        {
+          "start": 34.46,
+          "end": 34.6,
+          "word": "两"
+        },
+        {
+          "start": 34.6,
+          "end": 34.78,
+          "word": "可"
+        },
+        {
+          "start": 34.78,
+          "end": 34.88,
+          "word": "够"
+        },
+        {
+          "start": 34.88,
+          "end": 35.06,
+          "word": "咱"
+        },
+        {
+          "start": 35.06,
+          "end": 35.2,
+          "word": "娘"
+        },
+        {
+          "start": 35.2,
+          "end": 35.34,
+          "word": "俩"
+        },
+        {
+          "start": 35.34,
+          "end": 35.5,
+          "word": "过"
+        },
+        {
+          "start": 35.5,
+          "end": 35.7,
+          "word": "好"
+        },
+        {
+          "start": 35.7,
+          "end": 35.82,
+          "word": "几"
+        },
+        {
+          "start": 35.82,
+          "end": 36.28,
+          "word": "年。"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "start": 36.98,
+      "end": 37.3,
+      "text": "我知道。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 36.98,
+          "end": 37.3,
+          "word": "我知道。"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "start": 39.82,
+      "end": 41.04,
+      "text": "可苏家要三筑。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 39.82,
+          "end": 39.98,
+          "word": "可"
+        },
+        {
+          "start": 39.98,
+          "end": 40.14,
+          "word": "苏"
+        },
+        {
+          "start": 40.14,
+          "end": 40.24,
+          "word": "家"
+        },
+        {
+          "start": 40.24,
+          "end": 40.36,
+          "word": "要"
+        },
+        {
+          "start": 40.36,
+          "end": 40.58,
+          "word": "三"
+        },
+        {
+          "start": 40.58,
+          "end": 41.04,
+          "word": "筑。"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "start": 41.3,
+      "end": 43.08,
+      "text": "咱要是真能辨出来,拿的是五十两。",
+      "avg_logprob": -0.074,
+      "no_speech_prob": 0.002,
+      "words": [
+        {
+          "start": 41.3,
+          "end": 41.42,
+          "word": "咱"
+        },
+        {
+          "start": 41.42,
+          "end": 41.56,
+          "word": "要"
+        },
+        {
+          "start": 41.56,
+          "end": 41.66,
+          "word": "是"
+        },
+        {
+          "start": 41.66,
+          "end": 41.74,
+          "word": "真"
+        },
+        {
+          "start": 41.74,
+          "end": 41.84,
+          "word": "能"
+        },
+        {
+          "start": 41.84,
+          "end": 41.98,
+          "word": "辨"
+        },
+        {
+          "start": 41.98,
+          "end": 42.24,
+          "word": "出来,"
+        },
+        {
+          "start": 42.44,
+          "end": 42.54,
+          "word": "拿"
+        },
+        {
+          "start": 42.54,
+          "end": 42.72,
+          "word": "的是"
+        },
+        {
+          "start": 42.72,
+          "end": 42.88,
+          "word": "五"
+        },
+        {
+          "start": 42.88,
+          "end": 43.02,
+          "word": "十"
+        },
+        {
+          "start": 43.02,
+          "end": 43.08,
+          "word": "两。"
+        }
+      ]
+    }
+  ]
+}
