@@ -1,0 +1,10 @@
+target: white_h ~49 (47-50), white bottom y~1328-1329 (above original sub top 1337)
+{'fs': 64, 'mv': 480, 'outline': 4, 'white_y0': 1389, 'white_y1': 1434, 'white_h': 46, 'white_x0': 226, 'white_x1': 851, 'white_w': 626}
+{'fs': 64, 'mv': 520, 'outline': 4, 'white_y0': 1349, 'white_y1': 1394, 'white_h': 46, 'white_x0': 226, 'white_x1': 851, 'white_w': 626}
+{'fs': 64, 'mv': 560, 'outline': 4, 'white_y0': 1309, 'white_y1': 1354, 'white_h': 46, 'white_x0': 226, 'white_x1': 851, 'white_w': 626}
+{'fs': 68, 'mv': 480, 'outline': 4, 'white_y0': 1386, 'white_y1': 1434, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}
+{'fs': 68, 'mv': 520, 'outline': 4, 'white_y0': 1346, 'white_y1': 1394, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}
+{'fs': 68, 'mv': 560, 'outline': 4, 'white_y0': 1306, 'white_y1': 1354, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}
+{'fs': 72, 'mv': 480, 'outline': 4, 'white_y0': 1383, 'white_y1': 1434, 'white_h': 52, 'white_x0': 187, 'white_x1': 890, 'white_w': 704}
+{'fs': 72, 'mv': 520, 'outline': 4, 'white_y0': 1343, 'white_y1': 1394, 'white_h': 52, 'white_x0': 187, 'white_x1': 890, 'white_w': 704}
+{'fs': 72, 'mv': 560, 'outline': 4, 'white_y0': 1303, 'white_y1': 1354, 'white_h': 52, 'white_x0': 187, 'white_x1': 890, 'white_w': 704}

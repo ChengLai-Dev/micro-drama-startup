@@ -1,0 +1,30 @@
+ep01 ��1��.mp4 dur=55.542s frames=1666 1080x1922 30.00fps audio=aac sub=False
+ep02 ��2��.mp4 dur=77.903s frames=2337 1080x1922 30.00fps audio=aac sub=False
+ep03 ��3��.mp4 dur=73.770s frames=2213 1080x1922 30.00fps audio=aac sub=False
+ep04 ��4��.mp4 dur=60.836s frames=1825 1080x1922 30.00fps audio=aac sub=False
+ep05 ��5��.mp4 dur=64.877s frames=1946 1080x1922 30.00fps audio=aac sub=False
+ep06 ��6��.mp4 dur=63.623s frames=1908 1080x1922 30.00fps audio=aac sub=False
+ep07 ��7��.mp4 dur=63.808s frames=1914 1080x1922 30.00fps audio=aac sub=False
+ep08 ��8��.mp4 dur=70.774s frames=2123 1080x1922 30.00fps audio=aac sub=False
+ep09 ��9��.mp4 dur=68.940s frames=2068 1080x1922 30.00fps audio=aac sub=False
+ep10 ��10��.mp4 dur=72.679s frames=2180 1080x1922 30.00fps audio=aac sub=False
+ep11 ��11��.mp4 dur=65.689s frames=1970 1080x1922 30.00fps audio=aac sub=False
+ep12 ��12��.mp4 dur=72.702s frames=2181 1080x1922 30.00fps audio=aac sub=False
+ep13 ��13��.mp4 dur=64.714s frames=1941 1080x1922 30.00fps audio=aac sub=False
+ep14 ��14��.mp4 dur=78.019s frames=2340 1080x1922 30.00fps audio=aac sub=False
+ep15 ��15��.mp4 dur=74.884s frames=2246 1080x1922 30.00fps audio=aac sub=False
+ep16 ��16��.mp4 dur=84.474s frames=2534 1080x1922 30.00fps audio=aac sub=False
+ep17 ��17��.mp4 dur=68.476s frames=2054 1080x1922 30.00fps audio=aac sub=False
+ep18 ��18��.mp4 dur=65.643s frames=1969 1080x1922 30.00fps audio=aac sub=False
+ep19 ��19��.mp4 dur=68.987s frames=2069 1080x1922 30.00fps audio=aac sub=False
+ep20 ��20��.mp4 dur=71.471s frames=2144 1080x1922 30.00fps audio=aac sub=False
+ep21 ��21��.mp4 dur=68.336s frames=2050 1080x1922 30.00fps audio=aac sub=False
+ep22 ��22��.mp4 dur=63.971s frames=1919 1080x1922 30.00fps audio=aac sub=False
+ep23 ��23��.mp4 dur=61.881s frames=1856 1080x1922 30.00fps audio=aac sub=False
+ep24 ��24��.mp4 dur=71.703s frames=2151 1080x1922 30.00fps audio=aac sub=False
+ep25 ��25��.mp4 dur=74.815s frames=2244 1080x1922 30.00fps audio=aac sub=False
+ep26 ��26��.mp4 dur=75.488s frames=2264 1080x1922 30.00fps audio=aac sub=False
+ep27 ��27��.mp4 dur=76.347s frames=2290 1080x1922 30.00fps audio=aac sub=False
+ep28 ��28��.mp4 dur=63.483s frames=1904 1080x1922 30.00fps audio=aac sub=False
+DONE -> D:\Code\opencode-workspace\�̾紴ҵ\������\�ڻ��ش��\����\�ز��嵥.json
+summary: {"width": [1080], "height": [1922], "fps": [30.0], "acodec": ["aac"], "has_subtitle_track": false, "total_duration": 1943.835, "total_frames": 58306}

@@ -2,7 +2,7 @@
   "ep": 14,
   "fps": 24.0,
   "total_frames": 1264,
-  "count": 56,
+  "count": 60,
   "events": [
     {
       "frame": 0,
@@ -359,17 +359,33 @@
       ]
     },
     {
+      "frame": 1001,
+      "time_s": 41.71,
+      "file": "ev_0045.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1010,
       "time_s": 42.08,
-      "file": "ev_0045.jpg",
+      "file": "ev_0046.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 1028,
+      "time_s": 42.83,
+      "file": "ev_0047.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1048,
       "time_s": 43.67,
-      "file": "ev_0046.jpg",
+      "file": "ev_0048.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -377,7 +393,7 @@
     {
       "frame": 1111,
       "time_s": 46.29,
-      "file": "ev_0047.jpg",
+      "file": "ev_0049.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -385,7 +401,7 @@
     {
       "frame": 1157,
       "time_s": 48.21,
-      "file": "ev_0048.jpg",
+      "file": "ev_0050.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -393,7 +409,7 @@
     {
       "frame": 1166,
       "time_s": 48.58,
-      "file": "ev_0049.jpg",
+      "file": "ev_0051.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -401,7 +417,7 @@
     {
       "frame": 1188,
       "time_s": 49.5,
-      "file": "ev_0050.jpg",
+      "file": "ev_0052.jpg",
       "reasons": [
         "gap_loud"
       ]
@@ -409,7 +425,7 @@
     {
       "frame": 1195,
       "time_s": 49.79,
-      "file": "ev_0051.jpg",
+      "file": "ev_0053.jpg",
       "reasons": [
         "gap"
       ]
@@ -417,7 +433,7 @@
     {
       "frame": 1196,
       "time_s": 49.83,
-      "file": "ev_0052.jpg",
+      "file": "ev_0054.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -425,7 +441,7 @@
     {
       "frame": 1198,
       "time_s": 49.92,
-      "file": "ev_0053.jpg",
+      "file": "ev_0055.jpg",
       "reasons": [
         "audio_onset",
         "gap_loud"
@@ -434,23 +450,39 @@
     {
       "frame": 1207,
       "time_s": 50.29,
-      "file": "ev_0054.jpg",
+      "file": "ev_0056.jpg",
       "reasons": [
         "gap_loud"
       ]
     },
     {
+      "frame": 1216,
+      "time_s": 50.67,
+      "file": "ev_0057.jpg",
+      "reasons": [
+        "bright"
+      ]
+    },
+    {
       "frame": 1238,
       "time_s": 51.58,
-      "file": "ev_0055.jpg",
+      "file": "ev_0058.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 1250,
+      "time_s": 52.08,
+      "file": "ev_0059.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1263,
       "time_s": 52.62,
-      "file": "ev_0056.jpg",
+      "file": "ev_0060.jpg",
       "reasons": [
         "gap_end"
       ]

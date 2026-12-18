@@ -1,0 +1,187 @@
+{
+  "target_chunks": [
+    [
+      0.1,
+      4.5
+    ],
+    [
+      6.7,
+      11.6
+    ],
+    [
+      18.2,
+      41.8
+    ],
+    [
+      51.1,
+      61.6
+    ],
+    [
+      61.8,
+      77.8
+    ],
+    [
+      103.8,
+      115.7
+    ]
+  ],
+  "ref_consistency": {
+    "A_demucs_10s": 0.9588,
+    "B_kim_10s": 0.9665,
+    "C_kim_51": 0.9695,
+    "D_kim_104": 0.9723,
+    "E_kim_13s": 0.9763
+  },
+  "groups": [
+    {
+      "name": "C_kim_51",
+      "prompt": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\ab\\refs\\C_kim_51.wav",
+      "mean_cos_target": 0.915,
+      "min_cos_target": 0.8915,
+      "mean_cos_prompt": 0.909,
+      "sentences": [
+        {
+          "file": "001.wav",
+          "cos_target": 0.9227,
+          "cos_prompt": 0.8879
+        },
+        {
+          "file": "002.wav",
+          "cos_target": 0.9252,
+          "cos_prompt": 0.9265
+        },
+        {
+          "file": "003.wav",
+          "cos_target": 0.8915,
+          "cos_prompt": 0.9095
+        },
+        {
+          "file": "004.wav",
+          "cos_target": 0.9207,
+          "cos_prompt": 0.912
+        }
+      ],
+      "prompt_cos_target": 0.9695
+    },
+    {
+      "name": "E_kim_13s",
+      "prompt": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\ab\\refs\\E_kim_13s.wav",
+      "mean_cos_target": 0.9127,
+      "min_cos_target": 0.896,
+      "mean_cos_prompt": 0.9253,
+      "sentences": [
+        {
+          "file": "001.wav",
+          "cos_target": 0.9314,
+          "cos_prompt": 0.9414
+        },
+        {
+          "file": "002.wav",
+          "cos_target": 0.896,
+          "cos_prompt": 0.919
+        },
+        {
+          "file": "003.wav",
+          "cos_target": 0.9222,
+          "cos_prompt": 0.9329
+        },
+        {
+          "file": "004.wav",
+          "cos_target": 0.9012,
+          "cos_prompt": 0.9082
+        }
+      ],
+      "prompt_cos_target": 0.9763
+    },
+    {
+      "name": "D_kim_104",
+      "prompt": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\ab\\refs\\D_kim_104.wav",
+      "mean_cos_target": 0.9056,
+      "min_cos_target": 0.8901,
+      "mean_cos_prompt": 0.9067,
+      "sentences": [
+        {
+          "file": "001.wav",
+          "cos_target": 0.9239,
+          "cos_prompt": 0.9254
+        },
+        {
+          "file": "002.wav",
+          "cos_target": 0.8901,
+          "cos_prompt": 0.8927
+        },
+        {
+          "file": "003.wav",
+          "cos_target": 0.8987,
+          "cos_prompt": 0.8927
+        },
+        {
+          "file": "004.wav",
+          "cos_target": 0.9096,
+          "cos_prompt": 0.9157
+        }
+      ],
+      "prompt_cos_target": 0.9723
+    },
+    {
+      "name": "B_kim_10s",
+      "prompt": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\ab\\refs\\B_kim_10s.wav",
+      "mean_cos_target": 0.8956,
+      "min_cos_target": 0.8791,
+      "mean_cos_prompt": 0.9112,
+      "sentences": [
+        {
+          "file": "001.wav",
+          "cos_target": 0.9134,
+          "cos_prompt": 0.9297
+        },
+        {
+          "file": "002.wav",
+          "cos_target": 0.8791,
+          "cos_prompt": 0.9039
+        },
+        {
+          "file": "003.wav",
+          "cos_target": 0.8948,
+          "cos_prompt": 0.9082
+        },
+        {
+          "file": "004.wav",
+          "cos_target": 0.8949,
+          "cos_prompt": 0.903
+        }
+      ],
+      "prompt_cos_target": 0.9665
+    },
+    {
+      "name": "A_demucs_10s",
+      "prompt": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\参考音色.wav",
+      "mean_cos_target": 0.8892,
+      "min_cos_target": 0.8707,
+      "mean_cos_prompt": 0.8996,
+      "sentences": [
+        {
+          "file": "001.wav",
+          "cos_target": 0.8958,
+          "cos_prompt": 0.9038
+        },
+        {
+          "file": "002.wav",
+          "cos_target": 0.8707,
+          "cos_prompt": 0.9038
+        },
+        {
+          "file": "003.wav",
+          "cos_target": 0.9002,
+          "cos_prompt": 0.8936
+        },
+        {
+          "file": "004.wav",
+          "cos_target": 0.8902,
+          "cos_prompt": 0.8973
+        }
+      ],
+      "prompt_cos_target": 0.9588
+    }
+  ]
+}

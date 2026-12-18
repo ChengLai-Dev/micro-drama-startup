@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-18",
+  "metric": "CAMPPlus 192维声纹余弦相似度：生成语音 vs 参考片解说干声（6段解说平均目标声纹），越高越像；每候选4句取平均与最小",
+  "duration_factor": 0.9,
+  "reference_candidates": {
+    "A_demucs_10s": {"source": "demucs 人声 17.95-28.30s（旧版参考音色）", "dur": 10.35},
+    "B_kim_10s": {"source": "Kim MelBand 人声 17.95-28.30s", "dur": 10.35},
+    "C_kim_51": {"source": "Kim MelBand 人声 50.80-61.69s", "dur": 10.89},
+    "D_kim_104": {"source": "Kim MelBand 人声 104.38-115.84s", "dur": 11.46},
+    "E_kim_13s": {"source": "Kim MelBand 人声 17.95-31.12s", "dur": 13.17}
+  },
+  "variant_scores_temperature_0_8": [
+    {"name": "A_demucs_10s", "mean_cos_target": 0.8892, "min_cos_target": 0.8707, "prompt_cos_target": 0.9588},
+    {"name": "B_kim_10s", "mean_cos_target": 0.8956, "min_cos_target": 0.8791, "prompt_cos_target": 0.9665},
+    {"name": "C_kim_51", "mean_cos_target": 0.9150, "min_cos_target": 0.8915, "prompt_cos_target": 0.9695},
+    {"name": "D_kim_104", "mean_cos_target": 0.9056, "min_cos_target": 0.8901, "prompt_cos_target": 0.9723},
+    {"name": "E_kim_13s", "mean_cos_target": 0.9127, "min_cos_target": 0.8960, "prompt_cos_target": 0.9763}
+  ],
+  "temperature_test": [
+    {"name": "C_kim_51_T07", "temperature": 0.7, "mean_cos_target": 0.9088, "min_cos_target": 0.8739},
+    {"name": "C_kim_51_T06", "temperature": 0.6, "mean_cos_target": 0.9158, "min_cos_target": 0.8820},
+    {"name": "E_kim_13s_T07", "temperature": 0.7, "mean_cos_target": 0.9038, "min_cos_target": 0.8865},
+    {"name": "E_kim_13s_T06", "temperature": 0.6, "mean_cos_target": 0.9006, "min_cos_target": 0.8789}
+  ],
+  "temperature_conclusion": "降温无稳定提升（C T06 +0.0008 属噪声、C T07 降；E 均降），保持默认 temperature=0.8",
+  "winner_ref": "C_kim_51",
+  "final_multitake_selection": {
+    "rule": "C_kim_51 + 默认 temperature 0.8，每句3个take，取 cos_target 最高",
+    "takes_scores": {
+      "s1": {"take1": 0.9227, "take2": 0.9371, "take3": 0.9368, "chosen": "take2"},
+      "s2": {"take1": 0.9252, "take2": 0.8733, "take3": 0.8737, "chosen": "take1"},
+      "s3": {"take1": 0.8915, "take2": 0.9130, "take3": 0.9148, "chosen": "take3"},
+      "s4": {"take1": 0.9207, "take2": 0.9108, "take3": 0.9099, "chosen": "take1"}
+    },
+    "chosen_cos_target": [0.9371, 0.9252, 0.9148, 0.9207],
+    "chosen_mean_cos_target": 0.9244,
+    "improvement_vs_old_A": 0.0352
+  },
+  "files": {
+    "new_ref": "解说配音/参考音色.wav",
+    "old_ref_backup": "解说配音/试听_参考片音色/ab/refs/A_demucs_10s.wav",
+    "new_merged_mp3": "解说配音/试听_参考片音色/新版_4句合并.mp3",
+    "compare_mp3": "解说配音/试听_参考片音色/对照_旧版A_到_新版C.mp3",
+    "new_sentences_norm": "解说配音/试听_参考片音色/新版/norm/试听_01..04.wav"
+  }
+}

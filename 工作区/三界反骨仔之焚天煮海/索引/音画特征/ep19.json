@@ -1646,14 +1646,273 @@
     -80.9,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.06,
+      "end": 6.7,
+      "text": "没想到韦帝能劝助双方暂且不论主帅而是放权下来。",
+      "dur": 5.64,
+      "rms_db": -21.8,
+      "peak_db": -4.1,
+      "cps": 4.1,
+      "pause_before": 1.06
+    },
+    {
+      "id": 1,
+      "start": 7.1,
+      "end": 10.62,
+      "text": "目前参与四海作战的只有我们,谁能反驳阿维?",
+      "dur": 3.52,
+      "rms_db": -12.1,
+      "peak_db": -0.4,
+      "cps": 6.0,
+      "pause_before": 0.4
+    },
+    {
+      "id": 2,
+      "start": 11.38,
+      "end": 16.22,
+      "text": "他现在是三界定序天尊,你们为什么一点尊重都没有?",
+      "dur": 4.84,
+      "rms_db": -15.1,
+      "peak_db": -2.1,
+      "cps": 5.0,
+      "pause_before": 0.76
+    },
+    {
+      "id": 3,
+      "start": 18.14,
+      "end": 22.1,
+      "text": "我们尊重他,但不是因为他敬畏天尊,",
+      "dur": 3.96,
+      "rms_db": -19.6,
+      "peak_db": -2.0,
+      "cps": 4.3,
+      "pause_before": 1.92
+    },
+    {
+      "id": 4,
+      "start": 23.54,
+      "end": 26.82,
+      "text": "是天尊本人值得敬重。",
+      "dur": 3.28,
+      "rms_db": -17.9,
+      "peak_db": -2.2,
+      "cps": 3.0,
+      "pause_before": 1.44
+    },
+    {
+      "id": 5,
+      "start": 28.94,
+      "end": 31.8,
+      "text": "三位主帅,天庭大军动作要快,",
+      "dur": 2.86,
+      "rms_db": -15.3,
+      "peak_db": -0.9,
+      "cps": 4.9,
+      "pause_before": 2.12
+    },
+    {
+      "id": 6,
+      "start": 32.12,
+      "end": 36.78,
+      "text": "如能迅速击破敌人,找到妖刀之主,韦大哥多半还有救。",
+      "dur": 4.66,
+      "rms_db": -16.8,
+      "peak_db": -1.0,
+      "cps": 5.4,
+      "pause_before": 0.32
+    },
+    {
+      "id": 7,
+      "start": 37.7,
+      "end": 38.06,
+      "text": "明白。",
+      "dur": 0.36,
+      "rms_db": -15.6,
+      "peak_db": -0.9,
+      "cps": 8.3,
+      "pause_before": 0.92
+    },
+    {
+      "id": 8,
+      "start": 38.26,
+      "end": 38.48,
+      "text": "知道。",
+      "dur": 0.22,
+      "rms_db": -14.4,
+      "peak_db": -0.8,
+      "cps": 13.6,
+      "pause_before": 0.2
+    },
+    {
+      "id": 9,
+      "start": 38.56,
+      "end": 40.0,
+      "text": "我去天河点兵到此。",
+      "dur": 1.44,
+      "rms_db": -17.5,
+      "peak_db": -1.4,
+      "cps": 6.3,
+      "pause_before": 0.08
+    },
+    {
+      "id": 10,
+      "start": 41.06,
+      "end": 42.12,
+      "text": "我去瑶池点兵。",
+      "dur": 1.06,
+      "rms_db": -21.5,
+      "peak_db": -6.3,
+      "cps": 6.6,
+      "pause_before": 1.06
+    },
+    {
+      "id": 11,
+      "start": 44.46,
+      "end": 45.76,
+      "text": "我去找李靖借兵。",
+      "dur": 1.3,
+      "rms_db": -21.9,
+      "peak_db": -8.3,
+      "cps": 6.2,
+      "pause_before": 2.34
+    },
+    {
+      "id": 12,
+      "start": 46.76,
+      "end": 49.72,
+      "text": "借得到吗?要不要俺老孙帮您?",
+      "dur": 2.96,
+      "rms_db": -18.4,
+      "peak_db": -1.1,
+      "cps": 4.7,
+      "pause_before": 1.0
+    },
+    {
+      "id": 13,
+      "start": 51.08,
+      "end": 54.8,
+      "text": "危局因我而起,就算是求,我也会求来兵马。",
+      "dur": 3.72,
+      "rms_db": -17.8,
+      "peak_db": -2.9,
+      "cps": 5.4,
+      "pause_before": 1.36
+    },
+    {
+      "id": 14,
+      "start": 58.32,
+      "end": 61.34,
+      "text": "我去调通明殿护法亲卫。",
+      "dur": 3.02,
+      "rms_db": -19.6,
+      "peak_db": -4.0,
+      "cps": 3.6,
+      "pause_before": 3.52
+    },
+    {
+      "id": 15,
+      "start": 62.0,
+      "end": 63.8,
+      "text": "我回西海请敖莫王大哥。",
+      "dur": 1.8,
+      "rms_db": -18.0,
+      "peak_db": -3.5,
+      "cps": 6.1,
+      "pause_before": 0.66
+    },
+    {
+      "id": 16,
+      "start": 67.96,
+      "end": 70.34,
+      "text": "到头来,俺俩倒像是多余的。",
+      "dur": 2.38,
+      "rms_db": -19.1,
+      "peak_db": -2.7,
+      "cps": 5.5,
+      "pause_before": 4.16
+    },
+    {
+      "id": 17,
+      "start": 70.72,
+      "end": 73.9,
+      "text": "不会,你那七十二变,此事正有用处。",
+      "dur": 3.18,
+      "rms_db": -19.5,
+      "peak_db": -0.7,
+      "cps": 5.3,
+      "pause_before": 0.38
+    },
+    {
+      "id": 18,
+      "start": 74.64,
+      "end": 75.36,
+      "text": "就像之前?",
+      "dur": 0.72,
+      "rms_db": -16.1,
+      "peak_db": -3.0,
+      "cps": 6.9,
+      "pause_before": 0.74
+    }
+  ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 0.0,
+      "gap_start": 16.22,
+      "gap_end": 18.14,
+      "gap_len": 1.92,
+      "loudest_at": 20.1,
+      "loudest_rms_db": -12.5
+    },
+    {
+      "gap_start": 22.1,
+      "gap_end": 23.54,
+      "gap_len": 1.44,
+      "loudest_at": 24.0,
+      "loudest_rms_db": -10.7
+    },
+    {
+      "gap_start": 26.82,
+      "gap_end": 28.94,
+      "gap_len": 2.12,
+      "loudest_at": 30.6,
+      "loudest_rms_db": -9.4
+    },
+    {
+      "gap_start": 42.12,
+      "gap_end": 44.46,
+      "gap_len": 2.34,
+      "loudest_at": 42.6,
+      "loudest_rms_db": -14.8
+    },
+    {
+      "gap_start": 49.72,
+      "gap_end": 51.08,
+      "gap_len": 1.36,
+      "loudest_at": 53.2,
+      "loudest_rms_db": -13.3
+    },
+    {
+      "gap_start": 54.8,
+      "gap_end": 58.32,
+      "gap_len": 3.52,
+      "loudest_at": 56.7,
+      "loudest_rms_db": -12.9
+    },
+    {
+      "gap_start": 63.8,
+      "gap_end": 67.96,
+      "gap_len": 4.16,
+      "loudest_at": 64.35,
+      "loudest_rms_db": -12.2
+    },
+    {
+      "gap_start": 75.36,
       "gap_end": 82.01,
-      "gap_len": 82.01,
-      "loudest_at": 8.65,
-      "loudest_rms_db": -7.1
+      "gap_len": 6.65,
+      "loudest_at": 76.55,
+      "loudest_rms_db": -17.6
     }
   ]
 }

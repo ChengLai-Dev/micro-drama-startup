@@ -1634,86 +1634,93 @@
   "segments": [
     {
       "id": 0,
-      "start": 30.0,
-      "end": 30.8,
-      "text": "准备准备!",
-      "dur": 0.8,
-      "rms_db": -13.4,
-      "peak_db": -0.0,
-      "cps": 6.2,
-      "pause_before": 30.0
+      "start": 38.06,
+      "end": 39.02,
+      "text": "狗外人",
+      "dur": 0.96,
+      "rms_db": -13.5,
+      "peak_db": 0.0,
+      "cps": 3.1,
+      "pause_before": 38.06
     },
     {
       "id": 1,
-      "start": 49.64,
-      "end": 50.44,
-      "text": "没事儿",
-      "dur": 0.8,
-      "rms_db": -19.3,
-      "peak_db": -0.1,
-      "cps": 3.8,
-      "pause_before": 18.84
+      "start": 45.22,
+      "end": 45.7,
+      "text": "没事",
+      "dur": 0.48,
+      "rms_db": -17.5,
+      "peak_db": -0.4,
+      "cps": 4.2,
+      "pause_before": 6.2
     },
     {
       "id": 2,
-      "start": 50.44,
-      "end": 51.62,
-      "text": "枪法不错",
-      "dur": 1.18,
-      "rms_db": -13.2,
+      "start": 50.06,
+      "end": 51.66,
+      "text": "强法不错",
+      "dur": 1.6,
+      "rms_db": -13.8,
       "peak_db": 0.0,
-      "cps": 3.4,
-      "pause_before": 0.0
+      "cps": 2.5,
+      "pause_before": 4.36
     },
     {
       "id": 3,
-      "start": 52.98,
+      "start": 52.9,
       "end": 54.34,
       "text": "陆夫人教得好",
-      "dur": 1.36,
-      "rms_db": -14.6,
+      "dur": 1.44,
+      "rms_db": -14.8,
       "peak_db": 0.0,
-      "cps": 4.4,
-      "pause_before": 1.36
+      "cps": 4.2,
+      "pause_before": 1.24
     },
     {
       "id": 4,
-      "start": 55.0,
-      "end": 56.48,
-      "text": "都什么时候了,海皮",
-      "dur": 1.48,
-      "rms_db": -10.4,
+      "start": 54.92,
+      "end": 56.52,
+      "text": "都什么时候了 海皮",
+      "dur": 1.6,
+      "rms_db": -10.7,
       "peak_db": 0.0,
-      "cps": 6.1,
-      "pause_before": 0.66
+      "cps": 5.0,
+      "pause_before": 0.58
     }
   ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 30.0,
-      "gap_len": 30.0,
+      "gap_end": 38.06,
+      "gap_len": 38.06,
       "loudest_at": 27.8,
       "loudest_rms_db": -4.7
     },
     {
-      "gap_start": 30.8,
-      "gap_end": 49.64,
-      "gap_len": 18.84,
+      "gap_start": 39.02,
+      "gap_end": 45.22,
+      "gap_len": 6.2,
+      "loudest_at": 41.3,
+      "loudest_rms_db": -6.6
+    },
+    {
+      "gap_start": 45.7,
+      "gap_end": 50.06,
+      "gap_len": 4.36,
       "loudest_at": 50.45,
       "loudest_rms_db": -6.4
     },
     {
-      "gap_start": 51.62,
-      "gap_end": 52.98,
-      "gap_len": 1.36,
+      "gap_start": 51.66,
+      "gap_end": 52.9,
+      "gap_len": 1.24,
       "loudest_at": 53.25,
       "loudest_rms_db": -7.8
     },
     {
-      "gap_start": 56.48,
+      "gap_start": 56.52,
       "gap_end": 81.28,
-      "gap_len": 24.8,
+      "gap_len": 24.76,
       "loudest_at": 78.8,
       "loudest_rms_db": -3.8
     }

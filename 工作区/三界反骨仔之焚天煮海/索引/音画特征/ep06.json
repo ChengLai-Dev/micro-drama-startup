@@ -1578,14 +1578,197 @@
     -71.2,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 28.14,
+      "end": 29.3,
+      "text": "※ 此剧中有三个字,由于有些人认为此剧是有关于本地人的故事。",
+      "dur": 1.16,
+      "rms_db": -13.6,
+      "peak_db": -1.8,
+      "cps": 25.0,
+      "pause_before": 28.14
+    },
+    {
+      "id": 1,
+      "start": 30.0,
+      "end": 31.0,
+      "text": "你不應該見我",
+      "dur": 1.0,
+      "rms_db": -17.4,
+      "peak_db": -1.7,
+      "cps": 6.0,
+      "pause_before": 0.7
+    },
+    {
+      "id": 2,
+      "start": 38.54,
+      "end": 41.3,
+      "text": "換一個更強大的統治者",
+      "dur": 2.76,
+      "rms_db": -18.0,
+      "peak_db": -0.1,
+      "cps": 3.6,
+      "pause_before": 7.54
+    },
+    {
+      "id": 3,
+      "start": 41.3,
+      "end": 44.02,
+      "text": "對你們來說很難接受",
+      "dur": 2.72,
+      "rms_db": -19.3,
+      "peak_db": -1.5,
+      "cps": 3.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 4,
+      "start": 48.02,
+      "end": 51.36,
+      "text": "你們的神庭之中竟然有乞丐",
+      "dur": 3.34,
+      "rms_db": -19.4,
+      "peak_db": -2.1,
+      "cps": 3.6,
+      "pause_before": 4.0
+    },
+    {
+      "id": 5,
+      "start": 57.5,
+      "end": 58.66,
+      "text": "也就是",
+      "dur": 1.16,
+      "rms_db": -17.9,
+      "peak_db": -4.2,
+      "cps": 2.6,
+      "pause_before": 6.14
+    },
+    {
+      "id": 6,
+      "start": 59.34,
+      "end": 61.7,
+      "text": "需要農夫開墾",
+      "dur": 2.36,
+      "rms_db": -20.4,
+      "peak_db": -1.7,
+      "cps": 2.5,
+      "pause_before": 0.68
+    },
+    {
+      "id": 7,
+      "start": 61.7,
+      "end": 63.82,
+      "text": "詩人唱詩舞者集舞",
+      "dur": 2.12,
+      "rms_db": -20.5,
+      "peak_db": -4.7,
+      "cps": 3.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 8,
+      "start": 63.82,
+      "end": 65.84,
+      "text": "把一切獻給天神",
+      "dur": 2.02,
+      "rms_db": -21.0,
+      "peak_db": -3.4,
+      "cps": 3.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 9,
+      "start": 66.66,
+      "end": 68.66,
+      "text": "才能維持神界繁榮嗎",
+      "dur": 2.0,
+      "rms_db": -19.8,
+      "peak_db": -6.0,
+      "cps": 4.5,
+      "pause_before": 0.82
+    },
+    {
+      "id": 10,
+      "start": 69.48,
+      "end": 70.48,
+      "text": "是 殿下",
+      "dur": 1.0,
+      "rms_db": -18.6,
+      "peak_db": -1.0,
+      "cps": 3.0,
+      "pause_before": 0.82
+    },
+    {
+      "id": 11,
+      "start": 70.48,
+      "end": 71.66,
+      "text": "這兒從前都是這樣",
+      "dur": 1.18,
+      "rms_db": -17.6,
+      "peak_db": -2.9,
+      "cps": 6.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 12,
+      "start": 73.9,
+      "end": 75.82,
+      "text": "從來如此",
+      "dur": 1.92,
+      "rms_db": -18.8,
+      "peak_db": -4.7,
+      "cps": 2.1,
+      "pause_before": 2.24
+    },
+    {
+      "id": 13,
+      "start": 75.82,
+      "end": 77.66,
+      "text": "就對了嗎",
+      "dur": 1.84,
+      "rms_db": -20.6,
+      "peak_db": -4.2,
+      "cps": 2.2,
+      "pause_before": 0.0
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 78.62,
-      "gap_len": 78.62,
+      "gap_end": 28.14,
+      "gap_len": 28.14,
       "loudest_at": 26.25,
       "loudest_rms_db": -5.4
+    },
+    {
+      "gap_start": 31.0,
+      "gap_end": 38.54,
+      "gap_len": 7.54,
+      "loudest_at": 40.25,
+      "loudest_rms_db": -10.1
+    },
+    {
+      "gap_start": 44.02,
+      "gap_end": 48.02,
+      "gap_len": 4.0,
+      "loudest_at": 48.8,
+      "loudest_rms_db": -13.6
+    },
+    {
+      "gap_start": 51.36,
+      "gap_end": 57.5,
+      "gap_len": 6.14,
+      "loudest_at": 51.5,
+      "loudest_rms_db": -8.9
+    },
+    {
+      "gap_start": 71.66,
+      "gap_end": 73.9,
+      "gap_len": 2.24,
+      "loudest_at": 72.2,
+      "loudest_rms_db": -8.2
     }
   ]
 }

@@ -1,0 +1,690 @@
+{
+  "events": [
+    {
+      "oid": "O001",
+      "ep": 1,
+      "raw": "可爱就可爱",
+      "text": "杀就杀",
+      "src_start": 1240,
+      "src_end_excl": 1265,
+      "out_start": 160,
+      "out_end_excl": 185,
+      "t_start": 5.333,
+      "t_end": 6.167,
+      "interval_on": [
+        1240,
+        1288
+      ]
+    },
+    {
+      "oid": "O001",
+      "ep": 1,
+      "raw": "周大壮",
+      "text": "周大壮",
+      "src_start": 1265,
+      "src_end_excl": 1289,
+      "out_start": 185,
+      "out_end_excl": 209,
+      "t_start": 6.167,
+      "t_end": 6.967,
+      "interval_on": [
+        1240,
+        1288
+      ]
+    },
+    {
+      "oid": "O001",
+      "ep": 1,
+      "raw": "可爱我的是你",
+      "text": "杀我的是你",
+      "src_start": 1297,
+      "src_end_excl": 1322,
+      "out_start": 217,
+      "out_end_excl": 242,
+      "t_start": 7.233,
+      "t_end": 8.067,
+      "interval_on": [
+        1297,
+        1364
+      ]
+    },
+    {
+      "oid": "O001",
+      "ep": 1,
+      "raw": "可爱的也是你记着了",
+      "text": "杀你的也是你记着了",
+      "src_start": 1322,
+      "src_end_excl": 1365,
+      "out_start": 242,
+      "out_end_excl": 285,
+      "t_start": 8.067,
+      "t_end": 9.5,
+      "interval_on": [
+        1297,
+        1364
+      ]
+    },
+    {
+      "oid": "O002",
+      "ep": 2,
+      "raw": "32我兜里就32",
+      "text": "三十二我兜里就三十二",
+      "src_start": 1282,
+      "src_end_excl": 1354,
+      "out_start": 800,
+      "out_end_excl": 872,
+      "t_start": 26.667,
+      "t_end": 29.067,
+      "interval_on": [
+        1282,
+        1353
+      ]
+    },
+    {
+      "oid": "O003",
+      "ep": 3,
+      "raw": "不咬好人",
+      "text": "不咬好人",
+      "src_start": 1569,
+      "src_end_excl": 1608,
+      "out_start": 1166,
+      "out_end_excl": 1205,
+      "t_start": 38.867,
+      "t_end": 40.167,
+      "interval_on": [
+        1569,
+        1607
+      ]
+    },
+    {
+      "oid": "O003",
+      "ep": 3,
+      "raw": "坏人看情况",
+      "text": "坏人看情况",
+      "src_start": 1611,
+      "src_end_excl": 1662,
+      "out_start": 1208,
+      "out_end_excl": 1259,
+      "t_start": 40.267,
+      "t_end": 41.967,
+      "interval_on": [
+        1611,
+        1661
+      ]
+    },
+    {
+      "oid": "O004",
+      "ep": 3,
+      "raw": "公社通知",
+      "text": "公社通知",
+      "src_start": 1956,
+      "src_end_excl": 1986,
+      "out_start": 1347,
+      "out_end_excl": 1377,
+      "t_start": 44.9,
+      "t_end": 45.9,
+      "interval_on": [
+        1956,
+        2077
+      ]
+    },
+    {
+      "oid": "O004",
+      "ep": 3,
+      "raw": "全公社所有家犬",
+      "text": "全公社所有家犬",
+      "src_start": 1986,
+      "src_end_excl": 2031,
+      "out_start": 1377,
+      "out_end_excl": 1422,
+      "t_start": 45.9,
+      "t_end": 47.4,
+      "interval_on": [
+        1956,
+        2077
+      ]
+    },
+    {
+      "oid": "O004",
+      "ep": 3,
+      "raw": "3日内自行处理",
+      "text": "3日内自行处理",
+      "src_start": 2031,
+      "src_end_excl": 2078,
+      "out_start": 1422,
+      "out_end_excl": 1469,
+      "t_start": 47.4,
+      "t_end": 48.967,
+      "interval_on": [
+        1956,
+        2077
+      ]
+    },
+    {
+      "oid": "O004",
+      "ep": 3,
+      "raw": "逾期不处理的",
+      "text": "逾期不处理的",
+      "src_start": 2083,
+      "src_end_excl": 2110,
+      "out_start": 1474,
+      "out_end_excl": 1501,
+      "t_start": 49.133,
+      "t_end": 50.033,
+      "interval_on": [
+        2083,
+        2161
+      ]
+    },
+    {
+      "oid": "O004",
+      "ep": 3,
+      "raw": "由可爱统一可爱",
+      "text": "由打狗队统一捕杀",
+      "src_start": 2110,
+      "src_end_excl": 2162,
+      "out_start": 1501,
+      "out_end_excl": 1553,
+      "t_start": 50.033,
+      "t_end": 51.767,
+      "interval_on": [
+        2083,
+        2161
+      ]
+    },
+    {
+      "oid": "O005",
+      "ep": 4,
+      "raw": "哎不冤",
+      "text": "哎不冤",
+      "src_start": 389,
+      "src_end_excl": 425,
+      "out_start": 1649,
+      "out_end_excl": 1685,
+      "t_start": 54.967,
+      "t_end": 56.167,
+      "interval_on": [
+        389,
+        424
+      ]
+    },
+    {
+      "oid": "O005",
+      "ep": 4,
+      "raw": "赵德贵可爱是假",
+      "text": "赵德贵打狗是假",
+      "src_start": 430,
+      "src_end_excl": 473,
+      "out_start": 1690,
+      "out_end_excl": 1733,
+      "t_start": 56.333,
+      "t_end": 57.767,
+      "interval_on": [
+        430,
+        506
+      ]
+    },
+    {
+      "oid": "O005",
+      "ep": 4,
+      "raw": "要你狗场是真",
+      "text": "要你狗场是真",
+      "src_start": 473,
+      "src_end_excl": 507,
+      "out_start": 1733,
+      "out_end_excl": 1767,
+      "t_start": 57.767,
+      "t_end": 58.9,
+      "interval_on": [
+        430,
+        506
+      ]
+    },
+    {
+      "oid": "O006",
+      "ep": 4,
+      "raw": "狗场后面堆着干草",
+      "text": "狗场后面堆着干草",
+      "src_start": 1510,
+      "src_end_excl": 1561,
+      "out_start": 2128,
+      "out_end_excl": 2179,
+      "t_start": 70.933,
+      "t_end": 72.633,
+      "interval_on": [
+        1510,
+        1683
+      ]
+    },
+    {
+      "oid": "O006",
+      "ep": 4,
+      "raw": "你俩绕到后墙",
+      "text": "你俩绕到后墙",
+      "src_start": 1561,
+      "src_end_excl": 1598,
+      "out_start": 2179,
+      "out_end_excl": 2216,
+      "t_start": 72.633,
+      "t_end": 73.867,
+      "interval_on": [
+        1510,
+        1683
+      ]
+    },
+    {
+      "oid": "O006",
+      "ep": 4,
+      "raw": "把油浇上",
+      "text": "把油浇上",
+      "src_start": 1598,
+      "src_end_excl": 1625,
+      "out_start": 2216,
+      "out_end_excl": 2243,
+      "t_start": 73.867,
+      "t_end": 74.767,
+      "interval_on": [
+        1510,
+        1683
+      ]
+    },
+    {
+      "oid": "O006",
+      "ep": 4,
+      "raw": "火一点就走",
+      "text": "火一点就走",
+      "src_start": 1625,
+      "src_end_excl": 1654,
+      "out_start": 2243,
+      "out_end_excl": 2272,
+      "t_start": 74.767,
+      "t_end": 75.733,
+      "interval_on": [
+        1510,
+        1683
+      ]
+    },
+    {
+      "oid": "O006",
+      "ep": 4,
+      "raw": "别让人看见",
+      "text": "别让人看见",
+      "src_start": 1654,
+      "src_end_excl": 1684,
+      "out_start": 2272,
+      "out_end_excl": 2302,
+      "t_start": 75.733,
+      "t_end": 76.733,
+      "interval_on": [
+        1510,
+        1683
+      ]
+    },
+    {
+      "oid": "O007",
+      "ep": 5,
+      "raw": "宋金山赵德贵",
+      "text": "宋金山赵德贵",
+      "src_start": 759,
+      "src_end_excl": 793,
+      "out_start": 2463,
+      "out_end_excl": 2497,
+      "t_start": 82.1,
+      "t_end": 83.233,
+      "interval_on": [
+        759,
+        917
+      ]
+    },
+    {
+      "oid": "O007",
+      "ep": 5,
+      "raw": "你亲眼看见的",
+      "text": "你亲眼看见的",
+      "src_start": 793,
+      "src_end_excl": 824,
+      "out_start": 2497,
+      "out_end_excl": 2528,
+      "t_start": 83.233,
+      "t_end": 84.267,
+      "interval_on": [
+        759,
+        917
+      ]
+    },
+    {
+      "oid": "O007",
+      "ep": 5,
+      "raw": "但你看见的是我往山上跑",
+      "text": "但你看见的是我往山上跑",
+      "src_start": 824,
+      "src_end_excl": 877,
+      "out_start": 2528,
+      "out_end_excl": 2581,
+      "t_start": 84.267,
+      "t_end": 86.033,
+      "interval_on": [
+        759,
+        917
+      ]
+    },
+    {
+      "oid": "O007",
+      "ep": 5,
+      "raw": "没看见我绕回来",
+      "text": "没看见我绕回来",
+      "src_start": 877,
+      "src_end_excl": 918,
+      "out_start": 2581,
+      "out_end_excl": 2622,
+      "t_start": 86.033,
+      "t_end": 87.4,
+      "interval_on": [
+        759,
+        917
+      ]
+    },
+    {
+      "oid": "O008",
+      "ep": 6,
+      "raw": "你左脚没鞋",
+      "text": "你左脚没鞋",
+      "src_start": 1718,
+      "src_end_excl": 1759,
+      "out_start": 3312,
+      "out_end_excl": 3353,
+      "t_start": 110.4,
+      "t_end": 111.767,
+      "interval_on": [
+        1718,
+        1806
+      ]
+    },
+    {
+      "oid": "O008",
+      "ep": 6,
+      "raw": "这只右脚你的",
+      "text": "这只右脚你的",
+      "src_start": 1759,
+      "src_end_excl": 1807,
+      "out_start": 3353,
+      "out_end_excl": 3401,
+      "t_start": 111.767,
+      "t_end": 113.367,
+      "interval_on": [
+        1718,
+        1806
+      ]
+    },
+    {
+      "oid": "O008",
+      "ep": 6,
+      "raw": "赵主任这鞋好像真是你的",
+      "text": "赵主任这鞋好像真是你的",
+      "src_start": 1823,
+      "src_end_excl": 1891,
+      "out_start": 3417,
+      "out_end_excl": 3485,
+      "t_start": 113.9,
+      "t_end": 116.167,
+      "interval_on": [
+        1823,
+        1890
+      ]
+    },
+    {
+      "oid": "O008",
+      "ep": 6,
+      "raw": "闭嘴",
+      "text": "闭嘴",
+      "src_start": 1894,
+      "src_end_excl": 1908,
+      "out_start": 3488,
+      "out_end_excl": 3502,
+      "t_start": 116.267,
+      "t_end": 116.733,
+      "interval_on": [
+        1894,
+        1907
+      ]
+    },
+    {
+      "oid": "O009",
+      "ep": 7,
+      "raw": "跑啊你再跑",
+      "text": "跑啊你再跑",
+      "src_start": 1399,
+      "src_end_excl": 1452,
+      "out_start": 3905,
+      "out_end_excl": 3958,
+      "t_start": 130.167,
+      "t_end": 131.933,
+      "interval_on": [
+        1399,
+        1451
+      ]
+    },
+    {
+      "oid": "O010",
+      "ep": 7,
+      "raw": "昨晚来狗场可爱",
+      "text": "昨晚来狗场放火",
+      "src_start": 1740,
+      "src_end_excl": 1776,
+      "out_start": 4047,
+      "out_end_excl": 4083,
+      "t_start": 134.9,
+      "t_end": 136.1,
+      "interval_on": [
+        1711,
+        1850
+      ]
+    },
+    {
+      "oid": "O010",
+      "ep": 7,
+      "raw": "的人是你指使的",
+      "text": "的人是你指使的",
+      "src_start": 1776,
+      "src_end_excl": 1820,
+      "out_start": 4083,
+      "out_end_excl": 4127,
+      "t_start": 136.1,
+      "t_end": 137.567,
+      "interval_on": [
+        1711,
+        1850
+      ]
+    },
+    {
+      "oid": "O010",
+      "ep": 7,
+      "raw": "你还要我说什么",
+      "text": "你还要我说什么",
+      "src_start": 1820,
+      "src_end_excl": 1851,
+      "out_start": 4127,
+      "out_end_excl": 4158,
+      "t_start": 137.567,
+      "t_end": 138.6,
+      "interval_on": [
+        1711,
+        1850
+      ]
+    },
+    {
+      "oid": "O010",
+      "ep": 7,
+      "raw": "V|啊",
+      "text": "啊？",
+      "src_start": 1856,
+      "src_end_excl": 1874,
+      "out_start": 4163,
+      "out_end_excl": 4181,
+      "t_start": 138.767,
+      "t_end": 139.367,
+      "interval_on": [
+        1856,
+        1913
+      ]
+    },
+    {
+      "oid": "O010",
+      "ep": 7,
+      "raw": "你你没证据你没证据",
+      "text": "你你没证据",
+      "src_start": 1874,
+      "src_end_excl": 1914,
+      "out_start": 4181,
+      "out_end_excl": 4221,
+      "t_start": 139.367,
+      "t_end": 140.7,
+      "interval_on": [
+        1856,
+        1913
+      ]
+    },
+    {
+      "oid": "O011",
+      "ep": 8,
+      "raw": "你昨晚光着一只脚回家的",
+      "text": "你昨晚光着一只脚回家的",
+      "src_start": 625,
+      "src_end_excl": 685,
+      "out_start": 4369,
+      "out_end_excl": 4429,
+      "t_start": 145.633,
+      "t_end": 147.633,
+      "interval_on": [
+        598,
+        799
+      ]
+    },
+    {
+      "oid": "O011",
+      "ep": 8,
+      "raw": "村东头卖豆腐的老陈看见了",
+      "text": "村东头卖豆腐的老陈看见了",
+      "src_start": 685,
+      "src_end_excl": 750,
+      "out_start": 4429,
+      "out_end_excl": 4494,
+      "t_start": 147.633,
+      "t_end": 149.8,
+      "interval_on": [
+        598,
+        799
+      ]
+    },
+    {
+      "oid": "O011",
+      "ep": 8,
+      "raw": "你要不要我去把他叫来",
+      "text": "你要不要我去把他叫来",
+      "src_start": 750,
+      "src_end_excl": 800,
+      "out_start": 4494,
+      "out_end_excl": 4544,
+      "t_start": 149.8,
+      "t_end": 151.467,
+      "interval_on": [
+        598,
+        799
+      ]
+    },
+    {
+      "oid": "O012",
+      "ep": 8,
+      "raw": "明天晚上你俩去",
+      "text": "明天晚上你俩去",
+      "src_start": 1951,
+      "src_end_excl": 1992,
+      "out_start": 4846,
+      "out_end_excl": 4887,
+      "t_start": 161.533,
+      "t_end": 162.9,
+      "interval_on": [
+        1951,
+        2079
+      ]
+    },
+    {
+      "oid": "O012",
+      "ep": 8,
+      "raw": "狗场后面把肉扔进去它吃了",
+      "text": "狗场后面把肉扔进去它吃了",
+      "src_start": 1992,
+      "src_end_excl": 2080,
+      "out_start": 4887,
+      "out_end_excl": 4975,
+      "t_start": 162.9,
+      "t_end": 165.833,
+      "interval_on": [
+        1951,
+        2079
+      ]
+    },
+    {
+      "oid": "O012",
+      "ep": 8,
+      "raw": "天亮就是一条可爱狗",
+      "text": "天亮就是一条死狗",
+      "src_start": 2084,
+      "src_end_excl": 2122,
+      "out_start": 4979,
+      "out_end_excl": 5017,
+      "t_start": 165.967,
+      "t_end": 167.233,
+      "interval_on": [
+        2084,
+        2121
+      ]
+    }
+  ],
+  "count": 40,
+  "fix_map": {
+    "可爱就可爱": "杀就杀",
+    "周大壮": "周大壮",
+    "可爱我的是你": "杀我的是你",
+    "可爱的也是你记着了": "杀你的也是你记着了",
+    "32我兜里就32": "三十二我兜里就三十二",
+    "不咬好人": "不咬好人",
+    "坏人看情况": "坏人看情况",
+    "公社通知": "公社通知",
+    "全公社所有家犬": "全公社所有家犬",
+    "3日内自行处理": "3日内自行处理",
+    "逾期不处理的": "逾期不处理的",
+    "由可爱统一可爱": "由打狗队统一捕杀",
+    "哎不冤": "哎不冤",
+    "赵德贵可爱是假": "赵德贵打狗是假",
+    "要你狗场是真": "要你狗场是真",
+    "狗场后面堆着干草": "狗场后面堆着干草",
+    "你俩绕到后墙": "你俩绕到后墙",
+    "把油浇上": "把油浇上",
+    "火一点就走": "火一点就走",
+    "别让人看见": "别让人看见",
+    "宋金山赵德贵": "宋金山赵德贵",
+    "你亲眼看见的": "你亲眼看见的",
+    "但你看见的是我往山上跑": "但你看见的是我往山上跑",
+    "没看见我绕回来": "没看见我绕回来",
+    "你左脚没鞋": "你左脚没鞋",
+    "这只右脚你的": "这只右脚你的",
+    "赵主任这鞋好像真是你的": "赵主任这鞋好像真是你的",
+    "闭嘴": "闭嘴",
+    "跑啊你再跑": "跑啊你再跑",
+    "昨晚来狗场可爱": "昨晚来狗场放火",
+    "的人是你指使的": "的人是你指使的",
+    "你还要我说什么": "你还要我说什么",
+    "V|啊": "啊？",
+    "啊": "啊？",
+    "你你没证据你没证据": "你你没证据",
+    "我还没说完": "我还没说完",
+    "你昨晚光着一只脚回家的": "你昨晚光着一只脚回家的",
+    "村东头卖豆腐的老陈看见了": "村东头卖豆腐的老陈看见了",
+    "你要不要我去把他叫来": "你要不要我去把他叫来",
+    "明天晚上你俩去": "明天晚上你俩去",
+    "狗场后面把肉扔进去它吃了": "狗场后面把肉扔进去它吃了",
+    "天亮就是一条可爱狗": "天亮就是一条死狗",
+    "关你什么事": "关你什么事"
+  }
+}

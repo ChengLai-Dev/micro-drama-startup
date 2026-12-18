@@ -1753,14 +1753,142 @@
     -82.3,
     -94.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 34.54,
+      "end": 37.12,
+      "text": "千万看 dull 歌谣,但最重要是歌语。",
+      "dur": 2.58,
+      "rms_db": -18.1,
+      "peak_db": -0.8,
+      "cps": 7.0,
+      "pause_before": 34.54
+    },
+    {
+      "id": 1,
+      "start": 38.5,
+      "end": 40.66,
+      "text": "千万看 dull 歌谣,果��乐。",
+      "dur": 2.16,
+      "rms_db": -18.9,
+      "peak_db": -0.6,
+      "cps": 6.9,
+      "pause_before": 1.38
+    },
+    {
+      "id": 2,
+      "start": 40.66,
+      "end": 40.74,
+      "text": "千万看到 횃、好吗?",
+      "dur": 0.08,
+      "rms_db": -27.1,
+      "peak_db": -17.3,
+      "cps": 112.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 3,
+      "start": 40.74,
+      "end": 45.64,
+      "text": "千万看ğrl应 客到了一 kızım。",
+      "dur": 4.9,
+      "rms_db": -22.2,
+      "peak_db": -4.7,
+      "cps": 3.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 4,
+      "start": 45.64,
+      "end": 47.06,
+      "text": "千万看 esque instinct",
+      "dur": 1.42,
+      "rms_db": -26.7,
+      "peak_db": -14.1,
+      "cps": 11.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 5,
+      "start": 47.06,
+      "end": 47.46,
+      "text": "muscular",
+      "dur": 0.4,
+      "rms_db": -27.1,
+      "peak_db": -15.7,
+      "cps": 20.0,
+      "pause_before": 0.0
+    },
+    {
+      "id": 6,
+      "start": 58.48,
+      "end": 59.34,
+      "text": "אל的",
+      "dur": 0.86,
+      "rms_db": -21.5,
+      "peak_db": -11.1,
+      "cps": 3.5,
+      "pause_before": 11.02
+    },
+    {
+      "id": 7,
+      "start": 59.34,
+      "end": 59.98,
+      "text": "V mirrors",
+      "dur": 0.64,
+      "rms_db": -22.7,
+      "peak_db": -11.2,
+      "cps": 12.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 8,
+      "start": 64.14,
+      "end": 72.24,
+      "text": "请跪下受封",
+      "dur": 8.1,
+      "rms_db": -17.8,
+      "peak_db": -0.7,
+      "cps": 0.6,
+      "pause_before": 4.16
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 87.35,
-      "gap_len": 87.35,
+      "gap_end": 34.54,
+      "gap_len": 34.54,
+      "loudest_at": 15.15,
+      "loudest_rms_db": -9.4
+    },
+    {
+      "gap_start": 37.12,
+      "gap_end": 38.5,
+      "gap_len": 1.38,
+      "loudest_at": 38.5,
+      "loudest_rms_db": -13.0
+    },
+    {
+      "gap_start": 47.46,
+      "gap_end": 58.48,
+      "gap_len": 11.02,
+      "loudest_at": 56.05,
+      "loudest_rms_db": -9.1
+    },
+    {
+      "gap_start": 59.98,
+      "gap_end": 64.14,
+      "gap_len": 4.16,
       "loudest_at": 64.0,
       "loudest_rms_db": -8.4
+    },
+    {
+      "gap_start": 72.24,
+      "gap_end": 87.35,
+      "gap_len": 15.11,
+      "loudest_at": 74.5,
+      "loudest_rms_db": -8.6
     }
   ]
 }

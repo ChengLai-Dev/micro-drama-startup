@@ -9,94 +9,84 @@
   "segments": [
     {
       "id": 0,
-      "start": 30.0,
-      "end": 30.8,
-      "text": "准备准备!",
-      "avg_logprob": -1.319,
+      "start": 38.06,
+      "end": 39.02,
+      "text": "狗外人",
+      "avg_logprob": -1.529,
       "no_speech_prob": 0.003,
       "words": [
         {
-          "start": 30.0,
-          "end": 30.0,
-          "word": "准"
+          "start": 38.06,
+          "end": 38.54,
+          "word": "狗"
         },
         {
-          "start": 30.0,
-          "end": 30.0,
-          "word": "备"
+          "start": 38.54,
+          "end": 39.02,
+          "word": "外"
         },
         {
-          "start": 30.0,
-          "end": 30.0,
-          "word": "准"
-        },
-        {
-          "start": 30.0,
-          "end": 30.8,
-          "word": "备!"
+          "start": 39.02,
+          "end": 39.02,
+          "word": "人"
         }
       ]
     },
     {
       "id": 1,
-      "start": 49.64,
-      "end": 50.44,
-      "text": "没事儿",
-      "avg_logprob": -1.319,
+      "start": 45.22,
+      "end": 45.7,
+      "text": "没事",
+      "avg_logprob": -1.529,
       "no_speech_prob": 0.003,
       "words": [
         {
-          "start": 49.64,
-          "end": 50.04,
+          "start": 45.22,
+          "end": 45.7,
           "word": "没事"
-        },
-        {
-          "start": 50.04,
-          "end": 50.44,
-          "word": "儿"
         }
       ]
     },
     {
       "id": 2,
-      "start": 50.44,
-      "end": 51.62,
-      "text": "枪法不错",
-      "avg_logprob": -1.319,
+      "start": 50.06,
+      "end": 51.66,
+      "text": "强法不错",
+      "avg_logprob": -1.529,
       "no_speech_prob": 0.003,
       "words": [
         {
-          "start": 50.44,
-          "end": 50.56,
-          "word": "枪"
+          "start": 50.06,
+          "end": 50.54,
+          "word": "强"
         },
         {
-          "start": 50.56,
-          "end": 50.66,
+          "start": 50.54,
+          "end": 50.68,
           "word": "法"
         },
         {
-          "start": 50.66,
+          "start": 50.68,
           "end": 50.94,
           "word": "不"
         },
         {
           "start": 50.94,
-          "end": 51.62,
+          "end": 51.66,
           "word": "错"
         }
       ]
     },
     {
       "id": 3,
-      "start": 52.98,
+      "start": 52.9,
       "end": 54.34,
       "text": "陆夫人教得好",
-      "avg_logprob": -1.319,
+      "avg_logprob": -1.529,
       "no_speech_prob": 0.003,
       "words": [
         {
-          "start": 52.98,
+          "start": 52.9,
           "end": 53.38,
           "word": "陆"
         },
@@ -129,40 +119,40 @@
     },
     {
       "id": 4,
-      "start": 55.0,
-      "end": 56.48,
-      "text": "都什么时候了,海皮",
-      "avg_logprob": -1.319,
+      "start": 54.92,
+      "end": 56.52,
+      "text": "都什么时候了 海皮",
+      "avg_logprob": -1.529,
       "no_speech_prob": 0.003,
       "words": [
         {
-          "start": 55.0,
+          "start": 54.92,
           "end": 55.4,
           "word": "都"
         },
         {
           "start": 55.4,
-          "end": 55.6,
+          "end": 55.62,
           "word": "什么"
         },
         {
-          "start": 55.6,
+          "start": 55.62,
           "end": 55.9,
           "word": "时候"
         },
         {
           "start": 55.9,
           "end": 56.02,
-          "word": "了,"
+          "word": "了"
         },
         {
-          "start": 56.1,
-          "end": 56.32,
-          "word": "海"
+          "start": 56.12,
+          "end": 56.28,
+          "word": " 海"
         },
         {
-          "start": 56.32,
-          "end": 56.48,
+          "start": 56.28,
+          "end": 56.52,
           "word": "皮"
         }
       ]

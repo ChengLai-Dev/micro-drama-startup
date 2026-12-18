@@ -1,0 +1,356 @@
+{
+  "target": "成片\\发布版_V5.mp4",
+  "time": "2026-12-18 05:31:30",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "1_规格帧账(单轨成品)": {
+      "passed": true,
+      "details": {
+        "streams": 2,
+        "v": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": "3813",
+          "duration": "158.875000"
+        },
+        "a": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "196437"
+        },
+        "container_dur": "158.875000"
+      }
+    },
+    "2_ASS单轨文本覆盖与宽度(无空格)": {
+      "passed": true,
+      "details": {
+        "events": 101,
+        "n_events": 62,
+        "o_events": 39,
+        "max_width": 946.0,
+        "over_width": 0,
+        "space_events": 0,
+        "N_coverage_bad": [],
+        "O_coverage_bad": [],
+        "unowned": []
+      }
+    },
+    "3_去原字幕母带残留": {
+      "passed": true,
+      "details": {
+        "clean_frames": 3813,
+        "frames_with_subtitle_mask_in_clean": 0,
+        "examples": []
+      }
+    },
+    "4_BGM铺乐与开停规则": {
+      "passed": true,
+      "details": {
+        "bgm_source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+        "bgm_start_offset_s": 12.0,
+        "gain_db": -14.23,
+        "bgm_active_rms_dbfs_after_gain": -27.98,
+        "target_rms_dbfs": -28.0,
+        "stop_o_ids": [],
+        "stop_qualification": {
+          "stop_o_ids": [],
+          "note": "本版未对任何 O 段判定为“高潮且原片自带 BGM”双条件齐备，按规则全片 BGM 保持开启（O 段为原片全电平，BGM 仍在）"
+        },
+        "o_stem_checks": [
+          {
+            "id": "O001",
+            "out_s": [
+              31.54,
+              44.92
+            ],
+            "bgm_rms_dbfs": -32.29,
+            "bgm_on": true
+          },
+          {
+            "id": "O002",
+            "out_s": [
+              64.0,
+              71.12
+            ],
+            "bgm_rms_dbfs": -26.48,
+            "bgm_on": true
+          },
+          {
+            "id": "O003",
+            "out_s": [
+              81.38,
+              92.04
+            ],
+            "bgm_rms_dbfs": -25.6,
+            "bgm_on": true
+          },
+          {
+            "id": "O004",
+            "out_s": [
+              94.5,
+              99.33
+            ],
+            "bgm_rms_dbfs": -26.6,
+            "bgm_on": true
+          },
+          {
+            "id": "O005",
+            "out_s": [
+              103.58,
+              107.54
+            ],
+            "bgm_rms_dbfs": -26.48,
+            "bgm_on": true
+          },
+          {
+            "id": "O006",
+            "out_s": [
+              114.25,
+              127.67
+            ],
+            "bgm_rms_dbfs": -30.82,
+            "bgm_on": true
+          },
+          {
+            "id": "O007",
+            "out_s": [
+              132.21,
+              134.71
+            ],
+            "bgm_rms_dbfs": -27.15,
+            "bgm_on": true
+          },
+          {
+            "id": "O008",
+            "out_s": [
+              136.92,
+              148.88
+            ],
+            "bgm_rms_dbfs": -26.51,
+            "bgm_on": true
+          },
+          {
+            "id": "O009",
+            "out_s": [
+              157.12,
+              158.88
+            ],
+            "bgm_rms_dbfs": -28.3,
+            "bgm_on": true
+          }
+        ],
+        "stem_samples": 7626000,
+        "expected_samples": 7626000,
+        "clip_count": 0
+      }
+    },
+    "5_N段原片静音窗": {
+      "passed": true,
+      "details": {
+        "worst_gap_50ms_db": -100.0,
+        "bad": []
+      }
+    },
+    "6_发布版响度差≤12dB": {
+      "passed": true,
+      "details": {
+        "N_median_active_dbfs": -21.2,
+        "O_median_dbfs": -12.95,
+        "diff_db": 8.25,
+        "N_min_max": [
+          -23.36,
+          -19.12
+        ],
+        "O_min_max": [
+          -17.09,
+          -10.77
+        ]
+      }
+    },
+    "7_O段台词转写完整(成片含BGM)": {
+      "passed": true,
+      "details": {
+        "fail_count": 0,
+        "failed": [],
+        "rows": [
+          {
+            "id": "O001",
+            "ratio": 0.934,
+            "first_last_ok": true,
+            "hyp": "这一天这件事先瞒下来不能让贝贝知道贝贝从小最怕饿要是让她知道会承受不住的我平时吃的少把我那份银丝来让给贝贝不行药生也该从我这个当大哥的开始",
+            "expected": "一天 这件事先瞒下来 不能让贝贝知道 贝贝从小最怕饿 要是让她知道 会承受不住的 我平时吃的少 把我那份匀出来 让给贝贝 不行 要省也该从 我这个当大哥的开始",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O002",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "楚董事长想要粮很简单让你的宝贝女儿楚曼妮陪老子玩几天",
+            "expected": "楚董事长 想要粮很简单 让你的宝贝女儿 楚曼妮陪老子玩几天",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "ratio": 0.979,
+            "first_last_ok": true,
+            "hyp": "好啊初董事长想当英雄可以现在立刻给老子跪下当着所有人的面跟我说爸爸我错了我就考虑考虑放了你们你",
+            "expected": "好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们 你",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O004",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "好我跪爸 你不能跪",
+            "expected": "好 我跪 爸你不能跪",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "ratio": 0.9,
+            "first_last_ok": true,
+            "hyp": "李耀佐 我看你是垃圾吃多了连脑子都被淹坏了",
+            "expected": "李耀祖 我看你是垃圾吃多了 连脑子都被腌坏了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "ratio": 0.881,
+            "first_last_ok": true,
+            "hyp": "别以为我不知道你楚家的存量最多只能撑四天爸我那一万吨五肠大米五十个海岛的大白菜还有八十个冷酷的黑猪肉还不够咱家吃一辈子",
+            "expected": "别以为我不知道 你楚家的存量最多只能撑4天 爸我那一万吨五常大米 50个海岛的大白菜 还有80个冷库的黑猪肉 还不够咱家吃一辈子",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "谁说我家只有一个仓库啊",
+            "expected": "谁说我家只有一个仓库啊",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "好啊",
+            "expected": "好啊",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O009",
+            "ratio": 0.667,
+            "first_last_ok": false,
+            "hyp": "這不可能",
+            "expected": "这这不可能",
+            "passed": true,
+            "judgement": "direct"
+          }
+        ]
+      }
+    },
+    "8_水印叠加旁证": {
+      "passed": true,
+      "details": {
+        "watermark_report": "中间产物\\发布版_水印报告_V5.json",
+        "report": {
+          "input": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_无字幕_成品_V5.mp4",
+          "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\发布版_V5.mp4",
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "fps_value": 24.0,
+          "text": "晚晚推剧",
+          "opacity": 0.2,
+          "scale": 0.4,
+          "path_mode": "edge",
+          "step_px_per_frame": 1,
+          "phase_frames": 0,
+          "encoder": "nvenc",
+          "watermark_png": {
+            "path": "D:\\Code\\opencode-workspace\\短剧创业\\水印\\晚晚推剧_水印透明图.png",
+            "w": 162,
+            "h": 38,
+            "layout": "middle",
+            "font_size": 26,
+            "avatar_d": 38,
+            "stroke": 2
+          },
+          "trajectory": {
+            "mode": "edge",
+            "xmin": 27,
+            "xmax": 891,
+            "ymin": 48,
+            "ymax": 1834,
+            "l1": 864,
+            "l2": 1786,
+            "perimeter_frames": 5300,
+            "loop_s": 220.83,
+            "x_expr": "if(lt(mod((n+0)*1,5300),864),27+mod((n+0)*1,5300),if(lt(mod((n+0)*1,5300),2650),891,if(lt(mod((n+0)*1,5300),3514),891-(mod((n+0)*1,5300)-2650),27)))",
+            "y_expr": "if(lt(mod((n+0)*1,5300),864),48,if(lt(mod((n+0)*1,5300),2650),48+(mod((n+0)*1,5300)-864),if(lt(mod((n+0)*1,5300),3514),1834,1834-(mod((n+0)*1,5300)-3514))))"
+          },
+          "ffmpeg_cmd": [
+            "ffmpeg",
+            "-y",
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-hwaccel",
+            "cuda",
+            "-i",
+            "中间产物\\发布版_无字幕_成品_V5.mp4",
+            "-loop",
+            "1",
+            "-framerate",
+            "24/1",
+            "-i",
+            "D:\\Code\\opencode-workspace\\短剧创业\\水印\\晚晚推剧_水印透明图.png",
+            "-filter_complex",
+            "[0:v]format=yuv444p[b];[1:v]format=rgba[wm];[b][wm]overlay=format=yuv444:x='if(lt(mod((n+0)*1,5300),864),27+mod((n+0)*1,5300),if(lt(mod((n+0)*1,5300),2650),891,if(lt(mod((n+0)*1,5300),3514),891-(mod((n+0)*1,5300)-2650),27)))':y='if(lt(mod((n+0)*1,5300),864),48,if(lt(mod((n+0)*1,5300),2650),48+(mod((n+0)*1,5300)-864),if(lt(mod((n+0)*1,5300),3514),1834,1834-(mod((n+0)*1,5300)-3514))))':shortest=1,format=yuv420p[v]",
+            "-map",
+            "[v]",
+            "-map",
+            "0:a?",
+            "-c:a",
+            "copy",
+            "-c:v",
+            "h264_nvenc",
+            "-preset",
+            "p4",
+            "-cq",
+            "23",
+            "-rc",
+            "vbr",
+            "-b:v",
+            "0",
+            "-pix_fmt",
+            "yuv420p",
+            "-movflags",
+            "+faststart",
+            "成片\\发布版_V5.mp4"
+          ],
+          "status": "OK",
+          "out_size": [
+            1080,
+            1920
+          ],
+          "out_fps": "24/1"
+        }
+      }
+    }
+  }
+}

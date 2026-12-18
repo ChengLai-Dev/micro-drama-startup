@@ -1,24 +1,24 @@
 {
-  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\全家怕我磕碰，对手怕我出山\\成片\\审核片_V2.mp4",
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\全家怕我磕碰，对手怕我出山\\成片\\审核片_V1.mp4",
   "encoder": "nvenc",
   "video": {
     "codec": "h264",
     "w": 1080,
     "h": 1920,
     "fps": "25/1",
-    "nb_frames": 4473,
-    "duration": "178.920000"
+    "nb_frames": 4293,
+    "duration": "171.720000"
   },
   "audio": {
     "codec": "aac",
     "sample_rate": "48000",
     "channels": 2,
-    "bitrate": "182210"
+    "bitrate": "189330"
   },
-  "container_duration": 178.92,
-  "expected_frames": 4473,
+  "container_duration": 171.72,
+  "expected_frames": 4293,
   "frames_match": true,
   "duration_diff_s": 0.0,
   "audible": true,
-  "ass_events": 108
+  "ass_events": 69
 }

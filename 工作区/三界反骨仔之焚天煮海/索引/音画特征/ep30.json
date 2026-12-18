@@ -2425,14 +2425,164 @@
     -59.8,
     -56.8
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.74,
+      "end": 5.46,
+      "text": "昔日,我与大圣斗法时,曾使搬山之法。",
+      "dur": 3.72,
+      "rms_db": -17.7,
+      "peak_db": -2.0,
+      "cps": 4.8,
+      "pause_before": 1.74
+    },
+    {
+      "id": 1,
+      "start": 5.84,
+      "end": 8.52,
+      "text": "搬来三山,将大圣牢牢镇在三山下。",
+      "dur": 2.68,
+      "rms_db": -17.6,
+      "peak_db": -2.9,
+      "cps": 6.0,
+      "pause_before": 0.38
+    },
+    {
+      "id": 2,
+      "start": 9.0,
+      "end": 14.96,
+      "text": "天尊有令,如营周国主不愿归顺,便搬来一山,使国主面壁思过。",
+      "dur": 5.96,
+      "rms_db": -18.1,
+      "peak_db": -2.7,
+      "cps": 4.9,
+      "pause_before": 0.48
+    },
+    {
+      "id": 3,
+      "start": 23.5,
+      "end": 23.9,
+      "text": "不妙。",
+      "dur": 0.4,
+      "rms_db": -14.5,
+      "peak_db": -1.6,
+      "cps": 7.5,
+      "pause_before": 8.54
+    },
+    {
+      "id": 4,
+      "start": 33.76,
+      "end": 36.56,
+      "text": "不妙。",
+      "dur": 2.8,
+      "rms_db": -17.5,
+      "peak_db": -0.6,
+      "cps": 1.1,
+      "pause_before": 9.86
+    },
+    {
+      "id": 5,
+      "start": 70.74,
+      "end": 73.12,
+      "text": "天尊有令。",
+      "dur": 2.38,
+      "rms_db": -16.8,
+      "peak_db": -1.5,
+      "cps": 2.1,
+      "pause_before": 34.18
+    },
+    {
+      "id": 6,
+      "start": 74.24,
+      "end": 78.1,
+      "text": "此山尔等无法绕行,亦不可存垮。",
+      "dur": 3.86,
+      "rms_db": -17.4,
+      "peak_db": -2.7,
+      "cps": 3.9,
+      "pause_before": 1.12
+    },
+    {
+      "id": 7,
+      "start": 79.06,
+      "end": 85.0,
+      "text": "如不受降,则要他们无家可归。",
+      "dur": 5.94,
+      "rms_db": -17.2,
+      "peak_db": -0.2,
+      "cps": 2.4,
+      "pause_before": 0.96
+    },
+    {
+      "id": 8,
+      "start": 90.62,
+      "end": 97.08,
+      "text": "天尊有令,如不受降,则要他们无家可归。",
+      "dur": 6.46,
+      "rms_db": -16.1,
+      "peak_db": -0.9,
+      "cps": 2.9,
+      "pause_before": 5.62
+    },
+    {
+      "id": 9,
+      "start": 97.98,
+      "end": 119.96,
+      "text": "此山尔等无法绕行,亦不可存垮。",
+      "dur": 21.98,
+      "rms_db": -22.3,
+      "peak_db": -1.1,
+      "cps": 0.7,
+      "pause_before": 0.9
+    },
+    {
+      "id": 10,
+      "start": 120.0,
+      "end": 120.7,
+      "text": "此山尔等无法绕行,亦不可存垮。",
+      "dur": 0.7,
+      "rms_db": -47.9,
+      "peak_db": -34.3,
+      "cps": 21.4,
+      "pause_before": 0.04
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 120.98,
-      "gap_len": 120.98,
+      "gap_end": 1.74,
+      "gap_len": 1.74,
+      "loudest_at": 2.0,
+      "loudest_rms_db": -11.3
+    },
+    {
+      "gap_start": 14.96,
+      "gap_end": 23.5,
+      "gap_len": 8.54,
+      "loudest_at": 19.9,
+      "loudest_rms_db": -11.0
+    },
+    {
+      "gap_start": 23.9,
+      "gap_end": 33.76,
+      "gap_len": 9.86,
+      "loudest_at": 31.1,
+      "loudest_rms_db": -12.1
+    },
+    {
+      "gap_start": 36.56,
+      "gap_end": 70.74,
+      "gap_len": 34.18,
       "loudest_at": 37.7,
       "loudest_rms_db": -6.6
+    },
+    {
+      "gap_start": 85.0,
+      "gap_end": 90.62,
+      "gap_len": 5.62,
+      "loudest_at": 94.3,
+      "loudest_rms_db": -8.8
     }
   ]
 }

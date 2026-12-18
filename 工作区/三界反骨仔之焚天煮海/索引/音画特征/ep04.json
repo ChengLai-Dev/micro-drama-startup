@@ -2038,14 +2038,251 @@
     -63.7,
     -70.9
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 1.54,
+      "end": 8.38,
+      "text": "既已肃清残敌,稍后请返回天宫,我会挑选一支援军来替换你们。",
+      "dur": 6.84,
+      "rms_db": -13.9,
+      "peak_db": -0.5,
+      "cps": 4.2,
+      "pause_before": 1.54
+    },
+    {
+      "id": 1,
+      "start": 9.0,
+      "end": 12.94,
+      "text": "呵呵,这边轻松得很,倒也不必频繁调动兵马。",
+      "dur": 3.94,
+      "rms_db": -16.0,
+      "peak_db": -0.5,
+      "cps": 5.3,
+      "pause_before": 0.62
+    },
+    {
+      "id": 2,
+      "start": 13.14,
+      "end": 18.32,
+      "text": "三界已不是一盘散沙,眼下兵力充沛,不用令其援助。",
+      "dur": 5.18,
+      "rms_db": -17.6,
+      "peak_db": -0.1,
+      "cps": 4.6,
+      "pause_before": 0.2
+    },
+    {
+      "id": 3,
+      "start": 21.3,
+      "end": 24.68,
+      "text": "御帝退位之后,你已是新晋御帝。",
+      "dur": 3.38,
+      "rms_db": -17.1,
+      "peak_db": -0.5,
+      "cps": 4.4,
+      "pause_before": 2.98
+    },
+    {
+      "id": 4,
+      "start": 25.0,
+      "end": 31.6,
+      "text": "老君准许我传你金刚裸考学,方便你行使天尊之权,调配三界兵力。",
+      "dur": 6.6,
+      "rms_db": -17.7,
+      "peak_db": -0.2,
+      "cps": 4.5,
+      "pause_before": 0.32
+    },
+    {
+      "id": 5,
+      "start": 32.24,
+      "end": 35.36,
+      "text": "但你还有伤患在身,决不能频繁使用。",
+      "dur": 3.12,
+      "rms_db": -19.0,
+      "peak_db": -0.3,
+      "cps": 5.4,
+      "pause_before": 0.64
+    },
+    {
+      "id": 6,
+      "start": 36.2,
+      "end": 38.62,
+      "text": "放心,我明白。",
+      "dur": 2.42,
+      "rms_db": -16.1,
+      "peak_db": -0.5,
+      "cps": 2.9,
+      "pause_before": 0.84
+    },
+    {
+      "id": 7,
+      "start": 43.88,
+      "end": 47.82,
+      "text": "天尊且慢,请天尊乘此一驾。",
+      "dur": 3.94,
+      "rms_db": -16.4,
+      "peak_db": -1.1,
+      "cps": 3.3,
+      "pause_before": 5.26
+    },
+    {
+      "id": 8,
+      "start": 48.84,
+      "end": 49.32,
+      "text": "啊?",
+      "dur": 0.48,
+      "rms_db": -19.0,
+      "peak_db": -4.0,
+      "cps": 4.2,
+      "pause_before": 1.02
+    },
+    {
+      "id": 9,
+      "start": 55.48,
+      "end": 60.02,
+      "text": "这就是一界的神庭,看上去这么破败。",
+      "dur": 4.54,
+      "rms_db": -16.8,
+      "peak_db": -0.7,
+      "cps": 3.7,
+      "pause_before": 6.16
+    },
+    {
+      "id": 10,
+      "start": 61.24,
+      "end": 64.8,
+      "text": "因为刚在这里斗过法吧,所以看上去破败。",
+      "dur": 3.56,
+      "rms_db": -15.8,
+      "peak_db": -1.0,
+      "cps": 5.3,
+      "pause_before": 1.22
+    },
+    {
+      "id": 11,
+      "start": 65.94,
+      "end": 71.24,
+      "text": "并非如此,因为营州传说中,人、神、妖混虚。",
+      "dur": 5.3,
+      "rms_db": -15.1,
+      "peak_db": -0.4,
+      "cps": 4.0,
+      "pause_before": 1.14
+    },
+    {
+      "id": 12,
+      "start": 71.8,
+      "end": 74.26,
+      "text": "甚至要用人神婚配继承皇位。",
+      "dur": 2.46,
+      "rms_db": -14.2,
+      "peak_db": -0.6,
+      "cps": 5.3,
+      "pause_before": 0.56
+    },
+    {
+      "id": 13,
+      "start": 76.48,
+      "end": 79.7,
+      "text": "所以,神庭看上去也像幻间。",
+      "dur": 3.22,
+      "rms_db": -16.2,
+      "peak_db": -0.4,
+      "cps": 4.0,
+      "pause_before": 2.22
+    },
+    {
+      "id": 14,
+      "start": 80.16,
+      "end": 80.92,
+      "text": "天尊还真清楚。",
+      "dur": 0.76,
+      "rms_db": -12.9,
+      "peak_db": -1.1,
+      "cps": 9.2,
+      "pause_before": 0.46
+    },
+    {
+      "id": 15,
+      "start": 81.94,
+      "end": 84.26,
+      "text": "我是穿越的,能不清楚吗?",
+      "dur": 2.32,
+      "rms_db": -13.4,
+      "peak_db": -0.1,
+      "cps": 5.2,
+      "pause_before": 1.02
+    },
+    {
+      "id": 16,
+      "start": 98.22,
+      "end": 99.62,
+      "text": "你很幸运。",
+      "dur": 1.4,
+      "rms_db": -16.4,
+      "peak_db": -0.7,
+      "cps": 3.6,
+      "pause_before": 13.96
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 101.63,
-      "gap_len": 101.63,
+      "gap_end": 1.54,
+      "gap_len": 1.54,
       "loudest_at": 1.65,
       "loudest_rms_db": -6.2
+    },
+    {
+      "gap_start": 18.32,
+      "gap_end": 21.3,
+      "gap_len": 2.98,
+      "loudest_at": 22.0,
+      "loudest_rms_db": -9.0
+    },
+    {
+      "gap_start": 38.62,
+      "gap_end": 43.88,
+      "gap_len": 5.26,
+      "loudest_at": 46.35,
+      "loudest_rms_db": -9.5
+    },
+    {
+      "gap_start": 49.32,
+      "gap_end": 55.48,
+      "gap_len": 6.16,
+      "loudest_at": 58.7,
+      "loudest_rms_db": -9.7
+    },
+    {
+      "gap_start": 60.02,
+      "gap_end": 61.24,
+      "gap_len": 1.22,
+      "loudest_at": 63.45,
+      "loudest_rms_db": -9.7
+    },
+    {
+      "gap_start": 74.26,
+      "gap_end": 76.48,
+      "gap_len": 2.22,
+      "loudest_at": 75.15,
+      "loudest_rms_db": -9.5
+    },
+    {
+      "gap_start": 84.26,
+      "gap_end": 98.22,
+      "gap_len": 13.96,
+      "loudest_at": 99.25,
+      "loudest_rms_db": -8.0
+    },
+    {
+      "gap_start": 99.62,
+      "gap_end": 101.63,
+      "gap_len": 2.01,
+      "loudest_at": 99.7,
+      "loudest_rms_db": -13.5
     }
   ]
 }

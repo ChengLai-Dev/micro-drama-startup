@@ -33,7 +33,7 @@ def measure_frame(jpg):
     mn = a.min(axis=2)
     white = mn > WHITE_MIN
     # 只统计下半画面（字幕带） y>=1300
-    sub = white[1300:, :]
+    sub = white[1150:1500, :]
     rows = sub.sum(axis=1)
     cols = sub.sum(axis=0)
     # 白芯行：该行白芯像素数 >= 30（单字笔画）/行
@@ -63,7 +63,7 @@ def measure_frame(jpg):
         h = int(y1 - y0 + 1)
         xs = np.where(cols[y0:y1 + 1] > 0)[0]
         out.append({
-            "y0": int(y0 + 1300), "y1": int(y1 + 1300), "height_px": h,
+            "y0": int(y0 + 1150), "y1": int(y1 + 1150), "height_px": h,
             "x0": int(xs.min()) if len(xs) else None, "x1": int(xs.max()) if len(xs) else None,
             "width_px": int(xs.max() - xs.min() + 1) if len(xs) else 0,
             "white_pixels": int(sub[y0:y1 + 1].sum()),
@@ -73,7 +73,7 @@ def measure_frame(jpg):
 
 def main():
     args = sys.argv[1:]
-    ep = int(args[args.index("--ep") + 1]) if "--ep" in args else 1
+    ep = int(args[args.index("--ep") + 1]) if "--ep" in args else 82
     step = float(args[args.index("--step") + 1]) if "--step" in args else 2.0
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
     os.makedirs(FRAME_TMP, exist_ok=True)
@@ -133,3 +133,5 @@ def main():
 
 if __name__ == "__main__":
     sys.exit(main())
+
+

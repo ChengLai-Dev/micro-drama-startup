@@ -1,0 +1,10 @@
+PASS 1_瑙勬牸甯ц处(鍗曡建鎴愬搧)
+PASS 2_ASS鍗曡建鏂囨湰瑕嗙洊涓庡搴?鏃犵┖鏍?
+PASS 3_鍘诲師瀛楀箷姣嶅甫娈嬬暀
+PASS 4_BGM閾轰箰涓庡紑鍋滆鍒?
+PASS 5_N娈靛師鐗囬潤闊崇獥
+PASS 6_鍙戝竷鐗堝搷搴﹀樊鈮?2dB
+GPU_OK device=cuda
+PASS 7_O娈靛彴璇嶈浆鍐欏畬鏁?鎴愮墖鍚獴GM)
+PASS 8_姘村嵃鍙犲姞鏃佽瘉
+RELEASE QC PASS errors=[] warnings=[] out=瀹℃牳\鍙戝竷鐗堝妫€_V5.json

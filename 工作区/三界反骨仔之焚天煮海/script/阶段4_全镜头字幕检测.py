@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-# 阶段4-A 全镜头可用性检测（黑虎守村记）：每 5 帧抽 1 帧，判是否有原片烧录字幕（底部白芯）+ 亮度（闪白候选）
+# 阶段4-A 全镜头可用性检测（横屏 1920x1080 / 30fps 版）：每个镜头抽 3 帧，判是否有原片烧录字幕（底部白芯）+ 亮度（闪白候选）
 # 用法: python script\阶段4_全镜头字幕检测.py [--ep 1,2,...] [--force]
 # 输出: 索引\镜头字幕状态.json
-#   {epNN: {shots: [{index,start_frame,len_frames,len_s,sub_any,sub_frac,sub_px_max,luma_max,bright_any}]}}
+#   {epNN: {shots: [{index,start_frame,len_frames,len_s,sub:[3 bool],sub_any,sub_frac,luma:[3],bright_any}]}}
 import json
 import os
 import subprocess
@@ -15,16 +15,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, "原片")
 SHOT_DIR = os.path.join(ROOT, "索引", "镜头表")
 OUT_JSON = os.path.join(ROOT, "索引", "镜头字幕状态.json")
-PER_EP_DIR = os.path.join(ROOT, "索引", "镜头字幕状态")
 TMP_DIR = r"D:\Code\temp\sanjie_shotcheck"
-W_S, H_S = 480, 270
 FPS = 30.0
-# 原字幕白芯带 y911-957 / H1080 -> 缩放 x4 后 y228-240；取安全带 222..246
-SUB_Y0, SUB_Y1 = 222, 246
+W_S, H_S = 480, 270
+SUB_Y0, SUB_Y1 = 880 * H_S // 1080, 980 * H_S // 1080  # 220..245 in 480x270
 WHITE_MIN = 225
-SUB_PX_TH = 25
-BRIGHT_TH = 190.0
-TOTAL_EPS = 31
+SUB_PX_TH = 40        # 480x270 下白芯像素阈值（实测 1 行字幕约 300px）
+BRIGHT_TH = 190.0     # 整帧均值亮度阈值（闪白候选）
 
 
 def ep_scan(ep):
@@ -38,7 +35,7 @@ def ep_scan(ep):
             os.remove(os.path.join(out_dir, f))
         except OSError:
             pass
-    cmd = ["ffmpeg", "-v", "error", "-threads", "2", "-i", src,
+    cmd = ["ffmpeg", "-v", "error", "-threads", "4", "-i", src,
            "-vf", "select='not(mod(n\\,5))',scale=%d:%d" % (W_S, H_S),
            "-vsync", "0", "-q:v", "3", "-y", os.path.join(out_dir, "c%05d.jpg")]
     subprocess.run(cmd, check=True)
@@ -77,29 +74,20 @@ def ep_scan(ep):
 
 def main():
     args = sys.argv[1:]
-    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, TOTAL_EPS + 1))
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, 32))
     out = {}
     if os.path.exists(OUT_JSON):
         with open(OUT_JSON, encoding="utf-8") as f:
             out = json.load(f)
-    os.makedirs(PER_EP_DIR, exist_ok=True)
     for ep in eps:
         r = ep_scan(ep)
         out["ep%02d" % ep] = r
-        with open(os.path.join(PER_EP_DIR, "ep%02d.json" % ep), "w", encoding="utf-8") as f:
-            json.dump(r, f, ensure_ascii=False, indent=2)
         n_free = sum(1 for s in r["shots"] if not s["sub_any"])
         n_bright = sum(1 for s in r["shots"] if s["bright_any"])
         print("ep%02d shots=%d no_sub=%d bright=%d" % (ep, len(r["shots"]), n_free, n_bright), flush=True)
-    # 合并已存在的全部逐集结果（并行分块安全）
-    merged = {}
-    for fn in sorted(os.listdir(PER_EP_DIR)):
-        if fn.startswith("ep") and fn.endswith(".json"):
-            with open(os.path.join(PER_EP_DIR, fn), encoding="utf-8") as f:
-                merged[fn[:-5]] = json.load(f)
-    with open(OUT_JSON, "w", encoding="utf-8") as f:
-        json.dump(merged, f, ensure_ascii=False, indent=2)
-    print("DONE ->", OUT_JSON, "eps=%d" % len(merged))
+        with open(OUT_JSON, "w", encoding="utf-8") as f:
+            json.dump(out, f, ensure_ascii=False, indent=2)
+    print("DONE ->", OUT_JSON)
     return 0
 
 

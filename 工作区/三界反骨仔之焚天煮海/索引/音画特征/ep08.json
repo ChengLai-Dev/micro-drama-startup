@@ -1797,14 +1797,171 @@
     -180.0,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 8.26,
+      "end": 17.64,
+      "text": "此处底层民众互相轻雅,互不共情,争相成为神庭走狗,却不知这是诸神的统治手段。",
+      "dur": 9.38,
+      "rms_db": -18.5,
+      "peak_db": -0.8,
+      "cps": 4.1,
+      "pause_before": 8.26
+    },
+    {
+      "id": 1,
+      "start": 18.58,
+      "end": 27.16,
+      "text": "三界势力既然到此,便要教化民众,让他们自发团结,对抗神奇,瓦解东营神庭。",
+      "dur": 8.58,
+      "rms_db": -17.7,
+      "peak_db": -1.1,
+      "cps": 4.2,
+      "pause_before": 0.94
+    },
+    {
+      "id": 2,
+      "start": 28.48,
+      "end": 34.88,
+      "text": "三皇之中,神农大帝曾种出一种神草,名为九岁河,青牛知道吗?",
+      "dur": 6.4,
+      "rms_db": -19.1,
+      "peak_db": -0.2,
+      "cps": 4.5,
+      "pause_before": 1.32
+    },
+    {
+      "id": 3,
+      "start": 35.58,
+      "end": 39.9,
+      "text": "当然知道,九岁河可一夜成熟,兜睡宫中已有收藏道主,应对凡间灾情。",
+      "dur": 4.32,
+      "rms_db": -16.2,
+      "peak_db": -0.4,
+      "cps": 7.4,
+      "pause_before": 0.7
+    },
+    {
+      "id": 4,
+      "start": 40.02,
+      "end": 41.72,
+      "text": "为哥,你是想……",
+      "dur": 1.7,
+      "rms_db": -21.4,
+      "peak_db": -3.2,
+      "cps": 4.7,
+      "pause_before": 0.12
+    },
+    {
+      "id": 5,
+      "start": 41.72,
+      "end": 47.08,
+      "text": "徐医生道岁,在这播种,要让此地的生灵知道,我三界天神,才值得仰赖依靠。",
+      "dur": 5.36,
+      "rms_db": -17.7,
+      "peak_db": -0.4,
+      "cps": 6.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 6,
+      "start": 47.4,
+      "end": 56.08,
+      "text": "此举功成为下,功兴为上。此外,还能断绝此地诸神的信仰来源,使神力崩溃,真令人刮目相看。",
+      "dur": 8.68,
+      "rms_db": -17.6,
+      "peak_db": -2.5,
+      "cps": 5.0,
+      "pause_before": 0.32
+    },
+    {
+      "id": 7,
+      "start": 57.56,
+      "end": 69.18,
+      "text": "天尊有令,十九岁河与四地播种,分于此界生灵果腹,不许营州众神苛扣收成,更务让天尊治下有动恶倒闭之人。",
+      "dur": 11.62,
+      "rms_db": -18.3,
+      "peak_db": -3.6,
+      "cps": 4.3,
+      "pause_before": 1.48
+    },
+    {
+      "id": 8,
+      "start": 71.86,
+      "end": 77.34,
+      "text": "谢谢大帝……",
+      "dur": 5.48,
+      "rms_db": -20.2,
+      "peak_db": -3.9,
+      "cps": 1.1,
+      "pause_before": 2.68
+    },
+    {
+      "id": 9,
+      "start": 80.62,
+      "end": 85.68,
+      "text": "我倒觉得,他玉帝做得很称聘。",
+      "dur": 5.06,
+      "rms_db": -21.5,
+      "peak_db": -3.3,
+      "cps": 2.8,
+      "pause_before": 3.28
+    },
+    {
+      "id": 10,
+      "start": 86.4,
+      "end": 87.52,
+      "text": "只是略施威严而已。",
+      "dur": 1.12,
+      "rms_db": -15.8,
+      "peak_db": -2.1,
+      "cps": 8.0,
+      "pause_before": 0.72
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
+      "gap_end": 8.26,
+      "gap_len": 8.26,
+      "loudest_at": 2.35,
+      "loudest_rms_db": -10.7
+    },
+    {
+      "gap_start": 27.16,
+      "gap_end": 28.48,
+      "gap_len": 1.32,
+      "loudest_at": 32.6,
+      "loudest_rms_db": -10.3
+    },
+    {
+      "gap_start": 56.08,
+      "gap_end": 57.56,
+      "gap_len": 1.48,
+      "loudest_at": 62.35,
+      "loudest_rms_db": -12.9
+    },
+    {
+      "gap_start": 69.18,
+      "gap_end": 71.86,
+      "gap_len": 2.68,
+      "loudest_at": 71.65,
+      "loudest_rms_db": -10.7
+    },
+    {
+      "gap_start": 77.34,
+      "gap_end": 80.62,
+      "gap_len": 3.28,
+      "loudest_at": 82.7,
+      "loudest_rms_db": -12.8
+    },
+    {
+      "gap_start": 87.52,
       "gap_end": 89.58,
-      "gap_len": 89.58,
-      "loudest_at": 36.55,
-      "loudest_rms_db": -8.7
+      "gap_len": 2.06,
+      "loudest_at": 87.5,
+      "loudest_rms_db": -38.9
     }
   ]
 }

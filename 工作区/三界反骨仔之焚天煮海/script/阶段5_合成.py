@@ -1,14 +1,13 @@
 # -*- coding: utf-8 -*-
-# 阶段5 合成审核片（《三界反骨仔之焚天煮海》老头挽歌版 V5；1920x1080 / 30fps，单 pass 帧精确）
-# 用法: python script\阶段5_合成.py [--encoder nvenc|x264] [--out 审核片_V5.mp4]
-# 口径：
-#   - 每段输入: -ss (S-3)/30-0.002 → trim=start_frame=3:end_frame=3+L,setpts=PTS-STARTPTS（end 独占）
-#     → 归一 1920x1080（源 1882/1922 宽 scale+pad 黑边）→ concat → subtitles(双字幕上置) → 一次编码
-#   - N 段：原片音频 0 电平（不取原片音轨）+ TTS trim wav（loudnorm I=-13），延迟 0.25s 入场
-#   - O 段：原片全电平（atrim 按源采样点精确切）+ 0.08s 淡入淡出；整片仅片尾 0.3s 淡出
-#   - ASS（看片版双字幕）：1920x1080, Microsoft YaHei Bold, FS70, MarginV170, Outline5,
-#     白芯 y≈852–902（原片中文带 911–957，间距约 8px）；只给 N 段出字幕，O 段只留原片烧录字幕
+# 阶段5 合成审核片（《三界反骨仔之焚天煮海》横屏 1920x1080 / 30fps 版；单 pass 帧精确）
+# 口径（2026-12-18）：
+#   N 段：原片音频完全静音(不取原片音轨) + TTS(trim wav, loudnorm I=-13) 延迟 0.05s 入场、尾气口 ≥0.07s；frames=ceil((trim_s+0.12)*30)
+#   O 段：原片全电平（源 44.1k 采样点 atrim 精确切）+ 0.08s 淡入淡出（落在气口）
+#   整片仅片尾淡出 0.3s；字幕单轨 ASS（审核片/看片版双字幕：解说字幕置于原字幕带上方 FS=69 MarginV=170，白芯底 902 距原字幕顶 911 为 9px；原片烧录字幕保留原位；O 段不显示 ASS）
+#   单 pass：每段输入 -ss (S-0.5帧)/30 → scale 1920x1080 → trim=end_frame=L → setpts → concat → subtitles → 一次编码
+# 用法: python script\阶段5_合成.py [--encoder nvenc|x264] [--out 成片\审核片_V1.mp4]
 import json
+import math
 import os
 import subprocess
 import sys
@@ -23,17 +22,12 @@ SR = 48000
 SRC_SR = 44100
 FPS = 30
 SAMPLES_PER_FRAME = SR // FPS  # 1600
-SRC_SPF = SRC_SR // FPS        # 1470
-LEAD = int(0.25 * SR)
+LEAD = int(round(0.05 * SR))   # 0.05s 入场
 OUT_VIDEO_DIR = os.path.join(ROOT, "成片")
 TMP = os.path.join(ROOT, "中间产物")
 FONT_DIR = "../字体"
 ASS_NAME = "sub_view.ass"
-ASS_FONT_SIZE = 70
-ASS_MARGIN_V = 170
-ASS_OUTLINE = 5
-PIL_FONT_SIZE = 53
-ASS_MAX_TEXT_W = 1760  # 安全宽 1800−余量
+OUT_W, OUT_H = 1920, 1080
 
 ASS_HEAD = """[Script Info]
 ScriptType: v4.00+
@@ -44,11 +38,15 @@ ScaledBorderAndShadow: yes
 
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Default,Microsoft YaHei,70,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,5,0,2,60,60,170,1
+Style: Default,Microsoft YaHei,69,&H00FFFFFF,&H000000FF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,4,0,2,60,60,170,1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """
+
+ASS_FONT_SIZE = 52  # PIL 52px 渲染宽≈libass FS69 白芯宽
+ASS_MAX_TEXT_W = 1780  # 安全宽 1920-2*60=1800，留余量
+_ASS_FONT = None
 
 
 def tc(t):
@@ -64,13 +62,11 @@ def tc(t):
     return "%d:%02d:%02d.%02d" % (h, m, s, c)
 
 
-_ASS_FONT = None
-
-
 def display_lines(text):
+    """按最终样式实测宽度拆单行字幕事件；只拆显示行，不改解说文本/发音。"""
     global _ASS_FONT
     if _ASS_FONT is None:
-        _ASS_FONT = ImageFont.truetype(os.path.join(ROOT, "字体", "msyhbd.ttc"), PIL_FONT_SIZE)
+        _ASS_FONT = ImageFont.truetype(os.path.join(ROOT, "字体", "msyhbd.ttc"), ASS_FONT_SIZE)
     tokens = []
     for tok in text.split():
         if _ASS_FONT.getlength(tok) <= ASS_MAX_TEXT_W:
@@ -103,12 +99,18 @@ def build_ass(edl):
     lines = [ASS_HEAD]
     events = []
     for sg in edl["segments"]:
+        if sg["type"] == "T":
+            t0 = sg["out_start_frame"] / FPS
+            t1 = t0 + sg["frames"] / FPS
+            lines.append("Dialogue: 0,%s,%s,Default,,0,0,0,,{\\an5\\fs112\\b1\\pos(960,540)}%s\n" % (tc(t0), tc(t1), sg["text"]))
+            events.append({"id": sg["id"], "text": sg["text"], "start": round(t0, 2), "end": round(t1, 2)})
+            continue
         if sg["type"] != "N":
             continue
         t0 = sg["out_start_frame"] / FPS
-        start = t0 + 0.22
+        start = t0 + 0.05
         seg_end = t0 + sg["frames"] / FPS
-        end = min(t0 + 0.25 + sg["trim_s"] + 0.10, seg_end - 0.02)
+        end = min(t0 + 0.05 + sg["trim_s"] + 0.08, seg_end - 0.02)
         parts = display_lines(sg["text"])
         weights = [max(1, len(p.replace(" ", ""))) for p in parts]
         total_w = sum(weights)
@@ -140,12 +142,12 @@ def read_wav_i16(path):
 def build_o_audio(sg, o_dir):
     ep = sg["source"]["ep"]
     src = os.path.join(ROOT, "原片", "第%d集.mp4" % ep)
-    i0 = sg["source"]["start_frame"] * SRC_SPF
-    i1 = sg["source"]["end_frame_excl"] * SRC_SPF
+    i0 = int(round(sg["source"]["start_frame"] * SRC_SR / FPS))
+    i1 = int(round(sg["source"]["end_frame_excl"] * SRC_SR / FPS))
     dur = (i1 - i0) / SRC_SR
     out = os.path.join(o_dir, "O_%s.wav" % sg["id"])
     af = ("atrim=start_sample=%d:end_sample=%d,asetpts=PTS-STARTPTS,"
-          "afade=t=in:st=0:d=0.08,afade=t=out:st=%.4f:d=0.08" % (i0, i1, dur - 0.08))
+          "afade=t=in:st=0:d=0.08,afade=t=out:st=%.4f:d=0.08" % (i0, i1, max(dur - 0.08, 0.0)))
     cmd = ["ffmpeg", "-v", "error", "-i", src, "-af", af, "-ar", str(SR), "-ac", "2",
            "-c:a", "pcm_s16le", "-y", out]
     r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="ignore")
@@ -163,6 +165,7 @@ def build_audio(edl):
         if sg["type"] != "N":
             continue
         wav = os.path.join(ROOT, "解说配音", sg["trim_wav"])
+        # T 段（字卡）静音：音轨默认全零，无需处理
         a, sr = read_wav_i16(wav)
         if sr != SR:
             raise RuntimeError("unexpected sr %s" % wav)
@@ -170,6 +173,7 @@ def build_audio(edl):
         end = off + len(a)
         if end > total_samples:
             raise RuntimeError("TTS overflow %s" % sg["id"])
+        # 尾气口检查：>=0.07s（空屏由 EDL 保证）
         track[off:end] = np.clip(track[off:end].astype(np.int32) + a.astype(np.int32), -32768, 32767).astype(np.int16)
     for sg in edl["segments"]:
         if sg["type"] != "O":
@@ -210,16 +214,19 @@ def run_render(edl, audio_wav, out_mp4, encoder="nvenc"):
     idx = 0
     fg = []
     for sg in segs:
+        L = sg["frames"]
+        if sg["type"] == "T":
+            cmd += ["-f", "lavfi", "-t", "%.4f" % (L / FPS), "-i", "color=c=0x0d0e13:s=%dx%d:r=%d" % (OUT_W, OUT_H, FPS)]
+            fg.append("[%d:v]trim=end_frame=%d,setpts=PTS-STARTPTS[v%d]" % (idx, L, idx))
+            idx += 1
+            continue
         ep = sg["source"]["ep"]
         src = os.path.join(ROOT, "原片", "第%d集.mp4" % ep)
         S = sg["source"]["start_frame"]
-        L = sg["frames"]
-        pre = min(3, S)
-        ss = 0.0 if S == pre else max(0.0, (S - pre) / FPS - 0.002)
-        cmd += ["-ss", "%.4f" % ss, "-i", src]
-        fg.append("[%d:v]trim=start_frame=%d:end_frame=%d,setpts=PTS-STARTPTS,"
-                  "scale=1920:1080:force_original_aspect_ratio=decrease,"
-                  "pad=1920:1080:(ow-iw)/2:(oh-ih)/2:color=black,setsar=1[v%d]" % (idx, pre, pre + L, idx))
+        ss = max(0.0, (S - 0.5) / FPS)
+        cmd += ["-ss", "%.5f" % ss, "-i", src]
+        fg.append("[%d:v]scale=%d:%d:flags=bicubic,setsar=1,fps=%d,trim=end_frame=%d,setpts=PTS-STARTPTS[v%d]" % (
+            idx, OUT_W, OUT_H, FPS, L, idx))
         idx += 1
     cmd += ["-i", audio_wav]
     aidx = idx
@@ -228,7 +235,7 @@ def run_render(edl, audio_wav, out_mp4, encoder="nvenc"):
     fg.append("[vcat]subtitles=%s:fontsdir=%s[vout]" % (ASS_NAME, FONT_DIR))
     cmd += ["-filter_complex", ";".join(fg), "-map", "[vout]", "-map", "%d:a" % aidx]
     cmd += encoder_args(encoder)
-    cmd += ["-r", "30", "-c:a", "aac", "-b:a", "192k", "-ar", "48000"]
+    cmd += ["-r", str(FPS), "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-ac", "2"]
     cmd += ["-t", "%.4f" % (edl["total_frames"] / FPS)]
     cmd += ["-movflags", "+faststart", out_mp4]
     with open(os.path.join(TMP, "_ffmpeg合成cmd.txt"), "w", encoding="utf-8") as f:
@@ -236,7 +243,7 @@ def run_render(edl, audio_wav, out_mp4, encoder="nvenc"):
     r = subprocess.run(cmd, cwd=TMP, capture_output=True, text=True, encoding="utf-8", errors="ignore")
     print(r.stderr[-1500:], flush=True)
     if r.returncode != 0:
-        raise RuntimeError("ffmpeg render failed: %s" % r.stderr[:1500])
+        raise RuntimeError("ffmpeg render failed: %s" % r.stderr[:1200])
     return out_mp4
 
 
@@ -250,8 +257,8 @@ def main():
     args = sys.argv[1:]
     enc = args[args.index("--encoder") + 1] if "--encoder" in args else "nvenc"
     if enc not in ("nvenc", "x264"):
-        raise SystemExit("unknown --encoder %s" % enc)
-    out_mp4 = os.path.join(OUT_VIDEO_DIR, args[args.index("--out") + 1] if "--out" in args else "审核片_V5.mp4")
+        raise SystemExit("unknown --encoder %s (expected nvenc|x264)" % enc)
+    out_mp4 = os.path.join(OUT_VIDEO_DIR, args[args.index("--out") + 1] if "--out" in args else "审核片_V1.mp4")
     edl = json.load(open(EDL, encoding="utf-8"))
     print("EDL total_frames=%d total=%.2fs segs=%d" % (edl["total_frames"], edl["total_s"], edl["segment_count"]))
     ass_path, events = build_ass(edl)
@@ -266,7 +273,8 @@ def main():
     dur = float(info["format"]["duration"])
     nb = int(v.get("nb_frames", 0))
     check = {
-        "output": out_mp4, "encoder": enc,
+        "output": out_mp4,
+        "encoder": enc,
         "video": {"codec": v["codec_name"], "w": v["width"], "h": v["height"], "fps": v["r_frame_rate"],
                   "nb_frames": nb, "duration": v.get("duration")},
         "audio": {"codec": a["codec_name"], "sample_rate": a["sample_rate"], "channels": a["channels"],
@@ -276,7 +284,6 @@ def main():
         "frames_match": nb == edl["total_frames"],
         "duration_diff_s": round(dur - edl["total_frames"] / FPS, 3),
         "audible": os.path.getsize(out_mp4) > 1000,
-        "ass_events": len(events),
     }
     with open(os.path.join(TMP, "合成自检.json"), "w", encoding="utf-8") as f:
         json.dump(check, f, ensure_ascii=False, indent=2)

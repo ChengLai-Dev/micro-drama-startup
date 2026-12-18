@@ -32,6 +32,10 @@ import numpy as np
 import torch
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_HERE = os.path.dirname(os.path.abspath(__file__))
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
+from GPU队列 import gpu_slot  # noqa: E402
 
 DEFAULT_CFG = {
     # ---- 画面/帧率 ----
@@ -521,13 +525,14 @@ def main():
         raise SystemExit("配置文件不存在: " + args.config)
     if args.progress is None:
         args.progress = os.path.join(os.path.dirname(os.path.abspath(args.out or "out.mp4")), "进度_去字幕.json")
-    if args.sample:
-        if not args.sample_out_dir:
-            raise SystemExit("小样模式需 --sample-out-dir")
-        return sample_mode(cfg, args)
-    if not args.out:
-        raise SystemExit("全片模式需 --out")
-    return full_mode(cfg, args)
+    with gpu_slot("去字幕_STTN", os.path.basename(args.out or args.sample_out_dir or "")):
+        if args.sample:
+            if not args.sample_out_dir:
+                raise SystemExit("小样模式需 --sample-out-dir")
+            return sample_mode(cfg, args)
+        if not args.out:
+            raise SystemExit("全片模式需 --out")
+        return full_mode(cfg, args)
 
 
 if __name__ == "__main__":

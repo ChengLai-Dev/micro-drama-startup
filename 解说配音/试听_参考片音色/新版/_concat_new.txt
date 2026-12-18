@@ -1,0 +1,8 @@
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/norm/试听_01.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/_gap025.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/norm/试听_02.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/_gap025.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/norm/试听_03.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/_gap025.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/norm/试听_04.wav'
+file 'D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/新版/_gap025.wav'

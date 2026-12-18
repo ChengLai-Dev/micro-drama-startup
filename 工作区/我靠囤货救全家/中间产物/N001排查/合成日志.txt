@@ -1,0 +1,25 @@
+ASS events=101 (N=62 O=39) overlaps=0 wide=0 spaces=0
+BGM gain=-14.23dB active=-27.98dB clips=0 mix_rms=-15.65dB
+{
+  "output": "D:\\Code\\opencode-workspace\\鐭墽鍒涗笟\\宸ヤ綔鍖篭\鎴戦潬鍥よ揣鏁戝叏瀹禱\涓棿浜х墿\\鍙戝竷鐗坃鏃犲瓧骞昣鎴愬搧_V5.mp4",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "24/1",
+    "nb_frames": 3813,
+    "duration": "158.875000"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "bitrate": "196437"
+  },
+  "duration": "158.875000",
+  "expected_frames": 3813,
+  "frames_match": true,
+  "ass_events": 101,
+  "o_events": 39,
+  "size": 114904235
+}

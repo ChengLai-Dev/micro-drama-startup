@@ -251,7 +251,12 @@ def process_ep(drama_dir, ep, force=False, max_events=90, scale="540:960"):
         ab = "+".join(ABBR.get(r, r) for r in events[fr])
         label = "f%d %.1fs %s" % (fr, fr / fps, ab)
         items.append((label, os.path.join(out_dir, "ev_%04d.jpg" % (i + 1))))
-    make_sheet(items, os.path.join(sheet_dir, "ep%02d_事件.jpg" % ep), 270, 480, font_size=19)
+    sw, sh = [int(float(x)) for x in scale.split(":")]
+    if sw > sh:
+        cell_w, cell_h, font_size = 480, 270, 18
+    else:
+        cell_w, cell_h, font_size = 270, 480, 19
+    make_sheet(items, os.path.join(sheet_dir, "ep%02d_事件.jpg" % ep), cell_w, cell_h, font_size=font_size)
     return len(frames), len(items)
 
 

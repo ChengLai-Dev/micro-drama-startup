@@ -1,0 +1,42 @@
+{
+  "ref_audio": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\参考音色.wav",
+  "duration_factor": 0.9,
+  "sentences": [
+    {
+      "idx": 1,
+      "text": "男人震惊地发现，眼前的破宅子居然藏了一整墙的黄金",
+      "raw_dur": 3.3,
+      "trim_dur": 3.3,
+      "chars": 23,
+      "chengpin_speed": 6.98
+    },
+    {
+      "idx": 2,
+      "text": "可邻居大妈却告诉他，这房子挂了二十万好几年都没人买",
+      "raw_dur": 3.23,
+      "trim_dur": 3.18,
+      "chars": 24,
+      "chengpin_speed": 7.55
+    },
+    {
+      "idx": 3,
+      "text": "谁知男人二话不说，转头就找到欠他八万块的妹夫",
+      "raw_dur": 3.05,
+      "trim_dur": 3.05,
+      "chars": 21,
+      "chengpin_speed": 6.88
+    },
+    {
+      "idx": 4,
+      "text": "结果对方非但不还钱，还端起一碗剩饭让他滚蛋",
+      "raw_dur": 2.97,
+      "trim_dur": 2.97,
+      "chars": 20,
+      "chengpin_speed": 6.73
+    }
+  ],
+  "total_trim": 12.5,
+  "total_chars": 88,
+  "overall_speed": 7.04,
+  "merged_mp3": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\试听_4句合并.mp3"
+}

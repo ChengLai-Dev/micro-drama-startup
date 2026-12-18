@@ -2,21 +2,28 @@
   "ep": 2,
   "fps": 24.0,
   "total_frames": 1564,
-  "count": 77,
+  "count": 90,
   "events": [
     {
       "frame": 0,
       "time_s": 0.0,
       "file": "ev_0001.jpg",
       "reasons": [
-        "shot_start",
+        "shot_start"
+      ]
+    },
+    {
+      "frame": 74,
+      "time_s": 3.08,
+      "file": "ev_0002.jpg",
+      "reasons": [
         "gap"
       ]
     },
     {
       "frame": 77,
       "time_s": 3.21,
-      "file": "ev_0002.jpg",
+      "file": "ev_0003.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -24,15 +31,23 @@
     {
       "frame": 103,
       "time_s": 4.29,
-      "file": "ev_0003.jpg",
+      "file": "ev_0004.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 120,
+      "time_s": 5.0,
+      "file": "ev_0005.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 139,
       "time_s": 5.79,
-      "file": "ev_0004.jpg",
+      "file": "ev_0006.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -40,7 +55,7 @@
     {
       "frame": 159,
       "time_s": 6.62,
-      "file": "ev_0005.jpg",
+      "file": "ev_0007.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -48,7 +63,7 @@
     {
       "frame": 180,
       "time_s": 7.5,
-      "file": "ev_0006.jpg",
+      "file": "ev_0008.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -56,15 +71,47 @@
     {
       "frame": 186,
       "time_s": 7.75,
-      "file": "ev_0007.jpg",
+      "file": "ev_0009.jpg",
       "reasons": [
         "audio_onset"
       ]
     },
     {
+      "frame": 203,
+      "time_s": 8.46,
+      "file": "ev_0010.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
+      "frame": 204,
+      "time_s": 8.5,
+      "file": "ev_0011.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 214,
+      "time_s": 8.92,
+      "file": "ev_0012.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 223,
+      "time_s": 9.29,
+      "file": "ev_0013.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
       "frame": 227,
       "time_s": 9.46,
-      "file": "ev_0008.jpg",
+      "file": "ev_0014.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -72,7 +119,7 @@
     {
       "frame": 232,
       "time_s": 9.67,
-      "file": "ev_0009.jpg",
+      "file": "ev_0015.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -80,23 +127,15 @@
     {
       "frame": 262,
       "time_s": 10.92,
-      "file": "ev_0010.jpg",
+      "file": "ev_0016.jpg",
       "reasons": [
         "audio_onset"
       ]
     },
     {
-      "frame": 277,
-      "time_s": 11.54,
-      "file": "ev_0011.jpg",
-      "reasons": [
-        "gap_loud"
-      ]
-    },
-    {
       "frame": 282,
       "time_s": 11.75,
-      "file": "ev_0012.jpg",
+      "file": "ev_0017.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -104,25 +143,16 @@
     {
       "frame": 287,
       "time_s": 11.96,
-      "file": "ev_0013.jpg",
+      "file": "ev_0018.jpg",
       "reasons": [
         "audio_onset",
-        "loud",
-        "gap_loud"
-      ]
-    },
-    {
-      "frame": 296,
-      "time_s": 12.33,
-      "file": "ev_0014.jpg",
-      "reasons": [
-        "gap_loud"
+        "loud"
       ]
     },
     {
       "frame": 320,
       "time_s": 13.33,
-      "file": "ev_0015.jpg",
+      "file": "ev_0019.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -130,15 +160,23 @@
     {
       "frame": 359,
       "time_s": 14.96,
-      "file": "ev_0016.jpg",
+      "file": "ev_0020.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 376,
+      "time_s": 15.67,
+      "file": "ev_0021.jpg",
+      "reasons": [
+        "gap"
+      ]
+    },
+    {
       "frame": 388,
       "time_s": 16.17,
-      "file": "ev_0017.jpg",
+      "file": "ev_0022.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -146,23 +184,40 @@
     {
       "frame": 457,
       "time_s": 19.04,
-      "file": "ev_0018.jpg",
+      "file": "ev_0023.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 462,
+      "time_s": 19.25,
+      "file": "ev_0024.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
       "frame": 472,
       "time_s": 19.67,
-      "file": "ev_0019.jpg",
+      "file": "ev_0025.jpg",
       "reasons": [
-        "loud"
+        "loud",
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 481,
+      "time_s": 20.04,
+      "file": "ev_0026.jpg",
+      "reasons": [
+        "gap_loud"
       ]
     },
     {
       "frame": 484,
       "time_s": 20.17,
-      "file": "ev_0020.jpg",
+      "file": "ev_0027.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -170,7 +225,7 @@
     {
       "frame": 514,
       "time_s": 21.42,
-      "file": "ev_0021.jpg",
+      "file": "ev_0028.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -178,7 +233,7 @@
     {
       "frame": 526,
       "time_s": 21.92,
-      "file": "ev_0022.jpg",
+      "file": "ev_0029.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -186,7 +241,7 @@
     {
       "frame": 563,
       "time_s": 23.46,
-      "file": "ev_0023.jpg",
+      "file": "ev_0030.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -194,31 +249,31 @@
     {
       "frame": 571,
       "time_s": 23.79,
-      "file": "ev_0024.jpg",
+      "file": "ev_0031.jpg",
       "reasons": [
         "audio_onset"
       ]
     },
     {
-      "frame": 590,
-      "time_s": 24.58,
-      "file": "ev_0025.jpg",
-      "reasons": [
-        "gap_end"
-      ]
-    },
-    {
       "frame": 601,
       "time_s": 25.04,
-      "file": "ev_0026.jpg",
+      "file": "ev_0032.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 610,
+      "time_s": 25.42,
+      "file": "ev_0033.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 621,
       "time_s": 25.88,
-      "file": "ev_0027.jpg",
+      "file": "ev_0034.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -226,47 +281,23 @@
     {
       "frame": 641,
       "time_s": 26.71,
-      "file": "ev_0028.jpg",
+      "file": "ev_0035.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
-      "frame": 665,
-      "time_s": 27.71,
-      "file": "ev_0029.jpg",
+      "frame": 673,
+      "time_s": 28.04,
+      "file": "ev_0036.jpg",
       "reasons": [
-        "gap"
-      ]
-    },
-    {
-      "frame": 677,
-      "time_s": 28.21,
-      "file": "ev_0030.jpg",
-      "reasons": [
-        "gap_loud"
-      ]
-    },
-    {
-      "frame": 686,
-      "time_s": 28.58,
-      "file": "ev_0031.jpg",
-      "reasons": [
-        "gap_loud"
-      ]
-    },
-    {
-      "frame": 696,
-      "time_s": 29.0,
-      "file": "ev_0032.jpg",
-      "reasons": [
-        "gap_loud"
+        "sub_change"
       ]
     },
     {
       "frame": 706,
       "time_s": 29.42,
-      "file": "ev_0033.jpg",
+      "file": "ev_0037.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -274,31 +305,23 @@
     {
       "frame": 749,
       "time_s": 31.21,
-      "file": "ev_0034.jpg",
+      "file": "ev_0038.jpg",
       "reasons": [
         "shot_start"
-      ]
-    },
-    {
-      "frame": 753,
-      "time_s": 31.38,
-      "file": "ev_0035.jpg",
-      "reasons": [
-        "gap_end"
       ]
     },
     {
       "frame": 780,
       "time_s": 32.5,
-      "file": "ev_0036.jpg",
+      "file": "ev_0039.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
-      "frame": 792,
-      "time_s": 33.0,
-      "file": "ev_0037.jpg",
+      "frame": 781,
+      "time_s": 32.54,
+      "file": "ev_0040.jpg",
       "reasons": [
         "gap"
       ]
@@ -306,15 +329,31 @@
     {
       "frame": 816,
       "time_s": 34.0,
-      "file": "ev_0038.jpg",
+      "file": "ev_0041.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 828,
+      "time_s": 34.5,
+      "file": "ev_0042.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
+      "frame": 838,
+      "time_s": 34.92,
+      "file": "ev_0043.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
       "frame": 842,
       "time_s": 35.08,
-      "file": "ev_0039.jpg",
+      "file": "ev_0044.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -322,16 +361,33 @@
     {
       "frame": 847,
       "time_s": 35.29,
-      "file": "ev_0040.jpg",
+      "file": "ev_0045.jpg",
       "reasons": [
         "audio_onset",
-        "loud"
+        "loud",
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 857,
+      "time_s": 35.71,
+      "file": "ev_0046.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 860,
+      "time_s": 35.83,
+      "file": "ev_0047.jpg",
+      "reasons": [
+        "sub_change"
       ]
     },
     {
       "frame": 866,
       "time_s": 36.08,
-      "file": "ev_0041.jpg",
+      "file": "ev_0048.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -339,7 +395,7 @@
     {
       "frame": 879,
       "time_s": 36.62,
-      "file": "ev_0042.jpg",
+      "file": "ev_0049.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -347,7 +403,7 @@
     {
       "frame": 881,
       "time_s": 36.71,
-      "file": "ev_0043.jpg",
+      "file": "ev_0050.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -355,7 +411,7 @@
     {
       "frame": 908,
       "time_s": 37.83,
-      "file": "ev_0044.jpg",
+      "file": "ev_0051.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -363,7 +419,7 @@
     {
       "frame": 930,
       "time_s": 38.75,
-      "file": "ev_0045.jpg",
+      "file": "ev_0052.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -371,7 +427,7 @@
     {
       "frame": 943,
       "time_s": 39.29,
-      "file": "ev_0046.jpg",
+      "file": "ev_0053.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -379,7 +435,7 @@
     {
       "frame": 958,
       "time_s": 39.92,
-      "file": "ev_0047.jpg",
+      "file": "ev_0054.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -387,7 +443,7 @@
     {
       "frame": 968,
       "time_s": 40.33,
-      "file": "ev_0048.jpg",
+      "file": "ev_0055.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -395,7 +451,7 @@
     {
       "frame": 982,
       "time_s": 40.92,
-      "file": "ev_0049.jpg",
+      "file": "ev_0056.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -403,7 +459,7 @@
     {
       "frame": 1005,
       "time_s": 41.88,
-      "file": "ev_0050.jpg",
+      "file": "ev_0057.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -411,42 +467,40 @@
     {
       "frame": 1010,
       "time_s": 42.08,
-      "file": "ev_0051.jpg",
-      "reasons": [
-        "audio_onset",
-        "gap_loud"
-      ]
-    },
-    {
-      "frame": 1020,
-      "time_s": 42.5,
-      "file": "ev_0052.jpg",
-      "reasons": [
-        "shot_start",
-        "loud",
-        "gap_loud"
-      ]
-    },
-    {
-      "frame": 1021,
-      "time_s": 42.54,
-      "file": "ev_0053.jpg",
+      "file": "ev_0058.jpg",
       "reasons": [
         "audio_onset"
       ]
     },
     {
-      "frame": 1030,
-      "time_s": 42.92,
-      "file": "ev_0054.jpg",
+      "frame": 1020,
+      "time_s": 42.5,
+      "file": "ev_0059.jpg",
       "reasons": [
-        "gap_loud"
+        "shot_start",
+        "loud"
+      ]
+    },
+    {
+      "frame": 1021,
+      "time_s": 42.54,
+      "file": "ev_0060.jpg",
+      "reasons": [
+        "audio_onset"
+      ]
+    },
+    {
+      "frame": 1026,
+      "time_s": 42.75,
+      "file": "ev_0061.jpg",
+      "reasons": [
+        "gap"
       ]
     },
     {
       "frame": 1034,
       "time_s": 43.08,
-      "file": "ev_0055.jpg",
+      "file": "ev_0062.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -454,15 +508,23 @@
     {
       "frame": 1035,
       "time_s": 43.12,
-      "file": "ev_0056.jpg",
+      "file": "ev_0063.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 1051,
+      "time_s": 43.79,
+      "file": "ev_0064.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1057,
       "time_s": 44.04,
-      "file": "ev_0057.jpg",
+      "file": "ev_0065.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -470,7 +532,7 @@
     {
       "frame": 1069,
       "time_s": 44.54,
-      "file": "ev_0058.jpg",
+      "file": "ev_0066.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -478,31 +540,31 @@
     {
       "frame": 1098,
       "time_s": 45.75,
-      "file": "ev_0059.jpg",
+      "file": "ev_0067.jpg",
       "reasons": [
         "shot_start"
-      ]
-    },
-    {
-      "frame": 1103,
-      "time_s": 45.96,
-      "file": "ev_0060.jpg",
-      "reasons": [
-        "audio_onset"
       ]
     },
     {
       "frame": 1118,
       "time_s": 46.58,
-      "file": "ev_0061.jpg",
+      "file": "ev_0068.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 1141,
+      "time_s": 47.54,
+      "file": "ev_0069.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1165,
       "time_s": 48.54,
-      "file": "ev_0062.jpg",
+      "file": "ev_0070.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -510,63 +572,104 @@
     {
       "frame": 1210,
       "time_s": 50.42,
-      "file": "ev_0063.jpg",
+      "file": "ev_0071.jpg",
       "reasons": [
         "shot_start"
+      ]
+    },
+    {
+      "frame": 1218,
+      "time_s": 50.75,
+      "file": "ev_0072.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 1228,
+      "time_s": 51.17,
+      "file": "ev_0073.jpg",
+      "reasons": [
+        "gap_loud"
       ]
     },
     {
       "frame": 1233,
       "time_s": 51.38,
-      "file": "ev_0064.jpg",
+      "file": "ev_0074.jpg",
       "reasons": [
         "shot_start"
+      ]
+    },
+    {
+      "frame": 1237,
+      "time_s": 51.54,
+      "file": "ev_0075.jpg",
+      "reasons": [
+        "gap_loud"
       ]
     },
     {
       "frame": 1265,
       "time_s": 52.71,
-      "file": "ev_0065.jpg",
+      "file": "ev_0076.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
-      "frame": 1274,
-      "time_s": 53.08,
-      "file": "ev_0066.jpg",
+      "frame": 1277,
+      "time_s": 53.21,
+      "file": "ev_0077.jpg",
       "reasons": [
-        "audio_onset"
+        "gap_loud"
       ]
     },
     {
       "frame": 1286,
       "time_s": 53.58,
-      "file": "ev_0067.jpg",
+      "file": "ev_0078.jpg",
       "reasons": [
-        "shot_start"
+        "shot_start",
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 1296,
+      "time_s": 54.0,
+      "file": "ev_0079.jpg",
+      "reasons": [
+        "gap_loud"
+      ]
+    },
+    {
+      "frame": 1299,
+      "time_s": 54.12,
+      "file": "ev_0080.jpg",
+      "reasons": [
+        "sub_change"
       ]
     },
     {
       "frame": 1314,
       "time_s": 54.75,
-      "file": "ev_0068.jpg",
+      "file": "ev_0081.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
-      "frame": 1368,
-      "time_s": 57.0,
-      "file": "ev_0069.jpg",
+      "frame": 1343,
+      "time_s": 55.96,
+      "file": "ev_0082.jpg",
       "reasons": [
-        "loud"
+        "sub_change"
       ]
     },
     {
       "frame": 1374,
       "time_s": 57.25,
-      "file": "ev_0070.jpg",
+      "file": "ev_0083.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -574,7 +677,7 @@
     {
       "frame": 1405,
       "time_s": 58.54,
-      "file": "ev_0071.jpg",
+      "file": "ev_0084.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -582,31 +685,15 @@
     {
       "frame": 1428,
       "time_s": 59.5,
-      "file": "ev_0072.jpg",
+      "file": "ev_0085.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
-      "frame": 1430,
-      "time_s": 59.58,
-      "file": "ev_0073.jpg",
-      "reasons": [
-        "audio_onset"
-      ]
-    },
-    {
-      "frame": 1439,
-      "time_s": 59.96,
-      "file": "ev_0074.jpg",
-      "reasons": [
-        "gap_end"
-      ]
-    },
-    {
       "frame": 1454,
       "time_s": 60.58,
-      "file": "ev_0075.jpg",
+      "file": "ev_0086.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -614,17 +701,33 @@
     {
       "frame": 1478,
       "time_s": 61.58,
-      "file": "ev_0076.jpg",
+      "file": "ev_0087.jpg",
       "reasons": [
         "shot_start"
       ]
     },
     {
+      "frame": 1507,
+      "time_s": 62.79,
+      "file": "ev_0088.jpg",
+      "reasons": [
+        "bright"
+      ]
+    },
+    {
       "frame": 1538,
       "time_s": 64.08,
-      "file": "ev_0077.jpg",
+      "file": "ev_0089.jpg",
       "reasons": [
         "shot_start"
+      ]
+    },
+    {
+      "frame": 1550,
+      "time_s": 64.58,
+      "file": "ev_0090.jpg",
+      "reasons": [
+        "sub_change"
       ]
     }
   ]

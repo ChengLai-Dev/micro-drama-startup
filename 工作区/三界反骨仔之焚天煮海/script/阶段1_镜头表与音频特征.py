@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 # 阶段1-B 镜头表 + 音频特征（确定性程序）
 # 用法: python script\阶段1_镜头表与音频特征.py [--ep 1,2,...] [--force]
-# 输入: 原片\第N集.mp4、字幕\epNN.json（ASR，可选：缺失时音频特征段列表为空）
+# 输入: 原片\第N集.mp4、字幕\epNN.json（ASR）
 # 输出:
 #   索引\镜头表\epNN.json    PySceneDetect ContentDetector(threshold=27) 源集镜头边界（帧号）
 #   索引\音画特征\epNN.json  50ms RMS 序列 + 每句 RMS/峰值/语速/句前停顿 + 台词空隙>1.2s 事件
@@ -20,12 +20,11 @@ SUB_DIR = os.path.join(ROOT, "字幕")
 IDX_DIR = os.path.join(ROOT, "索引")
 SHOT_DIR = os.path.join(IDX_DIR, "镜头表")
 FEAT_DIR = os.path.join(IDX_DIR, "音画特征")
-WAV_TMP = r"D:\Code\temp\sanjie_audio"
+WAV_TMP = r"D:\Code\temp\yqbj_audio"
 THRESHOLD = 27
 FPS = 30.0
 SR = 16000
 WIN = 800  # 50ms
-TOTAL_EPS = 31
 
 
 def dbfs(x):
@@ -55,6 +54,7 @@ def shot_table(ep, force=False):
     sm.add_detector(ContentDetector(threshold=THRESHOLD))
     sm.detect_scenes(video, show_progress=False)
     sl = sm.get_scene_list()
+    # scene_list 若首镜不始于 0 则补 0 起
     shots = []
     pos = 0
     for a, b in sl:
@@ -103,6 +103,7 @@ def audio_features(ep, force=False):
         pass
     total_samples = len(audio)
     duration = total_samples / SR
+    # 50ms 窗 RMS 序列
     nwin = int(math.ceil(total_samples / WIN))
     rms50 = []
     for i in range(nwin):
@@ -112,34 +113,33 @@ def audio_features(ep, force=False):
         else:
             rms50.append(round(dbfs(float(np.sqrt(np.mean(a ** 2)))), 1))
 
-    asr_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
+    with open(os.path.join(SUB_DIR, "ep%02d.json" % ep), encoding="utf-8") as f:
+        asr = json.load(f)
+    segs_src = asr["segments"]
     segs = []
-    if os.path.exists(asr_json):
-        with open(asr_json, encoding="utf-8") as f:
-            asr = json.load(f)
-        segs_src = asr["segments"]
-        prev_end = 0.0
-        for s in segs_src:
-            st, en = float(s["start"]), float(s["end"])
-            a = audio[int(st * SR):int(en * SR)]
-            if len(a):
-                rms = float(np.sqrt(np.mean(a ** 2)))
-                peak = float(np.max(np.abs(a)))
-            else:
-                rms = peak = 0.0
-            dur = max(en - st, 0.01)
-            text = s["text"]
-            nchars = len([c for c in text if c.strip()])
-            segs.append({
-                "id": s["id"], "start": st, "end": en, "text": text,
-                "dur": round(dur, 2),
-                "rms_db": round(dbfs(rms), 1),
-                "peak_db": round(dbfs(peak), 1),
-                "cps": round(nchars / dur, 1),
-                "pause_before": round(max(0.0, st - prev_end), 2),
-            })
-            prev_end = max(prev_end, en)
+    prev_end = 0.0
+    for s in segs_src:
+        st, en = float(s["start"]), float(s["end"])
+        a = audio[int(st * SR):int(en * SR)]
+        if len(a):
+            rms = float(np.sqrt(np.mean(a ** 2)))
+            peak = float(np.max(np.abs(a)))
+        else:
+            rms = peak = 0.0
+        dur = max(en - st, 0.01)
+        text = s["text"]
+        nchars = len([c for c in text if c.strip()])
+        segs.append({
+            "id": s["id"], "start": st, "end": en, "text": text,
+            "dur": round(dur, 2),
+            "rms_db": round(dbfs(rms), 1),
+            "peak_db": round(dbfs(peak), 1),
+            "cps": round(nchars / dur, 1),
+            "pause_before": round(max(0.0, st - prev_end), 2),
+        })
+        prev_end = max(prev_end, en)
 
+    # 台词空隙 >1.2s（按 ASR 段界，risky：ASR 可能漏行，仅作定位线索）
     gaps = []
     cursor = 0.0
     bounds = [(s["start"], s["end"]) for s in segs] + [(duration, duration)]
@@ -154,6 +154,7 @@ def audio_features(ep, force=False):
                     seg_rms = rms50[idx0:idx1]
                     v = max(seg_rms)
                     if best is None or v > best[1]:
+                        # 取该 0.5s 窗内最响 50ms 窗时刻
                         k = idx0 + seg_rms.index(v)
                         best = (round(k * 0.05, 2), v)
                 t += 0.5
@@ -183,7 +184,7 @@ def audio_features(ep, force=False):
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, TOTAL_EPS + 1))
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, 32))
     os.makedirs(IDX_DIR, exist_ok=True)
     for ep in eps:
         sh = shot_table(ep, force)
@@ -192,9 +193,10 @@ def main():
             ep, sh["shot_count"], min(s["len_frames"] for s in sh["shots"]),
             len(sh["short_shots_lt8"]), len(ft["segments"]), len(ft["gaps_gt_1.2s"]), ft["duration"]),
             flush=True)
+    # 合并总表
     all_shots = {}
     all_gaps = {}
-    for ep in range(1, TOTAL_EPS + 1):
+    for ep in range(1, 32):
         p = os.path.join(SHOT_DIR, "ep%02d.json" % ep)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:

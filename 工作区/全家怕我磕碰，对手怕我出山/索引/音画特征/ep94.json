@@ -1707,38 +1707,93 @@
     {
       "id": 0,
       "start": 0.0,
-      "end": 11.26,
-      "text": "这 这怎么回事?冬侧的店是你故意让我接上的。否则怎么找到你?",
-      "dur": 11.26,
-      "rms_db": -13.1,
+      "end": 6.38,
+      "text": "中文字幕不明",
+      "dur": 6.38,
+      "rms_db": -14.4,
       "peak_db": 0.0,
-      "cps": 2.6,
+      "cps": 0.9,
       "pause_before": 0.0
     },
     {
       "id": 1,
-      "start": 15.14,
-      "end": 21.82,
-      "text": "重新接通要八秒 够了。",
-      "dur": 6.68,
-      "rms_db": -12.8,
+      "start": 6.38,
+      "end": 7.34,
+      "text": "怎么回事?",
+      "dur": 0.96,
+      "rms_db": -14.3,
       "peak_db": 0.0,
-      "cps": 1.5,
-      "pause_before": 3.88
+      "cps": 5.2,
+      "pause_before": 0.0
     },
     {
       "id": 2,
-      "start": 26.06,
-      "end": 28.98,
-      "text": "想死,先把欠我家的账射清楚",
-      "dur": 2.92,
-      "rms_db": -13.4,
+      "start": 7.66,
+      "end": 9.7,
+      "text": "东侧的店,是你故意让我接上的!",
+      "dur": 2.04,
+      "rms_db": -10.3,
       "peak_db": 0.0,
-      "cps": 4.5,
-      "pause_before": 4.24
+      "cps": 7.4,
+      "pause_before": 0.32
     },
     {
       "id": 3,
+      "start": 9.78,
+      "end": 11.0,
+      "text": "否则怎么找到你?",
+      "dur": 1.22,
+      "rms_db": -12.7,
+      "peak_db": 0.0,
+      "cps": 6.6,
+      "pause_before": 0.08
+    },
+    {
+      "id": 4,
+      "start": 15.16,
+      "end": 16.56,
+      "text": "重新接通要八秒。",
+      "dur": 1.4,
+      "rms_db": -10.3,
+      "peak_db": 0.0,
+      "cps": 5.7,
+      "pause_before": 4.16
+    },
+    {
+      "id": 5,
+      "start": 17.06,
+      "end": 17.76,
+      "text": "够了!",
+      "dur": 0.7,
+      "rms_db": -15.1,
+      "peak_db": 0.0,
+      "cps": 4.3,
+      "pause_before": 0.5
+    },
+    {
+      "id": 6,
+      "start": 25.88,
+      "end": 26.6,
+      "text": "想死。",
+      "dur": 0.72,
+      "rms_db": -12.6,
+      "peak_db": 0.0,
+      "cps": 4.2,
+      "pause_before": 8.12
+    },
+    {
+      "id": 7,
+      "start": 27.34,
+      "end": 28.98,
+      "text": "先把欠我家的账说清楚。",
+      "dur": 1.64,
+      "rms_db": -11.7,
+      "peak_db": 0.0,
+      "cps": 6.7,
+      "pause_before": 0.74
+    },
+    {
+      "id": 8,
       "start": 35.4,
       "end": 36.68,
       "text": "还有哪儿伤着",
@@ -1749,7 +1804,7 @@
       "pause_before": 6.42
     },
     {
-      "id": 4,
+      "id": 9,
       "start": 36.68,
       "end": 37.34,
       "text": "没有",
@@ -1760,7 +1815,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 5,
+      "id": 10,
       "start": 37.34,
       "end": 43.44,
       "text": "倒是你衣裳都湿透了",
@@ -1771,7 +1826,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 6,
+      "id": 11,
       "start": 43.44,
       "end": 45.06,
       "text": "以前学过一点防身术",
@@ -1782,7 +1837,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 7,
+      "id": 12,
       "start": 45.8,
       "end": 46.2,
       "text": "一点",
@@ -1793,7 +1848,7 @@
       "pause_before": 0.74
     },
     {
-      "id": 8,
+      "id": 13,
       "start": 47.86,
       "end": 50.42,
       "text": "今晚的事不准外传",
@@ -1804,7 +1859,7 @@
       "pause_before": 1.66
     },
     {
-      "id": 9,
+      "id": 14,
       "start": 50.42,
       "end": 51.82,
       "text": "火口分开看管",
@@ -1815,7 +1870,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 10,
+      "id": 15,
       "start": 51.82,
       "end": 53.78,
       "text": "谁也不准拿这些事逼问夫人",
@@ -1826,7 +1881,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 11,
+      "id": 16,
       "start": 63.66,
       "end": 66.44,
       "text": "回来了就好",
@@ -1837,7 +1892,7 @@
       "pause_before": 9.88
     },
     {
-      "id": 12,
+      "id": 17,
       "start": 71.58,
       "end": 72.98,
       "text": "迟了",
@@ -1848,7 +1903,7 @@
       "pause_before": 5.14
     },
     {
-      "id": 13,
+      "id": 18,
       "start": 72.98,
       "end": 74.6,
       "text": "你拆开银枪的时候",
@@ -1859,7 +1914,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 14,
+      "id": 19,
       "start": 74.6,
       "end": 80.06,
       "text": "他就知道了",
@@ -1870,7 +1925,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 15,
+      "id": 20,
       "start": 80.06,
       "end": 80.9,
       "text": "一言",
@@ -1881,7 +1936,7 @@
       "pause_before": 0.0
     },
     {
-      "id": 16,
+      "id": 21,
       "start": 80.9,
       "end": 82.66,
       "text": "欢迎回来",
@@ -1894,18 +1949,18 @@
   ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 11.26,
-      "gap_end": 15.14,
-      "gap_len": 3.88,
+      "gap_start": 11.0,
+      "gap_end": 15.16,
+      "gap_len": 4.16,
       "loudest_at": 15.2,
       "loudest_rms_db": -4.9
     },
     {
-      "gap_start": 21.82,
-      "gap_end": 26.06,
-      "gap_len": 4.24,
-      "loudest_at": 25.6,
-      "loudest_rms_db": -5.7
+      "gap_start": 17.76,
+      "gap_end": 25.88,
+      "gap_len": 8.12,
+      "loudest_at": 18.75,
+      "loudest_rms_db": -5.2
     },
     {
       "gap_start": 28.98,

@@ -1,0 +1,171 @@
+{
+  "config": {
+    "width": 1080,
+    "height": 1920,
+    "fps": 24,
+    "sttn_code_dir": "D:\\Code\\temp\\narr_v1\\sttn_test",
+    "model_weights": "D:\\Code\\temp\\vsr_src\\backend\\models\\sttn-det\\sttn.pth",
+    "nvenc_preset": "p4",
+    "nvenc_cq": 19,
+    "window_y0": 1144,
+    "window_h": 304,
+    "model_w": 432,
+    "model_h": 240,
+    "stride": 5,
+    "ref_len": 10,
+    "chunk": 80,
+    "model_mask_thresh": 6,
+    "model_mask_dilate": 1,
+    "blend_sigma": 1.2,
+    "shot_table": null,
+    "max_task_frames": 420,
+    "band_y0": 1233,
+    "band_y1": 1337,
+    "white_thresh": 225,
+    "sat_max": 55,
+    "primary_min_area": 277,
+    "primary_min_w": 6,
+    "primary_max_w": 142,
+    "primary_min_h": 33,
+    "primary_max_h": 99,
+    "primary_max_fill": 0.9,
+    "glyph_bottom_min": 1309,
+    "glyph_bottom_max": 1325,
+    "glyph_center_y_min": 1250,
+    "glyph_center_y_max": 1320,
+    "glyph_top_split_y": 1247,
+    "glyph_top_min_h": 62,
+    "cluster_gap": 213,
+    "min_primary": 2,
+    "center_x": 538,
+    "center_symmetry": true,
+    "line_x_pad_left": 16,
+    "line_x_pad_right": 18,
+    "row_y0": 1239,
+    "row_y1": 1334,
+    "low_white_thresh": 205,
+    "low_sat_max": 70,
+    "dark_thresh": 95,
+    "near_dark_kernel": 21,
+    "dilate_kernel": 15,
+    "dilate_iters": 2,
+    "source_pattern": "第{ep}集.mp4",
+    "_说明": "STTN-det 去原片烧录字幕通用配置模板。本文件里的字幕带/字形参数是按《月薪八千被嫌弃》(1080x1920) 实测标定的一组可用值；换新剧必须先用 tools\\字幕带标定.py 或人工重测并改下面 band_* / primary_* / glyph_* / window_* 参数，然后先跑 --sample 小样看图验收（AGENTS 硬规则32），小样不过禁止跑全片。",
+    "selective_context": 8
+  },
+  "samples": [
+    {
+      "sample": "5:440",
+      "mask_px": 38429,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00440_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00440_clean.jpg"
+    },
+    {
+      "sample": "5:500",
+      "mask_px": 37200,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00500_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00500_clean.jpg"
+    },
+    {
+      "sample": "5:510",
+      "mask_px": 37334,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00510_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep05_f00510_clean.jpg"
+    },
+    {
+      "sample": "10:560",
+      "mask_px": 0,
+      "mask_active": false,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep10_f00560_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep10_f00560_clean.jpg"
+    },
+    {
+      "sample": "10:640",
+      "mask_px": 50330,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep10_f00640_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep10_f00640_clean.jpg"
+    },
+    {
+      "sample": "12:680",
+      "mask_px": 64820,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00680_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00680_clean.jpg"
+    },
+    {
+      "sample": "12:750",
+      "mask_px": 59450,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00750_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00750_clean.jpg"
+    },
+    {
+      "sample": "12:930",
+      "mask_px": 37488,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00930_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep12_f00930_clean.jpg"
+    },
+    {
+      "sample": "13:1330",
+      "mask_px": 61933,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep13_f01330_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep13_f01330_clean.jpg"
+    },
+    {
+      "sample": "14:950",
+      "mask_px": 45395,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f00950_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f00950_clean.jpg"
+    },
+    {
+      "sample": "14:1050",
+      "mask_px": 69818,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f01050_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f01050_clean.jpg"
+    },
+    {
+      "sample": "14:1150",
+      "mask_px": 73671,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f01150_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep14_f01150_clean.jpg"
+    },
+    {
+      "sample": "15:260",
+      "mask_px": 72496,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep15_f00260_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep15_f00260_clean.jpg"
+    },
+    {
+      "sample": "15:1020",
+      "mask_px": 38167,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep15_f01020_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep15_f01020_clean.jpg"
+    },
+    {
+      "sample": "1:1070",
+      "mask_px": 72906,
+      "mask_active": true,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep01_f01070_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep01_f01070_clean.jpg"
+    },
+    {
+      "sample": "1:1280",
+      "mask_px": 0,
+      "mask_active": false,
+      "compare": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep01_f01280_compare.jpg",
+      "clean_full": "工作区\\我靠囤货救全家\\中间产物\\去字幕小样_V2\\ep01_f01280_clean.jpg"
+    }
+  ],
+  "note": "小样只供目检，不自动判PASS；必须人看对比图确认字清干净且非字幕内容未误伤后，才可跑全片（AGENTS硬规则32）"
+}

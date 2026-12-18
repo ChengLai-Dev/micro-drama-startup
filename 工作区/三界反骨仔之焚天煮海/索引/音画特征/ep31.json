@@ -1670,14 +1670,255 @@
     -65.8,
     -92.1
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 12.82,
+      "end": 15.98,
+      "text": "大军在军队前发出了这样的留言。",
+      "dur": 3.16,
+      "rms_db": -26.4,
+      "peak_db": -14.3,
+      "cps": 4.7,
+      "pause_before": 12.82
+    },
+    {
+      "id": 1,
+      "start": 15.98,
+      "end": 20.08,
+      "text": "从英司审问出的情报中看,这一去无归返,",
+      "dur": 4.1,
+      "rms_db": -18.0,
+      "peak_db": -3.5,
+      "cps": 4.6,
+      "pause_before": 0.0
+    },
+    {
+      "id": 2,
+      "start": 20.34,
+      "end": 22.86,
+      "text": "客默外听听,可不是什么好话。",
+      "dur": 2.52,
+      "rms_db": -18.7,
+      "peak_db": -5.5,
+      "cps": 5.6,
+      "pause_before": 0.26
+    },
+    {
+      "id": 3,
+      "start": 23.54,
+      "end": 26.8,
+      "text": "大军出发前,军队内部却泛起这样的流言。",
+      "dur": 3.26,
+      "rms_db": -15.2,
+      "peak_db": -0.3,
+      "cps": 5.8,
+      "pause_before": 0.68
+    },
+    {
+      "id": 4,
+      "start": 28.44,
+      "end": 31.8,
+      "text": "看来敌人对军队的掌控并不稳固。",
+      "dur": 3.36,
+      "rms_db": -16.3,
+      "peak_db": -2.9,
+      "cps": 4.5,
+      "pause_before": 1.64
+    },
+    {
+      "id": 5,
+      "start": 39.2,
+      "end": 42.32,
+      "text": "从内部看来,至少有半数部队陷入动摇。",
+      "dur": 3.12,
+      "rms_db": -16.1,
+      "peak_db": -0.4,
+      "cps": 5.8,
+      "pause_before": 7.4
+    },
+    {
+      "id": 6,
+      "start": 43.16,
+      "end": 46.12,
+      "text": "而且这支部队与那把妖刀的因果颇重。",
+      "dur": 2.96,
+      "rms_db": -16.5,
+      "peak_db": -0.8,
+      "cps": 5.7,
+      "pause_before": 0.84
+    },
+    {
+      "id": 7,
+      "start": 46.86,
+      "end": 49.74,
+      "text": "那这支部队的首领会不会就是妖刀的主人?",
+      "dur": 2.88,
+      "rms_db": -15.0,
+      "peak_db": -0.5,
+      "cps": 6.6,
+      "pause_before": 0.74
+    },
+    {
+      "id": 8,
+      "start": 50.42,
+      "end": 51.16,
+      "text": "很可能是。",
+      "dur": 0.74,
+      "rms_db": -17.4,
+      "peak_db": -2.1,
+      "cps": 6.8,
+      "pause_before": 0.68
+    },
+    {
+      "id": 9,
+      "start": 51.66,
+      "end": 53.92,
+      "text": "而且最近章伟的因果在此地越来越多。",
+      "dur": 2.26,
+      "rms_db": -17.6,
+      "peak_db": -0.0,
+      "cps": 7.5,
+      "pause_before": 0.5
+    },
+    {
+      "id": 10,
+      "start": 54.4,
+      "end": 55.92,
+      "text": "天尊总是剑走偏锋。",
+      "dur": 1.52,
+      "rms_db": -15.9,
+      "peak_db": -3.3,
+      "cps": 5.9,
+      "pause_before": 0.48
+    },
+    {
+      "id": 11,
+      "start": 57.02,
+      "end": 59.8,
+      "text": "或许他在暗中发力,动摇敌军。",
+      "dur": 2.78,
+      "rms_db": -17.5,
+      "peak_db": -2.7,
+      "cps": 5.0,
+      "pause_before": 1.1
+    },
+    {
+      "id": 12,
+      "start": 60.68,
+      "end": 61.94,
+      "text": "对了,猴头呢?",
+      "dur": 1.26,
+      "rms_db": -21.7,
+      "peak_db": -5.2,
+      "cps": 5.6,
+      "pause_before": 0.88
+    },
+    {
+      "id": 13,
+      "start": 64.86,
+      "end": 65.96,
+      "text": "昨日失去了讯息。",
+      "dur": 1.1,
+      "rms_db": -18.6,
+      "peak_db": -3.6,
+      "cps": 7.3,
+      "pause_before": 2.92
+    },
+    {
+      "id": 14,
+      "start": 66.78,
+      "end": 68.06,
+      "text": "我已让笑天权去寻他。",
+      "dur": 1.28,
+      "rms_db": -19.4,
+      "peak_db": -3.2,
+      "cps": 7.8,
+      "pause_before": 0.82
+    },
+    {
+      "id": 15,
+      "start": 68.62,
+      "end": 70.06,
+      "text": "以他的本领想必不会有事。",
+      "dur": 1.44,
+      "rms_db": -19.7,
+      "peak_db": -1.6,
+      "cps": 8.3,
+      "pause_before": 0.56
+    },
+    {
+      "id": 16,
+      "start": 72.4,
+      "end": 74.32,
+      "text": "你那边是不是有点忙?",
+      "dur": 1.92,
+      "rms_db": -16.4,
+      "peak_db": -2.7,
+      "cps": 5.2,
+      "pause_before": 2.34
+    },
+    {
+      "id": 17,
+      "start": 78.68,
+      "end": 81.34,
+      "text": "不忙,都是些小角色。",
+      "dur": 2.66,
+      "rms_db": -16.5,
+      "peak_db": -0.8,
+      "cps": 3.8,
+      "pause_before": 4.36
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 83.22,
-      "gap_len": 83.22,
+      "gap_end": 12.82,
+      "gap_len": 12.82,
+      "loudest_at": 10.25,
+      "loudest_rms_db": -13.0
+    },
+    {
+      "gap_start": 26.8,
+      "gap_end": 28.44,
+      "gap_len": 1.64,
+      "loudest_at": 29.7,
+      "loudest_rms_db": -10.5
+    },
+    {
+      "gap_start": 31.8,
+      "gap_end": 39.2,
+      "gap_len": 7.4,
+      "loudest_at": 40.9,
+      "loudest_rms_db": -9.3
+    },
+    {
+      "gap_start": 61.94,
+      "gap_end": 64.86,
+      "gap_len": 2.92,
+      "loudest_at": 63.25,
+      "loudest_rms_db": -12.1
+    },
+    {
+      "gap_start": 70.06,
+      "gap_end": 72.4,
+      "gap_len": 2.34,
+      "loudest_at": 72.75,
+      "loudest_rms_db": -12.5
+    },
+    {
+      "gap_start": 74.32,
+      "gap_end": 78.68,
+      "gap_len": 4.36,
       "loudest_at": 76.4,
       "loudest_rms_db": -8.7
+    },
+    {
+      "gap_start": 81.34,
+      "gap_end": 83.22,
+      "gap_len": 1.88,
+      "loudest_at": 81.3,
+      "loudest_rms_db": -23.0
     }
   ]
 }

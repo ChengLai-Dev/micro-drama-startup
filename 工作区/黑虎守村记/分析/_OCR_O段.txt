@@ -1,0 +1,504 @@
+
+=== ep1 36.5-46.5 ===
+[plan] ep01 第1集.mp4 fps=30.000 dur=55.53s ranges=[(36.5, 46.5)] 采样帧=21 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep01_roi_0.68-0.74.json 命中=0 需OCR=21
+[观片OCR ep01] init elapsed=0.0s
+[观片OCR ep01] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep01」
+[观片OCR ep01] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep01] ocr elapsed=4.0s
+[观片OCR ep01] ocr elapsed=59.7s
+[观片OCR ep01] ocr elapsed=62.0s
+[观片OCR ep01] ocr elapsed=62.1s
+[观片OCR ep01] ocr elapsed=62.9s
+[观片OCR ep01] ocr elapsed=63.1s
+[观片OCR ep01] ocr elapsed=63.2s
+[观片OCR ep01] ocr elapsed=63.4s
+[观片OCR ep01] ocr elapsed=64.2s
+[观片OCR ep01] ocr elapsed=64.9s
+[ocr] 10/21  61.1s  (6.11s/帧)
+[观片OCR ep01] ocr elapsed=65.1s
+[观片OCR ep01] ocr elapsed=65.3s
+[观片OCR ep01] ocr elapsed=65.5s
+[观片OCR ep01] ocr elapsed=65.6s
+[观片OCR ep01] ocr elapsed=65.8s
+[观片OCR ep01] ocr elapsed=66.0s
+[观片OCR ep01] ocr elapsed=66.1s
+[观片OCR ep01] ocr elapsed=66.3s
+[观片OCR ep01] ocr elapsed=66.4s
+[观片OCR ep01] ocr elapsed=66.6s
+[ocr] 20/21  62.7s  (3.14s/帧)
+[观片OCR ep01] ocr elapsed=66.7s
+[ocr] 21/21  62.9s  (2.99s/帧)
+[观片OCR ep01] ocr elapsed=66.8s
+[观片OCR ep01] done elapsed=66.9s
+[GPU队列] 已释放：任务「观片OCR ep01」（用时 66.9s）
+# ep01 offline_ocr cached=0 ocr_new=21 device=gpu
+ 37.00s f1110  70  [0.65]
+ 39.00s f1170  二  [0.96]
+ 39.50s f1185  二  [0.56]
+ 41.50s f1245  可爱就可爱  [1.00]
+ 42.00s f1260  可爱就可爱  [1.00]
+ 42.50s f1275  周大壮  [1.00]
+ 43.50s f1305  可爱我的是你  [1.00]
+ 44.00s f1320  可爱我的是你  [1.00]
+ 44.50s f1335  可爱的也是你记着了  [1.00]
+ 45.00s f1350  可爱的也是你记着了  [1.00]
+ 46.00s f1380  那狗哭了  [1.00]
+ 46.50s f1395  那狗哭了  [1.00]
+=== ep2 39.5-47.5 ===
+[plan] ep02 第2集.mp4 fps=30.000 dur=77.90s ranges=[(39.5, 47.5)] 采样帧=17 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep02_roi_0.68-0.74.json 命中=0 需OCR=17
+[观片OCR ep02] init elapsed=0.0s
+[观片OCR ep02] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep02」
+[观片OCR ep02] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep02] ocr elapsed=1.5s
+[观片OCR ep02] ocr elapsed=4.8s
+[观片OCR ep02] ocr elapsed=5.0s
+[观片OCR ep02] ocr elapsed=5.1s
+[观片OCR ep02] ocr elapsed=5.3s
+[观片OCR ep02] ocr elapsed=5.4s
+[观片OCR ep02] ocr elapsed=5.5s
+[观片OCR ep02] ocr elapsed=5.7s
+[观片OCR ep02] ocr elapsed=5.8s
+[观片OCR ep02] ocr elapsed=6.5s
+[ocr] 10/17  5.1s  (0.51s/帧)
+[观片OCR ep02] ocr elapsed=6.6s
+[观片OCR ep02] ocr elapsed=6.8s
+[观片OCR ep02] ocr elapsed=6.9s
+[观片OCR ep02] ocr elapsed=7.0s
+[观片OCR ep02] ocr elapsed=7.7s
+[观片OCR ep02] ocr elapsed=7.8s
+[观片OCR ep02] ocr elapsed=8.0s
+[ocr] 17/17  6.6s  (0.39s/帧)
+[观片OCR ep02] ocr elapsed=8.1s
+[观片OCR ep02] done elapsed=8.1s
+[GPU队列] 已释放：任务「观片OCR ep02」（用时 8.1s）
+# ep02 offline_ocr cached=0 ocr_new=17 device=gpu
+ 39.50s f1185  5 | 山佳  [0.59,0.79]
+ 40.00s f1200  山佳  [0.81]
+ 40.50s f1215  35少一分都不行  [1.00]
+ 41.00s f1230  35少一分都不行  [1.00]
+ 41.50s f1245  35少一分都不行  [1.00]
+ 42.00s f1260  35少一分都不行  [0.99]
+ 43.00s f1290  32我兜里就32  [1.00]
+ 43.50s f1305  32我兜里就32  [1.00]
+ 44.00s f1320  32我兜里就32  [1.00]
+ 44.50s f1335  32我兜里就32  [1.00]
+ 45.00s f1350  32我兜里就32  [0.94]
+ 46.00s f1380  法  [0.70]
+ 46.50s f1395  生  [0.52]
+ 47.50s f1425  行32就32拿钱  [1.00]
+=== ep3 49.5-56.5,62.5-72.5 ===
+[plan] ep03 第3集.mp4 fps=30.000 dur=73.77s ranges=[(49.5, 56.5), (62.5, 72.5)] 采样帧=36 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep03_roi_0.68-0.74.json 命中=0 需OCR=36
+[观片OCR ep03] init elapsed=0.0s
+[观片OCR ep03] queued elapsed=0.0s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 0s；已等待 0s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 10s；已等待 10s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 20s；已等待 20s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 30s；已等待 30s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 40s；已等待 40s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 50s；已等待 50s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 60s；已等待 60s
+[GPU队列] 排队中：任务「观片OCR ep03」前面还有 0 个，当前占用：PID 44256「阶段5_TTS 全家怕我磕碰，对手怕我出山 V1」已运行 70s；已等待 70s
+[GPU队列] 获得执行权：任务「观片OCR ep03」（排队等待 80.1s）
+[观片OCR ep03] load_model elapsed=80.1s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep03] ocr elapsed=81.6s
+[观片OCR ep03] ocr elapsed=82.9s
+[观片OCR ep03] ocr elapsed=83.1s
+[观片OCR ep03] ocr elapsed=83.2s
+[观片OCR ep03] ocr elapsed=83.4s
+[观片OCR ep03] ocr elapsed=83.6s
+[观片OCR ep03] ocr elapsed=84.3s
+[观片OCR ep03] ocr elapsed=84.4s
+[观片OCR ep03] ocr elapsed=84.6s
+[观片OCR ep03] ocr elapsed=84.7s
+[ocr] 10/36  3.2s  (0.32s/帧)
+[观片OCR ep03] ocr elapsed=84.9s
+[观片OCR ep03] ocr elapsed=85.0s
+[观片OCR ep03] ocr elapsed=85.2s
+[观片OCR ep03] ocr elapsed=85.9s
+[观片OCR ep03] ocr elapsed=86.6s
+[观片OCR ep03] ocr elapsed=87.3s
+[观片OCR ep03] ocr elapsed=87.5s
+[观片OCR ep03] ocr elapsed=87.7s
+[观片OCR ep03] ocr elapsed=87.8s
+[观片OCR ep03] ocr elapsed=88.0s
+[ocr] 20/36  7.0s  (0.35s/帧)
+[观片OCR ep03] ocr elapsed=88.6s
+[观片OCR ep03] ocr elapsed=89.3s
+[观片OCR ep03] ocr elapsed=89.4s
+[观片OCR ep03] ocr elapsed=89.6s
+[观片OCR ep03] ocr elapsed=89.7s
+[观片OCR ep03] ocr elapsed=89.9s
+[观片OCR ep03] ocr elapsed=90.0s
+[观片OCR ep03] ocr elapsed=90.1s
+[观片OCR ep03] ocr elapsed=90.3s
+[观片OCR ep03] ocr elapsed=90.4s
+[ocr] 30/36  8.9s  (0.30s/帧)
+[观片OCR ep03] ocr elapsed=90.6s
+[观片OCR ep03] ocr elapsed=90.7s
+[观片OCR ep03] ocr elapsed=90.9s
+[观片OCR ep03] ocr elapsed=91.0s
+[观片OCR ep03] ocr elapsed=91.1s
+[观片OCR ep03] ocr elapsed=91.3s
+[ocr] 36/36  10.3s  (0.29s/帧)
+[观片OCR ep03] ocr elapsed=91.9s
+[观片OCR ep03] done elapsed=91.9s
+[GPU队列] 已释放：任务「观片OCR ep03」（用时 11.8s）
+# ep03 offline_ocr cached=0 ocr_new=36 device=gpu
+ 50.00s f1500  32块钱我不要了  [1.00]
+ 50.50s f1515  32块钱我不要了  [1.00]
+ 51.00s f1530  X | 32块钱我不要了  [0.54,1.00]
+ 52.50s f1575  不咬好人  [1.00]
+ 53.00s f1590  不咬好人  [1.00]
+ 53.50s f1605  不咬好人  [1.00]
+ 54.00s f1620  坏人看情况  [1.00]
+ 54.50s f1635  坏人看情况  [1.00]
+ 55.00s f1650  坏人看情况  [1.00]
+ 62.50s f1875  可爱  [1.00]
+ 64.00s f1920  福  [0.77]
+ 65.50s f1965  公社通知  [1.00]
+ 66.00s f1980  公社通知  [1.00]
+ 66.50s f1995  全公社所有家犬  [0.99]
+ 67.00s f2010  全公社所有家犬  [1.00]
+ 67.50s f2025  全公社所有家犬  [0.99]
+ 68.00s f2040  3日内自行处理  [1.00]
+ 68.50s f2055  3日内自行处理  [1.00]
+ 69.00s f2070  3日内自行处理  [1.00]
+ 69.50s f2085  逾期不处理的  [1.00]
+ 70.00s f2100  逾期不处理的  [1.00]
+ 70.50s f2115  由可爱统一可爱  [1.00]
+ 71.00s f2130  由可爱统一可爱  [1.00]
+ 71.50s f2145  由可爱统一可爱  [1.00]
+ 72.00s f2160  由可爱统一可爱  [1.00]
+=== ep4 10.5-18.5,48.5-57.5 ===
+[plan] ep04 第4集.mp4 fps=30.000 dur=60.83s ranges=[(10.5, 18.5), (48.5, 57.5)] 采样帧=36 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep04_roi_0.68-0.74.json 命中=0 需OCR=36
+[观片OCR ep04] init elapsed=0.0s
+[观片OCR ep04] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep04」
+[观片OCR ep04] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep04] ocr elapsed=1.5s
+[观片OCR ep04] ocr elapsed=2.3s
+[观片OCR ep04] ocr elapsed=2.5s
+[观片OCR ep04] ocr elapsed=2.6s
+[观片OCR ep04] ocr elapsed=2.7s
+[观片OCR ep04] ocr elapsed=2.9s
+[观片OCR ep04] ocr elapsed=3.6s
+[观片OCR ep04] ocr elapsed=3.7s
+[观片OCR ep04] ocr elapsed=3.9s
+[观片OCR ep04] ocr elapsed=4.0s
+[ocr] 10/36  2.7s  (0.27s/帧)
+[观片OCR ep04] ocr elapsed=4.2s
+[观片OCR ep04] ocr elapsed=4.3s
+[观片OCR ep04] ocr elapsed=4.4s
+[观片OCR ep04] ocr elapsed=4.6s
+[观片OCR ep04] ocr elapsed=4.7s
+[观片OCR ep04] ocr elapsed=4.9s
+[观片OCR ep04] ocr elapsed=5.5s
+[观片OCR ep04] ocr elapsed=5.6s
+[观片OCR ep04] ocr elapsed=6.7s
+[观片OCR ep04] ocr elapsed=6.8s
+[ocr] 20/36  5.5s  (0.27s/帧)
+[观片OCR ep04] ocr elapsed=7.0s
+[观片OCR ep04] ocr elapsed=7.1s
+[观片OCR ep04] ocr elapsed=7.3s
+[观片OCR ep04] ocr elapsed=7.4s
+[观片OCR ep04] ocr elapsed=7.6s
+[观片OCR ep04] ocr elapsed=7.7s
+[观片OCR ep04] ocr elapsed=7.8s
+[观片OCR ep04] ocr elapsed=8.0s
+[观片OCR ep04] ocr elapsed=8.1s
+[观片OCR ep04] ocr elapsed=8.2s
+[ocr] 30/36  6.9s  (0.23s/帧)
+[观片OCR ep04] ocr elapsed=8.4s
+[观片OCR ep04] ocr elapsed=8.5s
+[观片OCR ep04] ocr elapsed=8.7s
+[观片OCR ep04] ocr elapsed=8.8s
+[观片OCR ep04] ocr elapsed=9.0s
+[观片OCR ep04] ocr elapsed=9.1s
+[ocr] 36/36  7.8s  (0.22s/帧)
+[观片OCR ep04] ocr elapsed=9.3s
+[观片OCR ep04] done elapsed=9.3s
+[GPU队列] 已释放：任务「观片OCR ep04」（用时 9.3s）
+# ep04 offline_ocr cached=0 ocr_new=36 device=gpu
+ 10.50s f315   今天就要打你  [1.00]
+ 11.50s f345   这钱花的冤  [1.00]
+ 12.00s f360   这钱花的冤  [1.00]
+ 13.00s f390   哎不冤  [0.99]
+ 13.50s f405   哎不冤  [0.99]
+ 14.00s f420   哎不冤  [0.99]
+ 14.50s f435   赵德贵可爱是假  [1.00]
+ 15.00s f450   赵德贵可爱是假  [1.00]
+ 15.50s f465   赵德贵可爱是假  [1.00]
+ 16.00s f480   要你狗场是真  [0.99]
+ 16.50s f495   要你狗场是真  [0.99]
+ 48.50s f1455  METQINS | S  [0.57,0.65]
+ 50.50s f1515  狗场后面堆着干草  [1.00]
+ 51.00s f1530  狗场后面堆着干草  [0.98]
+ 51.50s f1545  狗场后面堆着干草  [0.99]
+ 52.50s f1575  你俩绕到后墙  [1.00]
+ 53.00s f1590  你俩绕到后墙  [1.00]
+ 53.50s f1605  把油浇上  [1.00]
+ 54.00s f1620  把油浇上  [1.00]
+ 54.50s f1635  火一点就走  [0.99]
+ 55.00s f1650  火一点就走  [1.00]
+ 55.50s f1665  别让人看见  [1.00]
+ 56.00s f1680  别让人看见  [1.00]
+=== ep5 22.5-32.5 ===
+[plan] ep05 第5集.mp4 fps=30.000 dur=64.87s ranges=[(22.5, 32.5)] 采样帧=21 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep05_roi_0.68-0.74.json 命中=0 需OCR=21
+[观片OCR ep05] init elapsed=0.0s
+[观片OCR ep05] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep05」
+[观片OCR ep05] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep05] ocr elapsed=1.4s
+[观片OCR ep05] ocr elapsed=2.3s
+[观片OCR ep05] ocr elapsed=2.4s
+[观片OCR ep05] ocr elapsed=3.1s
+[观片OCR ep05] ocr elapsed=3.8s
+[观片OCR ep05] ocr elapsed=4.4s
+[观片OCR ep05] ocr elapsed=4.6s
+[观片OCR ep05] ocr elapsed=4.7s
+[观片OCR ep05] ocr elapsed=4.9s
+[观片OCR ep05] ocr elapsed=5.0s
+[ocr] 10/21  3.7s  (0.37s/帧)
+[观片OCR ep05] ocr elapsed=5.1s
+[观片OCR ep05] ocr elapsed=5.3s
+[观片OCR ep05] ocr elapsed=5.4s
+[观片OCR ep05] ocr elapsed=5.6s
+[观片OCR ep05] ocr elapsed=5.7s
+[观片OCR ep05] ocr elapsed=5.8s
+[观片OCR ep05] ocr elapsed=6.0s
+[观片OCR ep05] ocr elapsed=6.1s
+[观片OCR ep05] ocr elapsed=6.7s
+[观片OCR ep05] ocr elapsed=6.9s
+[ocr] 20/21  5.6s  (0.28s/帧)
+[观片OCR ep05] ocr elapsed=7.0s
+[ocr] 21/21  5.8s  (0.27s/帧)
+[观片OCR ep05] ocr elapsed=7.2s
+[观片OCR ep05] done elapsed=7.2s
+[GPU队列] 已释放：任务「观片OCR ep05」（用时 7.2s）
+# ep05 offline_ocr cached=0 ocr_new=21 device=gpu
+ 23.00s f690   M  [0.55]
+ 25.50s f765   宋金山赵德贵  [0.99]
+ 26.00s f780   宋金山赵德贵  [1.00]
+ 26.50s f795   你亲眼看见的  [1.00]
+ 27.00s f810   你亲眼看见的  [1.00]
+ 27.50s f825   但你看见的是我往山上跑  [1.00]
+ 28.00s f840   但你看见的是我往山上跑  [1.00]
+ 28.50s f855   但你看见的是我往山上跑  [1.00]
+ 29.00s f870   但你看见的是我往山上跑  [1.00]
+ 29.50s f885   没看见我绕回来  [1.00]
+ 30.00s f900   没看见我绕回来  [1.00]
+ 30.50s f915   没看见我绕回来  [1.00]
+=== ep6 54.5-64.5 ===
+[plan] ep06 第6集.mp4 fps=30.000 dur=63.60s ranges=[(54.5, 63.6)] 采样帧=19 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep06_roi_0.68-0.74.json 命中=0 需OCR=19
+[观片OCR ep06] init elapsed=0.0s
+[观片OCR ep06] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep06」
+[观片OCR ep06] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep06] ocr elapsed=1.4s
+[观片OCR ep06] ocr elapsed=2.2s
+[观片OCR ep06] ocr elapsed=2.4s
+[观片OCR ep06] ocr elapsed=2.5s
+[观片OCR ep06] ocr elapsed=2.7s
+[观片OCR ep06] ocr elapsed=2.8s
+[观片OCR ep06] ocr elapsed=2.9s
+[观片OCR ep06] ocr elapsed=3.1s
+[GPU队列] 已释放：任务「观片OCR ep06」（用时 3.2s）
+Traceback (most recent call last):
+  File "D:\Code\opencode-workspace\短剧创业\tools\工具_观片OCR.py", line 370, in <module>
+    main()
+  File "D:\Code\opencode-workspace\短剧创业\tools\工具_观片OCR.py", line 321, in main
+    progress.step("ocr", "done %d/%d" % (done_n, len(todo)))
+  File "D:\Code\opencode-workspace\短剧创业\tools\通用GPU工具模板.py", line 94, in step
+    os.replace(tmp, self.path)
+PermissionError: [WinError 5] 拒绝访问。: 'D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\观看笔记\\_ocr\\progress_ep06.json.tmp' -> 'D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\观看笔记\\_ocr\\progress_ep06.json'
+=== ep7 43.5-50.5,55.5-65.5 ===
+[plan] ep07 第7集.mp4 fps=30.000 dur=63.80s ranges=[(43.5, 50.5), (55.5, 63.8)] 采样帧=32 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep07_roi_0.68-0.74.json 命中=0 需OCR=32
+[观片OCR ep07] init elapsed=0.0s
+[观片OCR ep07] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep07」
+[观片OCR ep07] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep07] ocr elapsed=1.4s
+[观片OCR ep07] ocr elapsed=2.9s
+[观片OCR ep07] ocr elapsed=3.0s
+[观片OCR ep07] ocr elapsed=3.7s
+[观片OCR ep07] ocr elapsed=4.3s
+[观片OCR ep07] ocr elapsed=4.5s
+[观片OCR ep07] ocr elapsed=4.6s
+[观片OCR ep07] ocr elapsed=4.7s
+[观片OCR ep07] ocr elapsed=4.9s
+[观片OCR ep07] ocr elapsed=5.0s
+[ocr] 10/32  3.7s  (0.37s/帧)
+[观片OCR ep07] ocr elapsed=5.1s
+[观片OCR ep07] ocr elapsed=5.3s
+[观片OCR ep07] ocr elapsed=5.4s
+[观片OCR ep07] ocr elapsed=5.6s
+[观片OCR ep07] ocr elapsed=5.7s
+[观片OCR ep07] ocr elapsed=5.9s
+[观片OCR ep07] ocr elapsed=6.1s
+[观片OCR ep07] ocr elapsed=6.2s
+[观片OCR ep07] ocr elapsed=6.3s
+[观片OCR ep07] ocr elapsed=6.5s
+[ocr] 20/32  5.2s  (0.26s/帧)
+[观片OCR ep07] ocr elapsed=6.6s
+[观片OCR ep07] ocr elapsed=6.7s
+[观片OCR ep07] ocr elapsed=6.9s
+[观片OCR ep07] ocr elapsed=7.0s
+[观片OCR ep07] ocr elapsed=7.2s
+[观片OCR ep07] ocr elapsed=7.3s
+[观片OCR ep07] ocr elapsed=7.5s
+[观片OCR ep07] ocr elapsed=7.6s
+[观片OCR ep07] ocr elapsed=7.7s
+[观片OCR ep07] ocr elapsed=7.9s
+[ocr] 30/32  6.6s  (0.22s/帧)
+[观片OCR ep07] ocr elapsed=8.1s
+[观片OCR ep07] ocr elapsed=8.2s
+[ocr] 32/32  7.0s  (0.22s/帧)
+[观片OCR ep07] ocr elapsed=8.4s
+[观片OCR ep07] done elapsed=8.4s
+[GPU队列] 已释放：任务「观片OCR ep07」（用时 8.4s）
+# ep07 offline_ocr cached=0 ocr_new=32 device=gpu
+ 45.00s f1350  电话  [0.83]
+ 47.00s f1410  跑啊你再跑  [1.00]
+ 47.50s f1425  跑啊你再跑  [1.00]
+ 48.00s f1440  跑啊你再跑  [1.00]
+ 49.00s f1470  山  [0.65]
+ 50.50s f1515  沈山你带狗来打我你反了  [1.00]
+ 55.50s f1665  赵主任这鞋是你的  [1.00]
+ 56.00s f1680  赵主任这鞋是你的  [1.00]
+ 56.50s f1695  赵主任这鞋是你的  [1.00]
+ 57.00s f1710  这油是你的  [1.00]
+ 57.50s f1725  这油是你的  [1.00]
+ 58.00s f1740  昨晚来狗场可爱  [1.00]
+ 58.50s f1755  昨晚来狗场可爱  [1.00]
+ 59.00s f1770  昨晚来狗场可爱  [1.00]
+ 59.50s f1785  的人是你指使的  [1.00]
+ 60.00s f1800  的人是你指使的  [1.00]
+ 60.50s f1815  的人是你指使的  [1.00]
+ 61.00s f1830  你还要我说什么  [1.00]
+ 61.50s f1845  你还要我说什么  [1.00]
+ 62.00s f1860  V | 啊  [0.94,1.00]
+ 62.50s f1875  你你没证据你没证据  [0.98]
+ 63.00s f1890  你你没证据你没证据  [0.99]
+ 63.50s f1905  你你没证据你没证据  [0.99]
+=== ep8 17.5-27.5,62.5-70.7 ===
+[plan] ep08 第8集.mp4 fps=30.000 dur=70.77s ranges=[(17.5, 27.5), (62.5, 70.7)] 采样帧=38 (2fps) roi=(0.68, 0.74) device=gpu
+[cache] D:\Code\opencode-workspace\短剧创业\工作区\黑虎守村记\观看笔记\_ocr\ep08_roi_0.68-0.74.json 命中=0 需OCR=38
+[观片OCR ep08] init elapsed=0.0s
+[观片OCR ep08] queued elapsed=0.0s
+[GPU队列] 获得执行权：任务「观片OCR ep08」
+[观片OCR ep08] load_model elapsed=0.0s
+[gpu] det: CUDAExecutionProvider
+[gpu] cls: CUDAExecutionProvider
+[gpu] rec: CUDAExecutionProvider
+[观片OCR ep08] ocr elapsed=1.7s
+[观片OCR ep08] ocr elapsed=2.7s
+[观片OCR ep08] ocr elapsed=2.8s
+[观片OCR ep08] ocr elapsed=2.9s
+[观片OCR ep08] ocr elapsed=3.1s
+[观片OCR ep08] ocr elapsed=3.2s
+[观片OCR ep08] ocr elapsed=3.4s
+[观片OCR ep08] ocr elapsed=3.5s
+[观片OCR ep08] ocr elapsed=3.7s
+[观片OCR ep08] ocr elapsed=3.8s
+[ocr] 10/38  2.3s  (0.23s/帧)
+[观片OCR ep08] ocr elapsed=4.0s
+[观片OCR ep08] ocr elapsed=4.1s
+[观片OCR ep08] ocr elapsed=4.3s
+[观片OCR ep08] ocr elapsed=4.4s
+[观片OCR ep08] ocr elapsed=4.6s
+[观片OCR ep08] ocr elapsed=4.7s
+[观片OCR ep08] ocr elapsed=4.9s
+[观片OCR ep08] ocr elapsed=5.0s
+[观片OCR ep08] ocr elapsed=5.2s
+[观片OCR ep08] ocr elapsed=5.3s
+[ocr] 20/38  4.4s  (0.22s/帧)
+[观片OCR ep08] ocr elapsed=6.1s
+[观片OCR ep08] ocr elapsed=6.3s
+[观片OCR ep08] ocr elapsed=6.9s
+[观片OCR ep08] ocr elapsed=7.0s
+[观片OCR ep08] ocr elapsed=7.2s
+[观片OCR ep08] ocr elapsed=7.3s
+[观片OCR ep08] ocr elapsed=7.5s
+[观片OCR ep08] ocr elapsed=7.6s
+[观片OCR ep08] ocr elapsed=7.7s
+[观片OCR ep08] ocr elapsed=7.9s
+[ocr] 30/38  6.3s  (0.21s/帧)
+[观片OCR ep08] ocr elapsed=8.0s
+[观片OCR ep08] ocr elapsed=8.2s
+[观片OCR ep08] ocr elapsed=8.3s
+[观片OCR ep08] ocr elapsed=8.5s
+[观片OCR ep08] ocr elapsed=8.6s
+[观片OCR ep08] ocr elapsed=8.7s
+[观片OCR ep08] ocr elapsed=8.9s
+[观片OCR ep08] ocr elapsed=9.1s
+[ocr] 38/38  7.5s  (0.20s/帧)
+[观片OCR ep08] ocr elapsed=9.2s
+[观片OCR ep08] done elapsed=9.2s
+[GPU队列] 已释放：任务「观片OCR ep08」（用时 9.2s）
+# ep08 offline_ocr cached=0 ocr_new=38 device=gpu
+ 17.50s f525   别跟着可爱掺和  [0.99]
+ 18.00s f540   别跟着可爱掺和  [0.99]
+ 18.50s f555   我可爱掺和  [0.96]
+ 19.00s f570   我可爱掺和  [0.97]
+ 19.50s f585   云  [0.66]
+ 20.00s f600   我还没说完  [1.00]
+ 20.50s f615   我还没说完  [0.99]
+ 21.00s f630   你昨晚光着一只脚回家的  [0.99]
+ 21.50s f645   你昨晚光着一只脚回家的  [0.99]
+ 22.00s f660   你昨晚光着一只脚回家的  [0.99]
+ 22.50s f675   你昨晚光着一只脚回家的  [0.99]
+ 23.00s f690   村东头卖豆腐的老陈看见了  [1.00]
+ 23.50s f705   村东头卖豆腐的老陈看见了  [1.00]
+ 24.00s f720   村东头卖豆腐的老陈看见了  [1.00]
+ 24.50s f735   村东头卖豆腐的老陈看见了  [1.00]
+ 25.00s f750   你要不要我去把他叫来  [1.00]
+ 25.50s f765   你要不要我去把他叫来  [1.00]
+ 26.00s f780   你要不要我去把他叫来  [1.00]
+ 26.50s f795   你要不要我去把他叫来  [1.00]
+ 27.50s f825   你昨天在山上待了半宿  [0.99]
+ 62.50s f1875  这是可爱  [1.00]
+ 63.00s f1890  拌在肉里  [1.00]
+ 63.50s f1905  拌在肉里  [1.00]
+ 64.00s f1920  狗闻不出来  [1.00]
+ 64.50s f1935  狗闻不出来  [1.00]
+ 65.50s f1965  明天晚上你俩去  [1.00]
+ 66.00s f1980  明天晚上你俩去  [1.00]
+ 66.50s f1995  狗场后面把肉扔进去它吃了  [1.00]
+ 67.00s f2010  狗场后面把肉扔进去它吃了  [1.00]
+ 67.50s f2025  狗场后面把肉扔进去它吃了  [1.00]
+ 68.00s f2040  狗场后面把肉扔进去它吃了  [1.00]
+ 68.50s f2055  狗场后面把肉扔进去它吃了  [1.00]
+ 69.00s f2070  狗场后面把肉扔进去它吃了  [1.00]
+ 69.50s f2085  天亮就是一条可爱狗  [1.00]
+ 70.00s f2100  天亮就是一条可爱狗  [1.00]
+ 70.50s f2115  天亮就是一条可爱狗  [1.00]

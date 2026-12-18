@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\发布版_无字幕_成品_V1.mp4",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1922,
+    "fps": "30/1",
+    "nb_frames": 5018,
+    "duration": "167.266667"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "bitrate": "198174"
+  },
+  "duration": "167.266667",
+  "expected_frames": 5018,
+  "frames_match": true,
+  "ass_events": 89,
+  "o_events": 40,
+  "size": 156121868
+}

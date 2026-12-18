@@ -1,0 +1,102 @@
+{
+  "version": "新版C（Kim 51s段参考，默认temp 0.8，逐句择优）",
+  "duration_factor": 0.9,
+  "selection": {
+    "ref": "C_kim_51",
+    "ref_wav": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/refs/C_kim_51.wav",
+    "temperature": 0.8,
+    "duration_factor": 0.9,
+    "baseline_A_old": {
+      "mean_cos_target": 0.8892,
+      "min_cos_target": 0.8707
+    },
+    "variant_C_base": {
+      "mean_cos_target": 0.915,
+      "min_cos_target": 0.8915
+    },
+    "chosen_mean_cos_target": 0.9244,
+    "selection": {
+      "1": {
+        "chosen": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_final_take2/001.wav",
+        "take": "take2",
+        "cos_target": 0.9371
+      },
+      "2": {
+        "chosen": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_kim_51/002.wav",
+        "take": "take1",
+        "cos_target": 0.9252
+      },
+      "3": {
+        "chosen": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_final_take3/003.wav",
+        "take": "take3",
+        "cos_target": 0.9148
+      },
+      "4": {
+        "chosen": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_kim_51/004.wav",
+        "take": "take1",
+        "cos_target": 0.9207
+      }
+    },
+    "takes_scores": {
+      "s1": {
+        "take1": 0.9227,
+        "take2": 0.9371,
+        "take3": 0.9368
+      },
+      "s2": {
+        "take1": 0.9252,
+        "take2": 0.8733,
+        "take3": 0.8737
+      },
+      "s3": {
+        "take1": 0.8915,
+        "take2": 0.913,
+        "take3": 0.9148
+      },
+      "s4": {
+        "take1": 0.9207,
+        "take2": 0.9108,
+        "take3": 0.9099
+      }
+    }
+  },
+  "sentences": [
+    {
+      "idx": 1,
+      "text": "男人震惊地发现，眼前的破宅子居然藏了一整墙的黄金",
+      "source": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_final_take2/001.wav",
+      "trim_dur": 3.39,
+      "chars": 23,
+      "speed_with_pause": 6.78
+    },
+    {
+      "idx": 2,
+      "text": "可邻居大妈却告诉他，这房子挂了二十万好几年都没人买",
+      "source": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_kim_51/002.wav",
+      "trim_dur": 3.43,
+      "chars": 24,
+      "speed_with_pause": 6.99
+    },
+    {
+      "idx": 3,
+      "text": "谁知男人二话不说，转头就找到欠他八万块的妹夫",
+      "source": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_final_take3/003.wav",
+      "trim_dur": 3.16,
+      "chars": 21,
+      "speed_with_pause": 6.65
+    },
+    {
+      "idx": 4,
+      "text": "结果对方非但不还钱，还端起一碗剩饭让他滚蛋",
+      "source": "D:/Code/opencode-workspace/短剧创业/解说配音/试听_参考片音色/ab/gens/C_kim_51/004.wav",
+      "trim_dur": 2.98,
+      "chars": 20,
+      "speed_with_pause": 6.7
+    }
+  ],
+  "total_trim": 12.96,
+  "total_chars": 88,
+  "overall_speed_with_pause": 6.79,
+  "new_merged_mp3": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\新版_4句合并.mp3",
+  "compare_mp3": "D:\\Code\\opencode-workspace\\短剧创业\\解说配音\\试听_参考片音色\\对照_旧版A_到_新版C.mp3"
+}

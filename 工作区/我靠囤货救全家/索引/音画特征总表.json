@@ -43,25 +43,60 @@
     "duration": 65.173,
     "gaps_gt_1.2s": [
       {
-        "gap_start": 0.0,
-        "gap_end": 24.62,
-        "gap_len": 24.62,
-        "loudest_at": 11.95,
-        "loudest_rms_db": -3.1
+        "gap_start": 3.1,
+        "gap_end": 7.52,
+        "gap_len": 4.42,
+        "loudest_at": 8.9,
+        "loudest_rms_db": -4.4
       },
       {
-        "gap_start": 27.72,
-        "gap_end": 31.42,
-        "gap_len": 3.7,
+        "gap_start": 15.66,
+        "gap_end": 18.9,
+        "gap_len": 3.24,
+        "loudest_at": 19.65,
+        "loudest_rms_db": -3.4
+      },
+      {
+        "gap_start": 25.04,
+        "gap_end": 28.3,
+        "gap_len": 3.26,
         "loudest_at": 28.6,
         "loudest_rms_db": -6.3
       },
       {
-        "gap_start": 33.0,
-        "gap_end": 60.0,
-        "gap_len": 27.0,
-        "loudest_at": 42.5,
-        "loudest_rms_db": -2.6
+        "gap_start": 32.54,
+        "gap_end": 35.26,
+        "gap_len": 2.72,
+        "loudest_at": 35.3,
+        "loudest_rms_db": -3.3
+      },
+      {
+        "gap_start": 42.74,
+        "gap_end": 50.62,
+        "gap_len": 7.88,
+        "loudest_at": 51.15,
+        "loudest_rms_db": -4.3
+      },
+      {
+        "gap_start": 51.34,
+        "gap_end": 55.56,
+        "gap_len": 4.22,
+        "loudest_at": 53.6,
+        "loudest_rms_db": -5.0
+      },
+      {
+        "gap_start": 57.42,
+        "gap_end": 59.34,
+        "gap_len": 1.92,
+        "loudest_at": 59.6,
+        "loudest_rms_db": -5.6
+      },
+      {
+        "gap_start": 61.98,
+        "gap_end": 65.17,
+        "gap_len": 3.19,
+        "loudest_at": 62.55,
+        "loudest_rms_db": -5.2
       }
     ]
   },
@@ -109,16 +144,9 @@
     "duration": 57.643,
     "gaps_gt_1.2s": [
       {
-        "gap_start": 2.0,
-        "gap_end": 3.88,
-        "gap_len": 1.88,
-        "loudest_at": 4.95,
-        "loudest_rms_db": -5.6
-      },
-      {
-        "gap_start": 52.22,
+        "gap_start": 52.48,
         "gap_end": 57.64,
-        "gap_len": 5.42,
+        "gap_len": 5.16,
         "loudest_at": 56.05,
         "loudest_rms_db": -5.4
       }

@@ -1,3495 +1,2630 @@
 {
-  "version": "V1（审核片）",
+  "version": "V1",
+  "drama": "全家怕我磕碰，对手怕我出山",
   "fps": 25,
-  "total_frames": 4473,
-  "total_s": 178.92,
-  "segment_count": 114,
-  "generated_by": "script/阶段4_生成EDL_V1.py",
-  "spec": "《全家怕我磕碰，对手怕我出山》解说版审核片：114 N + 5 O + 1 T(字卡) = 120 段；N 段长=ceil((trim+0.12)*25)；O 段三证定帧；单轨 ASS 双字幕（解说在原字幕带上方，保留原烧录字幕）；1 处字卡「寿宴当天 遇袭前」源片 ep82 f3220-3250 插在句3与句4之间（1.2s静音）；片尾停点 O005 ep102 勒索原声",
+  "total_frames": 4293,
+  "total_s": 171.72,
+  "segment_count": 73,
+  "generated_by": "script/阶段4_生成EDL.py",
+  "spec": "审核片 V1：61 N + 12 O = 73 段；先词后画；N 段长=ceil((trim_s+0.12)*25)；O 段三证定帧（entry≤字幕亮帧、pre_roll_to_speech≥7帧；出口余量≥15帧，受限 O01/O04/O05 注明）；同集源帧零重叠；保留原片烧录字幕（双字幕注明）；停点 O12 ep105 65–66s『二楼反了』；EDL 写盘前须过 连切与短镜检查 preflight",
   "segments": [
     {
       "id": "N001",
       "type": "N",
-      "text": "头目拿枪顶着丈夫脑门",
+      "num": 1,
+      "text": "绑匪把电话打进陆家",
       "trim_wav": "N001_trim.wav",
-      "trim_s": 1.37,
-      "frames": 38,
+      "trim_s": 1.42,
+      "frames": 39,
       "out_start_frame": 0,
       "source": {
-        "ep": 82,
-        "start_frame": 2705,
-        "end_frame_excl": 2743
+        "ep": 102,
+        "start_frame": 128,
+        "end_frame_excl": 167
       },
       "shot_count": 1,
       "shot_frames": [
         [
-          61,
-          2705,
-          2743
+          3,
+          128,
+          167
         ]
       ],
-      "sub_frac": 0.91,
-      "luma_max": 60.3,
-      "selected_reason": "窗口 ep82 96.0-113.0s；manual：枪抵丈夫太阳穴（源字幕同场，审核片双字幕注明）（起点固定 2705，长度按 need=38）；need=38 帧",
-      "reason": "先词后画：头目拿枪顶着丈夫脑门",
-      "entry_frame": 2705,
-      "entry_time_s": 108.2,
-      "exit_frame_excl": 2743,
-      "exit_time_s": 109.72
+      "sub_frac": 0.0,
+      "luma_max": 39.1,
+      "selected_reason": "ep102 shot3 电话听筒（绑匪拨电话）；段长=ceil((trim_s+0.12)*25)=ceil((1.42+0.12)*25)=39帧；跨1镜[[3, 128, 167]]；平均原字幕占比0.00；luma_max 39.1；无bright_any",
+      "reason": "先词后画：绑匪把电话打进陆家",
+      "entry_frame": 128,
+      "entry_time_s": 5.12,
+      "exit_frame_excl": 167,
+      "exit_time_s": 6.68
     },
     {
       "id": "N002",
       "type": "N",
-      "text": "这个娇气的阔太太",
+      "num": 2,
+      "text": "电话那头 是她被绑走的二儿子",
       "trim_wav": "N002_trim.wav",
-      "trim_s": 0.88,
-      "frames": 25,
-      "out_start_frame": 38,
+      "trim_s": 2.04,
+      "frames": 54,
+      "out_start_frame": 39,
       "source": {
-        "ep": 82,
-        "start_frame": 2467,
-        "end_frame_excl": 2492
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          56,
-          2467,
-          2492
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 81.8,
-      "selected_reason": "窗口 ep82 96.0-113.0s；single shot#056 f2439-2492 len53 subfrac0.00 luma82；need=25 帧",
-      "reason": "先词后画：这个娇气的阔太太",
-      "entry_frame": 2467,
-      "entry_time_s": 98.68,
-      "exit_frame_excl": 2492,
-      "exit_time_s": 99.68
-    },
-    {
-      "id": "N003",
-      "type": "N",
-      "text": "竟从袖口里摸出一把手枪",
-      "trim_wav": "N003_trim.wav",
-      "trim_s": 1.76,
-      "frames": 47,
-      "out_start_frame": 63,
-      "source": {
-        "ep": 82,
-        "start_frame": 2978,
-        "end_frame_excl": 3025
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          64,
-          2978,
-          3025
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 88.4,
-      "selected_reason": "窗口 ep82 113.0-123.2s；single shot#064 f2978-3081 len103 subfrac0.00 luma88；need=47 帧",
-      "reason": "先词后画：竟从袖口里摸出一把手枪",
-      "entry_frame": 2978,
-      "entry_time_s": 119.12,
-      "exit_frame_excl": 3025,
-      "exit_time_s": 121.0
-    },
-    {
-      "id": "T001",
-      "type": "T",
-      "text": "字卡「寿宴当天 遇袭前」（源片黑底竖排字卡）",
-      "frames": 30,
-      "out_start_frame": 110,
-      "source": {
-        "ep": 82,
-        "start_frame": 3220,
-        "end_frame_excl": 3250
-      },
-      "entry_frame": 3220,
-      "entry_time_s": 128.8,
-      "exit_frame_excl": 3250,
-      "exit_time_s": 130.0,
-      "selected_reason": "全片唯一字卡（规则3，≤2处）：冷开钩子 N001-N003 共 104 帧=4.16s≤5s、无对白 teaser，紧接源片字卡「寿宴当天 遇袭前」回锚顺叙；静音"
-    },
-    {
-      "id": "N004",
-      "type": "N",
-      "text": "平时在家",
-      "trim_wav": "N004_trim.wav",
-      "trim_s": 0.71,
-      "frames": 21,
-      "out_start_frame": 140,
-      "source": {
-        "ep": 82,
-        "start_frame": 3267,
-        "end_frame_excl": 3288
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          69,
-          3267,
-          3288
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 74.4,
-      "selected_reason": "窗口 ep82 128.0-136.0s；single shot#069 f3259-3288 len29 subfrac0.00 luma74；need=21 帧",
-      "reason": "先词后画：平时在家",
-      "entry_frame": 3267,
-      "entry_time_s": 130.68,
-      "exit_frame_excl": 3288,
-      "exit_time_s": 131.52
-    },
-    {
-      "id": "N005",
-      "type": "N",
-      "text": "她切颗草莓划破了手",
-      "trim_wav": "N005_trim.wav",
-      "trim_s": 1.46,
-      "frames": 40,
-      "out_start_frame": 161,
-      "source": {
-        "ep": 82,
-        "start_frame": 3323,
-        "end_frame_excl": 3363
+        "ep": 102,
+        "start_frame": 0,
+        "end_frame_excl": 54
       },
       "shot_count": 2,
       "shot_frames": [
         [
-          71,
-          3323,
-          3344
-        ],
-        [
-          72,
-          3344,
-          3363
-        ]
-      ],
-      "sub_frac": 0.05,
-      "luma_max": 106.0,
-      "selected_reason": "窗口 ep82 130.0-136.0s；manual：切草莓刀+草莓特写 #071+#072 连续（起点固定 3323，长度按 need=40）；need=40 帧",
-      "reason": "先词后画：她切颗草莓划破了手",
-      "entry_frame": 3323,
-      "entry_time_s": 132.92,
-      "exit_frame_excl": 3363,
-      "exit_time_s": 134.52
-    },
-    {
-      "id": "N006",
-      "type": "N",
-      "text": "丈夫把厨房的刀全撤了",
-      "trim_wav": "N006_trim.wav",
-      "trim_s": 1.45,
-      "frames": 40,
-      "out_start_frame": 201,
-      "source": {
-        "ep": 82,
-        "start_frame": 3536,
-        "end_frame_excl": 3576
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          76,
-          3536,
-          3576
-        ]
-      ],
-      "sub_frac": 0.31,
-      "luma_max": 80.6,
-      "selected_reason": "窗口 ep82 136.0-150.0s；single shot#076 f3498-3576 len78 subfrac0.31 luma81；need=40 帧",
-      "reason": "先词后画：丈夫把厨房的刀全撤了",
-      "entry_frame": 3536,
-      "entry_time_s": 141.44,
-      "exit_frame_excl": 3576,
-      "exit_time_s": 143.04
-    },
-    {
-      "id": "N007",
-      "type": "N",
-      "text": "连切水果的厨子都换了",
-      "trim_wav": "N007_trim.wav",
-      "trim_s": 1.69,
-      "frames": 46,
-      "out_start_frame": 241,
-      "source": {
-        "ep": 82,
-        "start_frame": 3848,
-        "end_frame_excl": 3894
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          86,
-          3848,
-          3894
-        ]
-      ],
-      "sub_frac": 0.67,
-      "luma_max": 75.0,
-      "selected_reason": "窗口 ep82 143.0-156.0s；single shot#086 f3848-3921 len73 subfrac0.67 luma75；need=46 帧",
-      "reason": "先词后画：连切水果的厨子都换了",
-      "entry_frame": 3848,
-      "entry_time_s": 153.92,
-      "exit_frame_excl": 3894,
-      "exit_time_s": 155.76
-    },
-    {
-      "id": "N008",
-      "type": "N",
-      "text": "全家人把她当瓷娃娃护着",
-      "trim_wav": "N008_trim.wav",
-      "trim_s": 1.53,
-      "frames": 42,
-      "out_start_frame": 287,
-      "source": {
-        "ep": 82,
-        "start_frame": 4078,
-        "end_frame_excl": 4120
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          90,
-          4078,
-          4120
-        ]
-      ],
-      "sub_frac": 0.36,
-      "luma_max": 48.9,
-      "selected_reason": "窗口 ep82 150.0-175.0s；single shot#090 f4078-4189 len111 subfrac0.36 luma49；need=42 帧",
-      "reason": "先词后画：全家人把她当瓷娃娃护着",
-      "entry_frame": 4078,
-      "entry_time_s": 163.12,
-      "exit_frame_excl": 4120,
-      "exit_time_s": 164.8
-    },
-    {
-      "id": "N009",
-      "type": "N",
-      "text": "可寿宴这天",
-      "trim_wav": "N009_trim.wav",
-      "trim_s": 0.82,
-      "frames": 24,
-      "out_start_frame": 329,
-      "source": {
-        "ep": 82,
-        "start_frame": 4283,
-        "end_frame_excl": 4307
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          92,
-          4283,
-          4307
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 57.1,
-      "selected_reason": "窗口 ep82 155.0-176.0s；single shot#092 f4283-4313 len30 subfrac0.00 luma57；need=24 帧",
-      "reason": "先词后画：可寿宴这天",
-      "entry_frame": 4283,
-      "entry_time_s": 171.32,
-      "exit_frame_excl": 4307,
-      "exit_time_s": 172.28
-    },
-    {
-      "id": "N010",
-      "type": "N",
-      "text": "一伙枪手闯进家门",
-      "trim_wav": "N010_trim.wav",
-      "trim_s": 1.44,
-      "frames": 39,
-      "out_start_frame": 353,
-      "source": {
-        "ep": 82,
-        "start_frame": 1758,
-        "end_frame_excl": 1797
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          43,
-          1758,
-          1797
-        ]
-      ],
-      "sub_frac": 0.67,
-      "luma_max": 87.9,
-      "selected_reason": "窗口 ep82 70.0-96.0s；single shot#043 f1738-1797 len59 subfrac0.67 luma88；need=39 帧",
-      "reason": "先词后画：一伙枪手闯进家门",
-      "entry_frame": 1758,
-      "entry_time_s": 70.32,
-      "exit_frame_excl": 1797,
-      "exit_time_s": 71.88
-    },
-    {
-      "id": "N011",
-      "type": "N",
-      "text": "丈夫把她死死护在怀里",
-      "trim_wav": "N011_trim.wav",
-      "trim_s": 1.64,
-      "frames": 44,
-      "out_start_frame": 392,
-      "source": {
-        "ep": 82,
-        "start_frame": 2492,
-        "end_frame_excl": 2536
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          57,
-          2492,
-          2536
-        ]
-      ],
-      "sub_frac": 0.69,
-      "luma_max": 79.6,
-      "selected_reason": "窗口 ep82 96.0-104.0s；single shot#057 f2492-2575 len83 subfrac0.69 luma80；need=44 帧",
-      "reason": "先词后画：丈夫把她死死护在怀里",
-      "entry_frame": 2492,
-      "entry_time_s": 99.68,
-      "exit_frame_excl": 2536,
-      "exit_time_s": 101.44
-    },
-    {
-      "id": "N012",
-      "type": "N",
-      "text": "她却从袖口掏出一把小手枪",
-      "trim_wav": "N012_trim.wav",
-      "trim_s": 1.94,
-      "frames": 52,
-      "out_start_frame": 436,
-      "source": {
-        "ep": 82,
-        "start_frame": 3026,
-        "end_frame_excl": 3078
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          64,
-          3026,
-          3078
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 88.4,
-      "selected_reason": "窗口 ep82 119.0-123.2s；single shot#064 f2978-3081 len103 subfrac0.00 luma88；need=52 帧",
-      "reason": "先词后画：她却从袖口掏出一把小手枪",
-      "entry_frame": 3026,
-      "entry_time_s": 121.04,
-      "exit_frame_excl": 3078,
-      "exit_time_s": 123.12
-    },
-    {
-      "id": "N013",
-      "type": "N",
-      "text": "只说了一句话",
-      "trim_wav": "N013_trim.wav",
-      "trim_s": 0.8,
-      "frames": 23,
-      "out_start_frame": 488,
-      "source": {
-        "ep": 82,
-        "start_frame": 2821,
-        "end_frame_excl": 2844
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          62,
-          2821,
-          2844
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 63.0,
-      "selected_reason": "窗口 ep82 112.6-119.0s；single shot#062 f2816-2844 len28 subfrac0.00 luma63；need=23 帧",
-      "reason": "先词后画：只说了一句话",
-      "entry_frame": 2821,
-      "entry_time_s": 112.84,
-      "exit_frame_excl": 2844,
-      "exit_time_s": 113.76
-    },
-    {
-      "id": "O001",
-      "type": "O",
-      "text": "「谁给你的胆子？拿着我的枪，闯我的家，杀我的人！」",
-      "frames": 135,
-      "out_start_frame": 511,
-      "source": {
-        "ep": 82,
-        "start_frame": 3079,
-        "end_frame_excl": 3214
-      },
-      "entry_frame": 3079,
-      "entry_time_s": 123.16,
-      "exit_frame_excl": 3214,
-      "exit_time_s": 128.56,
-      "entry_audit": {
-        "entry_frame": 3079,
-        "subtitle_frame": 3091,
-        "entry_le_subtitle": true,
-        "pre_roll_frames": 12,
-        "note": "同一镜 f3079 起（前景祖父 f3078→她 f3079 切镜）；口型约 f3086 起动；入点含同镜预卷 0.48s"
-      },
-      "exit_audit": {
-        "last_frame": 3213,
-        "subtitle_last_frame": 3199,
-        "rms_tail_frame": 3211,
-        "margin_frames": 2,
-        "note": "末字气口后声落至 -25.6dB(f3211)；f3200-3213 为源片淡黑，f3214 起为字卡「寿宴当天 遇袭前」边界，余量回调至 2 帧防跨入字卡"
-      },
-      "note": "ep82 123.16–128.56；字幕亮帧 f3091「谁给你的胆子」、f3146 前后换「拿着我的枪」、f3158「闯我的家」、f3184「杀我的人」止 f3199；无闪烁",
-      "selected_reason": "原声三证定帧 ep82 123.16–128.56；字幕亮帧 f3091「谁给你的胆子」、f3146 前后换「拿着我的枪」、f3158「闯我的家」、f3184「杀我的人」止 f3199；无闪烁"
-    },
-    {
-      "id": "N014",
-      "type": "N",
-      "text": "他们是冲着北港来的",
-      "trim_wav": "N014_trim.wav",
-      "trim_s": 1.08,
-      "frames": 31,
-      "out_start_frame": 646,
-      "source": {
-        "ep": 83,
-        "start_frame": 1416,
-        "end_frame_excl": 1447
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          34,
-          1416,
-          1447
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 75.8,
-      "selected_reason": "窗口 ep83 52.0-70.0s；single shot#034 f1402-1447 len45 subfrac0.00 luma76；need=31 帧",
-      "reason": "先词后画：他们是冲着北港来的",
-      "entry_frame": 1416,
-      "entry_time_s": 56.64,
-      "exit_frame_excl": 1447,
-      "exit_time_s": 57.88
-    },
-    {
-      "id": "N015",
-      "type": "N",
-      "text": "那是陆家三代人的命脉",
-      "trim_wav": "N015_trim.wav",
-      "trim_s": 1.18,
-      "frames": 33,
-      "out_start_frame": 677,
-      "source": {
-        "ep": 83,
-        "start_frame": 1762,
-        "end_frame_excl": 1795
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          41,
-          1762,
-          1795
-        ]
-      ],
-      "sub_frac": 0.53,
-      "luma_max": 79.0,
-      "selected_reason": "窗口 ep83 62.0-77.0s；single shot#041 f1762-1848 len86 subfrac0.53 luma79；need=33 帧",
-      "reason": "先词后画：那是陆家三代人的命脉",
-      "entry_frame": 1762,
-      "entry_time_s": 70.48,
-      "exit_frame_excl": 1795,
-      "exit_time_s": 71.8
-    },
-    {
-      "id": "N016",
-      "type": "N",
-      "text": "他们放了话",
-      "trim_wav": "N016_trim.wav",
-      "trim_s": 0.57,
-      "frames": 18,
-      "out_start_frame": 710,
-      "source": {
-        "ep": 83,
-        "start_frame": 1304,
-        "end_frame_excl": 1322
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          31,
-          1304,
-          1322
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 66.7,
-      "selected_reason": "窗口 ep83 48.0-62.0s；single shot#031 f1284-1322 len38 subfrac0.00 luma67；need=18 帧",
-      "reason": "先词后画：他们放了话",
-      "entry_frame": 1304,
-      "entry_time_s": 52.16,
-      "exit_frame_excl": 1322,
-      "exit_time_s": 52.88
-    },
-    {
-      "id": "N017",
-      "type": "N",
-      "text": "今晚十二点前交出北港",
-      "trim_wav": "N017_trim.wav",
-      "trim_s": 1.74,
-      "frames": 47,
-      "out_start_frame": 728,
-      "source": {
-        "ep": 83,
-        "start_frame": 1545,
-        "end_frame_excl": 1592
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          38,
-          1545,
-          1592
-        ]
-      ],
-      "sub_frac": 0.83,
-      "luma_max": 68.6,
-      "selected_reason": "窗口 ep83 52.0-65.0s；single shot#038 f1545-1664 len119 subfrac0.83 luma69；need=47 帧",
-      "reason": "先词后画：今晚十二点前交出北港",
-      "entry_frame": 1545,
-      "entry_time_s": 61.8,
-      "exit_frame_excl": 1592,
-      "exit_time_s": 63.68
-    },
-    {
-      "id": "N018",
-      "type": "N",
-      "text": "不然寿宴变丧宴",
-      "trim_wav": "N018_trim.wav",
-      "trim_s": 1.4,
-      "frames": 38,
-      "out_start_frame": 775,
-      "source": {
-        "ep": 83,
-        "start_frame": 1593,
-        "end_frame_excl": 1631
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          38,
-          1593,
-          1631
-        ]
-      ],
-      "sub_frac": 0.83,
-      "luma_max": 68.6,
-      "selected_reason": "窗口 ep83 55.0-70.0s；single shot#038 f1545-1664 len119 subfrac0.83 luma69；need=38 帧",
-      "reason": "先词后画：不然寿宴变丧宴",
-      "entry_frame": 1593,
-      "entry_time_s": 63.72,
-      "exit_frame_excl": 1631,
-      "exit_time_s": 65.24
-    },
-    {
-      "id": "N019",
-      "type": "N",
-      "text": "可陆家第一件事",
-      "trim_wav": "N019_trim.wav",
-      "trim_s": 0.92,
-      "frames": 26,
-      "out_start_frame": 813,
-      "source": {
-        "ep": 84,
-        "start_frame": 341,
-        "end_frame_excl": 367
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          6,
-          341,
-          367
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 71.2,
-      "selected_reason": "窗口 ep84 0.0-26.0s；single shot#006 f341-381 len40 subfrac0.00 luma71；need=26 帧",
-      "reason": "先词后画：可陆家第一件事",
-      "entry_frame": 341,
-      "entry_time_s": 13.64,
-      "exit_frame_excl": 367,
-      "exit_time_s": 14.68
-    },
-    {
-      "id": "N020",
-      "type": "N",
-      "text": "不是保生意",
-      "trim_wav": "N020_trim.wav",
-      "trim_s": 0.61,
-      "frames": 19,
-      "out_start_frame": 839,
-      "source": {
-        "ep": 84,
-        "start_frame": 434,
-        "end_frame_excl": 453
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          8,
-          434,
-          453
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 74.3,
-      "selected_reason": "窗口 ep84 10.0-30.0s；single shot#008 f417-453 len36 subfrac0.00 luma74；need=19 帧",
-      "reason": "先词后画：不是保生意",
-      "entry_frame": 434,
-      "entry_time_s": 17.36,
-      "exit_frame_excl": 453,
-      "exit_time_s": 18.12
-    },
-    {
-      "id": "N021",
-      "type": "N",
-      "text": "是连夜把她送走",
-      "trim_wav": "N021_trim.wav",
-      "trim_s": 0.89,
-      "frames": 26,
-      "out_start_frame": 858,
-      "source": {
-        "ep": 84,
-        "start_frame": 657,
-        "end_frame_excl": 683
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          12,
-          657,
-          683
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 60.9,
-      "selected_reason": "窗口 ep84 18.0-35.0s；single shot#012 f657-724 len67 subfrac0.00 luma61；need=26 帧",
-      "reason": "先词后画：是连夜把她送走",
-      "entry_frame": 657,
-      "entry_time_s": 26.28,
-      "exit_frame_excl": 683,
-      "exit_time_s": 27.32
-    },
-    {
-      "id": "N022",
-      "type": "N",
-      "text": "丈夫挑了六个最信得过的保镖",
-      "trim_wav": "N022_trim.wav",
-      "trim_s": 2.0,
-      "frames": 53,
-      "out_start_frame": 884,
-      "source": {
-        "ep": 84,
-        "start_frame": 898,
-        "end_frame_excl": 951
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          14,
-          898,
-          951
-        ]
-      ],
-      "sub_frac": 0.37,
-      "luma_max": 73.7,
-      "selected_reason": "窗口 ep84 28.0-46.0s；single shot#014 f771-986 len215 subfrac0.37 luma74；need=53 帧",
-      "reason": "先词后画：丈夫挑了六个最信得过的保镖",
-      "entry_frame": 898,
-      "entry_time_s": 35.92,
-      "exit_frame_excl": 951,
-      "exit_time_s": 38.04
-    },
-    {
-      "id": "N023",
-      "type": "N",
-      "text": "儿子把家里的船转到她名下",
-      "trim_wav": "N023_trim.wav",
-      "trim_s": 1.77,
-      "frames": 48,
-      "out_start_frame": 937,
-      "source": {
-        "ep": 84,
-        "start_frame": 1148,
-        "end_frame_excl": 1196
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          18,
-          1148,
-          1196
-        ]
-      ],
-      "sub_frac": 0.53,
-      "luma_max": 90.5,
-      "selected_reason": "窗口 ep84 40.0-58.0s；single shot#018 f1121-1196 len75 subfrac0.53 luma90；need=48 帧",
-      "reason": "先词后画：儿子把家里的船转到她名下",
-      "entry_frame": 1148,
-      "entry_time_s": 45.92,
-      "exit_frame_excl": 1196,
-      "exit_time_s": 47.84
-    },
-    {
-      "id": "N024",
-      "type": "N",
-      "text": "危险明明冲着陆家来",
-      "trim_wav": "N024_trim.wav",
-      "trim_s": 1.02,
-      "frames": 29,
-      "out_start_frame": 985,
-      "source": {
-        "ep": 84,
-        "start_frame": 1698,
-        "end_frame_excl": 1727
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          31,
-          1698,
-          1727
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 123.2,
-      "selected_reason": "窗口 ep84 58.0-70.0s；single shot#031 f1698-1733 len35 subfrac0.00 luma123；need=29 帧",
-      "reason": "先词后画：危险明明冲着陆家来",
-      "entry_frame": 1698,
-      "entry_time_s": 67.92,
-      "exit_frame_excl": 1727,
-      "exit_time_s": 69.08
-    },
-    {
-      "id": "N025",
-      "type": "N",
-      "text": "他们却把保镖 好车 退路",
-      "trim_wav": "N025_trim.wav",
-      "trim_s": 1.44,
-      "frames": 39,
-      "out_start_frame": 1014,
-      "source": {
-        "ep": 84,
-        "start_frame": 1733,
-        "end_frame_excl": 1772
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          32,
-          1733,
-          1772
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 71.3,
-      "selected_reason": "窗口 ep84 58.0-74.0s；single shot#032 f1733-1780 len47 subfrac0.00 luma71；need=39 帧",
-      "reason": "先词后画：他们却把保镖 好车 退路",
-      "entry_frame": 1733,
-      "entry_time_s": 69.32,
-      "exit_frame_excl": 1772,
-      "exit_time_s": 70.88
-    },
-    {
-      "id": "N026",
-      "type": "N",
-      "text": "全塞给了她",
-      "trim_wav": "N026_trim.wav",
-      "trim_s": 0.84,
-      "frames": 24,
-      "out_start_frame": 1053,
-      "source": {
-        "ep": 84,
-        "start_frame": 1780,
-        "end_frame_excl": 1804
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          33,
-          1780,
-          1804
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 73.3,
-      "selected_reason": "窗口 ep84 60.0-76.0s；single shot#033 f1780-1806 len26 subfrac0.00 luma73；need=24 帧",
-      "reason": "先词后画：全塞给了她",
-      "entry_frame": 1780,
-      "entry_time_s": 71.2,
-      "exit_frame_excl": 1804,
-      "exit_time_s": 72.16
-    },
-    {
-      "id": "N027",
-      "type": "N",
-      "text": "她心里直嘀咕",
-      "trim_wav": "N027_trim.wav",
-      "trim_s": 0.84,
-      "frames": 24,
-      "out_start_frame": 1077,
-      "source": {
-        "ep": 84,
-        "start_frame": 1806,
-        "end_frame_excl": 1830
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          34,
-          1806,
-          1830
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 71.1,
-      "selected_reason": "窗口 ep84 58.0-76.0s；single shot#034 f1806-1846 len40 subfrac0.00 luma71；need=24 帧",
-      "reason": "先词后画：她心里直嘀咕",
-      "entry_frame": 1806,
-      "entry_time_s": 72.24,
-      "exit_frame_excl": 1830,
-      "exit_time_s": 73.2
-    },
-    {
-      "id": "N028",
-      "type": "N",
-      "text": "这家人是不是脑子不好",
-      "trim_wav": "N028_trim.wav",
-      "trim_s": 1.42,
-      "frames": 39,
-      "out_start_frame": 1101,
-      "source": {
-        "ep": 84,
-        "start_frame": 1497,
-        "end_frame_excl": 1536
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          25,
-          1497,
-          1536
-        ]
-      ],
-      "sub_frac": 0.62,
-      "luma_max": 86.9,
-      "selected_reason": "窗口 ep84 58.0-72.0s；single shot#025 f1472-1536 len64 subfrac0.62 luma87；need=39 帧",
-      "reason": "先词后画：这家人是不是脑子不好",
-      "entry_frame": 1497,
-      "entry_time_s": 59.88,
-      "exit_frame_excl": 1536,
-      "exit_time_s": 61.44
-    },
-    {
-      "id": "N029",
-      "type": "N",
-      "text": "可车刚开出不远",
-      "trim_wav": "N029_trim.wav",
-      "trim_s": 0.97,
-      "frames": 28,
-      "out_start_frame": 1140,
-      "source": {
-        "ep": 84,
-        "start_frame": 1861,
-        "end_frame_excl": 1889
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          35,
-          1861,
-          1889
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 63.1,
-      "selected_reason": "窗口 ep84 72.0-78.0s；single shot#035 f1846-1889 len43 subfrac0.00 luma63；need=28 帧",
-      "reason": "先词后画：可车刚开出不远",
-      "entry_frame": 1861,
-      "entry_time_s": 74.44,
-      "exit_frame_excl": 1889,
-      "exit_time_s": 75.56
-    },
-    {
-      "id": "N030",
-      "type": "N",
-      "text": "前车就炸了",
-      "trim_wav": "N030_trim.wav",
-      "trim_s": 0.73,
-      "frames": 22,
-      "out_start_frame": 1168,
-      "source": {
-        "ep": 84,
-        "start_frame": 2021,
-        "end_frame_excl": 2043
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          40,
-          2021,
-          2043
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 121.5,
-      "selected_reason": "窗口 ep84 76.0-86.0s；single shot#040 f2021-2047 len26 subfrac0.00 luma122；need=22 帧",
-      "reason": "先词后画：前车就炸了",
-      "entry_frame": 2021,
-      "entry_time_s": 80.84,
-      "exit_frame_excl": 2043,
-      "exit_time_s": 81.72
-    },
-    {
-      "id": "N031",
-      "type": "N",
-      "text": "东面七个人 西面五个人",
-      "trim_wav": "N031_trim.wav",
-      "trim_s": 1.44,
-      "frames": 39,
-      "out_start_frame": 1190,
-      "source": {
-        "ep": 84,
-        "start_frame": 2222,
-        "end_frame_excl": 2261
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          47,
-          2222,
-          2261
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 103.8,
-      "selected_reason": "窗口 ep84 86.0-100.0s；single shot#047 f2216-2261 len45 subfrac0.00 luma104；need=39 帧",
-      "reason": "先词后画：东面七个人 西面五个人",
-      "entry_frame": 2222,
-      "entry_time_s": 88.88,
-      "exit_frame_excl": 2261,
-      "exit_time_s": 90.44
-    },
-    {
-      "id": "N032",
-      "type": "N",
-      "text": "全是装样子",
-      "trim_wav": "N032_trim.wav",
-      "trim_s": 0.75,
-      "frames": 22,
-      "out_start_frame": 1229,
-      "source": {
-        "ep": 84,
-        "start_frame": 2139,
-        "end_frame_excl": 2161
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          44,
-          2139,
-          2161
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 91.2,
-      "selected_reason": "窗口 ep84 76.0-96.0s；single shot#044 f2134-2161 len27 subfrac0.00 luma91；need=22 帧",
-      "reason": "先词后画：全是装样子",
-      "entry_frame": 2139,
-      "entry_time_s": 85.56,
-      "exit_frame_excl": 2161,
-      "exit_time_s": 86.44
-    },
-    {
-      "id": "N033",
-      "type": "N",
-      "text": "不是要抓她",
-      "trim_wav": "N033_trim.wav",
-      "trim_s": 0.67,
-      "frames": 20,
-      "out_start_frame": 1251,
-      "source": {
-        "ep": 84,
-        "start_frame": 2177,
-        "end_frame_excl": 2197
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          45,
-          2177,
-          2197
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 87.1,
-      "selected_reason": "窗口 ep84 86.0-100.0s；single shot#045 f2161-2197 len36 subfrac0.00 luma87；need=20 帧",
-      "reason": "先词后画：不是要抓她",
-      "entry_frame": 2177,
-      "entry_time_s": 87.08,
-      "exit_frame_excl": 2197,
-      "exit_time_s": 87.88
-    },
-    {
-      "id": "N034",
-      "type": "N",
-      "text": "是要逼丈夫",
-      "trim_wav": "N034_trim.wav",
-      "trim_s": 0.7,
-      "frames": 21,
-      "out_start_frame": 1271,
-      "source": {
-        "ep": 84,
-        "start_frame": 2505,
-        "end_frame_excl": 2526
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          54,
-          2505,
-          2526
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 43.2,
-      "selected_reason": "窗口 ep84 88.0-106.0s；single shot#054 f2505-2533 len28 subfrac0.00 luma43；need=21 帧",
-      "reason": "先词后画：是要逼丈夫",
-      "entry_frame": 2505,
-      "entry_time_s": 100.2,
-      "exit_frame_excl": 2526,
-      "exit_time_s": 101.04
-    },
-    {
-      "id": "N035",
-      "type": "N",
-      "text": "把最能打的保镖全派出来",
-      "trim_wav": "N035_trim.wav",
-      "trim_s": 1.59,
-      "frames": 43,
-      "out_start_frame": 1292,
-      "source": {
-        "ep": 84,
-        "start_frame": 2591,
-        "end_frame_excl": 2634
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          57,
-          2591,
-          2634
-        ]
-      ],
-      "sub_frac": 0.89,
-      "luma_max": 45.9,
-      "selected_reason": "窗口 ep84 86.0-106.0s；single shot#057 f2591-2636 len45 subfrac0.89 luma46；need=43 帧",
-      "reason": "先词后画：把最能打的保镖全派出来",
-      "entry_frame": 2591,
-      "entry_time_s": 103.64,
-      "exit_frame_excl": 2634,
-      "exit_time_s": 105.36
-    },
-    {
-      "id": "N036",
-      "type": "N",
-      "text": "她的路线 对方一清二楚",
-      "trim_wav": "N036_trim.wav",
-      "trim_s": 1.5,
-      "frames": 41,
-      "out_start_frame": 1335,
-      "source": {
-        "ep": 84,
-        "start_frame": 2757,
-        "end_frame_excl": 2798
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          60,
-          2757,
-          2798
-        ]
-      ],
-      "sub_frac": 0.08,
-      "luma_max": 61.4,
-      "selected_reason": "窗口 ep84 104.0-120.0s；single shot#060 f2740-2798 len58 subfrac0.08 luma61；need=41 帧",
-      "reason": "先词后画：她的路线 对方一清二楚",
-      "entry_frame": 2757,
-      "entry_time_s": 110.28,
-      "exit_frame_excl": 2798,
-      "exit_time_s": 111.92
-    },
-    {
-      "id": "N037",
-      "type": "N",
-      "text": "家里有人泄密",
-      "trim_wav": "N037_trim.wav",
-      "trim_s": 0.73,
-      "frames": 22,
-      "out_start_frame": 1376,
-      "source": {
-        "ep": 84,
-        "start_frame": 2718,
-        "end_frame_excl": 2740
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          59,
-          2718,
-          2740
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 70.1,
-      "selected_reason": "窗口 ep84 108.0-120.0s；single shot#059 f2705-2740 len35 subfrac0.00 luma70；need=22 帧",
-      "reason": "先词后画：家里有人泄密",
-      "entry_frame": 2718,
-      "entry_time_s": 108.72,
-      "exit_frame_excl": 2740,
-      "exit_time_s": 109.6
-    },
-    {
-      "id": "N038",
-      "type": "N",
-      "text": "她当场让司机掉头",
-      "trim_wav": "N038_trim.wav",
-      "trim_s": 1.2,
-      "frames": 33,
-      "out_start_frame": 1398,
-      "source": {
-        "ep": 84,
-        "start_frame": 3028,
-        "end_frame_excl": 3061
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          68,
-          3028,
-          3061
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 59.6,
-      "selected_reason": "窗口 ep84 116.0-129.5s；single shot#068 f3021-3061 len40 subfrac0.00 luma60；need=33 帧",
-      "reason": "先词后画：她当场让司机掉头",
-      "entry_frame": 3028,
-      "entry_time_s": 121.12,
-      "exit_frame_excl": 3061,
-      "exit_time_s": 122.44
-    },
-    {
-      "id": "N039",
-      "type": "N",
-      "text": "回公馆",
-      "trim_wav": "N039_trim.wav",
-      "trim_s": 0.52,
-      "frames": 16,
-      "out_start_frame": 1431,
-      "source": {
-        "ep": 85,
-        "start_frame": 328,
-        "end_frame_excl": 344
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          9,
-          328,
-          344
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 58.8,
-      "selected_reason": "窗口 ep85 0.0-25.0s；single shot#009 f328-365 len37 subfrac0.00 luma59；need=16 帧",
-      "reason": "先词后画：回公馆",
-      "entry_frame": 328,
-      "entry_time_s": 13.12,
-      "exit_frame_excl": 344,
-      "exit_time_s": 13.76
-    },
-    {
-      "id": "N040",
-      "type": "N",
-      "text": "头目带了至少三十个枪手",
-      "trim_wav": "N040_trim.wav",
-      "trim_s": 1.55,
-      "frames": 42,
-      "out_start_frame": 1447,
-      "source": {
-        "ep": 85,
-        "start_frame": 719,
-        "end_frame_excl": 761
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          19,
-          719,
-          761
-        ]
-      ],
-      "sub_frac": 0.18,
-      "luma_max": 67.2,
-      "selected_reason": "窗口 ep85 25.0-46.0s；single shot#019 f709-761 len52 subfrac0.18 luma67；need=42 帧",
-      "reason": "先词后画：头目带了至少三十个枪手",
-      "entry_frame": 719,
-      "entry_time_s": 28.76,
-      "exit_frame_excl": 761,
-      "exit_time_s": 30.44
-    },
-    {
-      "id": "N041",
-      "type": "N",
-      "text": "公馆里还埋了十二处炸药",
-      "trim_wav": "N041_trim.wav",
-      "trim_s": 1.66,
-      "frames": 45,
-      "out_start_frame": 1489,
-      "source": {
-        "ep": 85,
-        "start_frame": 1220,
-        "end_frame_excl": 1265
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          29,
-          1220,
-          1265
-        ]
-      ],
-      "sub_frac": 0.46,
-      "luma_max": 76.3,
-      "selected_reason": "窗口 ep85 44.0-62.0s；manual：公馆大厅黑衣人接人（「公馆里埋了十二处炸药」同场）（起点固定 1220，长度按 need=45）；need=45 帧",
-      "reason": "先词后画：公馆里还埋了十二处炸药",
-      "entry_frame": 1220,
-      "entry_time_s": 48.8,
-      "exit_frame_excl": 1265,
-      "exit_time_s": 50.6
-    },
-    {
-      "id": "N042",
-      "type": "N",
-      "text": "丈夫的爸被枪指着也不低头",
-      "trim_wav": "N042_trim.wav",
-      "trim_s": 2.14,
-      "frames": 57,
-      "out_start_frame": 1534,
-      "source": {
-        "ep": 86,
-        "start_frame": 1043,
-        "end_frame_excl": 1100
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          19,
-          1043,
-          1100
-        ]
-      ],
-      "sub_frac": 0.25,
-      "luma_max": 39.5,
-      "selected_reason": "窗口 ep86 24.0-47.0s；single shot#019 f1043-1105 len62 subfrac0.25 luma40；need=57 帧",
-      "reason": "先词后画：丈夫的爸被枪指着也不低头",
-      "entry_frame": 1043,
-      "entry_time_s": 41.72,
-      "exit_frame_excl": 1100,
-      "exit_time_s": 44.0
-    },
-    {
-      "id": "N043",
-      "type": "N",
-      "text": "为了救老爷子",
-      "trim_wav": "N043_trim.wav",
-      "trim_s": 0.72,
-      "frames": 21,
-      "out_start_frame": 1591,
-      "source": {
-        "ep": 86,
-        "start_frame": 711,
-        "end_frame_excl": 732
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          14,
-          711,
-          732
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 51.4,
-      "selected_reason": "窗口 ep86 18.0-44.0s；single shot#014 f684-732 len48 subfrac0.00 luma51；need=21 帧",
-      "reason": "先词后画：为了救老爷子",
-      "entry_frame": 711,
-      "entry_time_s": 28.44,
-      "exit_frame_excl": 732,
-      "exit_time_s": 29.28
-    },
-    {
-      "id": "N044",
-      "type": "N",
-      "text": "她明知是局 还是走了进去",
-      "trim_wav": "N044_trim.wav",
-      "trim_s": 1.71,
-      "frames": 46,
-      "out_start_frame": 1612,
-      "source": {
-        "ep": 85,
-        "start_frame": 1589,
-        "end_frame_excl": 1635
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          34,
-          1589,
-          1635
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 67.7,
-      "selected_reason": "窗口 ep85 50.0-68.0s；single shot#034 f1589-1642 len53 subfrac0.00 luma68；need=46 帧",
-      "reason": "先词后画：她明知是局 还是走了进去",
-      "entry_frame": 1589,
-      "entry_time_s": 63.56,
-      "exit_frame_excl": 1635,
-      "exit_time_s": 65.4
-    },
-    {
-      "id": "N045",
-      "type": "N",
-      "text": "头目以为她是软柿子",
-      "trim_wav": "N045_trim.wav",
-      "trim_s": 1.18,
-      "frames": 33,
-      "out_start_frame": 1658,
-      "source": {
-        "ep": 86,
-        "start_frame": 449,
-        "end_frame_excl": 482
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          9,
-          449,
-          482
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 65.8,
-      "selected_reason": "窗口 ep86 8.0-22.0s；single shot#009 f449-487 len38 subfrac0.00 luma66；need=33 帧",
-      "reason": "先词后画：头目以为她是软柿子",
-      "entry_frame": 449,
-      "entry_time_s": 17.96,
-      "exit_frame_excl": 482,
-      "exit_time_s": 19.28
-    },
-    {
-      "id": "N046",
-      "type": "N",
-      "text": "当着丈夫的面就要羞辱她",
-      "trim_wav": "N046_trim.wav",
-      "trim_s": 1.65,
-      "frames": 45,
-      "out_start_frame": 1691,
-      "source": {
-        "ep": 86,
-        "start_frame": 635,
-        "end_frame_excl": 680
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          13,
-          635,
-          680
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 60.7,
-      "selected_reason": "窗口 ep86 16.0-32.0s；single shot#013 f635-684 len49 subfrac0.00 luma61；need=45 帧",
-      "reason": "先词后画：当着丈夫的面就要羞辱她",
-      "entry_frame": 635,
-      "entry_time_s": 25.4,
-      "exit_frame_excl": 680,
-      "exit_time_s": 27.2
-    },
-    {
-      "id": "N047",
-      "type": "N",
-      "text": "可那头目刚碰到她",
-      "trim_wav": "N047_trim.wav",
-      "trim_s": 1.09,
-      "frames": 31,
-      "out_start_frame": 1736,
-      "source": {
-        "ep": 86,
-        "start_frame": 1105,
-        "end_frame_excl": 1136
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          20,
-          1105,
-          1136
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 73.7,
-      "selected_reason": "窗口 ep86 16.0-46.0s；single shot#020 f1105-1148 len43 subfrac0.00 luma74；need=31 帧",
-      "reason": "先词后画：可那头目刚碰到她",
-      "entry_frame": 1105,
-      "entry_time_s": 44.2,
-      "exit_frame_excl": 1136,
-      "exit_time_s": 45.44
-    },
-    {
-      "id": "N048",
-      "type": "N",
-      "text": "他手里那把枪 本来就是她的",
-      "trim_wav": "N048_trim.wav",
-      "trim_s": 1.55,
-      "frames": 42,
-      "out_start_frame": 1767,
-      "source": {
-        "ep": 87,
-        "start_frame": 1897,
-        "end_frame_excl": 1939
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          42,
-          1897,
-          1939
-        ]
-      ],
-      "sub_frac": 0.62,
-      "luma_max": 72.8,
-      "selected_reason": "窗口 ep87 68.0-86.0s；single shot#042 f1856-1939 len83 subfrac0.62 luma73；need=42 帧",
-      "reason": "先词后画：他手里那把枪 本来就是她的",
-      "entry_frame": 1897,
-      "entry_time_s": 75.88,
-      "exit_frame_excl": 1939,
-      "exit_time_s": 77.56
-    },
-    {
-      "id": "N049",
-      "type": "N",
-      "text": "她三两下拆成零件",
-      "trim_wav": "N049_trim.wav",
-      "trim_s": 1.22,
-      "frames": 34,
-      "out_start_frame": 1809,
-      "source": {
-        "ep": 87,
-        "start_frame": 2162,
-        "end_frame_excl": 2196
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          47,
-          2162,
-          2196
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 71.6,
-      "selected_reason": "窗口 ep87 82.0-94.0s；single shot#047 f2149-2196 len47 subfrac0.00 luma72；need=34 帧",
-      "reason": "先词后画：她三两下拆成零件",
-      "entry_frame": 2162,
-      "entry_time_s": 86.48,
-      "exit_frame_excl": 2196,
-      "exit_time_s": 87.84
-    },
-    {
-      "id": "N050",
-      "type": "N",
-      "text": "再摔翻他 一枪送他上路",
-      "trim_wav": "N050_trim.wav",
-      "trim_s": 1.76,
-      "frames": 47,
-      "out_start_frame": 1843,
-      "source": {
-        "ep": 87,
-        "start_frame": 2421,
-        "end_frame_excl": 2468
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          55,
-          2421,
-          2468
-        ]
-      ],
-      "sub_frac": 0.89,
-      "luma_max": 91.1,
-      "selected_reason": "窗口 ep87 86.0-100.0s；single shot#055 f2421-2512 len91 subfrac0.89 luma91；need=47 帧",
-      "reason": "先词后画：再摔翻他 一枪送他上路",
-      "entry_frame": 2421,
-      "entry_time_s": 96.84,
-      "exit_frame_excl": 2468,
-      "exit_time_s": 98.72
-    },
-    {
-      "id": "N051",
-      "type": "N",
-      "text": "剩下的打手急了",
-      "trim_wav": "N051_trim.wav",
-      "trim_s": 1.54,
-      "frames": 42,
-      "out_start_frame": 1890,
-      "source": {
-        "ep": 88,
-        "start_frame": 158,
-        "end_frame_excl": 200
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          3,
-          158,
-          200
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 69.6,
-      "selected_reason": "窗口 ep88 0.0-16.0s；single shot#003 f157-200 len43 subfrac0.00 luma70；need=42 帧",
-      "reason": "先词后画：剩下的打手急了",
-      "entry_frame": 158,
-      "entry_time_s": 6.32,
-      "exit_frame_excl": 200,
-      "exit_time_s": 8.0
-    },
-    {
-      "id": "N052",
-      "type": "N",
-      "text": "连手雷都掏出来了",
-      "trim_wav": "N052_trim.wav",
-      "trim_s": 1.06,
-      "frames": 30,
-      "out_start_frame": 1932,
-      "source": {
-        "ep": 88,
-        "start_frame": 435,
-        "end_frame_excl": 465
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          11,
-          435,
-          465
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 44.8,
-      "selected_reason": "窗口 ep88 12.0-26.0s；single shot#011 f428-465 len37 subfrac0.00 luma45；need=30 帧",
-      "reason": "先词后画：连手雷都掏出来了",
-      "entry_frame": 435,
-      "entry_time_s": 17.4,
-      "exit_frame_excl": 465,
-      "exit_time_s": 18.6
-    },
-    {
-      "id": "N053",
-      "type": "N",
-      "text": "她却只喊了一声",
-      "trim_wav": "N053_trim.wav",
-      "trim_s": 0.92,
-      "frames": 26,
-      "out_start_frame": 1962,
-      "source": {
-        "ep": 88,
-        "start_frame": 804,
-        "end_frame_excl": 830
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          21,
-          804,
-          830
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 100.7,
-      "selected_reason": "窗口 ep88 24.0-34.0s；single shot#021 f804-836 len32 subfrac0.00 luma101；need=26 帧",
-      "reason": "先词后画：她却只喊了一声",
-      "entry_frame": 804,
-      "entry_time_s": 32.16,
-      "exit_frame_excl": 830,
-      "exit_time_s": 33.2
-    },
-    {
-      "id": "N054",
-      "type": "N",
-      "text": "断电",
-      "trim_wav": "N054_trim.wav",
-      "trim_s": 0.44,
-      "frames": 15,
-      "out_start_frame": 1988,
-      "source": {
-        "ep": 88,
-        "start_frame": 842,
-        "end_frame_excl": 857
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          22,
-          842,
-          857
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 93.6,
-      "selected_reason": "窗口 ep88 30.0-38.0s；single shot#022 f836-882 len46 subfrac0.00 luma94；need=15 帧",
-      "reason": "先词后画：断电",
-      "entry_frame": 842,
-      "entry_time_s": 33.68,
-      "exit_frame_excl": 857,
-      "exit_time_s": 34.28
-    },
-    {
-      "id": "N055",
-      "type": "N",
-      "text": "灯一黑",
-      "trim_wav": "N055_trim.wav",
-      "trim_s": 0.54,
-      "frames": 17,
-      "out_start_frame": 2003,
-      "source": {
-        "ep": 88,
-        "start_frame": 959,
-        "end_frame_excl": 976
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          26,
-          959,
-          976
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 10.5,
-      "selected_reason": "窗口 ep88 35.0-44.0s；single shot#026 f942-976 len34 subfrac0.00 luma10；need=17 帧",
-      "reason": "先词后画：灯一黑",
-      "entry_frame": 959,
-      "entry_time_s": 38.36,
-      "exit_frame_excl": 976,
-      "exit_time_s": 39.04
-    },
-    {
-      "id": "N056",
-      "type": "N",
-      "text": "她和丈夫儿子反打了回去",
-      "trim_wav": "N056_trim.wav",
-      "trim_s": 1.7,
-      "frames": 46,
-      "out_start_frame": 2020,
-      "source": {
-        "ep": 88,
-        "start_frame": 980,
-        "end_frame_excl": 1026
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          27,
-          980,
-          1026
-        ]
-      ],
-      "sub_frac": 0.2,
-      "luma_max": 27.4,
-      "selected_reason": "窗口 ep88 38.0-52.0s；single shot#027 f976-1026 len50 subfrac0.20 luma27；need=46 帧",
-      "reason": "先词后画：她和丈夫儿子反打了回去",
-      "entry_frame": 980,
-      "entry_time_s": 39.2,
-      "exit_frame_excl": 1026,
-      "exit_time_s": 41.04
-    },
-    {
-      "id": "N057",
-      "type": "N",
-      "text": "一个打手喊破了她的老底",
-      "trim_wav": "N057_trim.wav",
-      "trim_s": 1.6,
-      "frames": 44,
-      "out_start_frame": 2066,
-      "source": {
-        "ep": 89,
-        "start_frame": 1049,
-        "end_frame_excl": 1093
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          21,
-          1049,
-          1093
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 59.3,
-      "selected_reason": "窗口 ep89 36.0-66.0s；single shot#021 f1043-1093 len50 subfrac0.00 luma59；need=44 帧",
-      "reason": "先词后画：一个打手喊破了她的老底",
-      "entry_frame": 1049,
-      "entry_time_s": 41.96,
-      "exit_frame_excl": 1093,
-      "exit_time_s": 43.72
-    },
-    {
-      "id": "O002",
-      "type": "O",
-      "text": "「黑月首席，代号银鸦。」",
-      "frames": 89,
-      "out_start_frame": 2110,
-      "source": {
-        "ep": 90,
-        "start_frame": 185,
-        "end_frame_excl": 274
-      },
-      "entry_frame": 185,
-      "entry_time_s": 7.4,
-      "exit_frame_excl": 274,
-      "exit_time_s": 10.96,
-      "entry_audit": {
-        "entry_frame": 185,
-        "subtitle_frame": 189,
-        "entry_le_subtitle": true,
-        "pre_roll_frames": 4,
-        "note": "本句所在镜 f185 起（f184→f185 切镜），字幕亮帧 f189，同镜预卷 4 帧(0.16s)，受镜头边界限（前句字幕 f125 已落，无滞留）"
-      },
-      "exit_audit": {
-        "last_frame": 273,
-        "subtitle_last_frame": 268,
-        "rms_tail_frame": 269,
-        "margin_frames": 4,
-        "note": "「代号银鸦」声落约 f268-269（RMS -18~-19），f274 切下一镜，出点取 f273（撞镜头边界回调至 0.16s）"
-      },
-      "note": "ep90 7.40–10.96；字幕 f189-f218「黑月首席」、f241-f268「代号银鸦」；反派喊破老底",
-      "selected_reason": "原声三证定帧 ep90 7.40–10.96；字幕 f189-f218「黑月首席」、f241-f268「代号银鸦」；反派喊破老底"
-    },
-    {
-      "id": "N058",
-      "type": "N",
-      "text": "黑月就是她以前卖命的组织",
-      "trim_wav": "N058_trim.wav",
-      "trim_s": 1.55,
-      "frames": 42,
-      "out_start_frame": 2199,
-      "source": {
-        "ep": 90,
-        "start_frame": 372,
-        "end_frame_excl": 414
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          7,
-          372,
-          414
-        ]
-      ],
-      "sub_frac": 0.77,
-      "luma_max": 54.4,
-      "selected_reason": "窗口 ep90 10.0-22.0s；single shot#007 f304-414 len110 subfrac0.77 luma54；need=42 帧",
-      "reason": "先词后画：黑月就是她以前卖命的组织",
-      "entry_frame": 372,
-      "entry_time_s": 14.88,
-      "exit_frame_excl": 414,
-      "exit_time_s": 16.56
-    },
-    {
-      "id": "N059",
-      "type": "N",
-      "text": "这个碰不得的阔太太",
-      "trim_wav": "N059_trim.wav",
-      "trim_s": 0.97,
-      "frames": 28,
-      "out_start_frame": 2241,
-      "source": {
-        "ep": 90,
-        "start_frame": 423,
-        "end_frame_excl": 451
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          8,
-          423,
-          451
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 48.0,
-      "selected_reason": "窗口 ep90 10.0-26.0s；single shot#008 f414-451 len37 subfrac0.00 luma48；need=28 帧",
-      "reason": "先词后画：这个碰不得的阔太太",
-      "entry_frame": 423,
-      "entry_time_s": 16.92,
-      "exit_frame_excl": 451,
-      "exit_time_s": 18.04
-    },
-    {
-      "id": "N060",
-      "type": "N",
-      "text": "竟是黑月以前的头号杀手",
-      "trim_wav": "N060_trim.wav",
-      "trim_s": 1.55,
-      "frames": 42,
-      "out_start_frame": 2269,
-      "source": {
-        "ep": 90,
-        "start_frame": 304,
-        "end_frame_excl": 346
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          7,
-          304,
-          346
-        ]
-      ],
-      "sub_frac": 0.77,
-      "luma_max": 54.4,
-      "selected_reason": "窗口 ep90 12.0-28.0s；single shot#007 f304-414 len110 subfrac0.77 luma54；need=42 帧",
-      "reason": "先词后画：竟是黑月以前的头号杀手",
-      "entry_frame": 304,
-      "entry_time_s": 12.16,
-      "exit_frame_excl": 346,
-      "exit_time_s": 13.84
-    },
-    {
-      "id": "N061",
-      "type": "N",
-      "text": "杀过的人比满屋子枪手都多",
-      "trim_wav": "N061_trim.wav",
-      "trim_s": 1.97,
-      "frames": 53,
-      "out_start_frame": 2311,
-      "source": {
-        "ep": 90,
-        "start_frame": 524,
-        "end_frame_excl": 577
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          11,
-          524,
-          577
-        ]
-      ],
-      "sub_frac": 0.95,
-      "luma_max": 50.1,
-      "selected_reason": "窗口 ep90 14.0-30.0s；single shot#011 f524-624 len100 subfrac0.95 luma50；need=53 帧",
-      "reason": "先词后画：杀过的人比满屋子枪手都多",
-      "entry_frame": 524,
-      "entry_time_s": 20.96,
-      "exit_frame_excl": 577,
-      "exit_time_s": 23.08
-    },
-    {
-      "id": "N062",
-      "type": "N",
-      "text": "黑月找了她三年",
-      "trim_wav": "N062_trim.wav",
-      "trim_s": 1.04,
-      "frames": 30,
-      "out_start_frame": 2364,
-      "source": {
-        "ep": 91,
-        "start_frame": 160,
-        "end_frame_excl": 190
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          3,
-          160,
-          190
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 84.8,
-      "selected_reason": "窗口 ep91 0.0-14.0s；single shot#003 f144-190 len46 subfrac0.00 luma85；need=30 帧",
-      "reason": "先词后画：黑月找了她三年",
-      "entry_frame": 160,
-      "entry_time_s": 6.4,
-      "exit_frame_excl": 190,
-      "exit_time_s": 7.6
-    },
-    {
-      "id": "N063",
-      "type": "N",
-      "text": "抢北港是假",
-      "trim_wav": "N063_trim.wav",
-      "trim_s": 0.96,
-      "frames": 27,
-      "out_start_frame": 2394,
-      "source": {
-        "ep": 91,
-        "start_frame": 640,
-        "end_frame_excl": 667
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          17,
-          640,
-          667
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 45.6,
-      "selected_reason": "窗口 ep91 18.0-34.0s；single shot#017 f640-670 len30 subfrac0.00 luma46；need=27 帧",
-      "reason": "先词后画：抢北港是假",
-      "entry_frame": 640,
-      "entry_time_s": 25.6,
-      "exit_frame_excl": 667,
-      "exit_time_s": 26.68
-    },
-    {
-      "id": "N064",
-      "type": "N",
-      "text": "逼她现身才是真",
-      "trim_wav": "N064_trim.wav",
-      "trim_s": 1.13,
-      "frames": 32,
-      "out_start_frame": 2421,
-      "source": {
-        "ep": 91,
-        "start_frame": 1045,
-        "end_frame_excl": 1077
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          26,
-          1045,
-          1077
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 64.3,
-      "selected_reason": "窗口 ep91 30.0-46.0s；single shot#026 f1045-1099 len54 subfrac0.00 luma64；need=32 帧",
-      "reason": "先词后画：逼她现身才是真",
-      "entry_frame": 1045,
-      "entry_time_s": 41.8,
-      "exit_frame_excl": 1077,
-      "exit_time_s": 43.08
-    },
-    {
-      "id": "N065",
-      "type": "N",
-      "text": "可他们不知道 她最护这个家",
-      "trim_wav": "N065_trim.wav",
-      "trim_s": 1.8,
-      "frames": 48,
-      "out_start_frame": 2453,
-      "source": {
-        "ep": 91,
-        "start_frame": 508,
-        "end_frame_excl": 556
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          15,
-          508,
-          556
-        ]
-      ],
-      "sub_frac": 0.8,
-      "luma_max": 49.8,
-      "selected_reason": "窗口 ep91 12.0-32.0s；single shot#015 f507-556 len49 subfrac0.80 luma50；need=48 帧",
-      "reason": "先词后画：可他们不知道 她最护这个家",
-      "entry_frame": 508,
-      "entry_time_s": 20.32,
-      "exit_frame_excl": 556,
-      "exit_time_s": 22.24
-    },
-    {
-      "id": "N066",
-      "type": "N",
-      "text": "耳机里传来一个男人的声音",
-      "trim_wav": "N066_trim.wav",
-      "trim_s": 1.32,
-      "frames": 36,
-      "out_start_frame": 2501,
-      "source": {
-        "ep": 95,
-        "start_frame": 207,
-        "end_frame_excl": 243
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          5,
-          207,
-          243
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 72.7,
-      "selected_reason": "窗口 ep95 3.0-15.0s；single shot#005 f154-261 len107 subfrac0.00 luma73；need=36 帧",
-      "reason": "先词后画：耳机里传来一个男人的声音",
-      "entry_frame": 207,
-      "entry_time_s": 8.28,
-      "exit_frame_excl": 243,
-      "exit_time_s": 9.72
-    },
-    {
-      "id": "O003",
-      "type": "O",
-      "text": "「这回我先杀你珍惜的。丈夫，儿子，你能护住几个？」",
-      "frames": 117,
-      "out_start_frame": 2537,
-      "source": {
-        "ep": 95,
-        "start_frame": 994,
-        "end_frame_excl": 1111
-      },
-      "entry_frame": 994,
-      "entry_time_s": 39.76,
-      "exit_frame_excl": 1111,
-      "exit_time_s": 44.44,
-      "entry_audit": {
-        "entry_frame": 994,
-        "subtitle_frame": 994,
-        "entry_le_subtitle": true,
-        "pre_roll_frames": 0,
-        "note": "前句字幕「你现在倒有了舍不得的人」止 f993，本句字幕亮帧 f994，入点取 f994（前句落幕后第一帧，防带前句字幕；受限预卷 0）"
-      },
-      "exit_audit": {
-        "last_frame": 1110,
-        "subtitle_last_frame": 1110,
-        "rms_tail_frame": 1108,
-        "margin_frames": 3,
-        "note": "「你能护住几个」声落 f1108-1110（RMS -25 谷底），f1111 起为「先生没说过」下一句（不取），出点回调至 f1110"
-      },
-      "note": "ep95 39.76–44.40；末句「先生没说过」从 f1111 起切掉，保留完整问句",
-      "selected_reason": "原声三证定帧 ep95 39.76–44.40；末句「先生没说过」从 f1111 起切掉，保留完整问句"
-    },
-    {
-      "id": "N067",
-      "type": "N",
-      "text": "说话的是她当年的搭档",
-      "trim_wav": "N067_trim.wav",
-      "trim_s": 1.69,
-      "frames": 46,
-      "out_start_frame": 2654,
-      "source": {
-        "ep": 95,
-        "start_frame": 154,
-        "end_frame_excl": 200
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          5,
-          154,
-          200
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 72.7,
-      "selected_reason": "窗口 ep95 0.0-16.0s；single shot#005 f154-261 len107 subfrac0.00 luma73；need=46 帧",
-      "reason": "先词后画：说话的是她当年的搭档",
-      "entry_frame": 154,
-      "entry_time_s": 6.16,
-      "exit_frame_excl": 200,
-      "exit_time_s": 8.0
-    },
-    {
-      "id": "N068",
-      "type": "N",
-      "text": "敢动我的家人",
-      "trim_wav": "N068_trim.wav",
-      "trim_s": 0.74,
-      "frames": 22,
-      "out_start_frame": 2700,
-      "source": {
-        "ep": 97,
-        "start_frame": 149,
-        "end_frame_excl": 171
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          4,
-          149,
-          171
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 59.5,
-      "selected_reason": "窗口 ep97 0.0-12.0s；single shot#004 f149-172 len23 subfrac0.00 luma60；need=22 帧",
-      "reason": "先词后画：敢动我的家人",
-      "entry_frame": 149,
-      "entry_time_s": 5.96,
-      "exit_frame_excl": 171,
-      "exit_time_s": 6.84
-    },
-    {
-      "id": "N069",
-      "type": "N",
-      "text": "我就再灭黑月一次",
-      "trim_wav": "N069_trim.wav",
-      "trim_s": 0.9,
-      "frames": 26,
-      "out_start_frame": 2722,
-      "source": {
-        "ep": 97,
-        "start_frame": 261,
-        "end_frame_excl": 287
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          8,
-          261,
-          287
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 74.3,
-      "selected_reason": "窗口 ep97 8.0-22.0s；single shot#008 f260-287 len27 subfrac0.00 luma74；need=26 帧",
-      "reason": "先词后画：我就再灭黑月一次",
-      "entry_frame": 261,
-      "entry_time_s": 10.44,
-      "exit_frame_excl": 287,
-      "exit_time_s": 11.48
-    },
-    {
-      "id": "N070",
-      "type": "N",
-      "text": "然后把全家叫到一起",
-      "trim_wav": "N070_trim.wav",
-      "trim_s": 1.44,
-      "frames": 39,
-      "out_start_frame": 2748,
-      "source": {
-        "ep": 97,
-        "start_frame": 516,
-        "end_frame_excl": 555
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          13,
-          516,
-          555
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 119.8,
-      "selected_reason": "窗口 ep97 18.0-34.0s；single shot#013 f508-555 len47 subfrac0.00 luma120；need=39 帧",
-      "reason": "先词后画：然后把全家叫到一起",
-      "entry_frame": 516,
-      "entry_time_s": 20.64,
-      "exit_frame_excl": 555,
-      "exit_time_s": 22.2
-    },
-    {
-      "id": "N071",
-      "type": "N",
-      "text": "藏了多年的身份 她不装了",
-      "trim_wav": "N071_trim.wav",
-      "trim_s": 1.72,
-      "frames": 46,
-      "out_start_frame": 2787,
-      "source": {
-        "ep": 97,
-        "start_frame": 818,
-        "end_frame_excl": 864
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          21,
-          818,
-          864
-        ]
-      ],
-      "sub_frac": 0.75,
-      "luma_max": 62.6,
-      "selected_reason": "窗口 ep97 28.0-42.0s；single shot#021 f803-864 len61 subfrac0.75 luma63；need=46 帧",
-      "reason": "先词后画：藏了多年的身份 她不装了",
-      "entry_frame": 818,
-      "entry_time_s": 32.72,
-      "exit_frame_excl": 864,
-      "exit_time_s": 34.56
-    },
-    {
-      "id": "N072",
-      "type": "N",
-      "text": "她从小被黑月带走",
-      "trim_wav": "N072_trim.wav",
-      "trim_s": 1.01,
-      "frames": 29,
-      "out_start_frame": 2833,
-      "source": {
-        "ep": 97,
-        "start_frame": 948,
-        "end_frame_excl": 977
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          24,
-          948,
-          977
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 114.0,
-      "selected_reason": "窗口 ep97 34.0-46.0s；single shot#024 f943-977 len34 subfrac0.00 luma114；need=29 帧",
-      "reason": "先词后画：她从小被黑月带走",
-      "entry_frame": 948,
-      "entry_time_s": 37.92,
-      "exit_frame_excl": 977,
-      "exit_time_s": 39.08
-    },
-    {
-      "id": "N073",
-      "type": "N",
-      "text": "说是给口饭吃",
-      "trim_wav": "N073_trim.wav",
-      "trim_s": 0.83,
-      "frames": 24,
-      "out_start_frame": 2862,
-      "source": {
-        "ep": 97,
-        "start_frame": 1257,
-        "end_frame_excl": 1281
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          30,
-          1257,
-          1281
-        ]
-      ],
-      "sub_frac": 0.33,
-      "luma_max": 103.1,
-      "selected_reason": "窗口 ep97 40.0-52.0s；single shot#030 f1257-1288 len31 subfrac0.33 luma103；need=24 帧",
-      "reason": "先词后画：说是给口饭吃",
-      "entry_frame": 1257,
-      "entry_time_s": 50.28,
-      "exit_frame_excl": 1281,
-      "exit_time_s": 51.24
-    },
-    {
-      "id": "N074",
-      "type": "N",
-      "text": "后来才知道 这饭不能白吃",
-      "trim_wav": "N074_trim.wav",
-      "trim_s": 1.78,
-      "frames": 48,
-      "out_start_frame": 2886,
-      "source": {
-        "ep": 97,
-        "start_frame": 1089,
-        "end_frame_excl": 1137
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          27,
-          1089,
-          1137
-        ]
-      ],
-      "sub_frac": 0.64,
-      "luma_max": 116.3,
-      "selected_reason": "窗口 ep97 40.0-55.0s；single shot#027 f1068-1137 len69 subfrac0.64 luma116；need=48 帧",
-      "reason": "先词后画：后来才知道 这饭不能白吃",
-      "entry_frame": 1089,
-      "entry_time_s": 43.56,
-      "exit_frame_excl": 1137,
-      "exit_time_s": 45.48
-    },
-    {
-      "id": "N075",
-      "type": "N",
-      "text": "第一次出任务 她才十二岁",
-      "trim_wav": "N075_trim.wav",
-      "trim_s": 1.35,
-      "frames": 37,
-      "out_start_frame": 2934,
-      "source": {
-        "ep": 97,
-        "start_frame": 1406,
-        "end_frame_excl": 1443
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          34,
-          1406,
-          1443
-        ]
-      ],
-      "sub_frac": 0.85,
-      "luma_max": 89.7,
-      "selected_reason": "窗口 ep97 48.0-66.0s；single shot#034 f1378-1443 len65 subfrac0.85 luma90；need=37 帧",
-      "reason": "先词后画：第一次出任务 她才十二岁",
-      "entry_frame": 1406,
-      "entry_time_s": 56.24,
-      "exit_frame_excl": 1443,
-      "exit_time_s": 57.72
-    },
-    {
-      "id": "N076",
-      "type": "N",
-      "text": "身上十七处枪伤 三十二处刀伤",
-      "trim_wav": "N076_trim.wav",
-      "trim_s": 2.35,
-      "frames": 62,
-      "out_start_frame": 2971,
-      "source": {
-        "ep": 97,
-        "start_frame": 1288,
-        "end_frame_excl": 1350
-      },
-      "shot_count": 3,
-      "shot_frames": [
-        [
-          31,
-          1288,
-          1315
-        ],
-        [
-          32,
-          1315,
-          1344
-        ],
-        [
-          33,
-          1344,
-          1350
-        ]
-      ],
-      "sub_frac": 0.56,
-      "luma_max": 80.9,
-      "selected_reason": "窗口 ep97 48.0-66.0s；multi-shot #031,#032,#033 f1288-1350；need=62 帧",
-      "reason": "先词后画：身上十七处枪伤 三十二处刀伤",
-      "entry_frame": 1288,
-      "entry_time_s": 51.52,
-      "exit_frame_excl": 1350,
-      "exit_time_s": 54.0
-    },
-    {
-      "id": "N077",
-      "type": "N",
-      "text": "后来她发现",
-      "trim_wav": "N077_trim.wav",
-      "trim_s": 0.7,
-      "frames": 21,
-      "out_start_frame": 3033,
-      "source": {
-        "ep": 97,
-        "start_frame": 1350,
-        "end_frame_excl": 1371
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          33,
-          1350,
-          1371
-        ]
-      ],
-      "sub_frac": 0.71,
-      "luma_max": 80.9,
-      "selected_reason": "窗口 ep97 44.0-60.0s；single shot#033 f1344-1378 len34 subfrac0.71 luma81；need=21 帧",
-      "reason": "先词后画：后来她发现",
-      "entry_frame": 1350,
-      "entry_time_s": 54.0,
-      "exit_frame_excl": 1371,
-      "exit_time_s": 54.84
-    },
-    {
-      "id": "N078",
-      "type": "N",
-      "text": "黑月还在绑孩子",
-      "trim_wav": "N078_trim.wav",
-      "trim_s": 1.05,
-      "frames": 30,
-      "out_start_frame": 3054,
-      "source": {
-        "ep": 97,
-        "start_frame": 1540,
-        "end_frame_excl": 1570
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          38,
-          1540,
-          1570
-        ]
-      ],
-      "sub_frac": 0.86,
-      "luma_max": 105.4,
-      "selected_reason": "窗口 ep97 48.0-64.0s；single shot#038 f1540-1572 len32 subfrac0.86 luma105；need=30 帧",
-      "reason": "先词后画：黑月还在绑孩子",
-      "entry_frame": 1540,
-      "entry_time_s": 61.6,
-      "exit_frame_excl": 1570,
-      "exit_time_s": 62.8
-    },
-    {
-      "id": "N079",
-      "type": "N",
-      "text": "她跟黑月翻了脸",
-      "trim_wav": "N079_trim.wav",
-      "trim_s": 0.89,
-      "frames": 26,
-      "out_start_frame": 3084,
-      "source": {
-        "ep": 97,
-        "start_frame": 1514,
-        "end_frame_excl": 1540
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          37,
-          1514,
-          1540
-        ]
-      ],
-      "sub_frac": 0.88,
-      "luma_max": 48.5,
-      "selected_reason": "窗口 ep97 58.0-67.0s；single shot#037 f1497-1540 len43 subfrac0.88 luma48；need=26 帧",
-      "reason": "先词后画：她跟黑月翻了脸",
-      "entry_frame": 1514,
-      "entry_time_s": 60.56,
-      "exit_frame_excl": 1540,
-      "exit_time_s": 61.6
-    },
-    {
-      "id": "N080",
-      "type": "N",
-      "text": "她杀了七个高层",
-      "trim_wav": "N080_trim.wav",
-      "trim_s": 0.97,
-      "frames": 28,
-      "out_start_frame": 3110,
-      "source": {
-        "ep": 98,
-        "start_frame": 855,
-        "end_frame_excl": 883
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          10,
-          855,
-          883
-        ]
-      ],
-      "sub_frac": 0.45,
-      "luma_max": 82.6,
-      "selected_reason": "窗口 ep98 32.0-46.0s；single shot#010 f828-883 len55 subfrac0.45 luma83；need=28 帧",
-      "reason": "先词后画：她杀了七个高层",
-      "entry_frame": 855,
-      "entry_time_s": 34.2,
-      "exit_frame_excl": 883,
-      "exit_time_s": 35.32
-    },
-    {
-      "id": "N081",
-      "type": "N",
-      "text": "带走组织的暗码",
-      "trim_wav": "N081_trim.wav",
-      "trim_s": 0.98,
-      "frames": 28,
-      "out_start_frame": 3138,
-      "source": {
-        "ep": 98,
-        "start_frame": 800,
-        "end_frame_excl": 828
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          9,
-          800,
-          828
-        ]
-      ],
-      "sub_frac": 0.73,
-      "luma_max": 96.4,
-      "selected_reason": "窗口 ep98 32.0-46.0s；single shot#009 f602-828 len226 subfrac0.73 luma96；need=28 帧",
-      "reason": "先词后画：带走组织的暗码",
-      "entry_frame": 800,
-      "entry_time_s": 32.0,
-      "exit_frame_excl": 828,
-      "exit_time_s": 33.12
-    },
-    {
-      "id": "N082",
-      "type": "N",
-      "text": "还有一本机密底册",
-      "trim_wav": "N082_trim.wav",
-      "trim_s": 1.04,
-      "frames": 30,
-      "out_start_frame": 3166,
-      "source": {
-        "ep": 98,
-        "start_frame": 985,
-        "end_frame_excl": 1015
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          11,
-          985,
-          1015
-        ]
-      ],
-      "sub_frac": 0.76,
-      "luma_max": 100.1,
-      "selected_reason": "窗口 ep98 32.0-48.0s；single shot#011 f883-1026 len143 subfrac0.76 luma100；need=30 帧",
-      "reason": "先词后画：还有一本机密底册",
-      "entry_frame": 985,
-      "entry_time_s": 39.4,
-      "exit_frame_excl": 1015,
-      "exit_time_s": 40.6
-    },
-    {
-      "id": "N083",
-      "type": "N",
-      "text": "暗码就是密码",
-      "trim_wav": "N083_trim.wav",
-      "trim_s": 0.77,
-      "frames": 23,
-      "out_start_frame": 3196,
-      "source": {
-        "ep": 98,
-        "start_frame": 1570,
-        "end_frame_excl": 1593
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          18,
-          1570,
-          1593
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 86.4,
-      "selected_reason": "窗口 ep98 56.0-68.0s；single shot#018 f1570-1600 len30 subfrac0.00 luma86；need=23 帧",
-      "reason": "先词后画：暗码就是密码",
-      "entry_frame": 1570,
-      "entry_time_s": 62.8,
-      "exit_frame_excl": 1593,
-      "exit_time_s": 63.72
-    },
-    {
-      "id": "N084",
-      "type": "N",
-      "text": "底册里记着名单 账户",
-      "trim_wav": "N084_trim.wav",
-      "trim_s": 1.52,
-      "frames": 41,
-      "out_start_frame": 3219,
-      "source": {
-        "ep": 98,
-        "start_frame": 1600,
-        "end_frame_excl": 1641
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          19,
-          1600,
-          1641
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 98.9,
-      "selected_reason": "窗口 ep98 58.0-70.0s；single shot#019 f1600-1645 len45 subfrac0.00 luma99；need=41 帧",
-      "reason": "先词后画：底册里记着名单 账户",
-      "entry_frame": 1600,
-      "entry_time_s": 64.0,
-      "exit_frame_excl": 1641,
-      "exit_time_s": 65.64
-    },
-    {
-      "id": "N085",
-      "type": "N",
-      "text": "还有军火买卖的路线",
-      "trim_wav": "N085_trim.wav",
-      "trim_s": 1.21,
-      "frames": 34,
-      "out_start_frame": 3260,
-      "source": {
-        "ep": 98,
-        "start_frame": 1645,
-        "end_frame_excl": 1679
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          20,
-          1645,
-          1679
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 98.6,
-      "selected_reason": "窗口 ep98 58.0-70.0s；single shot#020 f1645-1683 len38 subfrac0.00 luma99；need=34 帧",
-      "reason": "先词后画：还有军火买卖的路线",
-      "entry_frame": 1645,
-      "entry_time_s": 65.8,
-      "exit_frame_excl": 1679,
-      "exit_time_s": 67.16
-    },
-    {
-      "id": "N086",
-      "type": "N",
-      "text": "最后在雪地里",
-      "trim_wav": "N086_trim.wav",
-      "trim_s": 0.77,
-      "frames": 23,
-      "out_start_frame": 3294,
-      "source": {
-        "ep": 99,
-        "start_frame": 972,
-        "end_frame_excl": 995
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          14,
-          972,
-          995
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 49.2,
-      "selected_reason": "窗口 ep99 33.0-47.0s；single shot#014 f967-995 len28 subfrac0.00 luma49；need=23 帧",
-      "reason": "先词后画：最后在雪地里",
-      "entry_frame": 972,
-      "entry_time_s": 38.88,
-      "exit_frame_excl": 995,
-      "exit_time_s": 39.8
-    },
-    {
-      "id": "N087",
-      "type": "N",
-      "text": "最信任的搭档 背后给了她一枪",
-      "trim_wav": "N087_trim.wav",
-      "trim_s": 1.96,
-      "frames": 52,
-      "out_start_frame": 3317,
-      "source": {
-        "ep": 99,
-        "start_frame": 868,
-        "end_frame_excl": 920
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          12,
-          868,
-          920
-        ]
-      ],
-      "sub_frac": 0.03,
-      "luma_max": 99.4,
-      "selected_reason": "窗口 ep99 33.0-47.0s；single shot#012 f755-920 len165 subfrac0.03 luma99；need=52 帧",
-      "reason": "先词后画：最信任的搭档 背后给了她一枪",
-      "entry_frame": 868,
-      "entry_time_s": 34.72,
-      "exit_frame_excl": 920,
-      "exit_time_s": 36.8
-    },
-    {
-      "id": "N088",
-      "type": "N",
-      "text": "是丈夫把她捡回来",
-      "trim_wav": "N088_trim.wav",
-      "trim_s": 0.98,
-      "frames": 28,
-      "out_start_frame": 3369,
-      "source": {
-        "ep": 98,
-        "start_frame": 261,
-        "end_frame_excl": 289
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          3,
-          261,
-          289
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 118.1,
-      "selected_reason": "窗口 ep98 6.0-16.0s；single shot#003 f210-300 len90 subfrac0.00 luma118；need=28 帧",
-      "reason": "先词后画：是丈夫把她捡回来",
-      "entry_frame": 261,
-      "entry_time_s": 10.44,
-      "exit_frame_excl": 289,
-      "exit_time_s": 11.56
-    },
-    {
-      "id": "N089",
-      "type": "N",
-      "text": "她以为全家会怕她",
-      "trim_wav": "N089_trim.wav",
-      "trim_s": 1.09,
-      "frames": 31,
-      "out_start_frame": 3397,
-      "source": {
-        "ep": 98,
-        "start_frame": 1213,
-        "end_frame_excl": 1244
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          14,
-          1213,
-          1244
-        ]
-      ],
-      "sub_frac": 0.5,
-      "luma_max": 99.8,
-      "selected_reason": "窗口 ep98 44.0-58.0s；single shot#014 f1174-1244 len70 subfrac0.50 luma100；need=31 帧",
-      "reason": "先词后画：她以为全家会怕她",
-      "entry_frame": 1213,
-      "entry_time_s": 48.52,
-      "exit_frame_excl": 1244,
-      "exit_time_s": 49.76
-    },
-    {
-      "id": "N090",
-      "type": "N",
-      "text": "结果丈夫第一个开口",
-      "trim_wav": "N090_trim.wav",
-      "trim_s": 1.09,
-      "frames": 31,
-      "out_start_frame": 3428,
-      "source": {
-        "ep": 98,
-        "start_frame": 1868,
-        "end_frame_excl": 1899
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          22,
-          1868,
-          1899
-        ]
-      ],
-      "sub_frac": 0.57,
-      "luma_max": 85.4,
-      "selected_reason": "窗口 ep98 62.0-76.0s；single shot#022 f1868-1939 len71 subfrac0.57 luma85；need=31 帧",
-      "reason": "先词后画：结果丈夫第一个开口",
-      "entry_frame": 1868,
-      "entry_time_s": 74.72,
-      "exit_frame_excl": 1899,
-      "exit_time_s": 75.96
-    },
-    {
-      "id": "N091",
-      "type": "N",
-      "text": "把护卫 仓库 海外钱庄",
-      "trim_wav": "N091_trim.wav",
-      "trim_s": 1.52,
-      "frames": 41,
-      "out_start_frame": 3459,
-      "source": {
-        "ep": 98,
-        "start_frame": 2001,
-        "end_frame_excl": 2042
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          24,
-          2001,
-          2042
-        ]
-      ],
-      "sub_frac": 0.67,
-      "luma_max": 85.1,
-      "selected_reason": "窗口 ep98 66.0-82.0s；single shot#024 f2001-2050 len49 subfrac0.67 luma85；need=41 帧",
-      "reason": "先词后画：把护卫 仓库 海外钱庄",
-      "entry_frame": 2001,
-      "entry_time_s": 80.04,
-      "exit_frame_excl": 2042,
-      "exit_time_s": 81.68
-    },
-    {
-      "id": "N092",
-      "type": "N",
-      "text": "全交给了她",
-      "trim_wav": "N092_trim.wav",
-      "trim_s": 0.81,
-      "frames": 24,
-      "out_start_frame": 3500,
-      "source": {
-        "ep": 98,
-        "start_frame": 2050,
-        "end_frame_excl": 2074
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          25,
-          2050,
-          2074
-        ]
-      ],
-      "sub_frac": 0.4,
-      "luma_max": 96.4,
-      "selected_reason": "窗口 ep98 70.0-84.0s；single shot#025 f2050-2097 len47 subfrac0.40 luma96；need=24 帧",
-      "reason": "先词后画：全交给了她",
-      "entry_frame": 2050,
-      "entry_time_s": 82.0,
-      "exit_frame_excl": 2074,
-      "exit_time_s": 82.96
-    },
-    {
-      "id": "N093",
-      "type": "N",
-      "text": "还说 往后你说停就停",
-      "trim_wav": "N093_trim.wav",
-      "trim_s": 1.26,
-      "frames": 35,
-      "out_start_frame": 3524,
-      "source": {
-        "ep": 98,
-        "start_frame": 1900,
-        "end_frame_excl": 1935
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          22,
-          1900,
-          1935
-        ]
-      ],
-      "sub_frac": 0.57,
-      "luma_max": 85.4,
-      "selected_reason": "窗口 ep98 66.0-80.0s；single shot#022 f1868-1939 len71 subfrac0.57 luma85；need=35 帧",
-      "reason": "先词后画：还说 往后你说停就停",
-      "entry_frame": 1900,
-      "entry_time_s": 76.0,
-      "exit_frame_excl": 1935,
-      "exit_time_s": 77.4
-    },
-    {
-      "id": "N094",
-      "type": "N",
-      "text": "大儿子把调动人手的印章交了",
-      "trim_wav": "N094_trim.wav",
-      "trim_s": 1.76,
-      "frames": 47,
-      "out_start_frame": 3559,
-      "source": {
-        "ep": 99,
-        "start_frame": 60,
-        "end_frame_excl": 107
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
           0,
-          60,
-          107
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 108.4,
-      "selected_reason": "窗口 ep99 0.0-14.0s；single shot#000 f0-107 len107 subfrac0.00 luma108；need=47 帧",
-      "reason": "先词后画：大儿子把调动人手的印章交了",
-      "entry_frame": 60,
-      "entry_time_s": 2.4,
-      "exit_frame_excl": 107,
-      "exit_time_s": 4.28
-    },
-    {
-      "id": "N095",
-      "type": "N",
-      "text": "老爷子把玉戒套在她手上",
-      "trim_wav": "N095_trim.wav",
-      "trim_s": 1.56,
-      "frames": 43,
-      "out_start_frame": 3606,
-      "source": {
-        "ep": 99,
-        "start_frame": 551,
-        "end_frame_excl": 594
-      },
-      "shot_count": 1,
-      "shot_frames": [
+          0,
+          38
+        ],
         [
-          10,
-          551,
-          594
+          1,
+          38,
+          54
         ]
       ],
       "sub_frac": 0.0,
-      "luma_max": 89.0,
-      "selected_reason": "窗口 ep99 12.0-32.0s；single shot#010 f551-622 len71 subfrac0.00 luma89；need=43 帧",
-      "reason": "先词后画：老爷子把玉戒套在她手上",
-      "entry_frame": 551,
-      "entry_time_s": 22.04,
-      "exit_frame_excl": 594,
-      "exit_time_s": 23.76
+      "luma_max": 63.7,
+      "selected_reason": "ep102 shot0+shot1 陆骁被绑坐椅上（电话那头 二儿子）；段长=ceil((trim_s+0.12)*25)=ceil((2.04+0.12)*25)=54帧；跨2镜[[0, 0, 38], [1, 38, 54]]；平均原字幕占比0.00；luma_max 63.7；无bright_any",
+      "reason": "先词后画：电话那头 是她被绑走的二儿子",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 54,
+      "exit_time_s": 2.16
     },
     {
-      "id": "N096",
-      "type": "N",
-      "text": "她问 你们不怕我吗",
-      "trim_wav": "N096_trim.wav",
-      "trim_s": 1.14,
-      "frames": 32,
-      "out_start_frame": 3649,
-      "source": {
-        "ep": 99,
-        "start_frame": 1173,
-        "end_frame_excl": 1205
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          20,
-          1173,
-          1205
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 84.1,
-      "selected_reason": "窗口 ep99 45.0-62.0s；single shot#020 f1171-1205 len34 subfrac0.00 luma84；need=32 帧",
-      "reason": "先词后画：她问 你们不怕我吗",
-      "entry_frame": 1173,
-      "entry_time_s": 46.92,
-      "exit_frame_excl": 1205,
-      "exit_time_s": 48.2
-    },
-    {
-      "id": "N097",
-      "type": "N",
-      "text": "老爷子说",
-      "trim_wav": "N097_trim.wav",
-      "trim_s": 0.69,
-      "frames": 21,
-      "out_start_frame": 3681,
-      "source": {
-        "ep": 99,
-        "start_frame": 1630,
-        "end_frame_excl": 1651
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          29,
-          1630,
-          1651
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 63.5,
-      "selected_reason": "窗口 ep99 62.0-68.6s；single shot#029 f1630-1684 len54 subfrac0.00 luma64；need=21 帧",
-      "reason": "先词后画：老爷子说",
-      "entry_frame": 1630,
-      "entry_time_s": 65.2,
-      "exit_frame_excl": 1651,
-      "exit_time_s": 66.04
-    },
-    {
-      "id": "O004",
+      "id": "O01",
       "type": "O",
-      "text": "「你回来救我们的时候，怎么不问怕不怕？」",
-      "frames": 101,
-      "out_start_frame": 3702,
-      "source": {
-        "ep": 99,
-        "start_frame": 1716,
-        "end_frame_excl": 1817
-      },
-      "entry_frame": 1716,
-      "entry_time_s": 68.64,
-      "exit_frame_excl": 1817,
-      "exit_time_s": 72.68,
-      "entry_audit": {
-        "entry_frame": 1716,
-        "subtitle_frame": 1739,
-        "entry_le_subtitle": true,
-        "pre_roll_frames": 23,
-        "note": "本镜 f1716 起（f1715 茶壶→f1716 老爷子，切镜）；字幕亮帧 f1739，含同镜准备 0.92s"
-      },
-      "exit_audit": {
-        "last_frame": 1816,
-        "subtitle_last_frame": 1807,
-        "rms_tail_frame": 1807,
-        "margin_frames": 9,
-        "note": "「怎么不问怕不怕」字幕止 f1807、声落约 f1807；下一句「东西收好」字幕 f1817 起，出点取 f1816（距下一声约 9 帧，受限回调）"
-      },
-      "note": "ep99 68.64–72.68；老爷子反问",
-      "selected_reason": "原声三证定帧 ep99 68.64–72.68；老爷子反问"
-    },
-    {
-      "id": "N098",
-      "type": "N",
-      "text": "她没再客气 全收下了",
-      "trim_wav": "N098_trim.wav",
-      "trim_s": 1.64,
-      "frames": 44,
-      "out_start_frame": 3803,
-      "source": {
-        "ep": 99,
-        "start_frame": 1900,
-        "end_frame_excl": 1944
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          32,
-          1900,
-          1944
-        ]
-      ],
-      "sub_frac": 0.19,
-      "luma_max": 99.8,
-      "selected_reason": "窗口 ep99 72.7-81.0s；single shot#032 f1867-1950 len83 subfrac0.19 luma100；need=44 帧",
-      "reason": "先词后画：她没再客气 全收下了",
-      "entry_frame": 1900,
-      "entry_time_s": 76.0,
-      "exit_frame_excl": 1944,
-      "exit_time_s": 77.76
-    },
-    {
-      "id": "N099",
-      "type": "N",
-      "text": "可黑月先出手了",
-      "trim_wav": "N099_trim.wav",
-      "trim_s": 1.04,
-      "frames": 30,
-      "out_start_frame": 3847,
-      "source": {
-        "ep": 100,
-        "start_frame": 208,
-        "end_frame_excl": 238
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          4,
-          208,
-          238
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 58.2,
-      "selected_reason": "窗口 ep100 0.0-10.0s；single shot#004 f208-255 len47 subfrac0.00 luma58；need=30 帧",
-      "reason": "先词后画：可黑月先出手了",
-      "entry_frame": 208,
-      "entry_time_s": 8.32,
-      "exit_frame_excl": 238,
-      "exit_time_s": 9.52
-    },
-    {
-      "id": "N100",
-      "type": "N",
-      "text": "连老爷子住院的病房都摸进去了",
-      "trim_wav": "N100_trim.wav",
-      "trim_s": 1.72,
-      "frames": 46,
-      "out_start_frame": 3877,
-      "source": {
-        "ep": 100,
-        "start_frame": 352,
-        "end_frame_excl": 398
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          6,
-          352,
-          398
-        ]
-      ],
-      "sub_frac": 0.0,
-      "luma_max": 70.7,
-      "selected_reason": "窗口 ep100 6.0-24.0s；single shot#006 f331-405 len74 subfrac0.00 luma71；need=46 帧",
-      "reason": "先词后画：连老爷子住院的病房都摸进去了",
-      "entry_frame": 352,
-      "entry_time_s": 14.08,
-      "exit_frame_excl": 398,
-      "exit_time_s": 15.92
-    },
-    {
-      "id": "N101",
-      "type": "N",
-      "text": "他们扑了个空",
-      "trim_wav": "N101_trim.wav",
-      "trim_s": 0.79,
-      "frames": 23,
-      "out_start_frame": 3923,
-      "source": {
-        "ep": 100,
-        "start_frame": 405,
-        "end_frame_excl": 428
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          7,
-          405,
-          428
-        ]
-      ],
-      "sub_frac": 0.78,
-      "luma_max": 88.2,
-      "selected_reason": "窗口 ep100 8.0-22.0s；single shot#007 f405-540 len135 subfrac0.78 luma88；need=23 帧",
-      "reason": "先词后画：他们扑了个空",
-      "entry_frame": 405,
-      "entry_time_s": 16.2,
-      "exit_frame_excl": 428,
-      "exit_time_s": 17.12
-    },
-    {
-      "id": "N102",
-      "type": "N",
-      "text": "却在床上留了一颗子弹",
-      "trim_wav": "N102_trim.wav",
-      "trim_s": 1.24,
-      "frames": 34,
-      "out_start_frame": 3946,
-      "source": {
-        "ep": 100,
-        "start_frame": 702,
-        "end_frame_excl": 736
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          10,
-          702,
-          736
-        ]
-      ],
-      "sub_frac": 0.25,
-      "luma_max": 84.3,
-      "selected_reason": "窗口 ep100 16.0-30.0s；single shot#010 f702-801 len99 subfrac0.25 luma84；need=34 帧",
-      "reason": "先词后画：却在床上留了一颗子弹",
-      "entry_frame": 702,
-      "entry_time_s": 28.08,
-      "exit_frame_excl": 736,
-      "exit_time_s": 29.44
-    },
-    {
-      "id": "N103",
-      "type": "N",
-      "text": "上面刻着黑月的记号",
-      "trim_wav": "N103_trim.wav",
-      "trim_s": 1.52,
-      "frames": 41,
-      "out_start_frame": 3980,
-      "source": {
-        "ep": 100,
-        "start_frame": 736,
-        "end_frame_excl": 777
-      },
-      "shot_count": 1,
-      "shot_frames": [
-        [
-          10,
-          736,
-          777
-        ]
-      ],
-      "sub_frac": 0.25,
-      "luma_max": 84.3,
-      "selected_reason": "窗口 ep100 20.0-34.0s；single shot#010 f702-801 len99 subfrac0.25 luma84；need=41 帧",
-      "reason": "先词后画：上面刻着黑月的记号",
-      "entry_frame": 736,
-      "entry_time_s": 29.44,
-      "exit_frame_excl": 777,
-      "exit_time_s": 31.08
-    },
-    {
-      "id": "N104",
-      "type": "N",
-      "text": "他们又绑走了她的小儿子",
-      "trim_wav": "N104_trim.wav",
-      "trim_s": 1.16,
-      "frames": 32,
-      "out_start_frame": 4021,
+      "text": "ep102 二儿子「妈，别来！」；S=278（≤字幕亮 f286，预卷8帧/距起音0.32s）；E=326（受限：下一句字幕『他们要的根本不是…』f326 亮，定稿要求掐在『他们要…』前，余量回调至7帧；f325 口型已闭）",
+      "frames": 48,
+      "out_start_frame": 93,
       "source": {
         "ep": 102,
-        "start_frame": 203,
-        "end_frame_excl": 235
+        "start_frame": 278,
+        "end_frame_excl": 326
       },
       "shot_count": 1,
       "shot_frames": [
         [
-          5,
-          203,
-          235
+          6,
+          278,
+          326
         ]
       ],
-      "sub_frac": 0.0,
-      "luma_max": 35.3,
-      "selected_reason": "窗口 ep102 0.0-17.0s；single shot#005 f203-248 len45 subfrac0.00 luma35；need=32 帧",
-      "reason": "先词后画：他们又绑走了她的小儿子",
-      "entry_frame": 203,
-      "entry_time_s": 8.12,
-      "exit_frame_excl": 235,
-      "exit_time_s": 9.4
+      "entry_audit": {
+        "entry_frame": 278,
+        "subtitle_frame": 286,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 11.44,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 326,
+        "last_frame": 325,
+        "subtitle_last_frame": 318,
+        "clean_margin_frames_after_subtitle": 7,
+        "margin_ge_15": false,
+        "note": "ep102 二儿子「妈，别来！」；S=278（≤字幕亮 f286，预卷8帧/距起音0.32s）；E=326（受限：下一句字幕『他们要的根本不是…』f326 亮，定稿要求掐在『他们要…』前，余量回调至7帧；f325 口型已闭）"
+      },
+      "selected_reason": "ep102 二儿子「妈，别来！」；S=278（≤字幕亮 f286，预卷8帧/距起音0.32s）；E=326（受限：下一句字幕『他们要的根本不是…』f326 亮，定稿要求掐在『他们要…』前，余量回调至7帧；f325 口型已闭）",
+      "reason": "原声三证定帧：ep102 二儿子「妈，别来！」；S=278（≤字幕亮 f286，预卷8帧/距起音0.32s）；E=326（受限：下一句字幕『他们要的根本不是…』f326 亮，定稿要求掐在『他们要…』前，余量回调至7帧；f325 口型已闭）",
+      "entry_frame": 278,
+      "entry_time_s": 11.12,
+      "exit_frame_excl": 326,
+      "exit_time_s": 13.04
     },
     {
-      "id": "N105",
+      "id": "N003",
       "type": "N",
-      "text": "就是陆家二少爷",
-      "trim_wav": "N105_trim.wav",
-      "trim_s": 0.78,
-      "frames": 23,
-      "out_start_frame": 4053,
+      "num": 3,
+      "text": "话还没说完 棍子就落了下来",
+      "trim_wav": "N003_trim.wav",
+      "trim_s": 1.914,
+      "frames": 51,
+      "out_start_frame": 141,
       "source": {
         "ep": 102,
         "start_frame": 406,
-        "end_frame_excl": 429
+        "end_frame_excl": 457
       },
       "shot_count": 1,
       "shot_frames": [
         [
           8,
           406,
-          429
+          457
         ]
       ],
       "sub_frac": 0.0,
       "luma_max": 46.2,
-      "selected_reason": "窗口 ep102 6.0-20.0s；single shot#008 f406-481 len75 subfrac0.00 luma46；need=23 帧",
-      "reason": "先词后画：就是陆家二少爷",
+      "selected_reason": "ep102 shot8 陆骁挨打脸（话没说完 棍子落下）；段长=ceil((trim_s+0.12)*25)=ceil((1.91+0.12)*25)=51帧；跨1镜[[8, 406, 457]]；平均原字幕占比0.00；luma_max 46.2；无bright_any",
+      "reason": "先词后画：话还没说完 棍子就落了下来",
       "entry_frame": 406,
       "entry_time_s": 16.24,
-      "exit_frame_excl": 429,
-      "exit_time_s": 17.16
+      "exit_frame_excl": 457,
+      "exit_time_s": 18.28
     },
     {
-      "id": "N106",
+      "id": "N004",
       "type": "N",
-      "text": "电话打到陆家",
-      "trim_wav": "N106_trim.wav",
-      "trim_s": 0.93,
-      "frames": 27,
-      "out_start_frame": 4076,
+      "num": 4,
+      "text": "绑匪接过电话 开出了条件",
+      "trim_wav": "N004_trim.wav",
+      "trim_s": 1.8,
+      "frames": 48,
+      "out_start_frame": 192,
       "source": {
         "ep": 102,
         "start_frame": 481,
-        "end_frame_excl": 508
+        "end_frame_excl": 529
       },
       "shot_count": 1,
       "shot_frames": [
         [
           9,
           481,
-          508
+          529
         ]
       ],
       "sub_frac": 0.0,
       "luma_max": 48.4,
-      "selected_reason": "窗口 ep102 14.0-24.6s；single shot#009 f481-531 len50 subfrac0.00 luma48；need=27 帧",
-      "reason": "先词后画：电话打到陆家",
+      "selected_reason": "ep102 shot9 电话与绑匪（开出条件）；段长=ceil((trim_s+0.12)*25)=ceil((1.80+0.12)*25)=48帧；跨1镜[[9, 481, 529]]；平均原字幕占比0.00；luma_max 48.4；无bright_any",
+      "reason": "先词后画：绑匪接过电话 开出了条件",
       "entry_frame": 481,
       "entry_time_s": 19.24,
-      "exit_frame_excl": 508,
-      "exit_time_s": 20.32
+      "exit_frame_excl": 529,
+      "exit_time_s": 21.16
     },
     {
-      "id": "N107",
-      "type": "N",
-      "text": "儿子刚喊出一句 妈别来",
-      "trim_wav": "N107_trim.wav",
-      "trim_s": 1.75,
-      "frames": 47,
-      "out_start_frame": 4103,
+      "id": "O02",
+      "type": "O",
+      "text": "ep102 绑匪（电话）「午夜之前，一个人来西港七号码头，带上组织暗码和机密底册，否则，我就把陆二少一块一块寄回陆家。」；S=615（shot12 起，≤字幕亮 f623，预卷8帧/距起音9帧0.36s）；E=921（字幕 f896 落、声落≈f896，余量24帧≥15；f897 起 shot16 静默画面，下一声 f967）",
+      "frames": 306,
+      "out_start_frame": 240,
       "source": {
         "ep": 102,
-        "start_frame": 276,
-        "end_frame_excl": 323
+        "start_frame": 615,
+        "end_frame_excl": 921
+      },
+      "shot_count": 5,
+      "shot_frames": [
+        [
+          12,
+          615,
+          673
+        ],
+        [
+          13,
+          673,
+          719
+        ],
+        [
+          14,
+          719,
+          793
+        ],
+        [
+          15,
+          793,
+          897
+        ],
+        [
+          16,
+          897,
+          921
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 615,
+        "subtitle_frame": 623,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 24.96,
+        "pre_roll_to_speech_frames": 9,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 921,
+        "last_frame": 920,
+        "subtitle_last_frame": 896,
+        "clean_margin_frames_after_subtitle": 24,
+        "margin_ge_15": true,
+        "note": "ep102 绑匪（电话）「午夜之前，一个人来西港七号码头，带上组织暗码和机密底册，否则，我就把陆二少一块一块寄回陆家。」；S=615（shot12 起，≤字幕亮 f623，预卷8帧/距起音9帧0.36s）；E=921（字幕 f896 落、声落≈f896，余量24帧≥15；f897 起 shot16 静默画面，下一声 f967）"
+      },
+      "selected_reason": "ep102 绑匪（电话）「午夜之前，一个人来西港七号码头，带上组织暗码和机密底册，否则，我就把陆二少一块一块寄回陆家。」；S=615（shot12 起，≤字幕亮 f623，预卷8帧/距起音9帧0.36s）；E=921（字幕 f896 落、声落≈f896，余量24帧≥15；f897 起 shot16 静默画面，下一声 f967）",
+      "reason": "原声三证定帧：ep102 绑匪（电话）「午夜之前，一个人来西港七号码头，带上组织暗码和机密底册，否则，我就把陆二少一块一块寄回陆家。」；S=615（shot12 起，≤字幕亮 f623，预卷8帧/距起音9帧0.36s）；E=921（字幕 f896 落、声落≈f896，余量24帧≥15；f897 起 shot16 静默画面，下一声 f967）",
+      "entry_frame": 615,
+      "entry_time_s": 24.6,
+      "exit_frame_excl": 921,
+      "exit_time_s": 36.84
+    },
+    {
+      "id": "N005",
+      "type": "N",
+      "num": 5,
+      "text": "可陆家上下 最怕的就是她磕碰",
+      "trim_wav": "N005_trim.wav",
+      "trim_s": 2.06,
+      "frames": 55,
+      "out_start_frame": 546,
+      "source": {
+        "ep": 82,
+        "start_frame": 436,
+        "end_frame_excl": 491
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          436,
+          491
+        ]
+      ],
+      "sub_frac": 0.29,
+      "luma_max": 103.6,
+      "selected_reason": "ep82 shot11 陆家三人护她出行（陆家上下最怕她磕碰）；段长=ceil((trim_s+0.12)*25)=ceil((2.06+0.12)*25)=55帧；跨1镜[[11, 436, 491]]；平均原字幕占比0.29；luma_max 103.6；无bright_any",
+      "reason": "先词后画：可陆家上下 最怕的就是她磕碰",
+      "entry_frame": 436,
+      "entry_time_s": 17.44,
+      "exit_frame_excl": 491,
+      "exit_time_s": 19.64
+    },
+    {
+      "id": "N006",
+      "type": "N",
+      "num": 6,
+      "text": "她切水果划破点皮",
+      "trim_wav": "N006_trim.wav",
+      "trim_s": 1.45,
+      "frames": 40,
+      "out_start_frame": 601,
+      "source": {
+        "ep": 82,
+        "start_frame": 217,
+        "end_frame_excl": 257
       },
       "shot_count": 1,
       "shot_frames": [
         [
           6,
-          276,
-          323
+          217,
+          257
         ]
       ],
-      "sub_frac": 0.55,
-      "luma_max": 56.4,
-      "selected_reason": "窗口 ep102 8.0-16.0s；single shot#006 f248-357 len109 subfrac0.55 luma56；need=47 帧",
-      "reason": "先词后画：儿子刚喊出一句 妈别来",
-      "entry_frame": 276,
-      "entry_time_s": 11.04,
-      "exit_frame_excl": 323,
-      "exit_time_s": 12.92
+      "sub_frac": 0.88,
+      "luma_max": 111.1,
+      "selected_reason": "ep82 shot6 她切水果（切水果划破点皮）；段长=ceil((trim_s+0.12)*25)=ceil((1.45+0.12)*25)=40帧；跨1镜[[6, 217, 257]]；平均原字幕占比0.88；luma_max 111.1；无bright_any",
+      "reason": "先词后画：她切水果划破点皮",
+      "entry_frame": 217,
+      "entry_time_s": 8.68,
+      "exit_frame_excl": 257,
+      "exit_time_s": 10.28
     },
     {
-      "id": "N108",
+      "id": "N007",
       "type": "N",
-      "text": "就被一棍打昏了",
-      "trim_wav": "N108_trim.wav",
-      "trim_s": 0.89,
-      "frames": 26,
-      "out_start_frame": 4150,
+      "num": 7,
+      "text": "丈夫赶紧把家庭医生叫来",
+      "trim_wav": "N007_trim.wav",
+      "trim_s": 1.68,
+      "frames": 45,
+      "out_start_frame": 641,
+      "source": {
+        "ep": 82,
+        "start_frame": 3595,
+        "end_frame_excl": 3640
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          78,
+          3595,
+          3621
+        ],
+        [
+          79,
+          3621,
+          3640
+        ]
+      ],
+      "sub_frac": 0.81,
+      "luma_max": 78.4,
+      "selected_reason": "ep82 shot78+shot79 叫家庭医生（家庭医生叫来）；段长=ceil((trim_s+0.12)*25)=ceil((1.68+0.12)*25)=45帧；跨2镜[[78, 3595, 3621], [79, 3621, 3640]]；平均原字幕占比0.81；luma_max 78.4；无bright_any",
+      "reason": "先词后画：丈夫赶紧把家庭医生叫来",
+      "entry_frame": 3595,
+      "entry_time_s": 143.8,
+      "exit_frame_excl": 3640,
+      "exit_time_s": 145.6
+    },
+    {
+      "id": "N008",
+      "type": "N",
+      "num": 8,
+      "text": "还让人把厨房的水果刀全撤了",
+      "trim_wav": "N008_trim.wav",
+      "trim_s": 1.75,
+      "frames": 47,
+      "out_start_frame": 686,
+      "source": {
+        "ep": 82,
+        "start_frame": 3848,
+        "end_frame_excl": 3895
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          86,
+          3848,
+          3895
+        ]
+      ],
+      "sub_frac": 0.67,
+      "luma_max": 75.0,
+      "selected_reason": "ep82 shot86 厨房所有水果刀全撤了；段长=ceil((trim_s+0.12)*25)=ceil((1.75+0.12)*25)=47帧；跨1镜[[86, 3848, 3895]]；平均原字幕占比0.67；luma_max 75.0；无bright_any",
+      "reason": "先词后画：还让人把厨房的水果刀全撤了",
+      "entry_frame": 3848,
+      "entry_time_s": 153.92,
+      "exit_frame_excl": 3895,
+      "exit_time_s": 155.8
+    },
+    {
+      "id": "N009",
+      "type": "N",
+      "num": 9,
+      "text": "连切水果的厨子都换了",
+      "trim_wav": "N009_trim.wav",
+      "trim_s": 1.49,
+      "frames": 41,
+      "out_start_frame": 733,
+      "source": {
+        "ep": 82,
+        "start_frame": 4189,
+        "end_frame_excl": 4230
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          91,
+          4189,
+          4230
+        ]
+      ],
+      "sub_frac": 0.63,
+      "luma_max": 121.3,
+      "selected_reason": "ep82 shot91 陆骁「还得我妈自己切」/厨子换掉；段长=ceil((trim_s+0.12)*25)=ceil((1.49+0.12)*25)=41帧；跨1镜[[91, 4189, 4230]]；平均原字幕占比0.63；luma_max 121.3；无bright_any",
+      "reason": "先词后画：连切水果的厨子都换了",
+      "entry_frame": 4189,
+      "entry_time_s": 167.56,
+      "exit_frame_excl": 4230,
+      "exit_time_s": 169.2
+    },
+    {
+      "id": "N010",
+      "type": "N",
+      "num": 10,
+      "text": "就这么个被全家捧着的娇气太太",
+      "trim_wav": "N010_trim.wav",
+      "trim_s": 2.2,
+      "frames": 59,
+      "out_start_frame": 774,
+      "source": {
+        "ep": 82,
+        "start_frame": 4497,
+        "end_frame_excl": 4556
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          96,
+          4497,
+          4556
+        ]
+      ],
+      "sub_frac": 0.73,
+      "luma_max": 85.3,
+      "selected_reason": "ep82 shot96 她端坐被全家捧着（被全家捧着的娇气太太）；段长=ceil((trim_s+0.12)*25)=ceil((2.20+0.12)*25)=59帧；跨1镜[[96, 4497, 4556]]；平均原字幕占比0.73；luma_max 85.3；无bright_any",
+      "reason": "先词后画：就这么个被全家捧着的娇气太太",
+      "entry_frame": 4497,
+      "entry_time_s": 179.88,
+      "exit_frame_excl": 4556,
+      "exit_time_s": 182.24
+    },
+    {
+      "id": "N011",
+      "type": "N",
+      "num": 11,
+      "text": "可她一开口",
+      "trim_wav": "N011_trim.wav",
+      "trim_s": 0.82,
+      "frames": 24,
+      "out_start_frame": 833,
+      "source": {
+        "ep": 102,
+        "start_frame": 531,
+        "end_frame_excl": 555
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          10,
+          531,
+          555
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 76.5,
+      "selected_reason": "ep102 shot10 她握电话（可她一开口）；段长=ceil((trim_s+0.12)*25)=ceil((0.82+0.12)*25)=24帧；跨1镜[[10, 531, 555]]；平均原字幕占比0.00；luma_max 76.5；无bright_any",
+      "reason": "先词后画：可她一开口",
+      "entry_frame": 531,
+      "entry_time_s": 21.24,
+      "exit_frame_excl": 555,
+      "exit_time_s": 22.2
+    },
+    {
+      "id": "N012",
+      "type": "N",
+      "num": 12,
+      "text": "就拦住了要去围码头的护卫",
+      "trim_wav": "N012_trim.wav",
+      "trim_s": 1.88,
+      "frames": 50,
+      "out_start_frame": 857,
+      "source": {
+        "ep": 102,
+        "start_frame": 1330,
+        "end_frame_excl": 1380
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          22,
+          1330,
+          1347
+        ],
+        [
+          23,
+          1347,
+          1380
+        ]
+      ],
+      "sub_frac": 0.19,
+      "luma_max": 56.8,
+      "selected_reason": "ep102 shot22尾+shot23 她「别围 我去换他」话尾（拦下围码头的人）；段长=ceil((trim_s+0.12)*25)=ceil((1.88+0.12)*25)=50帧；跨2镜[[22, 1330, 1347], [23, 1347, 1380]]；平均原字幕占比0.19；luma_max 56.8；无bright_any",
+      "reason": "先词后画：就拦住了要去围码头的护卫",
+      "entry_frame": 1330,
+      "entry_time_s": 53.2,
+      "exit_frame_excl": 1380,
+      "exit_time_s": 55.2
+    },
+    {
+      "id": "O03",
+      "type": "O",
+      "text": "ep102 护卫「我去点人，先把西港围住」→ 她「别围，我去换他」；S=1220（≤字幕亮 f1228，预卷8帧/距起音12帧）；E=1330（字幕落幕 f1314，声落≈f1314，余量15帧）",
+      "frames": 110,
+      "out_start_frame": 907,
+      "source": {
+        "ep": 102,
+        "start_frame": 1220,
+        "end_frame_excl": 1330
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          21,
+          1220,
+          1269
+        ],
+        [
+          22,
+          1269,
+          1330
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1220,
+        "subtitle_frame": 1228,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 49.28,
+        "pre_roll_to_speech_frames": 12,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1330,
+        "last_frame": 1329,
+        "subtitle_last_frame": 1314,
+        "clean_margin_frames_after_subtitle": 15,
+        "margin_ge_15": true,
+        "note": "ep102 护卫「我去点人，先把西港围住」→ 她「别围，我去换他」；S=1220（≤字幕亮 f1228，预卷8帧/距起音12帧）；E=1330（字幕落幕 f1314，声落≈f1314，余量15帧）"
+      },
+      "selected_reason": "ep102 护卫「我去点人，先把西港围住」→ 她「别围，我去换他」；S=1220（≤字幕亮 f1228，预卷8帧/距起音12帧）；E=1330（字幕落幕 f1314，声落≈f1314，余量15帧）",
+      "reason": "原声三证定帧：ep102 护卫「我去点人，先把西港围住」→ 她「别围，我去换他」；S=1220（≤字幕亮 f1228，预卷8帧/距起音12帧）；E=1330（字幕落幕 f1314，声落≈f1314，余量15帧）",
+      "entry_frame": 1220,
+      "entry_time_s": 48.8,
+      "exit_frame_excl": 1330,
+      "exit_time_s": 53.2
+    },
+    {
+      "id": "N013",
+      "type": "N",
+      "num": 13,
+      "text": "丈夫当场就说不行",
+      "trim_wav": "N013_trim.wav",
+      "trim_s": 1.19,
+      "frames": 33,
+      "out_start_frame": 1017,
+      "source": {
+        "ep": 102,
+        "start_frame": 1384,
+        "end_frame_excl": 1417
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          24,
+          1384,
+          1401
+        ],
+        [
+          25,
+          1401,
+          1417
+        ]
+      ],
+      "sub_frac": 0.87,
+      "luma_max": 79.7,
+      "selected_reason": "ep102 shot24+shot25 丈夫「不行」→她「他指定我去」（丈夫当场就说不行）；段长=ceil((trim_s+0.12)*25)=ceil((1.19+0.12)*25)=33帧；跨2镜[[24, 1384, 1401], [25, 1401, 1417]]；平均原字幕占比0.87；luma_max 79.7；无bright_any",
+      "reason": "先词后画：丈夫当场就说不行",
+      "entry_frame": 1384,
+      "entry_time_s": 55.36,
+      "exit_frame_excl": 1417,
+      "exit_time_s": 56.68
+    },
+    {
+      "id": "N014",
+      "type": "N",
+      "num": 14,
+      "text": "她红着眼回了一句",
+      "trim_wav": "N014_trim.wav",
+      "trim_s": 1.32,
+      "frames": 36,
+      "out_start_frame": 1050,
+      "source": {
+        "ep": 103,
+        "start_frame": 275,
+        "end_frame_excl": 311
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          275,
+          311
+        ]
+      ],
+      "sub_frac": 0.82,
+      "luma_max": 81.6,
+      "selected_reason": "ep103 shot4 她含泪回话（她红着眼回了一句）；段长=ceil((trim_s+0.12)*25)=ceil((1.32+0.12)*25)=36帧；跨1镜[[4, 275, 311]]；平均原字幕占比0.82；luma_max 81.6；无bright_any",
+      "reason": "先词后画：她红着眼回了一句",
+      "entry_frame": 275,
+      "entry_time_s": 11.0,
+      "exit_frame_excl": 311,
+      "exit_time_s": 12.44
+    },
+    {
+      "id": "O04",
+      "type": "O",
+      "text": "ep102 她「可儿子是因为我被抓的」→ 丈夫「他也是我儿子」；S=1598（≤字幕亮 f1606，预卷8帧/距起音8帧）；E=1700（受限：f1700 起源镜#29 闪白 luma254，不得跨入，余量回调至7帧）",
+      "frames": 102,
+      "out_start_frame": 1086,
+      "source": {
+        "ep": 102,
+        "start_frame": 1598,
+        "end_frame_excl": 1700
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          27,
+          1598,
+          1646
+        ],
+        [
+          28,
+          1646,
+          1700
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1598,
+        "subtitle_frame": 1606,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 64.24,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1700,
+        "last_frame": 1699,
+        "subtitle_last_frame": 1692,
+        "clean_margin_frames_after_subtitle": 7,
+        "margin_ge_15": false,
+        "note": "ep102 她「可儿子是因为我被抓的」→ 丈夫「他也是我儿子」；S=1598（≤字幕亮 f1606，预卷8帧/距起音8帧）；E=1700（受限：f1700 起源镜#29 闪白 luma254，不得跨入，余量回调至7帧）"
+      },
+      "selected_reason": "ep102 她「可儿子是因为我被抓的」→ 丈夫「他也是我儿子」；S=1598（≤字幕亮 f1606，预卷8帧/距起音8帧）；E=1700（受限：f1700 起源镜#29 闪白 luma254，不得跨入，余量回调至7帧）",
+      "reason": "原声三证定帧：ep102 她「可儿子是因为我被抓的」→ 丈夫「他也是我儿子」；S=1598（≤字幕亮 f1606，预卷8帧/距起音8帧）；E=1700（受限：f1700 起源镜#29 闪白 luma254，不得跨入，余量回调至7帧）",
+      "entry_frame": 1598,
+      "entry_time_s": 63.92,
+      "exit_frame_excl": 1700,
+      "exit_time_s": 68.0
+    },
+    {
+      "id": "N015",
+      "type": "N",
+      "num": 15,
+      "text": "丈夫说什么也不肯让她一个人去",
+      "trim_wav": "N015_trim.wav",
+      "trim_s": 1.67,
+      "frames": 45,
+      "out_start_frame": 1188,
+      "source": {
+        "ep": 103,
+        "start_frame": 383,
+        "end_frame_excl": 428
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          383,
+          428
+        ]
+      ],
+      "sub_frac": 0.72,
+      "luma_max": 88.4,
+      "selected_reason": "ep103 shot5 丈夫拦她（丈夫说什么也不肯让她一个人去）；段长=ceil((trim_s+0.12)*25)=ceil((1.67+0.12)*25)=45帧；跨1镜[[5, 383, 428]]；平均原字幕占比0.72；luma_max 88.4；无bright_any",
+      "reason": "先词后画：丈夫说什么也不肯让她一个人去",
+      "entry_frame": 383,
+      "entry_time_s": 15.32,
+      "exit_frame_excl": 428,
+      "exit_time_s": 17.12
+    },
+    {
+      "id": "O05",
+      "type": "O",
+      "text": "ep103 丈夫「救他不是你一个人的事，别一出事就把我们都往外推。」；S=64（shot1 内≤字幕亮 f72，预卷8帧/距起音8帧）；E=176（受限：下一声 f176 抬头，字幕落幕 f172 后气口仅 f173–175，余量3帧）",
+      "frames": 112,
+      "out_start_frame": 1233,
+      "source": {
+        "ep": 103,
+        "start_frame": 64,
+        "end_frame_excl": 176
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          64,
+          176
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 64,
+        "subtitle_frame": 72,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 2.88,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 176,
+        "last_frame": 175,
+        "subtitle_last_frame": 172,
+        "clean_margin_frames_after_subtitle": 3,
+        "margin_ge_15": false,
+        "note": "ep103 丈夫「救他不是你一个人的事，别一出事就把我们都往外推。」；S=64（shot1 内≤字幕亮 f72，预卷8帧/距起音8帧）；E=176（受限：下一声 f176 抬头，字幕落幕 f172 后气口仅 f173–175，余量3帧）"
+      },
+      "selected_reason": "ep103 丈夫「救他不是你一个人的事，别一出事就把我们都往外推。」；S=64（shot1 内≤字幕亮 f72，预卷8帧/距起音8帧）；E=176（受限：下一声 f176 抬头，字幕落幕 f172 后气口仅 f173–175，余量3帧）",
+      "reason": "原声三证定帧：ep103 丈夫「救他不是你一个人的事，别一出事就把我们都往外推。」；S=64（shot1 内≤字幕亮 f72，预卷8帧/距起音8帧）；E=176（受限：下一声 f176 抬头，字幕落幕 f172 后气口仅 f173–175，余量3帧）",
+      "entry_frame": 64,
+      "entry_time_s": 2.56,
+      "exit_frame_excl": 176,
+      "exit_time_s": 7.04
+    },
+    {
+      "id": "N016",
+      "type": "N",
+      "num": 16,
+      "text": "她看着丈夫 只提了一个条件",
+      "trim_wav": "N016_trim.wav",
+      "trim_s": 2.02,
+      "frames": 54,
+      "out_start_frame": 1345,
+      "source": {
+        "ep": 103,
+        "start_frame": 679,
+        "end_frame_excl": 733
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          9,
+          679,
+          733
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 85.5,
+      "selected_reason": "ep103 shot9 她握住丈夫手（她看着丈夫 只提了一个条件）；段长=ceil((trim_s+0.12)*25)=ceil((2.02+0.12)*25)=54帧；跨1镜[[9, 679, 733]]；平均原字幕占比0.00；luma_max 85.5；无bright_any",
+      "reason": "先词后画：她看着丈夫 只提了一个条件",
+      "entry_frame": 679,
+      "entry_time_s": 27.16,
+      "exit_frame_excl": 733,
+      "exit_time_s": 29.32
+    },
+    {
+      "id": "O06",
+      "type": "O",
+      "text": "ep103 她「这次听我的，儿子要带回来，你也得回来。」；S=459（跨 shot5尾12帧+shot6，≤字幕亮 f477，预卷18帧/距起音18帧）；E=630（字幕落幕 f604，声落≈f604，余量25帧）",
+      "frames": 171,
+      "out_start_frame": 1399,
+      "source": {
+        "ep": 103,
+        "start_frame": 459,
+        "end_frame_excl": 630
+      },
+      "shot_count": 4,
+      "shot_frames": [
+        [
+          5,
+          459,
+          471
+        ],
+        [
+          6,
+          471,
+          504
+        ],
+        [
+          7,
+          504,
+          606
+        ],
+        [
+          8,
+          606,
+          630
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 459,
+        "subtitle_frame": 477,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 18,
+        "pre_roll_s": 0.72,
+        "speech_onset_s": 19.08,
+        "pre_roll_to_speech_frames": 18,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 630,
+        "last_frame": 629,
+        "subtitle_last_frame": 604,
+        "clean_margin_frames_after_subtitle": 25,
+        "margin_ge_15": true,
+        "note": "ep103 她「这次听我的，儿子要带回来，你也得回来。」；S=459（跨 shot5尾12帧+shot6，≤字幕亮 f477，预卷18帧/距起音18帧）；E=630（字幕落幕 f604，声落≈f604，余量25帧）"
+      },
+      "selected_reason": "ep103 她「这次听我的，儿子要带回来，你也得回来。」；S=459（跨 shot5尾12帧+shot6，≤字幕亮 f477，预卷18帧/距起音18帧）；E=630（字幕落幕 f604，声落≈f604，余量25帧）",
+      "reason": "原声三证定帧：ep103 她「这次听我的，儿子要带回来，你也得回来。」；S=459（跨 shot5尾12帧+shot6，≤字幕亮 f477，预卷18帧/距起音18帧）；E=630（字幕落幕 f604，声落≈f604，余量25帧）",
+      "entry_frame": 459,
+      "entry_time_s": 18.36,
+      "exit_frame_excl": 630,
+      "exit_time_s": 25.2
+    },
+    {
+      "id": "N017",
+      "type": "N",
+      "num": 17,
+      "text": "她敢说这话 是因为陆家人都清楚",
+      "trim_wav": "N017_trim.wav",
+      "trim_s": 2.19,
+      "frames": 58,
+      "out_start_frame": 1570,
+      "source": {
+        "ep": 103,
+        "start_frame": 793,
+        "end_frame_excl": 851
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          793,
+          851
+        ]
+      ],
+      "sub_frac": 0.79,
+      "luma_max": 91.5,
+      "selected_reason": "ep103 shot11 她「可以跟但必须按我的方式」（她敢说这话）；段长=ceil((trim_s+0.12)*25)=ceil((2.19+0.12)*25)=58帧；跨1镜[[11, 793, 851]]；平均原字幕占比0.79；luma_max 91.5；无bright_any",
+      "reason": "先词后画：她敢说这话 是因为陆家人都清楚",
+      "entry_frame": 793,
+      "entry_time_s": 31.72,
+      "exit_frame_excl": 851,
+      "exit_time_s": 34.04
+    },
+    {
+      "id": "N018",
+      "type": "N",
+      "num": 18,
+      "text": "这个被全家怕磕碰的娇气太太",
+      "trim_wav": "N018_trim.wav",
+      "trim_s": 2.0,
+      "frames": 53,
+      "out_start_frame": 1628,
+      "source": {
+        "ep": 82,
+        "start_frame": 31,
+        "end_frame_excl": 84
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          31,
+          84
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 123.7,
+      "selected_reason": "ep82 shot1 她自述豪门陆家最娇气阔太（被全家怕磕碰的娇气太太）；段长=ceil((trim_s+0.12)*25)=ceil((2.00+0.12)*25)=53帧；跨1镜[[1, 31, 84]]；平均原字幕占比1.00；luma_max 123.7；无bright_any",
+      "reason": "先词后画：这个被全家怕磕碰的娇气太太",
+      "entry_frame": 31,
+      "entry_time_s": 1.24,
+      "exit_frame_excl": 84,
+      "exit_time_s": 3.36
+    },
+    {
+      "id": "N019",
+      "type": "N",
+      "num": 19,
+      "text": "曾是黑月组织最狠的头号杀手",
+      "trim_wav": "N019_trim.wav",
+      "trim_s": 1.96,
+      "frames": 52,
+      "out_start_frame": 1681,
+      "source": {
+        "ep": 82,
+        "start_frame": 1180,
+        "end_frame_excl": 1232
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          31,
+          1180,
+          1232
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 56.0,
+      "selected_reason": "ep82 shot31 她持械冷脸（曾是黑月组织最狠的头号杀手）；段长=ceil((trim_s+0.12)*25)=ceil((1.96+0.12)*25)=52帧；跨1镜[[31, 1180, 1232]]；平均原字幕占比0.00；luma_max 56.0；无bright_any",
+      "reason": "先词后画：曾是黑月组织最狠的头号杀手",
+      "entry_frame": 1180,
+      "entry_time_s": 47.2,
+      "exit_frame_excl": 1232,
+      "exit_time_s": 49.28
+    },
+    {
+      "id": "N020",
+      "type": "N",
+      "num": 20,
+      "text": "三年前 她杀光黑月七名高层",
+      "trim_wav": "N020_trim.wav",
+      "trim_s": 2.16,
+      "frames": 58,
+      "out_start_frame": 1733,
+      "source": {
+        "ep": 82,
+        "start_frame": 840,
+        "end_frame_excl": 898
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          21,
+          840,
+          898
+        ]
+      ],
+      "sub_frac": 0.74,
+      "luma_max": 69.2,
+      "selected_reason": "ep82 shot21 码头打斗（三年前杀光黑月七名高层）；段长=ceil((trim_s+0.12)*25)=ceil((2.16+0.12)*25)=58帧；跨1镜[[21, 840, 898]]；平均原字幕占比0.74；luma_max 69.2；无bright_any",
+      "reason": "先词后画：三年前 她杀光黑月七名高层",
+      "entry_frame": 840,
+      "entry_time_s": 33.6,
+      "exit_frame_excl": 898,
+      "exit_time_s": 35.92
+    },
+    {
+      "id": "N021",
+      "type": "N",
+      "num": 21,
+      "text": "带着黑月组织的暗码和底册 跑了",
+      "trim_wav": "N021_trim.wav",
+      "trim_s": 1.91,
+      "frames": 51,
+      "out_start_frame": 1791,
+      "source": {
+        "ep": 82,
+        "start_frame": 1298,
+        "end_frame_excl": 1349
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          34,
+          1298,
+          1349
+        ]
+      ],
+      "sub_frac": 0.67,
+      "luma_max": 115.6,
+      "selected_reason": "ep82 shot34 雪夜提箱走（带着黑月组织的暗码和底册跑了）；段长=ceil((trim_s+0.12)*25)=ceil((1.91+0.12)*25)=51帧；跨1镜[[34, 1298, 1349]]；平均原字幕占比0.67；luma_max 115.6；无bright_any",
+      "reason": "先词后画：带着黑月组织的暗码和底册 跑了",
+      "entry_frame": 1298,
+      "entry_time_s": 51.92,
+      "exit_frame_excl": 1349,
+      "exit_time_s": 53.96
+    },
+    {
+      "id": "N022",
+      "type": "N",
+      "num": 22,
+      "text": "最信任的搭档 从背后打了她一枪",
+      "trim_wav": "N022_trim.wav",
+      "trim_s": 2.13,
+      "frames": 57,
+      "out_start_frame": 1842,
+      "source": {
+        "ep": 82,
+        "start_frame": 935,
+        "end_frame_excl": 992
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          22,
+          935,
+          976
+        ],
+        [
+          23,
+          976,
+          992
+        ]
+      ],
+      "sub_frac": 0.68,
+      "luma_max": 66.5,
+      "selected_reason": "ep82 shot22+shot23 打斗/转身（最信任的搭档从背后打了她一枪）；段长=ceil((trim_s+0.12)*25)=ceil((2.13+0.12)*25)=57帧；跨2镜[[22, 935, 976], [23, 976, 992]]；平均原字幕占比0.68；luma_max 66.5；无bright_any",
+      "reason": "先词后画：最信任的搭档 从背后打了她一枪",
+      "entry_frame": 935,
+      "entry_time_s": 37.4,
+      "exit_frame_excl": 992,
+      "exit_time_s": 39.68
+    },
+    {
+      "id": "N023",
+      "type": "N",
+      "num": 23,
+      "text": "如今黑月的头目 就是这个搭档",
+      "trim_wav": "N023_trim.wav",
+      "trim_s": 2.1,
+      "frames": 56,
+      "out_start_frame": 1899,
+      "source": {
+        "ep": 82,
+        "start_frame": 1738,
+        "end_frame_excl": 1794
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          43,
+          1738,
+          1794
+        ]
+      ],
+      "sub_frac": 0.67,
+      "luma_max": 87.9,
+      "selected_reason": "ep82 shot45 黑帮持枪杀入（如今黑月的头目就是这个搭档）；段长=ceil((trim_s+0.12)*25)=ceil((2.10+0.12)*25)=56帧；跨1镜[[43, 1738, 1794]]；平均原字幕占比0.67；luma_max 87.9；无bright_any",
+      "reason": "先词后画：如今黑月的头目 就是这个搭档",
+      "entry_frame": 1738,
+      "entry_time_s": 69.52,
+      "exit_frame_excl": 1794,
+      "exit_time_s": 71.76
+    },
+    {
+      "id": "N024",
+      "type": "N",
+      "num": 24,
+      "text": "是丈夫在雪地里救了她的命",
+      "trim_wav": "N024_trim.wav",
+      "trim_s": 1.64,
+      "frames": 44,
+      "out_start_frame": 1955,
+      "source": {
+        "ep": 82,
+        "start_frame": 1435,
+        "end_frame_excl": 1479
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          37,
+          1435,
+          1460
+        ],
+        [
+          38,
+          1460,
+          1479
+        ]
+      ],
+      "sub_frac": 0.77,
+      "luma_max": 68.5,
+      "selected_reason": "ep82 shot37+shot38 陆沉扶她（丈夫在雪地里救了她的命）；段长=ceil((trim_s+0.12)*25)=ceil((1.64+0.12)*25)=44帧；跨2镜[[37, 1435, 1460], [38, 1460, 1479]]；平均原字幕占比0.77；luma_max 68.5；无bright_any",
+      "reason": "先词后画：是丈夫在雪地里救了她的命",
+      "entry_frame": 1435,
+      "entry_time_s": 57.4,
+      "exit_frame_excl": 1479,
+      "exit_time_s": 59.16
+    },
+    {
+      "id": "N025",
+      "type": "N",
+      "num": 25,
+      "text": "她发誓 这辈子再不碰刀枪",
+      "trim_wav": "N025_trim.wav",
+      "trim_s": 2.02,
+      "frames": 54,
+      "out_start_frame": 1999,
+      "source": {
+        "ep": 82,
+        "start_frame": 1602,
+        "end_frame_excl": 1656
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          42,
+          1602,
+          1656
+        ]
+      ],
+      "sub_frac": 0.81,
+      "luma_max": 94.8,
+      "selected_reason": "ep82 shot42 她坐家中（她发誓这辈子再不碰刀枪）；段长=ceil((trim_s+0.12)*25)=ceil((2.02+0.12)*25)=54帧；跨1镜[[42, 1602, 1656]]；平均原字幕占比0.81；luma_max 94.8；无bright_any",
+      "reason": "先词后画：她发誓 这辈子再不碰刀枪",
+      "entry_frame": 1602,
+      "entry_time_s": 64.08,
+      "exit_frame_excl": 1656,
+      "exit_time_s": 66.24
+    },
+    {
+      "id": "N026",
+      "type": "N",
+      "num": 26,
+      "text": "只安心当这个被宠着的陆太太",
+      "trim_wav": "N026_trim.wav",
+      "trim_s": 1.93,
+      "frames": 52,
+      "out_start_frame": 2053,
+      "source": {
+        "ep": 82,
+        "start_frame": 4571,
+        "end_frame_excl": 4623
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          97,
+          4571,
+          4623
+        ]
+      ],
+      "sub_frac": 0.94,
+      "luma_max": 85.1,
+      "selected_reason": "ep82 shot97 全家围坐（只安心当这个被宠着的陆太太）；段长=ceil((trim_s+0.12)*25)=ceil((1.93+0.12)*25)=52帧；跨1镜[[97, 4571, 4623]]；平均原字幕占比0.94；luma_max 85.1；无bright_any",
+      "reason": "先词后画：只安心当这个被宠着的陆太太",
+      "entry_frame": 4571,
+      "entry_time_s": 182.84,
+      "exit_frame_excl": 4623,
+      "exit_time_s": 184.92
+    },
+    {
+      "id": "N027",
+      "type": "N",
+      "num": 27,
+      "text": "可黑月没打算放过她",
+      "trim_wav": "N027_trim.wav",
+      "trim_s": 1.37,
+      "frames": 38,
+      "out_start_frame": 2105,
+      "source": {
+        "ep": 102,
+        "start_frame": 953,
+        "end_frame_excl": 991
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          17,
+          953,
+          991
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 88.9,
+      "selected_reason": "ep102 shot17 电话特写（可黑月没打算放过她）；段长=ceil((trim_s+0.12)*25)=ceil((1.37+0.12)*25)=38帧；跨1镜[[17, 953, 991]]；平均原字幕占比0.00；luma_max 88.9；无bright_any",
+      "reason": "先词后画：可黑月没打算放过她",
+      "entry_frame": 953,
+      "entry_time_s": 38.12,
+      "exit_frame_excl": 991,
+      "exit_time_s": 39.64
+    },
+    {
+      "id": "N028",
+      "type": "N",
+      "num": 28,
+      "text": "如今对方绑她儿子 就是逼她出山",
+      "trim_wav": "N028_trim.wav",
+      "trim_s": 2.15,
+      "frames": 57,
+      "out_start_frame": 2143,
+      "source": {
+        "ep": 102,
+        "start_frame": 1078,
+        "end_frame_excl": 1135
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          20,
+          1078,
+          1135
+        ]
+      ],
+      "sub_frac": 0.64,
+      "luma_max": 67.3,
+      "selected_reason": "ep102 shot20 陆老爷子（如今对方绑她儿子 就是逼她出山）；段长=ceil((trim_s+0.12)*25)=ceil((2.15+0.12)*25)=57帧；跨1镜[[20, 1078, 1135]]；平均原字幕占比0.64；luma_max 67.3；无bright_any",
+      "reason": "先词后画：如今对方绑她儿子 就是逼她出山",
+      "entry_frame": 1078,
+      "entry_time_s": 43.12,
+      "exit_frame_excl": 1135,
+      "exit_time_s": 45.4
+    },
+    {
+      "id": "N029",
+      "type": "N",
+      "num": 29,
+      "text": "她太了解黑月这个老对手了",
+      "trim_wav": "N029_trim.wav",
+      "trim_s": 1.73,
+      "frames": 47,
+      "out_start_frame": 2200,
+      "source": {
+        "ep": 103,
+        "start_frame": 311,
+        "end_frame_excl": 358
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          311,
+          358
+        ]
+      ],
+      "sub_frac": 0.82,
+      "luma_max": 81.6,
+      "selected_reason": "ep103 shot4 她凝重特写（她太了解黑月这个老对手了）；段长=ceil((trim_s+0.12)*25)=ceil((1.73+0.12)*25)=47帧；跨1镜[[4, 311, 358]]；平均原字幕占比0.82；luma_max 81.6；无bright_any",
+      "reason": "先词后画：她太了解黑月这个老对手了",
+      "entry_frame": 311,
+      "entry_time_s": 12.44,
+      "exit_frame_excl": 358,
+      "exit_time_s": 14.32
+    },
+    {
+      "id": "N030",
+      "type": "N",
+      "num": 30,
+      "text": "码头边只要多出一辆陌生车",
+      "trim_wav": "N030_trim.wav",
+      "trim_s": 1.67,
+      "frames": 45,
+      "out_start_frame": 2247,
+      "source": {
+        "ep": 105,
+        "start_frame": 92,
+        "end_frame_excl": 137
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          92,
+          137
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 42.0,
+      "selected_reason": "ep105 shot2 她雨夜码头（码头边只要多出一辆陌生车）；段长=ceil((trim_s+0.12)*25)=ceil((1.67+0.12)*25)=45帧；跨1镜[[2, 92, 137]]；平均原字幕占比0.00；luma_max 42.0；无bright_any",
+      "reason": "先词后画：码头边只要多出一辆陌生车",
+      "entry_frame": 92,
+      "entry_time_s": 3.68,
+      "exit_frame_excl": 137,
+      "exit_time_s": 5.48
+    },
+    {
+      "id": "N031",
+      "type": "N",
+      "num": 31,
+      "text": "屋顶上只要多出一杆枪",
+      "trim_wav": "N031_trim.wav",
+      "trim_s": 1.56,
+      "frames": 43,
+      "out_start_frame": 2292,
+      "source": {
+        "ep": 105,
+        "start_frame": 629,
+        "end_frame_excl": 672
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          13,
+          629,
+          657
+        ],
+        [
+          14,
+          657,
+          672
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 54.7,
+      "selected_reason": "ep105 shot13+shot14 二楼枪手列枪（屋顶上只要多出一杆枪）；段长=ceil((trim_s+0.12)*25)=ceil((1.56+0.12)*25)=43帧；跨2镜[[13, 629, 657], [14, 657, 672]]；平均原字幕占比0.00；luma_max 54.7；无bright_any",
+      "reason": "先词后画：屋顶上只要多出一杆枪",
+      "entry_frame": 629,
+      "entry_time_s": 25.16,
+      "exit_frame_excl": 672,
+      "exit_time_s": 26.88
+    },
+    {
+      "id": "N032",
+      "type": "N",
+      "num": 32,
+      "text": "对方就会先杀她儿子",
+      "trim_wav": "N032_trim.wav",
+      "trim_s": 1.43,
+      "frames": 39,
+      "out_start_frame": 2335,
       "source": {
         "ep": 102,
         "start_frame": 357,
-        "end_frame_excl": 383
+        "end_frame_excl": 396
       },
       "shot_count": 1,
       "shot_frames": [
         [
           7,
           357,
-          383
+          396
         ]
       ],
       "sub_frac": 0.3,
       "luma_max": 44.9,
-      "selected_reason": "窗口 ep102 8.0-18.0s；single shot#007 f357-406 len49 subfrac0.30 luma45；need=26 帧",
-      "reason": "先词后画：就被一棍打昏了",
+      "selected_reason": "ep102 shot7 蒙面人挥棍（对方就会先杀她儿子）；段长=ceil((trim_s+0.12)*25)=ceil((1.43+0.12)*25)=39帧；跨1镜[[7, 357, 396]]；平均原字幕占比0.30；luma_max 44.9；无bright_any",
+      "reason": "先词后画：对方就会先杀她儿子",
       "entry_frame": 357,
       "entry_time_s": 14.28,
-      "exit_frame_excl": 383,
-      "exit_time_s": 15.32
+      "exit_frame_excl": 396,
+      "exit_time_s": 15.84
     },
     {
-      "id": "O005",
-      "type": "O",
-      "text": "「午夜之前。一个人来西港七号码头。带上组织暗码和机密底册。否则，我就把陆二少一块一块寄回陆家。」",
-      "frames": 297,
-      "out_start_frame": 4176,
+      "id": "N033",
+      "type": "N",
+      "num": 33,
+      "text": "所以她不许任何人靠近码头",
+      "trim_wav": "N033_trim.wav",
+      "trim_s": 1.66,
+      "frames": 45,
+      "out_start_frame": 2374,
       "source": {
-        "ep": 102,
-        "start_frame": 616,
-        "end_frame_excl": 913
+        "ep": 105,
+        "start_frame": 308,
+        "end_frame_excl": 353
       },
-      "entry_frame": 616,
-      "entry_time_s": 24.64,
-      "exit_frame_excl": 913,
-      "exit_time_s": 36.52,
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          308,
+          353
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 72.7,
+      "selected_reason": "ep105 shot6 她按铁门（所以她不许任何人靠近码头）；段长=ceil((trim_s+0.12)*25)=ceil((1.66+0.12)*25)=45帧；跨1镜[[6, 308, 353]]；平均原字幕占比0.00；luma_max 72.7；无bright_any",
+      "reason": "先词后画：所以她不许任何人靠近码头",
+      "entry_frame": 308,
+      "entry_time_s": 12.32,
+      "exit_frame_excl": 353,
+      "exit_time_s": 14.12
+    },
+    {
+      "id": "N034",
+      "type": "N",
+      "num": 34,
+      "text": "只让家里人守着一台电报机",
+      "trim_wav": "N034_trim.wav",
+      "trim_s": 1.69,
+      "frames": 46,
+      "out_start_frame": 2419,
+      "source": {
+        "ep": 103,
+        "start_frame": 1075,
+        "end_frame_excl": 1121
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          15,
+          1075,
+          1121
+        ]
+      ],
+      "sub_frac": 0.31,
+      "luma_max": 59.8,
+      "selected_reason": "ep103 shot15 发报机（只让家里人守着一台电报机）；段长=ceil((trim_s+0.12)*25)=ceil((1.69+0.12)*25)=46帧；跨1镜[[15, 1075, 1121]]；平均原字幕占比0.31；luma_max 59.8；无bright_any",
+      "reason": "先词后画：只让家里人守着一台电报机",
+      "entry_frame": 1075,
+      "entry_time_s": 43.0,
+      "exit_frame_excl": 1121,
+      "exit_time_s": 44.84
+    },
+    {
+      "id": "N035",
+      "type": "N",
+      "num": 35,
+      "text": "黑月里 早有人盯着头目这位置",
+      "trim_wav": "N035_trim.wav",
+      "trim_s": 1.81,
+      "frames": 49,
+      "out_start_frame": 2465,
+      "source": {
+        "ep": 104,
+        "start_frame": 534,
+        "end_frame_excl": 583
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          534,
+          583
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 75.0,
+      "selected_reason": "ep104 shot11 乱发青年（黑月里早有人盯着头目这位置）；段长=ceil((trim_s+0.12)*25)=ceil((1.81+0.12)*25)=49帧；跨1镜[[11, 534, 583]]；平均原字幕占比0.00；luma_max 75.0；无bright_any",
+      "reason": "先词后画：黑月里 早有人盯着头目这位置",
+      "entry_frame": 534,
+      "entry_time_s": 21.36,
+      "exit_frame_excl": 583,
+      "exit_time_s": 23.32
+    },
+    {
+      "id": "O07",
+      "type": "O",
+      "text": "ep103 她「不必人人都听，只要有人想坐夜枭的位置，他就得分神防自己人。」；S=1207（shot18 起=镜头边界，≤字幕亮 f1212，距起音 f1214 7帧；预卷5帧因前镜尾残片<12帧不可取）；E=1345（字幕落幕 f1327，声落≈f1327，余量17帧；含 shot19 首12帧）",
+      "frames": 138,
+      "out_start_frame": 2514,
+      "source": {
+        "ep": 103,
+        "start_frame": 1207,
+        "end_frame_excl": 1345
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          18,
+          1207,
+          1333
+        ],
+        [
+          19,
+          1333,
+          1345
+        ]
+      ],
       "entry_audit": {
-        "entry_frame": 616,
-        "subtitle_frame": 624,
+        "entry_frame": 1207,
+        "subtitle_frame": 1212,
         "entry_le_subtitle": true,
-        "pre_roll_frames": 8,
-        "note": "同镜（桌面/手）f616 起，字幕亮帧 f624，入点含 0.32s 预卷（电话画外音，声起 f624/25.0s）"
+        "pre_roll_frames": 5,
+        "pre_roll_s": 0.2,
+        "speech_onset_s": 48.56,
+        "pre_roll_to_speech_frames": 7,
+        "prev_subtitle_last_frame": null
       },
       "exit_audit": {
-        "last_frame": 912,
-        "subtitle_last_frame": 897,
-        "rms_tail_frame": 898,
-        "margin_frames": 15,
-        "note": "「寄回陆家」字幕止 f897、声落约 f898(35.9s)；出点 f912 留 15 帧余量，同镜稳定、无闪烁"
+        "exit_frame_excl": 1345,
+        "last_frame": 1344,
+        "subtitle_last_frame": 1327,
+        "clean_margin_frames_after_subtitle": 17,
+        "margin_ge_15": true,
+        "note": "ep103 她「不必人人都听，只要有人想坐夜枭的位置，他就得分神防自己人。」；S=1207（shot18 起=镜头边界，≤字幕亮 f1212，距起音 f1214 7帧；预卷5帧因前镜尾残片<12帧不可取）；E=1345（字幕落幕 f1327，声落≈f1327，余量17帧；含 shot19 首12帧）"
       },
-      "note": "ep102 24.64–36.52；字幕 f624-649/f657-709/f732-790/f805-821/f832-897；片尾停点",
-      "selected_reason": "原声三证定帧 ep102 24.64–36.52；字幕 f624-649/f657-709/f732-790/f805-821/f832-897；片尾停点"
+      "selected_reason": "ep103 她「不必人人都听，只要有人想坐夜枭的位置，他就得分神防自己人。」；S=1207（shot18 起=镜头边界，≤字幕亮 f1212，距起音 f1214 7帧；预卷5帧因前镜尾残片<12帧不可取）；E=1345（字幕落幕 f1327，声落≈f1327，余量17帧；含 shot19 首12帧）",
+      "reason": "原声三证定帧：ep103 她「不必人人都听，只要有人想坐夜枭的位置，他就得分神防自己人。」；S=1207（shot18 起=镜头边界，≤字幕亮 f1212，距起音 f1214 7帧；预卷5帧因前镜尾残片<12帧不可取）；E=1345（字幕落幕 f1327，声落≈f1327，余量17帧；含 shot19 首12帧）",
+      "entry_frame": 1207,
+      "entry_time_s": 48.28,
+      "exit_frame_excl": 1345,
+      "exit_time_s": 53.8
+    },
+    {
+      "id": "N036",
+      "type": "N",
+      "num": 36,
+      "text": "于是 一封电报发进了黑月老巢",
+      "trim_wav": "N036_trim.wav",
+      "trim_s": 1.93,
+      "frames": 52,
+      "out_start_frame": 2652,
+      "source": {
+        "ep": 103,
+        "start_frame": 1468,
+        "end_frame_excl": 1520
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          22,
+          1468,
+          1520
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 51.1,
+      "selected_reason": "ep103 shot22 手按电键发报（一封电报发进了黑月老巢）；段长=ceil((trim_s+0.12)*25)=ceil((1.93+0.12)*25)=52帧；跨1镜[[22, 1468, 1520]]；平均原字幕占比0.00；luma_max 51.1；无bright_any",
+      "reason": "先词后画：于是 一封电报发进了黑月老巢",
+      "entry_frame": 1468,
+      "entry_time_s": 58.72,
+      "exit_frame_excl": 1520,
+      "exit_time_s": 60.8
+    },
+    {
+      "id": "O08",
+      "type": "O",
+      "text": "ep104 电报播报「七号仓库出现叛徒，凡击杀夜枭者可取代他，成为黑月新首领。」；S=194（shot4 起=镜头边界，≤字幕亮 f201，距起音 f204 10帧）；E=333（字幕落幕 f317，声落≈f317，余量15帧；含 shot6 首15帧）",
+      "frames": 139,
+      "out_start_frame": 2704,
+      "source": {
+        "ep": 104,
+        "start_frame": 194,
+        "end_frame_excl": 333
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          4,
+          194,
+          287
+        ],
+        [
+          5,
+          287,
+          318
+        ],
+        [
+          6,
+          318,
+          333
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 194,
+        "subtitle_frame": 201,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 7,
+        "pre_roll_s": 0.28,
+        "speech_onset_s": 8.16,
+        "pre_roll_to_speech_frames": 10,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 333,
+        "last_frame": 332,
+        "subtitle_last_frame": 317,
+        "clean_margin_frames_after_subtitle": 15,
+        "margin_ge_15": true,
+        "note": "ep104 电报播报「七号仓库出现叛徒，凡击杀夜枭者可取代他，成为黑月新首领。」；S=194（shot4 起=镜头边界，≤字幕亮 f201，距起音 f204 10帧）；E=333（字幕落幕 f317，声落≈f317，余量15帧；含 shot6 首15帧）"
+      },
+      "selected_reason": "ep104 电报播报「七号仓库出现叛徒，凡击杀夜枭者可取代他，成为黑月新首领。」；S=194（shot4 起=镜头边界，≤字幕亮 f201，距起音 f204 10帧）；E=333（字幕落幕 f317，声落≈f317，余量15帧；含 shot6 首15帧）",
+      "reason": "原声三证定帧：ep104 电报播报「七号仓库出现叛徒，凡击杀夜枭者可取代他，成为黑月新首领。」；S=194（shot4 起=镜头边界，≤字幕亮 f201，距起音 f204 10帧）；E=333（字幕落幕 f317，声落≈f317，余量15帧；含 shot6 首15帧）",
+      "entry_frame": 194,
+      "entry_time_s": 7.76,
+      "exit_frame_excl": 333,
+      "exit_time_s": 13.32
+    },
+    {
+      "id": "N037",
+      "type": "N",
+      "num": 37,
+      "text": "消息是真是假 根本没人去查",
+      "trim_wav": "N037_trim.wav",
+      "trim_s": 1.94,
+      "frames": 52,
+      "out_start_frame": 2843,
+      "source": {
+        "ep": 104,
+        "start_frame": 595,
+        "end_frame_excl": 647
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          595,
+          647
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 35.2,
+      "selected_reason": "ep104 shot12 撬箱取电台（消息是真是假 根本没人去查）；段长=ceil((trim_s+0.12)*25)=ceil((1.94+0.12)*25)=52帧；跨1镜[[12, 595, 647]]；平均原字幕占比0.00；luma_max 35.2；无bright_any",
+      "reason": "先词后画：消息是真是假 根本没人去查",
+      "entry_frame": 595,
+      "entry_time_s": 23.8,
+      "exit_frame_excl": 647,
+      "exit_time_s": 25.88
+    },
+    {
+      "id": "N038",
+      "type": "N",
+      "num": 38,
+      "text": "黑月自己人先乱了",
+      "trim_wav": "N038_trim.wav",
+      "trim_s": 1.2,
+      "frames": 33,
+      "out_start_frame": 2895,
+      "source": {
+        "ep": 104,
+        "start_frame": 346,
+        "end_frame_excl": 379
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          346,
+          379
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 46.6,
+      "selected_reason": "ep104 shot7 灯下老者盘账（黑月自己人先乱了）；段长=ceil((trim_s+0.12)*25)=ceil((1.20+0.12)*25)=33帧；跨1镜[[7, 346, 379]]；平均原字幕占比0.00；luma_max 46.6；无bright_any",
+      "reason": "先词后画：黑月自己人先乱了",
+      "entry_frame": 346,
+      "entry_time_s": 13.84,
+      "exit_frame_excl": 379,
+      "exit_time_s": 15.16
+    },
+    {
+      "id": "N039",
+      "type": "N",
+      "num": 39,
+      "text": "有人拔枪 有人翻脸",
+      "trim_wav": "N039_trim.wav",
+      "trim_s": 1.29,
+      "frames": 36,
+      "out_start_frame": 2928,
+      "source": {
+        "ep": 104,
+        "start_frame": 764,
+        "end_frame_excl": 800
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          15,
+          764,
+          800
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 49.1,
+      "selected_reason": "ep104 shot15 手拔枪（有人拔枪 有人翻脸）；段长=ceil((trim_s+0.12)*25)=ceil((1.29+0.12)*25)=36帧；跨1镜[[15, 764, 800]]；平均原字幕占比0.00；luma_max 49.1；无bright_any",
+      "reason": "先词后画：有人拔枪 有人翻脸",
+      "entry_frame": 764,
+      "entry_time_s": 30.56,
+      "exit_frame_excl": 800,
+      "exit_time_s": 32.0
+    },
+    {
+      "id": "N040",
+      "type": "N",
+      "num": 40,
+      "text": "有人已在盘算 怎么坐上那个位置",
+      "trim_wav": "N040_trim.wav",
+      "trim_s": 1.92,
+      "frames": 51,
+      "out_start_frame": 2964,
+      "source": {
+        "ep": 104,
+        "start_frame": 696,
+        "end_frame_excl": 747
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          14,
+          696,
+          747
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 37.7,
+      "selected_reason": "ep104 shot14 长衫男腰枪（有人已在盘算 怎么坐上那个位置）；段长=ceil((trim_s+0.12)*25)=ceil((1.92+0.12)*25)=51帧；跨1镜[[14, 696, 747]]；平均原字幕占比0.00；luma_max 37.7；无bright_any",
+      "reason": "先词后画：有人已在盘算 怎么坐上那个位置",
+      "entry_frame": 696,
+      "entry_time_s": 27.84,
+      "exit_frame_excl": 747,
+      "exit_time_s": 29.88
+    },
+    {
+      "id": "N041",
+      "type": "N",
+      "num": 41,
+      "text": "而她要的 就是这个",
+      "trim_wav": "N041_trim.wav",
+      "trim_s": 1.433,
+      "frames": 39,
+      "out_start_frame": 3015,
+      "source": {
+        "ep": 104,
+        "start_frame": 1178,
+        "end_frame_excl": 1217
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          24,
+          1178,
+          1217
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 117.3,
+      "selected_reason": "ep104 shot24 手按夜枭牌纸（而她要的 就是这个）；段长=ceil((trim_s+0.12)*25)=ceil((1.43+0.12)*25)=39帧；跨1镜[[24, 1178, 1217]]；平均原字幕占比0.00；luma_max 117.3；无bright_any",
+      "reason": "先词后画：而她要的 就是这个",
+      "entry_frame": 1178,
+      "entry_time_s": 47.12,
+      "exit_frame_excl": 1217,
+      "exit_time_s": 48.68
+    },
+    {
+      "id": "N042",
+      "type": "N",
+      "num": 42,
+      "text": "午夜 七号仓库",
+      "trim_wav": "N042_trim.wav",
+      "trim_s": 1.07,
+      "frames": 30,
+      "out_start_frame": 3054,
+      "source": {
+        "ep": 105,
+        "start_frame": 0,
+        "end_frame_excl": 30
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          30
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 47.4,
+      "selected_reason": "ep105 shot0 怀表（午夜 七号仓库）；段长=ceil((trim_s+0.12)*25)=ceil((1.07+0.12)*25)=30帧；跨1镜[[0, 0, 30]]；平均原字幕占比0.00；luma_max 47.4；无bright_any",
+      "reason": "先词后画：午夜 七号仓库",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 30,
+      "exit_time_s": 1.2
+    },
+    {
+      "id": "N043",
+      "type": "N",
+      "num": 43,
+      "text": "她真的一个人来了",
+      "trim_wav": "N043_trim.wav",
+      "trim_s": 1.12,
+      "frames": 32,
+      "out_start_frame": 3084,
+      "source": {
+        "ep": 105,
+        "start_frame": 247,
+        "end_frame_excl": 279
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          247,
+          279
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 45.8,
+      "selected_reason": "ep105 shot5 她走向仓库铁门（她真的一个人来了）；段长=ceil((trim_s+0.12)*25)=ceil((1.12+0.12)*25)=32帧；跨1镜[[5, 247, 279]]；平均原字幕占比0.00；luma_max 45.8；无bright_any",
+      "reason": "先词后画：她真的一个人来了",
+      "entry_frame": 247,
+      "entry_time_s": 9.88,
+      "exit_frame_excl": 279,
+      "exit_time_s": 11.16
+    },
+    {
+      "id": "N044",
+      "type": "N",
+      "num": 44,
+      "text": "仓库二楼 早就站着一排黑月枪手",
+      "trim_wav": "N044_trim.wav",
+      "trim_s": 2.27,
+      "frames": 60,
+      "out_start_frame": 3116,
+      "source": {
+        "ep": 105,
+        "start_frame": 699,
+        "end_frame_excl": 759
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          16,
+          699,
+          759
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 42.8,
+      "selected_reason": "ep105 shot16 仓库全景二楼枪手（仓库二楼早就站着一排黑月枪手）；段长=ceil((trim_s+0.12)*25)=ceil((2.27+0.12)*25)=60帧；跨1镜[[16, 699, 759]]；平均原字幕占比0.00；luma_max 42.8；无bright_any",
+      "reason": "先词后画：仓库二楼 早就站着一排黑月枪手",
+      "entry_frame": 699,
+      "entry_time_s": 27.96,
+      "exit_frame_excl": 759,
+      "exit_time_s": 30.36
+    },
+    {
+      "id": "N045",
+      "type": "N",
+      "num": 45,
+      "text": "蒙面头目拿枪指着她",
+      "trim_wav": "N045_trim.wav",
+      "trim_s": 1.73,
+      "frames": 47,
+      "out_start_frame": 3176,
+      "source": {
+        "ep": 105,
+        "start_frame": 759,
+        "end_frame_excl": 806
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          17,
+          759,
+          793
+        ],
+        [
+          18,
+          793,
+          806
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 77.2,
+      "selected_reason": "ep105 shot17+shot18 蒙面头目举枪（蒙面头目拿枪指着她）；段长=ceil((trim_s+0.12)*25)=ceil((1.73+0.12)*25)=47帧；跨2镜[[17, 759, 793], [18, 793, 806]]；平均原字幕占比0.00；luma_max 77.2；无bright_any",
+      "reason": "先词后画：蒙面头目拿枪指着她",
+      "entry_frame": 759,
+      "entry_time_s": 30.36,
+      "exit_frame_excl": 806,
+      "exit_time_s": 32.24
+    },
+    {
+      "id": "O09",
+      "type": "O",
+      "text": "ep105 蒙面头目「暗码和底册呢？」；S=844（≤字幕亮 f851，预卷7帧/距起音7帧）；E=892（字幕落幕 f876，余量15帧；含 shot20 首15帧）",
+      "frames": 48,
+      "out_start_frame": 3223,
+      "source": {
+        "ep": 105,
+        "start_frame": 844,
+        "end_frame_excl": 892
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          19,
+          844,
+          877
+        ],
+        [
+          20,
+          877,
+          892
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 844,
+        "subtitle_frame": 851,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 7,
+        "pre_roll_s": 0.28,
+        "speech_onset_s": 34.04,
+        "pre_roll_to_speech_frames": 7,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 892,
+        "last_frame": 891,
+        "subtitle_last_frame": 876,
+        "clean_margin_frames_after_subtitle": 15,
+        "margin_ge_15": true,
+        "note": "ep105 蒙面头目「暗码和底册呢？」；S=844（≤字幕亮 f851，预卷7帧/距起音7帧）；E=892（字幕落幕 f876，余量15帧；含 shot20 首15帧）"
+      },
+      "selected_reason": "ep105 蒙面头目「暗码和底册呢？」；S=844（≤字幕亮 f851，预卷7帧/距起音7帧）；E=892（字幕落幕 f876，余量15帧；含 shot20 首15帧）",
+      "reason": "原声三证定帧：ep105 蒙面头目「暗码和底册呢？」；S=844（≤字幕亮 f851，预卷7帧/距起音7帧）；E=892（字幕落幕 f876，余量15帧；含 shot20 首15帧）",
+      "entry_frame": 844,
+      "entry_time_s": 33.76,
+      "exit_frame_excl": 892,
+      "exit_time_s": 35.68
+    },
+    {
+      "id": "N046",
+      "type": "N",
+      "num": 46,
+      "text": "她半点不慌 只冷冷回了一句",
+      "trim_wav": "N046_trim.wav",
+      "trim_s": 1.9,
+      "frames": 51,
+      "out_start_frame": 3271,
+      "source": {
+        "ep": 105,
+        "start_frame": 941,
+        "end_frame_excl": 992
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          21,
+          941,
+          961
+        ],
+        [
+          22,
+          961,
+          992
+        ]
+      ],
+      "sub_frac": 0.36,
+      "luma_max": 56.8,
+      "selected_reason": "ep105 shot21尾+shot22头 枪口/她特写（她半点不慌只冷冷回了一句）；段长=ceil((trim_s+0.12)*25)=ceil((1.90+0.12)*25)=51帧；跨2镜[[21, 941, 961], [22, 961, 992]]；平均原字幕占比0.36；luma_max 56.8；无bright_any",
+      "reason": "先词后画：她半点不慌 只冷冷回了一句",
+      "entry_frame": 941,
+      "entry_time_s": 37.64,
+      "exit_frame_excl": 992,
+      "exit_time_s": 39.68
+    },
+    {
+      "id": "O10",
+      "type": "O",
+      "text": "ep105 她「夜枭连见我都不敢，让你来替他死。」；S=992（≤字幕亮 f999，预卷7帧/距起音8帧）；E=1097（字幕落幕 f1079，余量17帧；含 shot23 首24帧）",
+      "frames": 105,
+      "out_start_frame": 3322,
+      "source": {
+        "ep": 105,
+        "start_frame": 992,
+        "end_frame_excl": 1097
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          22,
+          992,
+          1073
+        ],
+        [
+          23,
+          1073,
+          1097
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 992,
+        "subtitle_frame": 999,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 7,
+        "pre_roll_s": 0.28,
+        "speech_onset_s": 40.0,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1097,
+        "last_frame": 1096,
+        "subtitle_last_frame": 1079,
+        "clean_margin_frames_after_subtitle": 17,
+        "margin_ge_15": true,
+        "note": "ep105 她「夜枭连见我都不敢，让你来替他死。」；S=992（≤字幕亮 f999，预卷7帧/距起音8帧）；E=1097（字幕落幕 f1079，余量17帧；含 shot23 首24帧）"
+      },
+      "selected_reason": "ep105 她「夜枭连见我都不敢，让你来替他死。」；S=992（≤字幕亮 f999，预卷7帧/距起音8帧）；E=1097（字幕落幕 f1079，余量17帧；含 shot23 首24帧）",
+      "reason": "原声三证定帧：ep105 她「夜枭连见我都不敢，让你来替他死。」；S=992（≤字幕亮 f999，预卷7帧/距起音8帧）；E=1097（字幕落幕 f1079，余量17帧；含 shot23 首24帧）",
+      "entry_frame": 992,
+      "entry_time_s": 39.68,
+      "exit_frame_excl": 1097,
+      "exit_time_s": 43.88
+    },
+    {
+      "id": "O11",
+      "type": "O",
+      "text": "ep105 蒙面头目「东西交出来」→ 她「先放人」→ 蒙面头目「你没有资格谈条件」；S=1118（shot24 起=镜头边界，≤字幕亮 f1126，距起音 f1125 7帧）；E=1240（字幕落幕 f1219，余量20帧；含 shot27 首24帧）",
+      "frames": 122,
+      "out_start_frame": 3427,
+      "source": {
+        "ep": 105,
+        "start_frame": 1118,
+        "end_frame_excl": 1240
+      },
+      "shot_count": 4,
+      "shot_frames": [
+        [
+          24,
+          1118,
+          1146
+        ],
+        [
+          25,
+          1146,
+          1177
+        ],
+        [
+          26,
+          1177,
+          1216
+        ],
+        [
+          27,
+          1216,
+          1240
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1118,
+        "subtitle_frame": 1126,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.32,
+        "speech_onset_s": 45.0,
+        "pre_roll_to_speech_frames": 7,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1240,
+        "last_frame": 1239,
+        "subtitle_last_frame": 1219,
+        "clean_margin_frames_after_subtitle": 20,
+        "margin_ge_15": true,
+        "note": "ep105 蒙面头目「东西交出来」→ 她「先放人」→ 蒙面头目「你没有资格谈条件」；S=1118（shot24 起=镜头边界，≤字幕亮 f1126，距起音 f1125 7帧）；E=1240（字幕落幕 f1219，余量20帧；含 shot27 首24帧）"
+      },
+      "selected_reason": "ep105 蒙面头目「东西交出来」→ 她「先放人」→ 蒙面头目「你没有资格谈条件」；S=1118（shot24 起=镜头边界，≤字幕亮 f1126，距起音 f1125 7帧）；E=1240（字幕落幕 f1219，余量20帧；含 shot27 首24帧）",
+      "reason": "原声三证定帧：ep105 蒙面头目「东西交出来」→ 她「先放人」→ 蒙面头目「你没有资格谈条件」；S=1118（shot24 起=镜头边界，≤字幕亮 f1126，距起音 f1125 7帧）；E=1240（字幕落幕 f1219，余量20帧；含 shot27 首24帧）",
+      "entry_frame": 1118,
+      "entry_time_s": 44.72,
+      "exit_frame_excl": 1240,
+      "exit_time_s": 49.6
+    },
+    {
+      "id": "N047",
+      "type": "N",
+      "num": 47,
+      "text": "话音没落",
+      "trim_wav": "N047_trim.wav",
+      "trim_s": 0.7,
+      "frames": 21,
+      "out_start_frame": 3549,
+      "source": {
+        "ep": 105,
+        "start_frame": 1097,
+        "end_frame_excl": 1118
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          23,
+          1097,
+          1118
+        ]
+      ],
+      "sub_frac": 0.11,
+      "luma_max": 57.4,
+      "selected_reason": "ep105 shot23 头目扯她（话音没落）；段长=ceil((trim_s+0.12)*25)=ceil((0.70+0.12)*25)=21帧；跨1镜[[23, 1097, 1118]]；平均原字幕占比0.11；luma_max 57.4；无bright_any",
+      "reason": "先词后画：话音没落",
+      "entry_frame": 1097,
+      "entry_time_s": 43.88,
+      "exit_frame_excl": 1118,
+      "exit_time_s": 44.72
+    },
+    {
+      "id": "N048",
+      "type": "N",
+      "num": 48,
+      "text": "一把刀已经架上了她儿子的脖子",
+      "trim_wav": "N048_trim.wav",
+      "trim_s": 1.89,
+      "frames": 51,
+      "out_start_frame": 3570,
+      "source": {
+        "ep": 105,
+        "start_frame": 1240,
+        "end_frame_excl": 1291
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          27,
+          1240,
+          1258
+        ],
+        [
+          28,
+          1258,
+          1291
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 67.6,
+      "selected_reason": "ep105 shot27尾+shot28 刀架陆骁脖子（一把刀架上了她儿子的脖子）；段长=ceil((trim_s+0.12)*25)=ceil((1.89+0.12)*25)=51帧；跨2镜[[27, 1240, 1258], [28, 1258, 1291]]；平均原字幕占比0.00；luma_max 67.6；无bright_any",
+      "reason": "先词后画：一把刀已经架上了她儿子的脖子",
+      "entry_frame": 1240,
+      "entry_time_s": 49.6,
+      "exit_frame_excl": 1291,
+      "exit_time_s": 51.64
+    },
+    {
+      "id": "N049",
+      "type": "N",
+      "num": 49,
+      "text": "还有人一把揪住了她的衣领",
+      "trim_wav": "N049_trim.wav",
+      "trim_s": 1.49,
+      "frames": 41,
+      "out_start_frame": 3621,
+      "source": {
+        "ep": 105,
+        "start_frame": 1293,
+        "end_frame_excl": 1334
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          29,
+          1293,
+          1334
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 40.0,
+      "selected_reason": "ep105 shot29 她仰脸（还有人一把揪住了她的衣领）；段长=ceil((trim_s+0.12)*25)=ceil((1.49+0.12)*25)=41帧；跨1镜[[29, 1293, 1334]]；平均原字幕占比0.00；luma_max 40.0；无bright_any",
+      "reason": "先词后画：还有人一把揪住了她的衣领",
+      "entry_frame": 1293,
+      "entry_time_s": 51.72,
+      "exit_frame_excl": 1334,
+      "exit_time_s": 53.36
+    },
+    {
+      "id": "N050",
+      "type": "N",
+      "num": 50,
+      "text": "她脸上一点慌都没有",
+      "trim_wav": "N050_trim.wav",
+      "trim_s": 1.49,
+      "frames": 41,
+      "out_start_frame": 3662,
+      "source": {
+        "ep": 105,
+        "start_frame": 567,
+        "end_frame_excl": 608
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          567,
+          608
+        ]
+      ],
+      "sub_frac": 0.17,
+      "luma_max": 47.9,
+      "selected_reason": "ep105 shot12 她沉静特写（她脸上一点慌都没有）；段长=ceil((trim_s+0.12)*25)=ceil((1.49+0.12)*25)=41帧；跨1镜[[12, 567, 608]]；平均原字幕占比0.17；luma_max 47.9；无bright_any",
+      "reason": "先词后画：她脸上一点慌都没有",
+      "entry_frame": 567,
+      "entry_time_s": 22.68,
+      "exit_frame_excl": 608,
+      "exit_time_s": 24.32
+    },
+    {
+      "id": "N051",
+      "type": "N",
+      "num": 51,
+      "text": "只抬起手 伸出两根手指",
+      "trim_wav": "N051_trim.wav",
+      "trim_s": 1.61,
+      "frames": 44,
+      "out_start_frame": 3703,
+      "source": {
+        "ep": 105,
+        "start_frame": 1498,
+        "end_frame_excl": 1542
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          33,
+          1498,
+          1542
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 58.9,
+      "selected_reason": "ep105 shot33 她抬手两根手指（只抬起手 伸出两根手指）；段长=ceil((trim_s+0.12)*25)=ceil((1.61+0.12)*25)=44帧；跨1镜[[33, 1498, 1542]]；平均原字幕占比0.00；luma_max 58.9；无bright_any",
+      "reason": "先词后画：只抬起手 伸出两根手指",
+      "entry_frame": 1498,
+      "entry_time_s": 59.92,
+      "exit_frame_excl": 1542,
+      "exit_time_s": 61.68
+    },
+    {
+      "id": "N052",
+      "type": "N",
+      "num": 52,
+      "text": "又点了点自己的胸口",
+      "trim_wav": "N052_trim.wav",
+      "trim_s": 1.24,
+      "frames": 34,
+      "out_start_frame": 3747,
+      "source": {
+        "ep": 105,
+        "start_frame": 1542,
+        "end_frame_excl": 1576
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          33,
+          1542,
+          1564
+        ],
+        [
+          34,
+          1564,
+          1576
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 58.9,
+      "selected_reason": "ep105 shot33尾+shot34头 点胸口（又点了点自己的胸口）；段长=ceil((trim_s+0.12)*25)=ceil((1.24+0.12)*25)=34帧；跨2镜[[33, 1542, 1564], [34, 1564, 1576]]；平均原字幕占比0.00；luma_max 58.9；无bright_any",
+      "reason": "先词后画：又点了点自己的胸口",
+      "entry_frame": 1542,
+      "entry_time_s": 61.68,
+      "exit_frame_excl": 1576,
+      "exit_time_s": 63.04
+    },
+    {
+      "id": "N053",
+      "type": "N",
+      "num": 53,
+      "text": "这是她给二楼黑月枪手的信号",
+      "trim_wav": "N053_trim.wav",
+      "trim_s": 1.77,
+      "frames": 48,
+      "out_start_frame": 3781,
+      "source": {
+        "ep": 105,
+        "start_frame": 361,
+        "end_frame_excl": 409
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          361,
+          409
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 63.9,
+      "selected_reason": "ep105 shot7 她推门入仓（这是她给二楼黑月枪手的信号）；段长=ceil((trim_s+0.12)*25)=ceil((1.77+0.12)*25)=48帧；跨1镜[[7, 361, 409]]；平均原字幕占比0.00；luma_max 63.9；无bright_any",
+      "reason": "先词后画：这是她给二楼黑月枪手的信号",
+      "entry_frame": 361,
+      "entry_time_s": 14.44,
+      "exit_frame_excl": 409,
+      "exit_time_s": 16.36
+    },
+    {
+      "id": "N054",
+      "type": "N",
+      "num": 54,
+      "text": "她一条假电报 说杀头目就能上位",
+      "trim_wav": "N054_trim.wav",
+      "trim_s": 2.32,
+      "frames": 61,
+      "out_start_frame": 3829,
+      "source": {
+        "ep": 104,
+        "start_frame": 1117,
+        "end_frame_excl": 1178
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          23,
+          1117,
+          1178
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 75.5,
+      "selected_reason": "ep104 shot23 她与图纸（她一条假电报 说杀头目就能上位）；段长=ceil((trim_s+0.12)*25)=ceil((2.32+0.12)*25)=61帧；跨1镜[[23, 1117, 1178]]；平均原字幕占比0.00；luma_max 75.5；无bright_any",
+      "reason": "先词后画：她一条假电报 说杀头目就能上位",
+      "entry_frame": 1117,
+      "entry_time_s": 44.68,
+      "exit_frame_excl": 1178,
+      "exit_time_s": 47.12
+    },
+    {
+      "id": "N055",
+      "type": "N",
+      "num": 55,
+      "text": "黑月自己人 先打了起来",
+      "trim_wav": "N055_trim.wav",
+      "trim_s": 1.49,
+      "frames": 41,
+      "out_start_frame": 3890,
+      "source": {
+        "ep": 104,
+        "start_frame": 652,
+        "end_frame_excl": 693
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          13,
+          652,
+          693
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 73.2,
+      "selected_reason": "ep104 shot13 手按电台（黑月自己人先打了起来）；段长=ceil((trim_s+0.12)*25)=ceil((1.49+0.12)*25)=41帧；跨1镜[[13, 652, 693]]；平均原字幕占比0.00；luma_max 73.2；无bright_any",
+      "reason": "先词后画：黑月自己人 先打了起来",
+      "entry_frame": 652,
+      "entry_time_s": 26.08,
+      "exit_frame_excl": 693,
+      "exit_time_s": 27.72
+    },
+    {
+      "id": "N056",
+      "type": "N",
+      "num": 56,
+      "text": "二楼一排枪手 齐刷刷调转枪口",
+      "trim_wav": "N056_trim.wav",
+      "trim_s": 2.03,
+      "frames": 54,
+      "out_start_frame": 3931,
+      "source": {
+        "ep": 105,
+        "start_frame": 1373,
+        "end_frame_excl": 1427
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          31,
+          1373,
+          1427
+        ]
+      ],
+      "sub_frac": 0.58,
+      "luma_max": 49.7,
+      "selected_reason": "ep105 shot31 蒙面头目喝令（二楼一排枪手齐刷刷调转枪口）；段长=ceil((trim_s+0.12)*25)=ceil((2.03+0.12)*25)=54帧；跨1镜[[31, 1373, 1427]]；平均原字幕占比0.58；luma_max 49.7；无bright_any",
+      "reason": "先词后画：二楼一排枪手 齐刷刷调转枪口",
+      "entry_frame": 1373,
+      "entry_time_s": 54.92,
+      "exit_frame_excl": 1427,
+      "exit_time_s": 57.08
+    },
+    {
+      "id": "N057",
+      "type": "N",
+      "num": 57,
+      "text": "所有的枪 全对准了蒙面头目",
+      "trim_wav": "N057_trim.wav",
+      "trim_s": 2.11,
+      "frames": 56,
+      "out_start_frame": 3985,
+      "source": {
+        "ep": 105,
+        "start_frame": 1435,
+        "end_frame_excl": 1491
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          32,
+          1435,
+          1491
+        ]
+      ],
+      "sub_frac": 0.08,
+      "luma_max": 29.0,
+      "selected_reason": "ep105 shot32 二楼枪手列枪（所有的枪全对准了蒙面头目）；段长=ceil((trim_s+0.12)*25)=ceil((2.11+0.12)*25)=56帧；跨1镜[[32, 1435, 1491]]；平均原字幕占比0.08；luma_max 29.0；无bright_any",
+      "reason": "先词后画：所有的枪 全对准了蒙面头目",
+      "entry_frame": 1435,
+      "entry_time_s": 57.4,
+      "exit_frame_excl": 1491,
+      "exit_time_s": 59.64
+    },
+    {
+      "id": "N058",
+      "type": "N",
+      "num": 58,
+      "text": "绑匪绑了她儿子 逼她一个人来换",
+      "trim_wav": "N058_trim.wav",
+      "trim_s": 1.99,
+      "frames": 53,
+      "out_start_frame": 4041,
+      "source": {
+        "ep": 105,
+        "start_frame": 501,
+        "end_frame_excl": 554
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          501,
+          554
+        ]
+      ],
+      "sub_frac": 0.15,
+      "luma_max": 49.9,
+      "selected_reason": "ep105 shot11 陆骁被绑椅上（绑匪绑了她儿子 逼她一个人来换）；段长=ceil((trim_s+0.12)*25)=ceil((1.99+0.12)*25)=53帧；跨1镜[[11, 501, 554]]；平均原字幕占比0.15；luma_max 49.9；无bright_any",
+      "reason": "先词后画：绑匪绑了她儿子 逼她一个人来换",
+      "entry_frame": 501,
+      "entry_time_s": 20.04,
+      "exit_frame_excl": 554,
+      "exit_time_s": 22.16
+    },
+    {
+      "id": "N059",
+      "type": "N",
+      "num": 59,
+      "text": "哪会想到",
+      "trim_wav": "N059_trim.wav",
+      "trim_s": 0.77,
+      "frames": 23,
+      "out_start_frame": 4094,
+      "source": {
+        "ep": 105,
+        "start_frame": 1679,
+        "end_frame_excl": 1702
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          37,
+          1679,
+          1702
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 75.7,
+      "selected_reason": "ep105 shot37 仓库远景（哪会想到）；段长=ceil((trim_s+0.12)*25)=ceil((0.77+0.12)*25)=23帧；跨1镜[[37, 1679, 1702]]；平均原字幕占比0.00；luma_max 75.7；无bright_any",
+      "reason": "先词后画：哪会想到",
+      "entry_frame": 1679,
+      "entry_time_s": 67.16,
+      "exit_frame_excl": 1702,
+      "exit_time_s": 68.08
+    },
+    {
+      "id": "N060",
+      "type": "N",
+      "num": 60,
+      "text": "这个被全家怕磕碰的娇气太太",
+      "trim_wav": "N060_trim.wav",
+      "trim_s": 2.21,
+      "frames": 59,
+      "out_start_frame": 4117,
+      "source": {
+        "ep": 82,
+        "start_frame": 3259,
+        "end_frame_excl": 3318
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          69,
+          3259,
+          3288
+        ],
+        [
+          70,
+          3288,
+          3318
+        ]
+      ],
+      "sub_frac": 0.22,
+      "luma_max": 107.4,
+      "selected_reason": "ep82 shot69+shot70 她端草莓/切草莓（这个被全家怕磕碰的娇气太太）；段长=ceil((trim_s+0.12)*25)=ceil((2.21+0.12)*25)=59帧；跨2镜[[69, 3259, 3288], [70, 3288, 3318]]；平均原字幕占比0.22；luma_max 107.4；无bright_any",
+      "reason": "先词后画：这个被全家怕磕碰的娇气太太",
+      "entry_frame": 3259,
+      "entry_time_s": 130.36,
+      "exit_frame_excl": 3318,
+      "exit_time_s": 132.72
+    },
+    {
+      "id": "N061",
+      "type": "N",
+      "num": 61,
+      "text": "她就是黑月最怕出山的头号杀手",
+      "trim_wav": "N061_trim.wav",
+      "trim_s": 2.28,
+      "frames": 60,
+      "out_start_frame": 4176,
+      "source": {
+        "ep": 82,
+        "start_frame": 2844,
+        "end_frame_excl": 2904
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          63,
+          2844,
+          2904
+        ]
+      ],
+      "sub_frac": 0.63,
+      "luma_max": 84.9,
+      "selected_reason": "ep82 shot63 她冷脸特写（她就是黑月最怕出山的头号杀手）；段长=ceil((trim_s+0.12)*25)=ceil((2.28+0.12)*25)=60帧；跨1镜[[63, 2844, 2904]]；平均原字幕占比0.63；luma_max 84.9；无bright_any",
+      "reason": "先词后画：她就是黑月最怕出山的头号杀手",
+      "entry_frame": 2844,
+      "entry_time_s": 113.76,
+      "exit_frame_excl": 2904,
+      "exit_time_s": 116.16
+    },
+    {
+      "id": "O12",
+      "type": "O",
+      "text": "ep105 她「二楼反了」（停点）；S=1613（含 shot34尾12帧，≤字幕亮 f1629，距起音17帧；避开 f1623–1624 原片白闪转场过短不可单独作预卷）；E=1670（字幕落幕 f1650，余量19帧；含 shot36 尾24帧）",
+      "frames": 57,
+      "out_start_frame": 4236,
+      "source": {
+        "ep": 105,
+        "start_frame": 1613,
+        "end_frame_excl": 1670
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          34,
+          1613,
+          1625
+        ],
+        [
+          35,
+          1625,
+          1646
+        ],
+        [
+          36,
+          1646,
+          1670
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1613,
+        "subtitle_frame": 1629,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 16,
+        "pre_roll_s": 0.64,
+        "speech_onset_s": 65.2,
+        "pre_roll_to_speech_frames": 17,
+        "prev_subtitle_last_frame": null
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1670,
+        "last_frame": 1669,
+        "subtitle_last_frame": 1650,
+        "clean_margin_frames_after_subtitle": 19,
+        "margin_ge_15": true,
+        "note": "ep105 她「二楼反了」（停点）；S=1613（含 shot34尾12帧，≤字幕亮 f1629，距起音17帧；避开 f1623–1624 原片白闪转场过短不可单独作预卷）；E=1670（字幕落幕 f1650，余量19帧；含 shot36 尾24帧）"
+      },
+      "selected_reason": "ep105 她「二楼反了」（停点）；S=1613（含 shot34尾12帧，≤字幕亮 f1629，距起音17帧；避开 f1623–1624 原片白闪转场过短不可单独作预卷）；E=1670（字幕落幕 f1650，余量19帧；含 shot36 尾24帧）",
+      "reason": "原声三证定帧：ep105 她「二楼反了」（停点）；S=1613（含 shot34尾12帧，≤字幕亮 f1629，距起音17帧；避开 f1623–1624 原片白闪转场过短不可单独作预卷）；E=1670（字幕落幕 f1650，余量19帧；含 shot36 尾24帧）",
+      "entry_frame": 1613,
+      "entry_time_s": 64.52,
+      "exit_frame_excl": 1670,
+      "exit_time_s": 66.8
     }
   ],
   "deletion_registry": [
     {
-      "candidate": "ep82 狙击玻璃/开场旁白长段",
-      "type": "原片回合",
-      "reason": "与主线「娇气太太遇袭露一手→全家送走→返馆反杀→身份揭露→交家底→绑子勒索」无关的补充细节，删"
-    },
-    {
-      "candidate": "ep83 狙击玻璃 14–48s、寿宴取消安排",
-      "type": "原片回合",
-      "reason": "解说两句带过；画面不截；保时长 3 分钟内"
-    },
-    {
-      "candidate": "ep86 签字换人与交印章戒指、陆骁自荐换母",
-      "type": "原片回合",
-      "reason": "解说两句带过（句43-49），不单独留原声"
-    },
-    {
-      "candidate": "ep88–90 榴弹/十二处炸药/断电反攻细节",
-      "type": "原片回合",
-      "reason": "解说两三句带过；保留 O002 揭破身份"
-    },
-    {
-      "candidate": "ep92–96 旧通道枪战、程野、「先生」线",
-      "type": "原片支线",
-      "reason": "删支线；保时长与主线清晰；ep95 仅取 O003 旧搭档威胁"
-    },
-    {
-      "candidate": "ep100–101 假车队钓鱼、神秘来电「殷阳」",
-      "type": "原片回合",
-      "reason": "并入句104-108两句；停点改 ep102 电话勒索更具体"
-    },
-    {
-      "candidate": "ep103–106 发报悬赏、独闯七号仓库救子",
+      "candidate": "ep82–ep101 寿宴反杀/身份揭晓/公馆炸药/家人交底",
       "type": "原片大回合",
-      "reason": "整段留给观众点链接；片尾停在 O005 勒索条件未展开"
+      "reason": "选线决策主动不讲（自然要 4–5 分钟，超上限；停点要停在后果未展开处）；ep82 仅取反差日常与雪地救援闪回画面"
+    },
+    {
+      "candidate": "ep106 救出儿子及后续清剿",
+      "type": "原片大回合",
+      "reason": "选线决策主动不讲；停点 O12 ep105 65–66s『二楼反了』后不再展开"
+    },
+    {
+      "candidate": "定稿原声点 ep103 47–53s 程野问句「他们还会听您的？」",
+      "type": "原声点",
+      "reason": "第5轮预检采纳：原声 O ep103 缩为 48–53s 只留她答句，去问句（『您/他们』在文本分窗里指代不清）"
+    },
+    {
+      "candidate": "定稿 O 粗标 ep102 49–53s 中程野「我去点人，先把西港围住」前两镜后段",
+      "type": "原声段内",
+      "reason": "O03 含整句（f1220–1330）：程野「我去点人，先把西港围住」+ 她「别围，我去换他」"
+    },
+    {
+      "candidate": "ep82 闪回段落（18–33、34–40、43–66 等）未入 N 的其余部分",
+      "type": "N 画面未取",
+      "reason": "N 段按定稿语义取最贴合镜头，同一源镜不同时入多段"
+    },
+    {
+      "candidate": "ep105 49–54s 动作段中部分画面",
+      "type": "N 画面未取",
+      "reason": "O11 已含 44–48s 台词；49s 以后部分画面给 N048/N049 三证镜头"
     }
   ],
   "frame_ledger": {
-    "N_count": 108,
-    "O_count": 5,
-    "T_count": 1,
-    "total_frames": 4473,
-    "total_s": 178.92,
-    "N_frames": 3704,
-    "O_frames": 739,
-    "T_frames": 30,
-    "N_s": 148.16,
-    "O_s": 29.56,
-    "O_share": 0.1652,
-    "tts_trim_total_s": 133.36,
-    "chars_total": 916
-  }
+    "N_count": 61,
+    "O_count": 12,
+    "N_frames": 2835,
+    "O_frames": 1458,
+    "total_frames": 4293,
+    "total_s": 171.72,
+    "tts_trim_total_s": 105.01,
+    "O_total_s": 58.32,
+    "O_share": 0.3396
+  },
+  "short_cut_allow": []
 }

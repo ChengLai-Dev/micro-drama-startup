@@ -631,19 +631,19 @@
       ]
     },
     {
-      "frame": 2768,
-      "time_s": 110.72,
+      "frame": 2798,
+      "time_s": 111.92,
       "file": "ev_0079.jpg",
       "reasons": [
-        "sub_change"
+        "shot_start"
       ]
     },
     {
-      "frame": 2798,
-      "time_s": 111.92,
+      "frame": 2816,
+      "time_s": 112.64,
       "file": "ev_0080.jpg",
       "reasons": [
-        "shot_start"
+        "sub_change"
       ]
     },
     {

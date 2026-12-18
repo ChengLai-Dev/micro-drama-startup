@@ -309,9 +309,17 @@
       ]
     },
     {
+      "frame": 1073,
+      "time_s": 42.92,
+      "file": "ev_0039.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1105,
       "time_s": 44.2,
-      "file": "ev_0039.jpg",
+      "file": "ev_0040.jpg",
       "reasons": [
         "shot_start"
       ]
@@ -319,18 +327,10 @@
     {
       "frame": 1114,
       "time_s": 44.56,
-      "file": "ev_0040.jpg",
+      "file": "ev_0041.jpg",
       "reasons": [
         "audio_onset",
         "loud"
-      ]
-    },
-    {
-      "frame": 1126,
-      "time_s": 45.04,
-      "file": "ev_0041.jpg",
-      "reasons": [
-        "sub_change"
       ]
     },
     {

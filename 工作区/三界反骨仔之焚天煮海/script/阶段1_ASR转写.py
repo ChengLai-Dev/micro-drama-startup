@@ -15,13 +15,13 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.dirname(os.path.dirname(ROOT))
 sys.path.insert(0, os.path.join(TOOLS, "tools"))
 from 通用GPU工具模板 import load_whisper_gpu, ProgressWriter  # noqa: E402
+from GPU队列 import gpu_slot  # noqa: E402
 
 SRC_DIR = os.path.join(ROOT, "原片")
 SUB_DIR = os.path.join(ROOT, "字幕")
 MODEL_PATH = r"D:\Users\Administrator\AppData\Local\VideoCaptioner\AppData\models\faster-whisper-medium"
-WAV_TMP = r"D:\Code\temp\sanjie_audio"
+WAV_TMP = r"D:\Code\temp\yqbj_audio"
 PROGRESS = os.path.join(SUB_DIR, "_进度_asr.json")
-TOTAL_EPS = 31
 
 
 def decode_wav(src, wav_path):
@@ -51,7 +51,7 @@ def transcribe_ep(model, ep, pw):
         vad_filter=False,
         word_timestamps=True,
         condition_on_previous_text=True,
-        initial_prompt="以下是一段中文古装神话短剧对白，涉及天帝、神仙、国主、军营等。",
+        initial_prompt="以下是一段中文短剧对白，可能包含口语、争吵、家庭称呼。",
     )
     segs = []
     for s in segments:
@@ -98,19 +98,20 @@ def main():
     if "--ep" in args:
         eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
     else:
-        eps = list(range(1, TOTAL_EPS + 1))
+        eps = list(range(1, 32))
     os.makedirs(SUB_DIR, exist_ok=True)
     os.makedirs(WAV_TMP, exist_ok=True)
     pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")
-    model = load_whisper_gpu(MODEL_PATH)
-    pw.step("model_loaded", "device=cuda")
-    for ep in eps:
-        out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
-        if os.path.exists(out_json) and not force:
-            print("ep%02d cached, skip" % ep, flush=True)
-            continue
-        transcribe_ep(model, ep, pw)
-    pw.step("done", "")
+    with gpu_slot("阶段1_ASR %s" % os.path.basename(ROOT), "eps=%s" % eps):
+        model = load_whisper_gpu(MODEL_PATH)
+        pw.step("model_loaded", "device=cuda")
+        for ep in eps:
+            out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
+            if os.path.exists(out_json) and not force:
+                print("ep%02d cached, skip" % ep, flush=True)
+                continue
+            transcribe_ep(model, ep, pw)
+        pw.step("done", "")
     print("ALL DONE", flush=True)
     return 0
 

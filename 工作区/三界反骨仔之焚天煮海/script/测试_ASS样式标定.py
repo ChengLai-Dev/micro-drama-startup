@@ -1,9 +1,7 @@
 # -*- coding: utf-8 -*-
-# ASS 字幕样式标定（黑虎守村记）：用 libass 实际渲染测白芯行高/位置，反推 Fontsize/MarginV 匹配原片
-# 用法: python script\测试_ASS样式标定.py --text "可爱归谁" --sizes 66,68,70,72 --marginvs 400,420,440 --outline 4
-# 原片实测目标(H=1922)：白芯字高中位 49px(46-50)、白芯带 y0~1337 y1~1385、中心 y~1361
+# ASS 字幕样式标定（横屏 1920x1080）：用 libass 实际渲染测白芯行高/位置，反推 Fontsize/MarginV 匹配原片
+# 用法: python script\测试_ASS样式标定.py --text "三界反骨仔" --sizes 60,64,68,72 --marginvs 160,170,180 --outline 4
 import os
-import shutil
 import subprocess
 import sys
 
@@ -33,7 +31,7 @@ Dialogue: 0,0:00:00.00,0:00:01.00,Default,,0,0,0,,{text}
 
 def render_and_measure(text, fs, outline, mv):
     ass_path = os.path.join(TDIR, "test.ass")
-    with open(ass_path, "w", encoding="utf-8", newline="\n") as f:
+    with open(ass_path, "w", encoding="utf-8") as f:
         f.write(ASS_HEAD.format(fs=fs, outline=outline, mv=mv, text=text))
     png = os.path.join(TDIR, "test.png")
     cmd = ["ffmpeg", "-v", "error", "-f", "lavfi", "-i", "color=c=black:s=%dx%d:d=1" % (W, H),
@@ -66,20 +64,16 @@ def render_and_measure(text, fs, outline, mv):
 
 def main():
     args = sys.argv[1:]
-    text = args[args.index("--text") + 1] if "--text" in args else "可爱归谁"
-    sizes = [int(x) for x in args[args.index("--sizes") + 1].split(",")] if "--sizes" in args else [66, 68, 70, 72]
-    mvs = [int(x) for x in args[args.index("--marginvs") + 1].split(",")] if "--marginvs" in args else [420, 440]
+    text = args[args.index("--text") + 1] if "--text" in args else "三界反骨仔"
+    sizes = [int(x) for x in args[args.index("--sizes") + 1].split(",")] if "--sizes" in args else [60, 64, 68, 72]
+    mvs = [int(x) for x in args[args.index("--marginvs") + 1].split(",")] if "--marginvs" in args else [170]
     outline = int(args[args.index("--outline") + 1]) if "--outline" in args else 4
-    os.makedirs(os.path.join(TDIR, "fonts"), exist_ok=True)
-    for fn in ("msyh.ttc", "msyhbd.ttc"):
-        src = os.path.join(ROOT, "字体", fn)
-        dst = os.path.join(TDIR, "fonts", fn)
-        if os.path.exists(src) and not os.path.exists(dst):
-            shutil.copy2(src, dst)
-    print("target: white_h ~48 (45-52), white core bottom ~902 (orig top 910, gap 8)")
+    os.makedirs(TDIR, exist_ok=True)
+    print("target: white_h median from 原字幕白芯测量.json, white y0~912 y1~956")
     for fs in sizes:
         for mv in mvs:
-            print(render_and_measure(text, fs, outline, mv))
+            r = render_and_measure(text, fs, outline, mv)
+            print(r)
     return 0
 
 

@@ -1312,59 +1312,336 @@
   "segments": [
     {
       "id": 0,
-      "start": 24.62,
-      "end": 27.72,
-      "text": "【字幕君请不吝点赞,订阅,转发,转发】",
-      "dur": 3.1,
-      "rms_db": -15.1,
-      "peak_db": 0.0,
-      "cps": 6.1,
-      "pause_before": 24.62
+      "start": 0.0,
+      "end": 2.22,
+      "text": "《纪念扮演者》",
+      "dur": 2.22,
+      "rms_db": -16.7,
+      "peak_db": -2.2,
+      "cps": 3.2,
+      "pause_before": 0.0
     },
     {
       "id": 1,
-      "start": 31.42,
-      "end": 33.0,
-      "text": "【字幕君请不吝点赞,订阅,转发】",
-      "dur": 1.58,
-      "rms_db": -12.2,
-      "peak_db": 0.0,
-      "cps": 10.1,
-      "pause_before": 3.7
+      "start": 2.22,
+      "end": 3.1,
+      "text": "《纪念扮演者》",
+      "dur": 0.88,
+      "rms_db": -18.4,
+      "peak_db": -0.4,
+      "cps": 8.0,
+      "pause_before": 0.0
     },
     {
       "id": 2,
-      "start": 60.0,
-      "end": 65.14,
-      "text": "【字幕君请不吝点赞,订阅,转发】",
-      "dur": 5.14,
-      "rms_db": -8.9,
+      "start": 7.52,
+      "end": 9.56,
+      "text": "哪混进来的小叫花子",
+      "dur": 2.04,
+      "rms_db": -9.8,
+      "peak_db": 0.0,
+      "cps": 4.4,
+      "pause_before": 4.42
+    },
+    {
+      "id": 3,
+      "start": 9.56,
+      "end": 11.94,
+      "text": "不知道的还以为饿死鬼投胎呢",
+      "dur": 2.38,
+      "rms_db": -9.0,
+      "peak_db": 0.0,
+      "cps": 5.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 4,
+      "start": 11.94,
+      "end": 13.28,
+      "text": "吃相这么难看",
+      "dur": 1.34,
+      "rms_db": -9.3,
+      "peak_db": 0.0,
+      "cps": 4.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 5,
+      "start": 13.28,
+      "end": 15.66,
+      "text": "真是把豪门的脸都丢尽了",
+      "dur": 2.38,
+      "rms_db": -8.3,
+      "peak_db": 0.0,
+      "cps": 4.6,
+      "pause_before": 0.0
+    },
+    {
+      "id": 6,
+      "start": 18.9,
+      "end": 20.62,
+      "text": "你敢打我",
+      "dur": 1.72,
+      "rms_db": -10.2,
+      "peak_db": 0.0,
+      "cps": 2.3,
+      "pause_before": 3.24
+    },
+    {
+      "id": 7,
+      "start": 20.62,
+      "end": 21.82,
+      "text": "守华而已",
+      "dur": 1.2,
+      "rms_db": -11.4,
+      "peak_db": 0.0,
+      "cps": 3.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 8,
+      "start": 21.82,
+      "end": 23.7,
+      "text": "我妹妹吃你家大米了",
+      "dur": 1.88,
+      "rms_db": -11.0,
+      "peak_db": 0.0,
+      "cps": 4.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 9,
+      "start": 23.7,
+      "end": 25.04,
+      "text": "轮的到你在这儿口叫",
+      "dur": 1.34,
+      "rms_db": -10.9,
+      "peak_db": 0.0,
+      "cps": 6.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 10,
+      "start": 28.3,
+      "end": 29.34,
+      "text": "管好你的嘴",
+      "dur": 1.04,
+      "rms_db": -12.4,
+      "peak_db": 0.0,
+      "cps": 4.8,
+      "pause_before": 3.26
+    },
+    {
+      "id": 11,
+      "start": 29.34,
+      "end": 30.22,
+      "text": "再废话",
+      "dur": 0.88,
+      "rms_db": -13.9,
+      "peak_db": 0.0,
+      "cps": 3.4,
+      "pause_before": 0.0
+    },
+    {
+      "id": 12,
+      "start": 30.22,
+      "end": 31.26,
+      "text": "明天日出前",
+      "dur": 1.04,
+      "rms_db": -13.6,
+      "peak_db": -0.2,
+      "cps": 4.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 13,
+      "start": 31.26,
+      "end": 32.54,
+      "text": "王家直接破产清算",
+      "dur": 1.28,
+      "rms_db": -10.9,
+      "peak_db": 0.0,
+      "cps": 6.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 14,
+      "start": 35.26,
+      "end": 35.9,
+      "text": "贝贝",
+      "dur": 0.64,
+      "rms_db": -10.1,
       "peak_db": 0.0,
       "cps": 3.1,
-      "pause_before": 27.0
+      "pause_before": 2.72
+    },
+    {
+      "id": 15,
+      "start": 35.9,
+      "end": 36.68,
+      "text": "记住了",
+      "dur": 0.78,
+      "rms_db": -11.9,
+      "peak_db": 0.0,
+      "cps": 3.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 16,
+      "start": 36.68,
+      "end": 37.76,
+      "text": "我楚金川的妹妹",
+      "dur": 1.08,
+      "rms_db": -9.6,
+      "peak_db": 0.0,
+      "cps": 6.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 17,
+      "start": 37.76,
+      "end": 39.2,
+      "text": "想怎么吃就怎么吃",
+      "dur": 1.44,
+      "rms_db": -13.6,
+      "peak_db": 0.0,
+      "cps": 5.6,
+      "pause_before": 0.0
+    },
+    {
+      "id": 18,
+      "start": 40.08,
+      "end": 42.0,
+      "text": "这张黑卡就算是哥哥给你的生日礼物",
+      "dur": 1.92,
+      "rms_db": -9.8,
+      "peak_db": 0.0,
+      "cps": 8.3,
+      "pause_before": 0.88
+    },
+    {
+      "id": 19,
+      "start": 42.0,
+      "end": 42.74,
+      "text": "想要什么随便买",
+      "dur": 0.74,
+      "rms_db": -7.6,
+      "peak_db": 0.0,
+      "cps": 9.5,
+      "pause_before": 0.0
+    },
+    {
+      "id": 20,
+      "start": 50.62,
+      "end": 51.34,
+      "text": "怎么回事",
+      "dur": 0.72,
+      "rms_db": -8.2,
+      "peak_db": 0.0,
+      "cps": 5.6,
+      "pause_before": 7.88
+    },
+    {
+      "id": 21,
+      "start": 55.56,
+      "end": 55.88,
+      "text": "爸",
+      "dur": 0.32,
+      "rms_db": -9.2,
+      "peak_db": 0.0,
+      "cps": 3.1,
+      "pause_before": 4.22
+    },
+    {
+      "id": 22,
+      "start": 55.88,
+      "end": 57.42,
+      "text": "你们快过来撤",
+      "dur": 1.54,
+      "rms_db": -9.2,
+      "peak_db": 0.0,
+      "cps": 3.9,
+      "pause_before": 0.0
+    },
+    {
+      "id": 23,
+      "start": 59.34,
+      "end": 60.74,
+      "text": "是丧尸",
+      "dur": 1.4,
+      "rms_db": -10.3,
+      "peak_db": 0.0,
+      "cps": 2.1,
+      "pause_before": 1.92
+    },
+    {
+      "id": 24,
+      "start": 60.74,
+      "end": 61.98,
+      "text": "快跑",
+      "dur": 1.24,
+      "rms_db": -9.7,
+      "peak_db": 0.0,
+      "cps": 1.6,
+      "pause_before": 0.0
     }
   ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 0.0,
-      "gap_end": 24.62,
-      "gap_len": 24.62,
-      "loudest_at": 11.95,
-      "loudest_rms_db": -3.1
+      "gap_start": 3.1,
+      "gap_end": 7.52,
+      "gap_len": 4.42,
+      "loudest_at": 8.9,
+      "loudest_rms_db": -4.4
     },
     {
-      "gap_start": 27.72,
-      "gap_end": 31.42,
-      "gap_len": 3.7,
+      "gap_start": 15.66,
+      "gap_end": 18.9,
+      "gap_len": 3.24,
+      "loudest_at": 19.65,
+      "loudest_rms_db": -3.4
+    },
+    {
+      "gap_start": 25.04,
+      "gap_end": 28.3,
+      "gap_len": 3.26,
       "loudest_at": 28.6,
       "loudest_rms_db": -6.3
     },
     {
-      "gap_start": 33.0,
-      "gap_end": 60.0,
-      "gap_len": 27.0,
-      "loudest_at": 42.5,
-      "loudest_rms_db": -2.6
+      "gap_start": 32.54,
+      "gap_end": 35.26,
+      "gap_len": 2.72,
+      "loudest_at": 35.3,
+      "loudest_rms_db": -3.3
+    },
+    {
+      "gap_start": 42.74,
+      "gap_end": 50.62,
+      "gap_len": 7.88,
+      "loudest_at": 51.15,
+      "loudest_rms_db": -4.3
+    },
+    {
+      "gap_start": 51.34,
+      "gap_end": 55.56,
+      "gap_len": 4.22,
+      "loudest_at": 53.6,
+      "loudest_rms_db": -5.0
+    },
+    {
+      "gap_start": 57.42,
+      "gap_end": 59.34,
+      "gap_len": 1.92,
+      "loudest_at": 59.6,
+      "loudest_rms_db": -5.6
+    },
+    {
+      "gap_start": 61.98,
+      "gap_end": 65.17,
+      "gap_len": 3.19,
+      "loudest_at": 62.55,
+      "loudest_rms_db": -5.2
     }
   ]
 }

@@ -1399,12 +1399,12 @@
     {
       "id": 7,
       "start": 21.46,
-      "end": 22.0,
+      "end": 22.68,
       "text": "沈山。",
-      "dur": 0.54,
-      "rms_db": -9.0,
+      "dur": 1.22,
+      "rms_db": -12.5,
       "peak_db": -0.2,
-      "cps": 5.6,
+      "cps": 2.5,
       "pause_before": 0.38
     },
     {
@@ -1416,7 +1416,7 @@
       "rms_db": -12.3,
       "peak_db": 0.0,
       "cps": 5.2,
-      "pause_before": 1.56
+      "pause_before": 0.88
     },
     {
       "id": 9,
@@ -1602,13 +1602,6 @@
       "gap_len": 1.5,
       "loudest_at": 8.5,
       "loudest_rms_db": -6.2
-    },
-    {
-      "gap_start": 22.0,
-      "gap_end": 23.56,
-      "gap_len": 1.56,
-      "loudest_at": 23.6,
-      "loudest_rms_db": -7.4
     },
     {
       "gap_start": 48.8,

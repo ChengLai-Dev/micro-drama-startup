@@ -17,6 +17,18 @@ import subprocess
 import sys
 import time
 
+# 2026-12-18 接入全局 GPU 队列（tools\GPU队列.py）：多会话同时发起 GPU 任务时阻塞排队，按 FIFO 串行执行
+_TQ = os.path.dirname(os.path.abspath(__file__))
+while _TQ and not os.path.isfile(os.path.join(_TQ, "tools", "GPU队列.py")):
+    _parent = os.path.dirname(_TQ)
+    if _parent == _TQ:
+        break
+    _TQ = _parent
+_TQ = os.path.join(_TQ, "tools")
+if _TQ not in sys.path:
+    sys.path.insert(0, _TQ)
+from GPU队列 import gpu_slot  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT_DIR = os.path.join(ROOT, "解说词")
 VOICE_DIR = os.path.join(ROOT, "解说配音")
@@ -24,21 +36,27 @@ ENGINE_ROOT = r"D:\Code\downloads\index-tts"
 MODEL_DIR = os.path.join(ENGINE_ROOT, "checkpoints_25")
 ENGINE = "IndexTTS-2.5"
 LOUDNORM = "loudnorm=I=-13:TP=-2:LRA=11"
-TTS_SPLIT_RE = re.compile(r"[\s，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+")
+TTS_SPLIT_RE = re.compile(r"[，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+")
+PAUSE_MARK_RE = re.compile(r"[/／]")
+WS_RE = re.compile(r"\s+")
 PRON_RE = re.compile(r"<([^|>\n]+)\|([^>\n]+)>")
 
 
 def make_tts_text(text):
-    """送读文本：字幕里的空格/标点转成逗号作为停顿点（IndexTTS 按标点停顿），保留 <字|PINYIN> 标音。"""
-    t = TTS_SPLIT_RE.sub("，", text)
+    """送读文本：/（或／）作为句内停顿转逗号；空格只作排版、直接删除不产生停顿；保留 <字|PINYIN> 标音。"""
+    t = PAUSE_MARK_RE.sub("，", text)
+    t = WS_RE.sub("", t)
+    t = TTS_SPLIT_RE.sub("，", t)
     t = re.sub(r"，+", "，", t).strip("，")
     return t
 
 
 def make_display_text(text):
-    """字幕显示文本：去掉 <字|PINYIN> 标音只留汉字；去掉所有标点，保留空格供字幕分行。"""
+    """字幕显示文本：去掉 <字|PINYIN> 标音只留汉字；/（停顿符）转成排版空格；去掉标点；连续空白压成单个空格。"""
     t = PRON_RE.sub(r"\1", text)
+    t = PAUSE_MARK_RE.sub(" ", t)
     t = re.sub(r"[，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+", "", t)
+    t = WS_RE.sub(" ", t)
     return t.strip()
 
 
@@ -146,23 +164,24 @@ def main():
         todo.append(r)
 
     if todo:
-        sys.path.insert(0, args.engine_root)
-        os.environ.setdefault("USE_MODELSCOPE", "true")
-        from indextts.infer_v2_5 import IndexTTS2
-        cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
-        t0 = time.time()
-        tts = IndexTTS2(cfg_path=cfg, model_dir=args.model_dir, use_bf16=True,
-                        use_cuda_kernel=False, use_torch_compile=False, use_qwen_emo=False)
-        print("model loaded %.1fs (todo=%d)" % (time.time() - t0, len(todo)), flush=True)
-        for r in todo:
-            wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
-            t1 = time.time()
-            tts.infer(spk_audio_prompt=ref_audio, text=r["tts_text"], lang=args.lang,
-                      output_path=wav, duration_factor=args.duration_factor, verbose=False)
-            manifest[r["id"]] = key_of(r)
-            with open(manifest_path, "w", encoding="utf-8") as f:
-                json.dump(manifest, f, ensure_ascii=False, indent=2)
-            print("tts ok %s %.1fs %s" % (r["id"], time.time() - t1, r["tts_text"]), flush=True)
+        with gpu_slot("阶段5_TTS %s %s" % (os.path.basename(ROOT), args.ver), "todo=%d" % len(todo)):
+            sys.path.insert(0, args.engine_root)
+            os.environ.setdefault("USE_MODELSCOPE", "true")
+            from indextts.infer_v2_5 import IndexTTS2
+            cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
+            t0 = time.time()
+            tts = IndexTTS2(cfg_path=cfg, model_dir=args.model_dir, use_bf16=True,
+                            use_cuda_kernel=False, use_torch_compile=False, use_qwen_emo=False)
+            print("model loaded %.1fs (todo=%d)" % (time.time() - t0, len(todo)), flush=True)
+            for r in todo:
+                wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
+                t1 = time.time()
+                tts.infer(spk_audio_prompt=ref_audio, text=r["tts_text"], lang=args.lang,
+                          output_path=wav, duration_factor=args.duration_factor, verbose=False)
+                manifest[r["id"]] = key_of(r)
+                with open(manifest_path, "w", encoding="utf-8") as f:
+                    json.dump(manifest, f, ensure_ascii=False, indent=2)
+                print("tts ok %s %.1fs %s" % (r["id"], time.time() - t1, r["tts_text"]), flush=True)
 
     out = []
     for r in rows:

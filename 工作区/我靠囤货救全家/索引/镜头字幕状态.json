@@ -206,7 +206,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 912,
+        "sub_px_max": 931,
         "luma_max": 137.3,
         "bright_any": false
       },
@@ -218,8 +218,8 @@
         "len_s": 1.88,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.89,
-        "sub_px_max": 518,
+        "sub_frac": 1.0,
+        "sub_px_max": 535,
         "luma_max": 128.7,
         "bright_any": false
       },
@@ -232,7 +232,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 992,
+        "sub_px_max": 1284,
         "luma_max": 128.9,
         "bright_any": false
       },
@@ -284,7 +284,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 0.6,
-        "sub_px_max": 482,
+        "sub_px_max": 483,
         "luma_max": 46.1,
         "bright_any": false
       },
@@ -297,7 +297,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 685,
+        "sub_px_max": 807,
         "luma_max": 110.6,
         "bright_any": false
       },
@@ -322,8 +322,8 @@
         "len_s": 1.62,
         "n_samples": 8,
         "sub_any": true,
-        "sub_frac": 0.62,
-        "sub_px_max": 288,
+        "sub_frac": 0.75,
+        "sub_px_max": 321,
         "luma_max": 119.9,
         "bright_any": false
       },
@@ -362,7 +362,7 @@
         "n_samples": 15,
         "sub_any": true,
         "sub_frac": 0.93,
-        "sub_px_max": 632,
+        "sub_px_max": 633,
         "luma_max": 103.2,
         "bright_any": false
       },
@@ -388,7 +388,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 679,
+        "sub_px_max": 690,
         "luma_max": 143.8,
         "bright_any": false
       },
@@ -401,7 +401,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 0.91,
-        "sub_px_max": 484,
+        "sub_px_max": 490,
         "luma_max": 120.9,
         "bright_any": false
       },
@@ -426,8 +426,8 @@
         "len_s": 1.54,
         "n_samples": 8,
         "sub_any": true,
-        "sub_frac": 0.88,
-        "sub_px_max": 1008,
+        "sub_frac": 1.0,
+        "sub_px_max": 1017,
         "luma_max": 144.3,
         "bright_any": false
       },
@@ -440,7 +440,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 906,
+        "sub_px_max": 1006,
         "luma_max": 104.0,
         "bright_any": false
       },
@@ -453,7 +453,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 532,
+        "sub_px_max": 559,
         "luma_max": 103.0,
         "bright_any": false
       },
@@ -479,7 +479,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 342,
+        "sub_px_max": 343,
         "luma_max": 93.1,
         "bright_any": false
       },
@@ -492,7 +492,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 689,
+        "sub_px_max": 999,
         "luma_max": 112.4,
         "bright_any": false
       },
@@ -505,7 +505,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.5,
-        "sub_px_max": 545,
+        "sub_px_max": 752,
         "luma_max": 126.9,
         "bright_any": false
       },
@@ -531,7 +531,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 876,
+        "sub_px_max": 1042,
         "luma_max": 94.2,
         "bright_any": false
       },
@@ -570,7 +570,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 431,
+        "sub_px_max": 440,
         "luma_max": 98.1,
         "bright_any": false
       },
@@ -634,7 +634,7 @@
         "len_s": 1.46,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.29,
+        "sub_frac": 0.57,
         "sub_px_max": 193,
         "luma_max": 83.4,
         "bright_any": false
@@ -648,7 +648,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 0.36,
-        "sub_px_max": 70,
+        "sub_px_max": 103,
         "luma_max": 151.9,
         "bright_any": false
       },
@@ -661,7 +661,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.25,
-        "sub_px_max": 93,
+        "sub_px_max": 156,
         "luma_max": 101.2,
         "bright_any": false
       },
@@ -674,7 +674,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.9,
-        "sub_px_max": 851,
+        "sub_px_max": 861,
         "luma_max": 103.4,
         "bright_any": false
       },
@@ -700,7 +700,7 @@
         "n_samples": 17,
         "sub_any": true,
         "sub_frac": 0.65,
-        "sub_px_max": 3352,
+        "sub_px_max": 4969,
         "luma_max": 233.0,
         "bright_any": true
       },
@@ -731,7 +731,7 @@
         "n_samples": 16,
         "sub_any": true,
         "sub_frac": 0.06,
-        "sub_px_max": 106,
+        "sub_px_max": 173,
         "luma_max": 163.3,
         "bright_any": false
       },
@@ -744,7 +744,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 263,
+        "sub_px_max": 268,
         "luma_max": 149.2,
         "bright_any": false
       },
@@ -783,7 +783,7 @@
         "n_samples": 4,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 2,
+        "sub_px_max": 5,
         "luma_max": 111.3,
         "bright_any": false
       },
@@ -809,7 +809,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 505,
+        "sub_px_max": 513,
         "luma_max": 111.4,
         "bright_any": false
       },
@@ -848,7 +848,7 @@
         "n_samples": 14,
         "sub_any": true,
         "sub_frac": 0.14,
-        "sub_px_max": 2266,
+        "sub_px_max": 3341,
         "luma_max": 156.5,
         "bright_any": false
       },
@@ -861,7 +861,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 519,
+        "sub_px_max": 675,
         "luma_max": 104.8,
         "bright_any": false
       },
@@ -938,8 +938,8 @@
         "len_s": 2.71,
         "n_samples": 13,
         "sub_any": true,
-        "sub_frac": 0.54,
-        "sub_px_max": 662,
+        "sub_frac": 0.77,
+        "sub_px_max": 670,
         "luma_max": 117.6,
         "bright_any": false
       },
@@ -952,7 +952,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 743,
+        "sub_px_max": 776,
         "luma_max": 115.7,
         "bright_any": false
       },
@@ -991,7 +991,7 @@
         "n_samples": 5,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 9,
+        "sub_px_max": 17,
         "luma_max": 115.8,
         "bright_any": false
       },
@@ -1134,7 +1134,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 561,
+        "sub_px_max": 782,
         "luma_max": 138.6,
         "bright_any": false
       },
@@ -1146,8 +1146,8 @@
         "len_s": 1.88,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.44,
-        "sub_px_max": 92,
+        "sub_frac": 0.67,
+        "sub_px_max": 116,
         "luma_max": 140.3,
         "bright_any": false
       },
@@ -1159,8 +1159,8 @@
         "len_s": 0.96,
         "n_samples": 5,
         "sub_any": true,
-        "sub_frac": 0.8,
-        "sub_px_max": 337,
+        "sub_frac": 1.0,
+        "sub_px_max": 374,
         "luma_max": 109.3,
         "bright_any": false
       },
@@ -1173,7 +1173,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 3964,
+        "sub_px_max": 5813,
         "luma_max": 176.3,
         "bright_any": false
       },
@@ -1186,7 +1186,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 300,
+        "sub_px_max": 445,
         "luma_max": 111.5,
         "bright_any": false
       },
@@ -1225,7 +1225,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 172,
+        "sub_px_max": 257,
         "luma_max": 127.5,
         "bright_any": false
       },
@@ -1264,7 +1264,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 764,
+        "sub_px_max": 1115,
         "luma_max": 90.8,
         "bright_any": false
       },
@@ -1277,7 +1277,7 @@
         "n_samples": 12,
         "sub_any": true,
         "sub_frac": 0.42,
-        "sub_px_max": 4506,
+        "sub_px_max": 6654,
         "luma_max": 224.3,
         "bright_any": true
       },
@@ -1320,8 +1320,8 @@
         "len_s": 1.71,
         "n_samples": 8,
         "sub_any": true,
-        "sub_frac": 0.38,
-        "sub_px_max": 56,
+        "sub_frac": 0.75,
+        "sub_px_max": 81,
         "luma_max": 141.6,
         "bright_any": false
       },
@@ -1334,7 +1334,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 241,
+        "sub_px_max": 276,
         "luma_max": 90.4,
         "bright_any": false
       },
@@ -1386,7 +1386,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.4,
-        "sub_px_max": 427,
+        "sub_px_max": 614,
         "luma_max": 102.2,
         "bright_any": false
       },
@@ -1399,7 +1399,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.9,
-        "sub_px_max": 455,
+        "sub_px_max": 457,
         "luma_max": 110.0,
         "bright_any": false
       },
@@ -1412,7 +1412,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 591,
+        "sub_px_max": 694,
         "luma_max": 112.9,
         "bright_any": false
       },
@@ -1476,8 +1476,8 @@
         "len_s": 1.88,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.78,
-        "sub_px_max": 613,
+        "sub_frac": 1.0,
+        "sub_px_max": 692,
         "luma_max": 114.0,
         "bright_any": false
       },
@@ -1502,8 +1502,8 @@
         "len_s": 1.46,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.86,
-        "sub_px_max": 331,
+        "sub_frac": 1.0,
+        "sub_px_max": 333,
         "luma_max": 113.5,
         "bright_any": false
       },
@@ -1516,7 +1516,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 226,
+        "sub_px_max": 462,
         "luma_max": 103.1,
         "bright_any": false
       },
@@ -1528,8 +1528,8 @@
         "len_s": 1.0,
         "n_samples": 5,
         "sub_any": true,
-        "sub_frac": 0.6,
-        "sub_px_max": 276,
+        "sub_frac": 1.0,
+        "sub_px_max": 403,
         "luma_max": 89.2,
         "bright_any": false
       },
@@ -1542,7 +1542,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 261,
+        "sub_px_max": 381,
         "luma_max": 79.5,
         "bright_any": false
       },
@@ -1620,7 +1620,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1765,
+        "sub_px_max": 2529,
         "luma_max": 136.5,
         "bright_any": false
       },
@@ -1633,7 +1633,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 0.25,
-        "sub_px_max": 1466,
+        "sub_px_max": 2063,
         "luma_max": 147.0,
         "bright_any": false
       },
@@ -1659,7 +1659,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.33,
-        "sub_px_max": 4322,
+        "sub_px_max": 6360,
         "luma_max": 231.4,
         "bright_any": true
       },
@@ -1690,7 +1690,7 @@
         "n_samples": 11,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 12,
+        "sub_px_max": 22,
         "luma_max": 94.3,
         "bright_any": false
       },
@@ -1703,7 +1703,7 @@
         "n_samples": 4,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 1,
         "luma_max": 75.8,
         "bright_any": false
       },
@@ -1728,8 +1728,8 @@
         "len_s": 2.21,
         "n_samples": 11,
         "sub_any": true,
-        "sub_frac": 0.91,
-        "sub_px_max": 659,
+        "sub_frac": 1.0,
+        "sub_px_max": 745,
         "luma_max": 75.5,
         "bright_any": false
       },
@@ -1742,7 +1742,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 0.8,
-        "sub_px_max": 524,
+        "sub_px_max": 526,
         "luma_max": 85.8,
         "bright_any": false
       },
@@ -1807,7 +1807,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 729,
+        "sub_px_max": 730,
         "luma_max": 63.1,
         "bright_any": false
       },
@@ -1833,7 +1833,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 0.8,
-        "sub_px_max": 131,
+        "sub_px_max": 136,
         "luma_max": 72.5,
         "bright_any": false
       },
@@ -1859,7 +1859,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 809,
+        "sub_px_max": 1135,
         "luma_max": 96.4,
         "bright_any": false
       },
@@ -1950,7 +1950,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 688,
+        "sub_px_max": 704,
         "luma_max": 109.0,
         "bright_any": false
       },
@@ -2001,8 +2001,8 @@
         "len_s": 2.0,
         "n_samples": 10,
         "sub_any": true,
-        "sub_frac": 0.6,
-        "sub_px_max": 225,
+        "sub_frac": 0.8,
+        "sub_px_max": 261,
         "luma_max": 99.6,
         "bright_any": false
       },
@@ -2132,7 +2132,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 131,
+        "sub_px_max": 181,
         "luma_max": 101.9,
         "bright_any": false
       },
@@ -2145,7 +2145,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 0.5,
-        "sub_px_max": 2065,
+        "sub_px_max": 3068,
         "luma_max": 223.8,
         "bright_any": true
       },
@@ -2306,7 +2306,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1280,
+        "sub_px_max": 1812,
         "luma_max": 116.3,
         "bright_any": false
       },
@@ -2332,7 +2332,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 999,
+        "sub_px_max": 1254,
         "luma_max": 134.5,
         "bright_any": false
       },
@@ -2344,8 +2344,8 @@
         "len_s": 3.42,
         "n_samples": 16,
         "sub_any": true,
-        "sub_frac": 0.75,
-        "sub_px_max": 550,
+        "sub_frac": 0.81,
+        "sub_px_max": 556,
         "luma_max": 138.8,
         "bright_any": false
       },
@@ -2397,7 +2397,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 0.64,
-        "sub_px_max": 5216,
+        "sub_px_max": 7736,
         "luma_max": 235.4,
         "bright_any": true
       },
@@ -2441,7 +2441,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 0.29,
-        "sub_px_max": 97,
+        "sub_px_max": 98,
         "luma_max": 120.5,
         "bright_any": false
       },
@@ -2454,7 +2454,7 @@
         "n_samples": 14,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 217,
+        "sub_px_max": 219,
         "luma_max": 135.6,
         "bright_any": false
       },
@@ -2467,7 +2467,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1220,
+        "sub_px_max": 1680,
         "luma_max": 144.3,
         "bright_any": false
       },
@@ -2493,7 +2493,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 2021,
+        "sub_px_max": 2980,
         "luma_max": 148.4,
         "bright_any": false
       },
@@ -2506,7 +2506,7 @@
         "n_samples": 6,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 10,
+        "sub_px_max": 17,
         "luma_max": 126.5,
         "bright_any": false
       },
@@ -2545,7 +2545,7 @@
         "n_samples": 13,
         "sub_any": true,
         "sub_frac": 0.69,
-        "sub_px_max": 889,
+        "sub_px_max": 893,
         "luma_max": 100.5,
         "bright_any": false
       },
@@ -2584,7 +2584,7 @@
         "n_samples": 10,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 1,
+        "sub_px_max": 2,
         "luma_max": 98.6,
         "bright_any": false
       },
@@ -2597,7 +2597,7 @@
         "n_samples": 9,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 9,
         "luma_max": 86.8,
         "bright_any": false
       },
@@ -2623,7 +2623,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 0.14,
-        "sub_px_max": 4751,
+        "sub_px_max": 7017,
         "luma_max": 225.5,
         "bright_any": true
       }
@@ -2705,7 +2705,7 @@
         "len_s": 1.96,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.78,
+        "sub_frac": 0.89,
         "sub_px_max": 881,
         "luma_max": 122.4,
         "bright_any": false
@@ -2784,7 +2784,7 @@
         "n_samples": 6,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 3,
+        "sub_px_max": 4,
         "luma_max": 97.7,
         "bright_any": false
       },
@@ -2810,7 +2810,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.6,
-        "sub_px_max": 351,
+        "sub_px_max": 356,
         "luma_max": 84.3,
         "bright_any": false
       },
@@ -2875,7 +2875,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 0.89,
-        "sub_px_max": 404,
+        "sub_px_max": 434,
         "luma_max": 84.9,
         "bright_any": false
       },
@@ -2888,7 +2888,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 0.57,
-        "sub_px_max": 3243,
+        "sub_px_max": 4735,
         "luma_max": 224.7,
         "bright_any": true
       },
@@ -3023,7 +3023,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 107,
+        "sub_px_max": 198,
         "luma_max": 119.8,
         "bright_any": false
       },
@@ -3049,7 +3049,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 0.5,
-        "sub_px_max": 70,
+        "sub_px_max": 141,
         "luma_max": 129.9,
         "bright_any": false
       },
@@ -3075,7 +3075,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.83,
-        "sub_px_max": 361,
+        "sub_px_max": 495,
         "luma_max": 125.4,
         "bright_any": false
       },
@@ -3114,7 +3114,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 941,
+        "sub_px_max": 1156,
         "luma_max": 128.4,
         "bright_any": false
       },
@@ -3125,9 +3125,9 @@
         "len_frames": 44,
         "len_s": 1.83,
         "n_samples": 9,
-        "sub_any": false,
-        "sub_frac": 0.0,
-        "sub_px_max": 17,
+        "sub_any": true,
+        "sub_frac": 0.22,
+        "sub_px_max": 38,
         "luma_max": 87.8,
         "bright_any": false
       },
@@ -3192,7 +3192,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 459,
+        "sub_px_max": 460,
         "luma_max": 111.2,
         "bright_any": false
       },
@@ -3257,7 +3257,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 0.55,
-        "sub_px_max": 4262,
+        "sub_px_max": 6310,
         "luma_max": 223.6,
         "bright_any": true
       },
@@ -3270,7 +3270,7 @@
         "n_samples": 5,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 1,
         "luma_max": 106.2,
         "bright_any": false
       }
@@ -3287,8 +3287,8 @@
         "len_s": 2.21,
         "n_samples": 11,
         "sub_any": true,
-        "sub_frac": 0.27,
-        "sub_px_max": 1019,
+        "sub_frac": 0.36,
+        "sub_px_max": 1344,
         "luma_max": 161.9,
         "bright_any": false
       },
@@ -3314,7 +3314,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.9,
-        "sub_px_max": 702,
+        "sub_px_max": 705,
         "luma_max": 132.4,
         "bright_any": false
       },
@@ -3353,7 +3353,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.9,
-        "sub_px_max": 698,
+        "sub_px_max": 717,
         "luma_max": 126.0,
         "bright_any": false
       },
@@ -3392,7 +3392,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 346,
+        "sub_px_max": 352,
         "luma_max": 84.9,
         "bright_any": false
       },
@@ -3431,7 +3431,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 661,
+        "sub_px_max": 663,
         "luma_max": 91.7,
         "bright_any": false
       },
@@ -3457,7 +3457,7 @@
         "n_samples": 15,
         "sub_any": true,
         "sub_frac": 0.73,
-        "sub_px_max": 604,
+        "sub_px_max": 660,
         "luma_max": 106.5,
         "bright_any": false
       },
@@ -3470,7 +3470,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 657,
+        "sub_px_max": 697,
         "luma_max": 89.0,
         "bright_any": false
       },
@@ -3496,7 +3496,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 729,
+        "sub_px_max": 997,
         "luma_max": 95.6,
         "bright_any": false
       },
@@ -3508,8 +3508,8 @@
         "len_s": 1.79,
         "n_samples": 8,
         "sub_any": true,
-        "sub_frac": 0.12,
-        "sub_px_max": 4684,
+        "sub_frac": 0.25,
+        "sub_px_max": 6874,
         "luma_max": 229.7,
         "bright_any": true
       },
@@ -3631,7 +3631,7 @@
         "n_samples": 4,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 819,
+        "sub_px_max": 1205,
         "luma_max": 112.3,
         "bright_any": false
       },
@@ -3644,7 +3644,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.17,
-        "sub_px_max": 545,
+        "sub_px_max": 782,
         "luma_max": 126.9,
         "bright_any": false
       },
@@ -3696,7 +3696,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1006,
+        "sub_px_max": 1070,
         "luma_max": 98.3,
         "bright_any": false
       },
@@ -3748,7 +3748,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 758,
+        "sub_px_max": 759,
         "luma_max": 121.6,
         "bright_any": false
       },
@@ -3787,7 +3787,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 583,
+        "sub_px_max": 667,
         "luma_max": 80.3,
         "bright_any": false
       },
@@ -3839,7 +3839,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.5,
-        "sub_px_max": 302,
+        "sub_px_max": 306,
         "luma_max": 54.2,
         "bright_any": false
       },
@@ -3865,7 +3865,7 @@
         "n_samples": 12,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 731,
+        "sub_px_max": 732,
         "luma_max": 76.3,
         "bright_any": false
       },
@@ -3877,8 +3877,8 @@
         "len_s": 1.92,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.44,
-        "sub_px_max": 740,
+        "sub_frac": 0.56,
+        "sub_px_max": 742,
         "luma_max": 59.9,
         "bright_any": false
       },
@@ -3904,7 +3904,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.12,
-        "sub_px_max": 5252,
+        "sub_px_max": 7782,
         "luma_max": 234.1,
         "bright_any": true
       },
@@ -4026,7 +4026,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.83,
-        "sub_px_max": 470,
+        "sub_px_max": 476,
         "luma_max": 100.4,
         "bright_any": false
       },
@@ -4039,7 +4039,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.88,
-        "sub_px_max": 457,
+        "sub_px_max": 481,
         "luma_max": 99.1,
         "bright_any": false
       },
@@ -4077,8 +4077,8 @@
         "len_s": 1.62,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.71,
-        "sub_px_max": 737,
+        "sub_frac": 1.0,
+        "sub_px_max": 758,
         "luma_max": 82.9,
         "bright_any": false
       },
@@ -4233,8 +4233,8 @@
         "len_s": 4.5,
         "n_samples": 22,
         "sub_any": true,
-        "sub_frac": 0.41,
-        "sub_px_max": 835,
+        "sub_frac": 0.59,
+        "sub_px_max": 862,
         "luma_max": 103.0,
         "bright_any": false
       },
@@ -4246,7 +4246,7 @@
         "len_s": 1.42,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.14,
+        "sub_frac": 0.29,
         "sub_px_max": 252,
         "luma_max": 88.3,
         "bright_any": false
@@ -4260,7 +4260,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 0.44,
-        "sub_px_max": 393,
+        "sub_px_max": 398,
         "luma_max": 110.6,
         "bright_any": false
       },
@@ -4285,8 +4285,8 @@
         "len_s": 1.58,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.14,
-        "sub_px_max": 5301,
+        "sub_frac": 0.29,
+        "sub_px_max": 7715,
         "luma_max": 228.4,
         "bright_any": true
       }
@@ -4304,7 +4304,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.9,
-        "sub_px_max": 436,
+        "sub_px_max": 437,
         "luma_max": 104.3,
         "bright_any": false
       },
@@ -4407,8 +4407,8 @@
         "len_s": 5.0,
         "n_samples": 24,
         "sub_any": true,
-        "sub_frac": 0.75,
-        "sub_px_max": 872,
+        "sub_frac": 0.88,
+        "sub_px_max": 892,
         "luma_max": 92.7,
         "bright_any": false
       },
@@ -4421,7 +4421,7 @@
         "n_samples": 23,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1011,
+        "sub_px_max": 1431,
         "luma_max": 112.1,
         "bright_any": false
       },
@@ -4472,8 +4472,8 @@
         "len_s": 1.5,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.14,
-        "sub_px_max": 40,
+        "sub_frac": 0.29,
+        "sub_px_max": 69,
         "luma_max": 80.1,
         "bright_any": false
       },
@@ -4512,7 +4512,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 557,
+        "sub_px_max": 804,
         "luma_max": 86.8,
         "bright_any": false
       },
@@ -4525,7 +4525,7 @@
         "n_samples": 4,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 3,
         "luma_max": 217.1,
         "bright_any": true
       },
@@ -4555,8 +4555,8 @@
         "len_s": 0.75,
         "n_samples": 4,
         "sub_any": true,
-        "sub_frac": 0.5,
-        "sub_px_max": 449,
+        "sub_frac": 1.0,
+        "sub_px_max": 662,
         "luma_max": 60.6,
         "bright_any": false
       },
@@ -4569,7 +4569,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 429,
+        "sub_px_max": 444,
         "luma_max": 105.2,
         "bright_any": false
       },
@@ -4660,7 +4660,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 0.8,
-        "sub_px_max": 372,
+        "sub_px_max": 375,
         "luma_max": 97.3,
         "bright_any": false
       },
@@ -4686,7 +4686,7 @@
         "n_samples": 13,
         "sub_any": true,
         "sub_frac": 0.46,
-        "sub_px_max": 361,
+        "sub_px_max": 364,
         "luma_max": 73.1,
         "bright_any": false
       },
@@ -4789,8 +4789,8 @@
         "len_s": 2.0,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.89,
-        "sub_px_max": 608,
+        "sub_frac": 1.0,
+        "sub_px_max": 616,
         "luma_max": 83.8,
         "bright_any": false
       },
@@ -4829,7 +4829,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.12,
-        "sub_px_max": 384,
+        "sub_px_max": 385,
         "luma_max": 125.5,
         "bright_any": false
       },
@@ -4841,7 +4841,7 @@
         "len_s": 1.46,
         "n_samples": 7,
         "sub_any": true,
-        "sub_frac": 0.57,
+        "sub_frac": 0.71,
         "sub_px_max": 195,
         "luma_max": 83.3,
         "bright_any": false
@@ -4855,7 +4855,7 @@
         "n_samples": 3,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 9,
+        "sub_px_max": 20,
         "luma_max": 136.9,
         "bright_any": false
       },
@@ -4894,7 +4894,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1150,
+        "sub_px_max": 1339,
         "luma_max": 104.1,
         "bright_any": false
       },
@@ -4919,8 +4919,8 @@
         "len_s": 2.0,
         "n_samples": 10,
         "sub_any": true,
-        "sub_frac": 0.7,
-        "sub_px_max": 704,
+        "sub_frac": 0.8,
+        "sub_px_max": 708,
         "luma_max": 111.9,
         "bright_any": false
       },
@@ -4959,7 +4959,7 @@
         "n_samples": 10,
         "sub_any": true,
         "sub_frac": 0.7,
-        "sub_px_max": 4112,
+        "sub_px_max": 6073,
         "luma_max": 223.0,
         "bright_any": true
       },
@@ -5107,7 +5107,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 1073,
+        "sub_px_max": 1370,
         "luma_max": 82.0,
         "bright_any": false
       },
@@ -5198,7 +5198,7 @@
         "n_samples": 5,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 910,
+        "sub_px_max": 985,
         "luma_max": 95.0,
         "bright_any": false
       },
@@ -5223,8 +5223,8 @@
         "len_s": 0.71,
         "n_samples": 3,
         "sub_any": true,
-        "sub_frac": 0.67,
-        "sub_px_max": 217,
+        "sub_frac": 1.0,
+        "sub_px_max": 218,
         "luma_max": 94.2,
         "bright_any": false
       },
@@ -5250,7 +5250,7 @@
         "n_samples": 13,
         "sub_any": true,
         "sub_frac": 0.85,
-        "sub_px_max": 629,
+        "sub_px_max": 632,
         "luma_max": 93.4,
         "bright_any": false
       },
@@ -5341,7 +5341,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.25,
-        "sub_px_max": 4389,
+        "sub_px_max": 6469,
         "luma_max": 221.5,
         "bright_any": true
       },
@@ -5436,8 +5436,8 @@
         "len_s": 0.75,
         "n_samples": 3,
         "sub_any": true,
-        "sub_frac": 0.33,
-        "sub_px_max": 514,
+        "sub_frac": 1.0,
+        "sub_px_max": 538,
         "luma_max": 83.2,
         "bright_any": false
       },
@@ -5528,7 +5528,7 @@
         "n_samples": 11,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 7,
         "luma_max": 105.4,
         "bright_any": false
       },
@@ -5566,7 +5566,7 @@
         "len_s": 2.17,
         "n_samples": 10,
         "sub_any": true,
-        "sub_frac": 0.4,
+        "sub_frac": 0.7,
         "sub_px_max": 67,
         "luma_max": 90.2,
         "bright_any": false
@@ -5593,7 +5593,7 @@
         "n_samples": 9,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 9,
         "luma_max": 94.9,
         "bright_any": false
       },
@@ -5645,7 +5645,7 @@
         "n_samples": 11,
         "sub_any": true,
         "sub_frac": 0.73,
-        "sub_px_max": 4457,
+        "sub_px_max": 6614,
         "luma_max": 226.1,
         "bright_any": true
       },
@@ -5701,8 +5701,8 @@
         "len_s": 3.83,
         "n_samples": 19,
         "sub_any": true,
-        "sub_frac": 0.47,
-        "sub_px_max": 684,
+        "sub_frac": 0.53,
+        "sub_px_max": 694,
         "luma_max": 120.5,
         "bright_any": false
       },
@@ -5715,7 +5715,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 526,
+        "sub_px_max": 618,
         "luma_max": 155.0,
         "bright_any": false
       },
@@ -5845,7 +5845,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.67,
-        "sub_px_max": 920,
+        "sub_px_max": 921,
         "luma_max": 111.4,
         "bright_any": false
       },
@@ -5936,7 +5936,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.25,
-        "sub_px_max": 3927,
+        "sub_px_max": 5786,
         "luma_max": 223.6,
         "bright_any": true
       },
@@ -5980,7 +5980,7 @@
         "n_samples": 12,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 0,
+        "sub_px_max": 7,
         "luma_max": 96.0,
         "bright_any": false
       },
@@ -5993,7 +5993,7 @@
         "n_samples": 6,
         "sub_any": true,
         "sub_frac": 0.67,
-        "sub_px_max": 395,
+        "sub_px_max": 515,
         "luma_max": 117.5,
         "bright_any": false
       },
@@ -6044,8 +6044,8 @@
         "len_s": 2.96,
         "n_samples": 14,
         "sub_any": true,
-        "sub_frac": 0.5,
-        "sub_px_max": 42,
+        "sub_frac": 0.93,
+        "sub_px_max": 62,
         "luma_max": 122.3,
         "bright_any": false
       },
@@ -6123,7 +6123,7 @@
         "n_samples": 15,
         "sub_any": true,
         "sub_frac": 0.73,
-        "sub_px_max": 492,
+        "sub_px_max": 495,
         "luma_max": 105.7,
         "bright_any": false
       },
@@ -6149,7 +6149,7 @@
         "n_samples": 9,
         "sub_any": true,
         "sub_frac": 0.11,
-        "sub_px_max": 2758,
+        "sub_px_max": 4352,
         "luma_max": 229.4,
         "bright_any": true
       },
@@ -6218,8 +6218,8 @@
         "len_s": 2.5,
         "n_samples": 12,
         "sub_any": true,
-        "sub_frac": 0.67,
-        "sub_px_max": 488,
+        "sub_frac": 0.83,
+        "sub_px_max": 492,
         "luma_max": 96.5,
         "bright_any": false
       },
@@ -6232,7 +6232,7 @@
         "n_samples": 8,
         "sub_any": true,
         "sub_frac": 0.75,
-        "sub_px_max": 424,
+        "sub_px_max": 427,
         "luma_max": 99.8,
         "bright_any": false
       },
@@ -6388,7 +6388,7 @@
         "n_samples": 7,
         "sub_any": true,
         "sub_frac": 1.0,
-        "sub_px_max": 471,
+        "sub_px_max": 497,
         "luma_max": 108.6,
         "bright_any": false
       },
@@ -6427,7 +6427,7 @@
         "n_samples": 15,
         "sub_any": true,
         "sub_frac": 0.67,
-        "sub_px_max": 1805,
+        "sub_px_max": 3029,
         "luma_max": 224.0,
         "bright_any": true
       },
@@ -6523,7 +6523,7 @@
         "n_samples": 10,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 15,
+        "sub_px_max": 17,
         "luma_max": 143.1,
         "bright_any": false
       },
@@ -6574,8 +6574,8 @@
         "len_s": 1.75,
         "n_samples": 9,
         "sub_any": true,
-        "sub_frac": 0.33,
-        "sub_px_max": 111,
+        "sub_frac": 0.56,
+        "sub_px_max": 160,
         "luma_max": 142.0,
         "bright_any": false
       },
@@ -6587,8 +6587,8 @@
         "len_s": 2.08,
         "n_samples": 10,
         "sub_any": true,
-        "sub_frac": 0.4,
-        "sub_px_max": 402,
+        "sub_frac": 0.6,
+        "sub_px_max": 550,
         "luma_max": 189.4,
         "bright_any": false
       },
@@ -6601,7 +6601,7 @@
         "n_samples": 9,
         "sub_any": false,
         "sub_frac": 0.0,
-        "sub_px_max": 17,
+        "sub_px_max": 24,
         "luma_max": 113.4,
         "bright_any": false
       },
@@ -6679,7 +6679,7 @@
         "n_samples": 17,
         "sub_any": true,
         "sub_frac": 0.76,
-        "sub_px_max": 4724,
+        "sub_px_max": 6823,
         "luma_max": 224.4,
         "bright_any": true
       },

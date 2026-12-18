@@ -15,11 +15,12 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, "原片")
 SHOT_DIR = os.path.join(ROOT, "索引", "镜头表")
 OUT_JSON = os.path.join(ROOT, "索引", "镜头字幕状态.json")
-TMP_DIR = r"D:\Code\temp\wktj_shotcheck"
+TMP_DIR = r"D:\Code\temp\dh_shotcheck"
+FPS = 24.0
 W_S, H_S = 270, 480
-SUB_Y0, SUB_Y1 = 1245 * H_S // 1920, 1330 * H_S // 1920  # 311..332 in 270x480 (本剧字幕在画面中部 y1250-1320)
+SUB_Y0, SUB_Y1 = 1224 * H_S // 1920, 1348 * H_S // 1920  # 实测白芯 y1254-1318，留边 1224..1348
 WHITE_MIN = 225
-SUB_PX_TH = 40        # 270x480 下白芯像素阈值
+SUB_PX_TH = 25        # 270x480 下白芯像素阈值（约等于原分辨率 400px）
 BRIGHT_TH = 190.0     # 整帧均值亮度阈值（闪白候选）
 
 
@@ -64,7 +65,7 @@ def ep_scan(ep):
         luma = [round(m[3], 1) for m in sel]
         shots_out.append({
             "index": s["index"], "start_frame": s0, "end_frame_excl": s1,
-            "len_frames": L, "len_s": round(L / 24.0, 2),
+            "len_frames": L, "len_s": round(L / FPS, 2),
             "n_samples": len(sel),
             "sub_any": any(subs), "sub_frac": round(sum(subs) / len(subs), 2),
             "sub_px_max": max(px), "luma_max": max(luma),

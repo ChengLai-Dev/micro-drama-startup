@@ -6,18 +6,20 @@
     "w": 1080,
     "h": 1922,
     "fps": "30/1",
-    "nb_frames": 4862,
-    "duration": "162.066667"
+    "nb_frames": 5018,
+    "duration": "167.266667"
   },
   "audio": {
     "codec": "aac",
     "sample_rate": "48000",
     "channels": 2,
-    "bitrate": "181861"
+    "bitrate": "190825"
   },
-  "container_duration": 162.066667,
-  "expected_frames": 4862,
+  "container_duration": 167.266667,
+  "expected_frames": 5018,
   "frames_match": true,
   "duration_diff_s": 0.0,
-  "audible": true
+  "audible": true,
+  "ass_events": 49,
+  "ass_overwidth": 0
 }

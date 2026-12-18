@@ -1,0 +1,1834 @@
+{
+  "target": "工作区\\我靠囤货救全家\\成片\\发布版_V6.mp4",
+  "time": "2026-12-18 19:21:59",
+  "passed": true,
+  "errors": [],
+  "warnings": [],
+  "checks": {
+    "1_规格帧账(单轨成品)": {
+      "passed": true,
+      "details": {
+        "streams": 2,
+        "v": {
+          "codec_name": "h264",
+          "width": 1080,
+          "height": 1920,
+          "r_frame_rate": "24/1",
+          "pix_fmt": "yuv420p",
+          "nb_frames": "3813",
+          "duration": "158.875000"
+        },
+        "a": {
+          "codec_name": "aac",
+          "sample_rate": "48000",
+          "channels": 2,
+          "bit_rate": "196321"
+        },
+        "container_dur": "158.875000"
+      }
+    },
+    "2_ASS单轨文本覆盖与宽度(无空格)": {
+      "passed": true,
+      "details": {
+        "events": 101,
+        "n_events": 62,
+        "o_events": 39,
+        "max_width": 946.0,
+        "over_width": 0,
+        "space_events": 0,
+        "N_coverage_bad": [],
+        "O_coverage_bad": [],
+        "unowned": []
+      }
+    },
+    "3_去原字幕母带残留": {
+      "passed": true,
+      "details": {
+        "clean_frames": 3813,
+        "frames_with_subtitle_mask_in_clean": 0,
+        "examples": []
+      }
+    },
+    "4_BGM铺乐与开停规则": {
+      "passed": true,
+      "details": {
+        "bgm_source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+        "bgm_start_offset_s": 12.0,
+        "gain_db": -14.23,
+        "bgm_active_rms_dbfs_after_gain": -27.98,
+        "target_rms_dbfs": -28.0,
+        "stop_o_ids": [],
+        "stop_qualification": {
+          "stop_o_ids": [],
+          "note": "本版未对任何 O 段判定为“高潮且原片自带 BGM”双条件齐备，按规则全片 BGM 保持开启（O 段为原片全电平，BGM 仍在）"
+        },
+        "o_stem_checks": [
+          {
+            "id": "O001",
+            "out_s": [
+              31.54,
+              44.92
+            ],
+            "bgm_rms_dbfs": -32.29,
+            "bgm_on": true
+          },
+          {
+            "id": "O002",
+            "out_s": [
+              64.0,
+              71.12
+            ],
+            "bgm_rms_dbfs": -26.48,
+            "bgm_on": true
+          },
+          {
+            "id": "O003",
+            "out_s": [
+              81.38,
+              92.04
+            ],
+            "bgm_rms_dbfs": -25.6,
+            "bgm_on": true
+          },
+          {
+            "id": "O004",
+            "out_s": [
+              94.5,
+              99.33
+            ],
+            "bgm_rms_dbfs": -26.6,
+            "bgm_on": true
+          },
+          {
+            "id": "O005",
+            "out_s": [
+              103.58,
+              107.54
+            ],
+            "bgm_rms_dbfs": -26.48,
+            "bgm_on": true
+          },
+          {
+            "id": "O006",
+            "out_s": [
+              114.25,
+              127.67
+            ],
+            "bgm_rms_dbfs": -30.82,
+            "bgm_on": true
+          },
+          {
+            "id": "O007",
+            "out_s": [
+              132.21,
+              134.71
+            ],
+            "bgm_rms_dbfs": -27.15,
+            "bgm_on": true
+          },
+          {
+            "id": "O008",
+            "out_s": [
+              136.92,
+              148.88
+            ],
+            "bgm_rms_dbfs": -26.51,
+            "bgm_on": true
+          },
+          {
+            "id": "O009",
+            "out_s": [
+              157.12,
+              158.88
+            ],
+            "bgm_rms_dbfs": -28.3,
+            "bgm_on": true
+          }
+        ],
+        "stem_samples": 7626000,
+        "expected_samples": 7626000,
+        "clip_count": 0
+      }
+    },
+    "5_N段原片静音窗": {
+      "passed": true,
+      "details": {
+        "worst_gap_50ms_db": -100.0,
+        "bad": []
+      }
+    },
+    "6_发布版响度差≤12dB": {
+      "passed": true,
+      "details": {
+        "N_median_active_dbfs": -21.2,
+        "O_median_dbfs": -12.95,
+        "diff_db": 8.25,
+        "N_min_max": [
+          -23.36,
+          -19.11
+        ],
+        "O_min_max": [
+          -17.14,
+          -10.77
+        ]
+      }
+    },
+    "7_O段台词转写完整(成片含BGM)": {
+      "passed": true,
+      "details": {
+        "fail_count": 0,
+        "failed": [],
+        "rows": [
+          {
+            "id": "O001",
+            "ratio": 0.934,
+            "first_last_ok": true,
+            "hyp": "这一天这件事先瞒下来不能让贝贝知道贝贝从小最怕饿要是让她知道会承受不住的我平时吃的少把我那份银丝来让给贝贝不行药生也该从我这个当大哥的开始",
+            "expected": "一天 这件事先瞒下来 不能让贝贝知道 贝贝从小最怕饿 要是让她知道 会承受不住的 我平时吃的少 把我那份匀出来 让给贝贝 不行 要省也该从 我这个当大哥的开始",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O002",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "楚董事长想要粮很简单让你的宝贝女儿楚曼妮陪老子玩几天",
+            "expected": "楚董事长 想要粮很简单 让你的宝贝女儿 楚曼妮陪老子玩几天",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O003",
+            "ratio": 0.979,
+            "first_last_ok": true,
+            "hyp": "好啊初董事长想当英雄可以现在立刻给老子跪下当着所有人的面跟我说爸爸我错了我就考虑考虑放了你们你",
+            "expected": "好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们 你",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O004",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "好我跪爸 你不能跪",
+            "expected": "好 我跪 爸你不能跪",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O005",
+            "ratio": 0.9,
+            "first_last_ok": true,
+            "hyp": "李耀佐 我看你是垃圾吃多了连脑子都被淹坏了",
+            "expected": "李耀祖 我看你是垃圾吃多了 连脑子都被腌坏了",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O006",
+            "ratio": 0.881,
+            "first_last_ok": true,
+            "hyp": "别以为我不知道你楚家的存量最多只能撑四天爸我那一万吨五肠大米五十个海岛的大白菜还有八十个冷酷的黑猪肉还不够咱家吃一辈子",
+            "expected": "别以为我不知道 你楚家的存量最多只能撑4天 爸我那一万吨五常大米 50个海岛的大白菜 还有80个冷库的黑猪肉 还不够咱家吃一辈子",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O007",
+            "ratio": 1.0,
+            "first_last_ok": true,
+            "hyp": "谁说我家只有一个仓库啊",
+            "expected": "谁说我家只有一个仓库啊",
+            "passed": true,
+            "judgement": "direct"
+          },
+          {
+            "id": "O008",
+            "ratio": 0.0,
+            "first_last_ok": false,
+            "hyp": "哈?",
+            "expected": "好啊",
+            "passed": true,
+            "judgement": "whisper_mishear_source_audio_match",
+            "control_hyp": "蛤",
+            "control_sim": 0.0,
+            "source_audio_corr": 0.95
+          },
+          {
+            "id": "O009",
+            "ratio": 0.667,
+            "first_last_ok": false,
+            "hyp": "這不可能",
+            "expected": "这这不可能",
+            "passed": true,
+            "judgement": "direct"
+          }
+        ]
+      }
+    },
+    "8_水印叠加旁证": {
+      "passed": true,
+      "details": {
+        "watermark_report": "工作区\\我靠囤货救全家\\中间产物\\发布版_水印报告_V6.json",
+        "report": {
+          "input": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_无字幕_成品_V6.mp4",
+          "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\发布版_V6.mp4",
+          "width": 1080,
+          "height": 1920,
+          "fps": "24/1",
+          "fps_value": 24.0,
+          "text": "晚晚推剧",
+          "opacity": 0.2,
+          "scale": 0.4,
+          "path_mode": "edge",
+          "step_px_per_frame": 1,
+          "phase_frames": 0,
+          "encoder": "nvenc",
+          "watermark_png": {
+            "path": "D:\\Code\\opencode-workspace\\短剧创业\\水印\\晚晚推剧_水印透明图.png",
+            "w": 162,
+            "h": 38,
+            "layout": "middle",
+            "font_size": 26,
+            "avatar_d": 38,
+            "stroke": 2
+          },
+          "trajectory": {
+            "mode": "edge",
+            "xmin": 27,
+            "xmax": 891,
+            "ymin": 48,
+            "ymax": 1834,
+            "l1": 864,
+            "l2": 1786,
+            "perimeter_frames": 5300,
+            "loop_s": 220.83,
+            "x_expr": "if(lt(mod((n+0)*1,5300),864),27+mod((n+0)*1,5300),if(lt(mod((n+0)*1,5300),2650),891,if(lt(mod((n+0)*1,5300),3514),891-(mod((n+0)*1,5300)-2650),27)))",
+            "y_expr": "if(lt(mod((n+0)*1,5300),864),48,if(lt(mod((n+0)*1,5300),2650),48+(mod((n+0)*1,5300)-864),if(lt(mod((n+0)*1,5300),3514),1834,1834-(mod((n+0)*1,5300)-3514))))"
+          },
+          "ffmpeg_cmd": [
+            "ffmpeg",
+            "-y",
+            "-hide_banner",
+            "-loglevel",
+            "error",
+            "-hwaccel",
+            "cuda",
+            "-i",
+            "工作区\\我靠囤货救全家\\中间产物\\发布版_无字幕_成品_V6.mp4",
+            "-loop",
+            "1",
+            "-framerate",
+            "24/1",
+            "-i",
+            "D:\\Code\\opencode-workspace\\短剧创业\\水印\\晚晚推剧_水印透明图.png",
+            "-filter_complex",
+            "[0:v]format=yuv444p[b];[1:v]format=rgba[wm];[b][wm]overlay=format=yuv444:x='if(lt(mod((n+0)*1,5300),864),27+mod((n+0)*1,5300),if(lt(mod((n+0)*1,5300),2650),891,if(lt(mod((n+0)*1,5300),3514),891-(mod((n+0)*1,5300)-2650),27)))':y='if(lt(mod((n+0)*1,5300),864),48,if(lt(mod((n+0)*1,5300),2650),48+(mod((n+0)*1,5300)-864),if(lt(mod((n+0)*1,5300),3514),1834,1834-(mod((n+0)*1,5300)-3514))))':shortest=1,format=yuv420p[v]",
+            "-map",
+            "[v]",
+            "-map",
+            "0:a?",
+            "-c:a",
+            "copy",
+            "-c:v",
+            "h264_nvenc",
+            "-preset",
+            "p4",
+            "-cq",
+            "23",
+            "-rc",
+            "vbr",
+            "-b:v",
+            "0",
+            "-pix_fmt",
+            "yuv420p",
+            "-movflags",
+            "+faststart",
+            "工作区\\我靠囤货救全家\\成片\\发布版_V6.mp4"
+          ],
+          "status": "OK",
+          "out_size": [
+            1080,
+            1920
+          ],
+          "out_fps": "24/1"
+        }
+      }
+    },
+    "9_连切/短镜/闪切(EDL+镜头表+clean母带)": {
+      "passed": true,
+      "details": {
+        "checker_returncode": 0,
+        "report_json": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\审核\\发布版复检_连切短镜_V6\\连切短镜检查.json",
+        "report_md": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\审核\\发布版复检_连切短镜_V6\\连切短镜检查.md",
+        "tiles_dir": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\审核\\发布版复检_连切短镜_V6\\tiles",
+        "fail_count": 0,
+        "fail_items": [],
+        "allowed_items": [],
+        "warn_count": 29,
+        "warn_items": [
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 66,
+            "out_end_excl": 122,
+            "time_s": 2.75,
+            "len_frames": 56,
+            "segment_ids": [
+              "N003"
+            ],
+            "ep": 1,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N003）：[18, 19]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 18,
+                "source_start_frame": 707,
+                "source_end_frame_excl": 736,
+                "frames": 29,
+                "source_shot_len": 29,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 19,
+                "source_start_frame": 736,
+                "source_end_frame_excl": 763,
+                "frames": 27,
+                "source_shot_len": 30,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 14,
+              "shot_start": 543,
+              "shot_end_excl": 599,
+              "shot_len": 56,
+              "suggest_start_frame": 543,
+              "suggest_end_frame_excl": 599,
+              "need_frames": 56
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 122,
+            "out_end_excl": 178,
+            "time_s": 5.08,
+            "len_frames": 56,
+            "segment_ids": [
+              "N004"
+            ],
+            "ep": 1,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N004）：[20, 21]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 20,
+                "source_start_frame": 766,
+                "source_end_frame_excl": 807,
+                "frames": 41,
+                "source_shot_len": 41,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 21,
+                "source_start_frame": 807,
+                "source_end_frame_excl": 822,
+                "frames": 15,
+                "source_shot_len": 28,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 26,
+              "shot_start": 985,
+              "shot_end_excl": 1050,
+              "shot_len": 65,
+              "suggest_start_frame": 989,
+              "suggest_end_frame_excl": 1045,
+              "need_frames": 56
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 178,
+            "out_end_excl": 236,
+            "time_s": 7.42,
+            "len_frames": 58,
+            "segment_ids": [
+              "N005"
+            ],
+            "ep": 1,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N005）：[22, 23]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 22,
+                "source_start_frame": 835,
+                "source_end_frame_excl": 866,
+                "frames": 31,
+                "source_shot_len": 31,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 23,
+                "source_start_frame": 866,
+                "source_end_frame_excl": 893,
+                "frames": 27,
+                "source_shot_len": 42,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 26,
+              "shot_start": 985,
+              "shot_end_excl": 1050,
+              "shot_len": 65,
+              "suggest_start_frame": 988,
+              "suggest_end_frame_excl": 1046,
+              "need_frames": 58
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 290,
+            "out_end_excl": 347,
+            "time_s": 12.08,
+            "len_frames": 57,
+            "segment_ids": [
+              "N007"
+            ],
+            "ep": 1,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N007）：[29, 30]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 29,
+                "source_start_frame": 1150,
+                "source_end_frame_excl": 1192,
+                "frames": 42,
+                "source_shot_len": 42,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 30,
+                "source_start_frame": 1192,
+                "source_end_frame_excl": 1207,
+                "frames": 15,
+                "source_shot_len": 55,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 27,
+              "shot_start": 1050,
+              "shot_end_excl": 1124,
+              "shot_len": 74,
+              "suggest_start_frame": 1058,
+              "suggest_end_frame_excl": 1115,
+              "need_frames": 57
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 454,
+            "out_end_excl": 499,
+            "time_s": 18.92,
+            "len_frames": 45,
+            "segment_ids": [
+              "N010"
+            ],
+            "ep": 2,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N010）：[39, 40]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 39,
+                "source_start_frame": 1405,
+                "source_end_frame_excl": 1428,
+                "frames": 23,
+                "source_shot_len": 23,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 40,
+                "source_start_frame": 1428,
+                "source_end_frame_excl": 1450,
+                "frames": 22,
+                "source_shot_len": 26,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 2,
+              "source_shot_index": 42,
+              "shot_start": 1478,
+              "shot_end_excl": 1538,
+              "shot_len": 60,
+              "suggest_start_frame": 1485,
+              "suggest_end_frame_excl": 1530,
+              "need_frames": 45
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 1156,
+            "out_end_excl": 1217,
+            "time_s": 48.17,
+            "len_frames": 61,
+            "segment_ids": [
+              "N018"
+            ],
+            "ep": 9,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N018）：[0, 1]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 0,
+                "source_start_frame": 0,
+                "source_end_frame_excl": 53,
+                "frames": 53,
+                "source_shot_len": 53,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 1,
+                "source_start_frame": 53,
+                "source_end_frame_excl": 61,
+                "frames": 8,
+                "source_shot_len": 49,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 9,
+              "source_shot_index": 12,
+              "shot_start": 543,
+              "shot_end_excl": 610,
+              "shot_len": 67,
+              "suggest_start_frame": 546,
+              "suggest_end_frame_excl": 607,
+              "need_frames": 61
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 1217,
+            "out_end_excl": 1261,
+            "time_s": 50.71,
+            "len_frames": 44,
+            "segment_ids": [
+              "N019"
+            ],
+            "ep": 9,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N019）：[1, 2]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 1,
+                "source_start_frame": 61,
+                "source_end_frame_excl": 102,
+                "frames": 41,
+                "source_shot_len": 49,
+                "fragment_type": "tail_fragment"
+              },
+              {
+                "source_shot_index": 2,
+                "source_start_frame": 102,
+                "source_end_frame_excl": 105,
+                "frames": 3,
+                "source_shot_len": 53,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 9,
+              "source_shot_index": 1,
+              "shot_start": 53,
+              "shot_end_excl": 102,
+              "shot_len": 49,
+              "suggest_start_frame": 55,
+              "suggest_end_frame_excl": 99,
+              "need_frames": 44
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 1454,
+            "out_end_excl": 1495,
+            "time_s": 60.58,
+            "len_frames": 41,
+            "segment_ids": [
+              "N024"
+            ],
+            "ep": 10,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N024）：[7, 8]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 7,
+                "source_start_frame": 345,
+                "source_end_frame_excl": 358,
+                "frames": 13,
+                "source_shot_len": 19,
+                "fragment_type": "tail_fragment"
+              },
+              {
+                "source_shot_index": 8,
+                "source_start_frame": 358,
+                "source_end_frame_excl": 386,
+                "frames": 28,
+                "source_shot_len": 29,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 10,
+              "source_shot_index": 6,
+              "shot_start": 287,
+              "shot_end_excl": 339,
+              "shot_len": 52,
+              "suggest_start_frame": 292,
+              "suggest_end_frame_excl": 333,
+              "need_frames": 41
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 2441,
+            "out_end_excl": 2486,
+            "time_s": 101.71,
+            "len_frames": 45,
+            "segment_ids": [
+              "N033"
+            ],
+            "ep": 13,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N033）：[24, 25]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 24,
+                "source_start_frame": 1070,
+                "source_end_frame_excl": 1103,
+                "frames": 33,
+                "source_shot_len": 33,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 25,
+                "source_start_frame": 1103,
+                "source_end_frame_excl": 1115,
+                "frames": 12,
+                "source_shot_len": 34,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 13,
+              "source_shot_index": 26,
+              "shot_start": 1137,
+              "shot_end_excl": 1188,
+              "shot_len": 51,
+              "suggest_start_frame": 1140,
+              "suggest_end_frame_excl": 1185,
+              "need_frames": 45
+            }
+          },
+          {
+            "code": "N_CROSS_SHOT_REVIEW",
+            "category": "n_cross_shot_review",
+            "out_start_frame": 3643,
+            "out_end_excl": 3681,
+            "time_s": 151.79,
+            "len_frames": 38,
+            "segment_ids": [
+              "N044"
+            ],
+            "ep": 1,
+            "source_shot_index": null,
+            "source_shot_len": null,
+            "fragment_type": null,
+            "message": "N 段跨 2 个源镜（N044）：[10, 11]；跨镜清单按实际帧号生成（不依赖 reason 文本），各片段均 ≥min_gap 时列 WARN/需理由（优先单镜）",
+            "shots": [
+              {
+                "source_shot_index": 10,
+                "source_start_frame": 417,
+                "source_end_frame_excl": 432,
+                "frames": 15,
+                "source_shot_len": 15,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 11,
+                "source_start_frame": 432,
+                "source_end_frame_excl": 455,
+                "frames": 23,
+                "source_shot_len": 55,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 11,
+              "shot_start": 432,
+              "shot_end_excl": 487,
+              "shot_len": 55,
+              "suggest_start_frame": 440,
+              "suggest_end_frame_excl": 478,
+              "need_frames": 38
+            }
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 48,
+            "out_end_excl": 66,
+            "time_s": 2.0,
+            "len_frames": 18,
+            "segment_ids": [
+              "N002"
+            ],
+            "ep": 1,
+            "source_shot_index": 6,
+            "source_shot_len": 28,
+            "fragment_type": "middle_fragment",
+            "message": "成片镜头 18 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；middle_fragment 源镜 shot6 长 28，段 N002）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 163,
+            "out_end_excl": 178,
+            "time_s": 6.79,
+            "len_frames": 15,
+            "segment_ids": [
+              "N004"
+            ],
+            "ep": 1,
+            "source_shot_index": 21,
+            "source_shot_len": 28,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 15 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot21 长 28，段 N004）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 332,
+            "out_end_excl": 347,
+            "time_s": 13.83,
+            "len_frames": 15,
+            "segment_ids": [
+              "N007"
+            ],
+            "ep": 1,
+            "source_shot_index": 30,
+            "source_shot_len": 55,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 15 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot30 长 55，段 N007）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 454,
+            "out_end_excl": 477,
+            "time_s": 18.92,
+            "len_frames": 23,
+            "segment_ids": [
+              "N010"
+            ],
+            "ep": 2,
+            "source_shot_index": 39,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "message": "成片镜头 23 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 N010）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 477,
+            "out_end_excl": 499,
+            "time_s": 19.88,
+            "len_frames": 22,
+            "segment_ids": [
+              "N010"
+            ],
+            "ep": 2,
+            "source_shot_index": 40,
+            "source_shot_len": 26,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 22 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot40 长 26，段 N010）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 1008,
+            "out_end_excl": 1031,
+            "time_s": 42.0,
+            "len_frames": 23,
+            "segment_ids": [
+              "O001"
+            ],
+            "ep": 5,
+            "source_shot_index": 10,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "message": "成片镜头 23 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O001）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 1061,
+            "out_end_excl": 1078,
+            "time_s": 44.21,
+            "len_frames": 17,
+            "segment_ids": [
+              "O001"
+            ],
+            "ep": 5,
+            "source_shot_index": 12,
+            "source_shot_len": 41,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 17 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot12 长 41，段 O001）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 1454,
+            "out_end_excl": 1467,
+            "time_s": 60.58,
+            "len_frames": 13,
+            "segment_ids": [
+              "N024"
+            ],
+            "ep": 10,
+            "source_shot_index": 7,
+            "source_shot_len": 19,
+            "fragment_type": "tail_fragment",
+            "message": "成片镜头 13 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；tail_fragment 源镜 shot7 长 19，段 N024）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 1536,
+            "out_end_excl": 1556,
+            "time_s": 64.0,
+            "len_frames": 20,
+            "segment_ids": [
+              "O002"
+            ],
+            "ep": 10,
+            "source_shot_index": 13,
+            "source_shot_len": 33,
+            "fragment_type": "tail_fragment",
+            "message": "成片镜头 20 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；tail_fragment 源镜 shot13 长 33，段 O002）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2158,
+            "out_end_excl": 2173,
+            "time_s": 89.92,
+            "len_frames": 15,
+            "segment_ids": [
+              "O003"
+            ],
+            "ep": 12,
+            "source_shot_index": 12,
+            "source_shot_len": 15,
+            "fragment_type": "full",
+            "message": "成片镜头 15 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O003）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2330,
+            "out_end_excl": 2353,
+            "time_s": 97.08,
+            "len_frames": 23,
+            "segment_ids": [
+              "O004"
+            ],
+            "ep": 12,
+            "source_shot_index": 15,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "message": "成片镜头 23 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O004）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2474,
+            "out_end_excl": 2486,
+            "time_s": 103.08,
+            "len_frames": 12,
+            "segment_ids": [
+              "N033"
+            ],
+            "ep": 13,
+            "source_shot_index": 25,
+            "source_shot_len": 34,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 12 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot25 长 34，段 N033）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2486,
+            "out_end_excl": 2508,
+            "time_s": 103.58,
+            "len_frames": 22,
+            "segment_ids": [
+              "O005"
+            ],
+            "ep": 13,
+            "source_shot_index": 29,
+            "source_shot_len": 22,
+            "fragment_type": "full",
+            "message": "成片镜头 22 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O005）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2742,
+            "out_end_excl": 2764,
+            "time_s": 114.25,
+            "len_frames": 22,
+            "segment_ids": [
+              "O006"
+            ],
+            "ep": 14,
+            "source_shot_index": 20,
+            "source_shot_len": 69,
+            "fragment_type": "tail_fragment",
+            "message": "成片镜头 22 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；tail_fragment 源镜 shot20 长 69，段 O006）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 2832,
+            "out_end_excl": 2849,
+            "time_s": 118.0,
+            "len_frames": 17,
+            "segment_ids": [
+              "O006"
+            ],
+            "ep": 14,
+            "source_shot_index": 22,
+            "source_shot_len": 17,
+            "fragment_type": "full",
+            "message": "成片镜头 17 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O006）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 3217,
+            "out_end_excl": 3233,
+            "time_s": 134.04,
+            "len_frames": 16,
+            "segment_ids": [
+              "O007"
+            ],
+            "ep": 15,
+            "source_shot_index": 7,
+            "source_shot_len": 73,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 16 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot7 长 73，段 O007）",
+            "native_short": false
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 3321,
+            "out_end_excl": 3343,
+            "time_s": 138.38,
+            "len_frames": 22,
+            "segment_ids": [
+              "O008"
+            ],
+            "ep": 15,
+            "source_shot_index": 11,
+            "source_shot_len": 22,
+            "fragment_type": "full",
+            "message": "成片镜头 22 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 O008）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 3643,
+            "out_end_excl": 3658,
+            "time_s": 151.79,
+            "len_frames": 15,
+            "segment_ids": [
+              "N044"
+            ],
+            "ep": 1,
+            "source_shot_index": 10,
+            "source_shot_len": 15,
+            "fragment_type": "full",
+            "message": "成片镜头 15 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；源镜原生完整短镜，段 N044）",
+            "native_short": true
+          },
+          {
+            "code": "SHORT_RUN_WARN",
+            "category": "short_run",
+            "out_start_frame": 3658,
+            "out_end_excl": 3681,
+            "time_s": 152.42,
+            "len_frames": 23,
+            "segment_ids": [
+              "N044"
+            ],
+            "ep": 1,
+            "source_shot_index": 11,
+            "source_shot_len": 55,
+            "fragment_type": "head_fragment",
+            "message": "成片镜头 23 帧 < min_run_warn 24（规则 33 默认镜头 ≥1s 需理由；head_fragment 源镜 shot11 长 55，段 N044）",
+            "native_short": false
+          }
+        ],
+        "short_runs_lt_warn": [
+          {
+            "run_index": 1,
+            "out_start_frame": 48,
+            "out_end_excl": 66,
+            "len_frames": 18,
+            "time_s": 2.0,
+            "segment_ids": [
+              "N002"
+            ],
+            "ep": 1,
+            "source_shot_index": 6,
+            "source_shot_len": 28,
+            "fragment_type": "middle_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 5,
+            "out_start_frame": 163,
+            "out_end_excl": 178,
+            "len_frames": 15,
+            "time_s": 6.79,
+            "segment_ids": [
+              "N004"
+            ],
+            "ep": 1,
+            "source_shot_index": 21,
+            "source_shot_len": 28,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 10,
+            "out_start_frame": 332,
+            "out_end_excl": 347,
+            "len_frames": 15,
+            "time_s": 13.83,
+            "segment_ids": [
+              "N007"
+            ],
+            "ep": 1,
+            "source_shot_index": 30,
+            "source_shot_len": 55,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 13,
+            "out_start_frame": 454,
+            "out_end_excl": 477,
+            "len_frames": 23,
+            "time_s": 18.92,
+            "segment_ids": [
+              "N010"
+            ],
+            "ep": 2,
+            "source_shot_index": 39,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 14,
+            "out_start_frame": 477,
+            "out_end_excl": 499,
+            "len_frames": 22,
+            "time_s": 19.88,
+            "segment_ids": [
+              "N010"
+            ],
+            "ep": 2,
+            "source_shot_index": 40,
+            "source_shot_len": 26,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 25,
+            "out_start_frame": 1008,
+            "out_end_excl": 1031,
+            "len_frames": 23,
+            "time_s": 42.0,
+            "segment_ids": [
+              "O001"
+            ],
+            "ep": 5,
+            "source_shot_index": 10,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 27,
+            "out_start_frame": 1061,
+            "out_end_excl": 1078,
+            "len_frames": 17,
+            "time_s": 44.21,
+            "segment_ids": [
+              "O001"
+            ],
+            "ep": 5,
+            "source_shot_index": 12,
+            "source_shot_len": 41,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 36,
+            "out_start_frame": 1454,
+            "out_end_excl": 1467,
+            "len_frames": 13,
+            "time_s": 60.58,
+            "segment_ids": [
+              "N024"
+            ],
+            "ep": 10,
+            "source_shot_index": 7,
+            "source_shot_len": 19,
+            "fragment_type": "tail_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 39,
+            "out_start_frame": 1536,
+            "out_end_excl": 1556,
+            "len_frames": 20,
+            "time_s": 64.0,
+            "segment_ids": [
+              "O002"
+            ],
+            "ep": 10,
+            "source_shot_index": 13,
+            "source_shot_len": 33,
+            "fragment_type": "tail_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 49,
+            "out_start_frame": 2158,
+            "out_end_excl": 2173,
+            "len_frames": 15,
+            "time_s": 89.92,
+            "segment_ids": [
+              "O003"
+            ],
+            "ep": 12,
+            "source_shot_index": 12,
+            "source_shot_len": 15,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 53,
+            "out_start_frame": 2330,
+            "out_end_excl": 2353,
+            "len_frames": 23,
+            "time_s": 97.08,
+            "segment_ids": [
+              "O004"
+            ],
+            "ep": 12,
+            "source_shot_index": 15,
+            "source_shot_len": 23,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 57,
+            "out_start_frame": 2474,
+            "out_end_excl": 2486,
+            "len_frames": 12,
+            "time_s": 103.08,
+            "segment_ids": [
+              "N033"
+            ],
+            "ep": 13,
+            "source_shot_index": 25,
+            "source_shot_len": 34,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 58,
+            "out_start_frame": 2486,
+            "out_end_excl": 2508,
+            "len_frames": 22,
+            "time_s": 103.58,
+            "segment_ids": [
+              "O005"
+            ],
+            "ep": 13,
+            "source_shot_index": 29,
+            "source_shot_len": 22,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 65,
+            "out_start_frame": 2742,
+            "out_end_excl": 2764,
+            "len_frames": 22,
+            "time_s": 114.25,
+            "segment_ids": [
+              "O006"
+            ],
+            "ep": 14,
+            "source_shot_index": 20,
+            "source_shot_len": 69,
+            "fragment_type": "tail_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 67,
+            "out_start_frame": 2832,
+            "out_end_excl": 2849,
+            "len_frames": 17,
+            "time_s": 118.0,
+            "segment_ids": [
+              "O006"
+            ],
+            "ep": 14,
+            "source_shot_index": 22,
+            "source_shot_len": 17,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 77,
+            "out_start_frame": 3217,
+            "out_end_excl": 3233,
+            "len_frames": 16,
+            "time_s": 134.04,
+            "segment_ids": [
+              "O007"
+            ],
+            "ep": 15,
+            "source_shot_index": 7,
+            "source_shot_len": 73,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          },
+          {
+            "run_index": 80,
+            "out_start_frame": 3321,
+            "out_end_excl": 3343,
+            "len_frames": 22,
+            "time_s": 138.38,
+            "segment_ids": [
+              "O008"
+            ],
+            "ep": 15,
+            "source_shot_index": 11,
+            "source_shot_len": 22,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 87,
+            "out_start_frame": 3643,
+            "out_end_excl": 3658,
+            "len_frames": 15,
+            "time_s": 151.79,
+            "segment_ids": [
+              "N044"
+            ],
+            "ep": 1,
+            "source_shot_index": 10,
+            "source_shot_len": 15,
+            "fragment_type": "full",
+            "status": "WARN"
+          },
+          {
+            "run_index": 88,
+            "out_start_frame": 3658,
+            "out_end_excl": 3681,
+            "len_frames": 23,
+            "time_s": 152.42,
+            "segment_ids": [
+              "N044"
+            ],
+            "ep": 1,
+            "source_shot_index": 11,
+            "source_shot_len": 55,
+            "fragment_type": "head_fragment",
+            "status": "WARN"
+          }
+        ],
+        "n_cross_shot_segments": [
+          {
+            "segment_id": "N003",
+            "ep": 1,
+            "out_start_frame": 66,
+            "out_end_excl": 122,
+            "frames": 56,
+            "time_s": 2.75,
+            "source_start_frame": 707,
+            "source_end_frame_excl": 763,
+            "shots": [
+              {
+                "source_shot_index": 18,
+                "source_start_frame": 707,
+                "source_end_frame_excl": 736,
+                "frames": 29,
+                "source_shot_len": 29,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 19,
+                "source_start_frame": 736,
+                "source_end_frame_excl": 763,
+                "frames": 27,
+                "source_shot_len": 30,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 14,
+              "shot_start": 543,
+              "shot_end_excl": 599,
+              "shot_len": 56,
+              "suggest_start_frame": 543,
+              "suggest_end_frame_excl": 599,
+              "need_frames": 56
+            }
+          },
+          {
+            "segment_id": "N004",
+            "ep": 1,
+            "out_start_frame": 122,
+            "out_end_excl": 178,
+            "frames": 56,
+            "time_s": 5.08,
+            "source_start_frame": 766,
+            "source_end_frame_excl": 822,
+            "shots": [
+              {
+                "source_shot_index": 20,
+                "source_start_frame": 766,
+                "source_end_frame_excl": 807,
+                "frames": 41,
+                "source_shot_len": 41,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 21,
+                "source_start_frame": 807,
+                "source_end_frame_excl": 822,
+                "frames": 15,
+                "source_shot_len": 28,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 26,
+              "shot_start": 985,
+              "shot_end_excl": 1050,
+              "shot_len": 65,
+              "suggest_start_frame": 989,
+              "suggest_end_frame_excl": 1045,
+              "need_frames": 56
+            }
+          },
+          {
+            "segment_id": "N005",
+            "ep": 1,
+            "out_start_frame": 178,
+            "out_end_excl": 236,
+            "frames": 58,
+            "time_s": 7.42,
+            "source_start_frame": 835,
+            "source_end_frame_excl": 893,
+            "shots": [
+              {
+                "source_shot_index": 22,
+                "source_start_frame": 835,
+                "source_end_frame_excl": 866,
+                "frames": 31,
+                "source_shot_len": 31,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 23,
+                "source_start_frame": 866,
+                "source_end_frame_excl": 893,
+                "frames": 27,
+                "source_shot_len": 42,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 26,
+              "shot_start": 985,
+              "shot_end_excl": 1050,
+              "shot_len": 65,
+              "suggest_start_frame": 988,
+              "suggest_end_frame_excl": 1046,
+              "need_frames": 58
+            }
+          },
+          {
+            "segment_id": "N007",
+            "ep": 1,
+            "out_start_frame": 290,
+            "out_end_excl": 347,
+            "frames": 57,
+            "time_s": 12.08,
+            "source_start_frame": 1150,
+            "source_end_frame_excl": 1207,
+            "shots": [
+              {
+                "source_shot_index": 29,
+                "source_start_frame": 1150,
+                "source_end_frame_excl": 1192,
+                "frames": 42,
+                "source_shot_len": 42,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 30,
+                "source_start_frame": 1192,
+                "source_end_frame_excl": 1207,
+                "frames": 15,
+                "source_shot_len": 55,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 27,
+              "shot_start": 1050,
+              "shot_end_excl": 1124,
+              "shot_len": 74,
+              "suggest_start_frame": 1058,
+              "suggest_end_frame_excl": 1115,
+              "need_frames": 57
+            }
+          },
+          {
+            "segment_id": "N010",
+            "ep": 2,
+            "out_start_frame": 454,
+            "out_end_excl": 499,
+            "frames": 45,
+            "time_s": 18.92,
+            "source_start_frame": 1405,
+            "source_end_frame_excl": 1450,
+            "shots": [
+              {
+                "source_shot_index": 39,
+                "source_start_frame": 1405,
+                "source_end_frame_excl": 1428,
+                "frames": 23,
+                "source_shot_len": 23,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 40,
+                "source_start_frame": 1428,
+                "source_end_frame_excl": 1450,
+                "frames": 22,
+                "source_shot_len": 26,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 2,
+              "source_shot_index": 42,
+              "shot_start": 1478,
+              "shot_end_excl": 1538,
+              "shot_len": 60,
+              "suggest_start_frame": 1485,
+              "suggest_end_frame_excl": 1530,
+              "need_frames": 45
+            }
+          },
+          {
+            "segment_id": "N018",
+            "ep": 9,
+            "out_start_frame": 1156,
+            "out_end_excl": 1217,
+            "frames": 61,
+            "time_s": 48.17,
+            "source_start_frame": 0,
+            "source_end_frame_excl": 61,
+            "shots": [
+              {
+                "source_shot_index": 0,
+                "source_start_frame": 0,
+                "source_end_frame_excl": 53,
+                "frames": 53,
+                "source_shot_len": 53,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 1,
+                "source_start_frame": 53,
+                "source_end_frame_excl": 61,
+                "frames": 8,
+                "source_shot_len": 49,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 9,
+              "source_shot_index": 12,
+              "shot_start": 543,
+              "shot_end_excl": 610,
+              "shot_len": 67,
+              "suggest_start_frame": 546,
+              "suggest_end_frame_excl": 607,
+              "need_frames": 61
+            }
+          },
+          {
+            "segment_id": "N019",
+            "ep": 9,
+            "out_start_frame": 1217,
+            "out_end_excl": 1261,
+            "frames": 44,
+            "time_s": 50.71,
+            "source_start_frame": 61,
+            "source_end_frame_excl": 105,
+            "shots": [
+              {
+                "source_shot_index": 1,
+                "source_start_frame": 61,
+                "source_end_frame_excl": 102,
+                "frames": 41,
+                "source_shot_len": 49,
+                "fragment_type": "tail_fragment"
+              },
+              {
+                "source_shot_index": 2,
+                "source_start_frame": 102,
+                "source_end_frame_excl": 105,
+                "frames": 3,
+                "source_shot_len": 53,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 9,
+              "source_shot_index": 1,
+              "shot_start": 53,
+              "shot_end_excl": 102,
+              "shot_len": 49,
+              "suggest_start_frame": 55,
+              "suggest_end_frame_excl": 99,
+              "need_frames": 44
+            }
+          },
+          {
+            "segment_id": "N024",
+            "ep": 10,
+            "out_start_frame": 1454,
+            "out_end_excl": 1495,
+            "frames": 41,
+            "time_s": 60.58,
+            "source_start_frame": 345,
+            "source_end_frame_excl": 386,
+            "shots": [
+              {
+                "source_shot_index": 7,
+                "source_start_frame": 345,
+                "source_end_frame_excl": 358,
+                "frames": 13,
+                "source_shot_len": 19,
+                "fragment_type": "tail_fragment"
+              },
+              {
+                "source_shot_index": 8,
+                "source_start_frame": 358,
+                "source_end_frame_excl": 386,
+                "frames": 28,
+                "source_shot_len": 29,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 10,
+              "source_shot_index": 6,
+              "shot_start": 287,
+              "shot_end_excl": 339,
+              "shot_len": 52,
+              "suggest_start_frame": 292,
+              "suggest_end_frame_excl": 333,
+              "need_frames": 41
+            }
+          },
+          {
+            "segment_id": "N033",
+            "ep": 13,
+            "out_start_frame": 2441,
+            "out_end_excl": 2486,
+            "frames": 45,
+            "time_s": 101.71,
+            "source_start_frame": 1070,
+            "source_end_frame_excl": 1115,
+            "shots": [
+              {
+                "source_shot_index": 24,
+                "source_start_frame": 1070,
+                "source_end_frame_excl": 1103,
+                "frames": 33,
+                "source_shot_len": 33,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 25,
+                "source_start_frame": 1103,
+                "source_end_frame_excl": 1115,
+                "frames": 12,
+                "source_shot_len": 34,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 13,
+              "source_shot_index": 26,
+              "shot_start": 1137,
+              "shot_end_excl": 1188,
+              "shot_len": 51,
+              "suggest_start_frame": 1140,
+              "suggest_end_frame_excl": 1185,
+              "need_frames": 45
+            }
+          },
+          {
+            "segment_id": "N044",
+            "ep": 1,
+            "out_start_frame": 3643,
+            "out_end_excl": 3681,
+            "frames": 38,
+            "time_s": 151.79,
+            "source_start_frame": 417,
+            "source_end_frame_excl": 455,
+            "shots": [
+              {
+                "source_shot_index": 10,
+                "source_start_frame": 417,
+                "source_end_frame_excl": 432,
+                "frames": 15,
+                "source_shot_len": 15,
+                "fragment_type": "full"
+              },
+              {
+                "source_shot_index": 11,
+                "source_start_frame": 432,
+                "source_end_frame_excl": 455,
+                "frames": 23,
+                "source_shot_len": 55,
+                "fragment_type": "head_fragment"
+              }
+            ],
+            "shot_count": 2,
+            "short_fragment_runs": [],
+            "single_shot_candidate": {
+              "ep": 1,
+              "source_shot_index": 11,
+              "shot_start": 432,
+              "shot_end_excl": 487,
+              "shot_len": 55,
+              "suggest_start_frame": 440,
+              "suggest_end_frame_excl": 478,
+              "need_frames": 38
+            }
+          }
+        ],
+        "video_summary": {
+          "checked": true,
+          "decoded_frames": 3813,
+          "predicted_cut_count": 91,
+          "detected_candidate_count": 103,
+          "matched_count": 91
+        },
+        "note": "调用 tools\\工具_连切与短镜检查.py（EDL+镜头表+clean母带）：短残片<8帧/连切<12帧/N跨镜/O首尾残片/视频未声明强闪切；FAIL 附问题清单与 270px tile 路径"
+      }
+    }
+  }
+}

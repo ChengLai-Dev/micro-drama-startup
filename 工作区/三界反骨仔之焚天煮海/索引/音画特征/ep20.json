@@ -1408,14 +1408,62 @@
     -74.3,
     -85.9
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 29.46,
+      "end": 29.98,
+      "text": "中文短剧中文字幕组",
+      "dur": 0.52,
+      "rms_db": -22.4,
+      "peak_db": -12.0,
+      "cps": 17.3,
+      "pause_before": 29.46
+    },
+    {
+      "id": 1,
+      "start": 59.74,
+      "end": 59.98,
+      "text": "中文字幕组",
+      "dur": 0.24,
+      "rms_db": -13.9,
+      "peak_db": -2.1,
+      "cps": 20.8,
+      "pause_before": 29.76
+    },
+    {
+      "id": 2,
+      "start": 60.0,
+      "end": 61.26,
+      "text": "逃跑",
+      "dur": 1.26,
+      "rms_db": -13.8,
+      "peak_db": -0.5,
+      "cps": 1.6,
+      "pause_before": 0.02
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 70.15,
-      "gap_len": 70.15,
+      "gap_end": 29.46,
+      "gap_len": 29.46,
+      "loudest_at": 27.75,
+      "loudest_rms_db": -10.4
+    },
+    {
+      "gap_start": 29.98,
+      "gap_end": 59.74,
+      "gap_len": 29.76,
       "loudest_at": 45.05,
       "loudest_rms_db": -8.9
+    },
+    {
+      "gap_start": 61.26,
+      "gap_end": 70.15,
+      "gap_len": 8.89,
+      "loudest_at": 61.8,
+      "loudest_rms_db": -9.5
     }
   ]
 }

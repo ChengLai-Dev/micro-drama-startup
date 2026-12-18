@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-# 原片烧录字幕白芯字高/字幕带位置实测（原片事实，重新实测确认；供 ASS 字号反推）
-# 用法: python script\分析_原字幕白芯测量.py [--ep 1] [--step 1.0]
+# 原片烧录字幕白芯字高/字幕带位置实测（横屏 1920x1080 版；供 ASS 字号反推）
+# 用法: python script\分析_原字幕白芯测量.py [--ep 1] [--step 2]
 # 输出: 分析\原字幕白芯测量.json + 分析\原字幕白芯测量.md
 import json
 import os
@@ -17,11 +17,11 @@ OUT_MD = os.path.join(ROOT, "分析", "原字幕白芯测量.md")
 FRAME_TMP = r"D:\Code\temp\sanjie_submeasure"
 W, H = 1920, 1080
 WHITE_MIN = 225
-SUB_TOP = 760  # 只统计下半画面（字幕带） y>=760
+BAND_Y0 = 800  # 只统计下半画面字幕带
 
 
 def grab_frame(src, t, out_jpg):
-    subprocess.run(["ffmpeg", "-v", "error", "-ss", "%.3f" % t, "-i", src, "-frames:v", "1",
+    subprocess.run(["ffmpeg", "-v", "error", "-threads", "2", "-ss", "%.3f" % t, "-i", src, "-frames:v", "1",
                     "-q:v", "1", "-y", out_jpg], check=True)
 
 
@@ -33,7 +33,7 @@ def measure_frame(jpg):
         a = np.asarray(im)
     mn = a.min(axis=2)
     white = mn > WHITE_MIN
-    sub = white[SUB_TOP:, :]
+    sub = white[BAND_Y0:, :]
     rows = sub.sum(axis=1)
     cols = sub.sum(axis=0)
     ys = np.where(rows >= 25)[0]
@@ -56,12 +56,13 @@ def measure_frame(jpg):
     out = []
     for (y0, y1) in bands:
         h = int(y1 - y0 + 1)
-        xs = np.where(cols[y0:y1 + 1] > 0)[0]
+        rowsub = white[BAND_Y0 + y0:BAND_Y0 + y1 + 1, :]
+        xs = np.where(rowsub.any(axis=0))[0]
         out.append({
-            "y0": int(y0 + SUB_TOP), "y1": int(y1 + SUB_TOP), "height_px": h,
+            "y0": int(y0 + BAND_Y0), "y1": int(y1 + BAND_Y0), "height_px": h,
             "x0": int(xs.min()) if len(xs) else None, "x1": int(xs.max()) if len(xs) else None,
             "width_px": int(xs.max() - xs.min() + 1) if len(xs) else 0,
-            "white_pixels": int(sub[y0:y1 + 1].sum()),
+            "white_pixels": int(rowsub.sum()),
         })
     return out
 
@@ -69,7 +70,7 @@ def measure_frame(jpg):
 def main():
     args = sys.argv[1:]
     ep = int(args[args.index("--ep") + 1]) if "--ep" in args else 1
-    step = float(args[args.index("--step") + 1]) if "--step" in args else 1.0
+    step = float(args[args.index("--step") + 1]) if "--step" in args else 2.0
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
     os.makedirs(FRAME_TMP, exist_ok=True)
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
@@ -106,15 +107,12 @@ def main():
         "band_center_y_median": int(round(((y0s[len(y0s) // 2] + y1s[len(y1s) // 2]) / 2))) if y0s else None,
         "samples": samples,
     }
-    os.makedirs(os.path.dirname(OUT_JSON), exist_ok=True)
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
-    lines = ["# 原片烧录字幕白芯测量（《三界反骨仔之焚天煮海》ep%02d）" % ep, "",
+    lines = ["# 原片烧录字幕白芯测量（ep%02d，横屏 1920x1080）" % ep, "",
              "- 白芯阈值 min(r,g,b) > %d；采样间隔 %.1fs，有效样本 %d" % (WHITE_MIN, step, len(samples)),
-             "- 白芯字高中位数：%s px（范围 %s–%s，P10–P90 %s）" % (
-                 med, res["height_px_min"], res["height_px_max"], res["height_px_p10_p90"]),
-             "- 字幕带 y 范围（中位数）：%s – %s，中心 y=%s" % (
-                 res["band_y0_median"], res["band_y1_median"], res["band_center_y_median"]),
+             "- 白芯字高中位数：%s px（范围 %s–%s）" % (med, res["height_px_min"], res["height_px_max"]),
+             "- 字幕带 y 范围（中位数）：%s – %s，中心 y=%s" % (res["band_y0_median"], res["band_y1_median"], res["band_center_y_median"]),
              "", "| t(s) | y0 | y1 | 高px | x0 | x1 | 宽px | 白芯像素 |", "|---|---|---|---|---|---|---|---|"]
     for s in samples:
         lines.append("| %.2f | %d | %d | %d | %s | %s | %d | %d |" % (

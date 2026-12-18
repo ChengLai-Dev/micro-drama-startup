@@ -1,0 +1,4 @@
+target: white_h ~49 (47-50), white bottom y~1328-1329 (above original sub top 1337)
+{'fs': 68, 'mv': 580, 'outline': 4, 'white_y0': 1286, 'white_y1': 1334, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}
+{'fs': 68, 'mv': 585, 'outline': 4, 'white_y0': 1281, 'white_y1': 1329, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}
+{'fs': 68, 'mv': 592, 'outline': 4, 'white_y0': 1274, 'white_y1': 1322, 'white_h': 49, 'white_x0': 206, 'white_x1': 871, 'white_w': 666}

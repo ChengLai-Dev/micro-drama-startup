@@ -1,0 +1,181 @@
+{
+  "drama": "我靠囤货救全家",
+  "version": "发布版_V6规格锁定（本地测试版；连切/短残片5处全修）",
+  "date": "2026-12-18",
+  "output": "成片/发布版_V6.mp4",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "nb_frames": 3813,
+    "duration_s": 158.875,
+    "encoder": "x264 crf17 preset fast (ASS+BGM 封装) -> NVENC p4 cq23 (水印叠加)",
+    "size_bytes": 97931941,
+    "bit_rate": 4931270
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 196321,
+    "source": "N段TTS(IndexTTS-2.5 df=0.87, trim，未改) + O段原片全电平（O007/O008按V6新源重建成片音轨） + BGM Time Back（参数未改）"
+  },
+  "edl": "中间产物/EDL_决策.json（V6：46 N + 9 O = 55 段；N 2143 帧 + O 1670 帧 = 3813 帧；总时长 158.875s；旧EDL备份 中间产物/EDL_决策_V5_backup.json）",
+  "subtitle": {
+    "track": "单轨 ASS（无原片字幕）",
+    "ass": "中间产物/sub_release.ass（V6 重生成；样式/文本/位置未改，O007/O008 事件时间按新源自动偏移）",
+    "events": {
+      "n_events": 62,
+      "o_events": 39,
+      "total": 101
+    },
+    "font": "Microsoft YaHei",
+    "FZ": 100,
+    "bold": true,
+    "outline": 4,
+    "MarginV": 589,
+    "white_core_y": [
+      1250,
+      1319
+    ],
+    "max_width_px": 946,
+    "safe_width_px": 952,
+    "no_space": true,
+    "writing_rule": "`/`=句内停顿（字幕不显示）；空格=排版（送读删除不停顿）"
+  },
+  "original_subtitle_removal": {
+    "method": "STTN-det 宽掩码 15×15×2（tools/去字幕_STTN_通用.py）",
+    "config": "分析/去字幕配置.json",
+    "fps": 24,
+    "band_y": [
+      1233,
+      1337
+    ],
+    "window_y0": 1144,
+    "window_h": 304,
+    "clean_master": "中间产物/发布版_去字幕_视频_V6.mp4",
+    "frames": 3813,
+    "residual_check": "V6 独立去字幕验收 PASS：SubtitleMasker 全 3813 帧扫描（字幕活跃 2351 帧）残字问题帧 0；RapidOCR(CUDA) 每 2 帧扫 1907 帧，命中 43 条全分类为画面自然文字 38/误检 5、待核 0（审核/发布版抽检/发布版_去字幕_视频_V6_qa.json / .md，抽检拼页10页）",
+    "source_swaps_for_residual": {
+      "N008": "V5 ep14 f226-281(shot6+shot7首8帧，旧尾残片8帧) -> V6 ep14 f589-644(shot13 李耀祖隔栏嘲笑，单镜取55帧)",
+      "N012": "V5 ep04 f1240-1290(shot32+shot33首5帧，旧尾残片5帧) -> V6 ep06 f533-583(shot12 贝贝餐桌淡定吃牛排，单镜取50帧，无原字幕)",
+      "N045": "V5 ep01 f345-384(shot8+shot9首10帧，旧尾残片10帧) -> V6 ep01 f374-413(shot9 阎王爷单镜取39帧)",
+      "O007": "V5 ep15 f239-299(含shot5尾1帧残片) -> V6 ep15 f240-300(从shot6首帧起，去残片，段长60不变)",
+      "O008": "V5 ep15 f468-755(含shot16首6帧残片) -> V6 ep15 f462-749(头提前6帧/尾收6帧，段长287不变，尾止于shot15末)"
+    },
+    "residual_patch": "2026-12-18 V6 连切修复重跑去字幕：复用 script/重跑发布版去字幕_稳健掩码_V5.py（稳健掩码 STTN-det 15x15x2，CUDA+NVENC p4 cq19）按 V6 EDL 全片重跑（3813帧，2355活跃帧，485s）；保持 ep05 f7-10「爸」、ep05 f234-249「一天」、ep15 f749-763「这」强制段（ep15强制段仍供 N046 f755-763）；新源单镜 N008/N012/N045 样张先行验证（N008 ep14 f592/605/620/635/650、N045 ep1 f376/385/393/402/411 STTN 后目检干净无残影；N012 ep06 f533-583 sub_frac=0 mask=0 原片无字幕）",
+    "note": "V6 全片重跑稳健掩码去字幕（非补丁拼接），新母带 中间产物/发布版_去字幕_视频_V6.mp4；V5 母带保持不动留档。"
+  },
+  "o_subtitles": {
+    "source": "script/阶段8_发布版合成.py O_SUBS（逐帧字幕带 strip 实读，原片字幕显示区间）",
+    "segments": 9,
+    "events": 39,
+    "note": "O 段台词按原片字幕显示帧重烧同一 ASS：O_SUBS 文本/帧号未改；O007 源区间 f240-300 含字幕 245-277，O008 源区间 f462-749 含「好啊」476-494；阶段8按新 S 自动重算事件时间并通过 a>=S、b<E 校验（总事件 101=62N+39O，无空格/无重叠/无超宽）。"
+  },
+  "bgm": {
+    "file": "BGM/TimeBack_剪映缓存_54b1a82e.mp3",
+    "source": "剪映曲库缓存（沿用历史发布版同曲）",
+    "start_offset_s": 12.0,
+    "gain_db": -14.23,
+    "target_rms_dbfs": -28.0,
+    "active_rms_dbfs": -27.98,
+    "rule": "默认全片开启；仅当 O 段同时满足“高潮片段+该段原片原本已有 BGM”才停乐",
+    "stop_o_ids": [],
+    "all_o_bgm_on": true,
+    "final_o_bgm_on": true,
+    "clip_count": 0
+  },
+  "watermark": {
+    "tool": "tools/工具_水印叠加.py",
+    "asset": "水印/晚晚推剧_水印透明图.png",
+    "size": [
+      162,
+      38
+    ],
+    "opacity": 0.2,
+    "path": "edge",
+    "step_px_per_frame": 1,
+    "phase_frames": 0,
+    "encoder": "nvenc p4 cq23",
+    "audio": "copy",
+    "report": "中间产物/发布版_水印报告_V6.json",
+    "input": "中间产物/发布版_无字幕_成品_V6.mp4",
+    "output": "成片/发布版_V6.mp4"
+  },
+  "cta": {
+    "included": false,
+    "note": "本地测试版默认不加片尾 CTA 字卡"
+  },
+  "qc": {
+    "release_qc": "审核/发布版复检_V6.json",
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "whisper_o_transcript_fail": 0,
+    "o008_note": "O008「好啊」2字在BGM下 Whisper 听成「哈?」/源片对照「蛤」，新增源-成片O段音轨波形相关兜底（corr=0.95≥0.80）判 whisper_mishear_source_audio_match，确认原声未剪断/未替换",
+    "loudness_diff_db": 8.25,
+    "n_gap_worst_db": -100.0,
+    "clean_qa": "审核/发布版抽检/发布版_去字幕_视频_V6_qa.json（PASS：残字问题帧0，OCR 43条全自然文字/误检，待核0）",
+    "cut_short_check": "审核/发布版复检_连切短镜_V6/连切短镜检查.json（PASS：FAIL=0，WARN=29=短run19+多镜N10；视频复核预测切点91/检出候选103/匹配91/视频FAIL=0）"
+  },
+  "status": "本地测试版（账号 0 粉、未接任何剧任务，不可发布；V6 为连切5处全修重出版）",
+  "v6_fixes": [
+    {
+      "id": "N008",
+      "out_range": [
+        347,
+        402
+      ],
+      "frames": 55,
+      "old_source": "ep14 f226-281",
+      "new_source": "ep14 f589-644",
+      "fix": "换单镜 ep14 shot13 李耀祖嘲笑（55帧）"
+    },
+    {
+      "id": "N012",
+      "out_range": [
+        547,
+        597
+      ],
+      "frames": 50,
+      "old_source": "ep04 f1240-1290",
+      "new_source": "ep06 f533-583",
+      "fix": "换单镜 ep06 shot12 贝贝餐桌淡定吃牛排（50帧）"
+    },
+    {
+      "id": "N045",
+      "out_range": [
+        3681,
+        3720
+      ],
+      "frames": 39,
+      "old_source": "ep01 f345-384",
+      "new_source": "ep01 f374-413",
+      "fix": "改单镜 ep01 shot9 阎王爷（39帧）"
+    },
+    {
+      "id": "O007",
+      "out_range": [
+        3173,
+        3233
+      ],
+      "frames": 60,
+      "old_source": "ep15 f239-299",
+      "new_source": "ep15 f240-300",
+      "fix": "入点+1删 shot5 尾1帧残片"
+    },
+    {
+      "id": "O008",
+      "out_range": [
+        3286,
+        3573
+      ],
+      "frames": 287,
+      "old_source": "ep15 f468-755",
+      "new_source": "ep15 f462-749",
+      "fix": "同移-6帧：头提前到 f462，尾收到 shot15 末 f749"
+    }
+  ]
+}

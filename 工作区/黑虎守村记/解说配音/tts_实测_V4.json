@@ -1,0 +1,502 @@
+{
+  "ver": "V4",
+  "engine": "IndexTTS-2.5",
+  "ref_audio": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\解说配音\\参考音色.wav",
+  "lang": "ZH",
+  "duration_factor": 0.9,
+  "loudnorm": "loudnorm=I=-13:TP=-2:LRA=11",
+  "count": 49,
+  "total_dur_s": 113.84,
+  "sentences": [
+    {
+      "id": "N001",
+      "num": 1,
+      "text": "集市上 屠夫要当众杀一条大狗",
+      "tts_text": "集市上屠夫要当众杀一条大狗",
+      "chars": 13,
+      "wav": "N001.wav",
+      "norm_wav": "N001_norm.wav",
+      "dur_s": 2.694
+    },
+    {
+      "id": "N002",
+      "num": 2,
+      "text": "他举起刀 数到二就要下手",
+      "tts_text": "他举起刀数到二就要下手",
+      "chars": 11,
+      "wav": "N002.wav",
+      "norm_wav": "N002_norm.wav",
+      "dur_s": 2.009
+    },
+    {
+      "id": "N003",
+      "num": 3,
+      "text": "一条狗 居然开口说了人话",
+      "tts_text": "一条狗居然开口说了人话",
+      "chars": 11,
+      "wav": "N003.wav",
+      "norm_wav": "N003_norm.wav",
+      "dur_s": 2.218
+    },
+    {
+      "id": "N004",
+      "num": 4,
+      "text": "还点了屠夫的名",
+      "tts_text": "还点了屠夫的名",
+      "chars": 7,
+      "wav": "N004.wav",
+      "norm_wav": "N004_norm.wav",
+      "dur_s": 1.649
+    },
+    {
+      "id": "N005",
+      "num": 5,
+      "text": "围观的人都说 这狗哭了",
+      "tts_text": "围观的人都说这狗哭了",
+      "chars": 10,
+      "wav": "N005.wav",
+      "norm_wav": "N005_norm.wav",
+      "dur_s": 2.264
+    },
+    {
+      "id": "N006",
+      "num": 6,
+      "text": "刀要落下 有人喊了一声等一下",
+      "tts_text": "刀要落下有人喊了一声等一下",
+      "chars": 13,
+      "wav": "N006.wav",
+      "norm_wav": "N006_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N007",
+      "num": 7,
+      "text": "他是养狗的 兜里就三十二块钱",
+      "tts_text": "他是养狗的，兜里就三十二块钱",
+      "chars": 13,
+      "wav": "N007.wav",
+      "norm_wav": "N007_norm.wav",
+      "dur_s": 2.334
+    },
+    {
+      "id": "N008",
+      "num": 8,
+      "text": "屠夫张口要五十",
+      "tts_text": "屠夫张口要五十",
+      "chars": 7,
+      "wav": "N008.wav",
+      "norm_wav": "N008_norm.wav",
+      "dur_s": 1.753
+    },
+    {
+      "id": "N009",
+      "num": 9,
+      "text": "他不慌不忙 给屠夫算了一笔账",
+      "tts_text": "他不慌不忙，给屠夫算了一笔账",
+      "chars": 13,
+      "wav": "N009.wav",
+      "norm_wav": "N009_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N010",
+      "num": 10,
+      "text": "你二十块收的 卖不掉就砸手里了",
+      "tts_text": "你二十块收的，卖不掉就砸手里了",
+      "chars": 14,
+      "wav": "N010.wav",
+      "norm_wav": "N010_norm.wav",
+      "dur_s": 2.218
+    },
+    {
+      "id": "N011",
+      "num": 11,
+      "text": "屠夫听完 居然真把价降了",
+      "tts_text": "屠夫听完居然真把价降了",
+      "chars": 11,
+      "wav": "N011.wav",
+      "norm_wav": "N011_norm.wav",
+      "dur_s": 2.299
+    },
+    {
+      "id": "N012",
+      "num": 12,
+      "text": "屠夫松了绳 把狗交了出去",
+      "tts_text": "屠夫松了绳把狗交了出去",
+      "chars": 11,
+      "wav": "N012.wav",
+      "norm_wav": "N012_norm.wav",
+      "dur_s": 2.403
+    },
+    {
+      "id": "N013",
+      "num": 13,
+      "text": "一条快没命的狗 就这么有了家",
+      "tts_text": "一条快没命的狗就这么有了家",
+      "chars": 13,
+      "wav": "N013.wav",
+      "norm_wav": "N013_norm.wav",
+      "dur_s": 2.403
+    },
+    {
+      "id": "N014",
+      "num": 14,
+      "text": "进了家门 先立规矩",
+      "tts_text": "进了家门先立规矩",
+      "chars": 8,
+      "wav": "N014.wav",
+      "norm_wav": "N014_norm.wav",
+      "dur_s": 1.858
+    },
+    {
+      "id": "N015",
+      "num": 15,
+      "text": "你要是咬人 我现在就把你送回去",
+      "tts_text": "你要是咬人，我现在就把你送回去",
+      "chars": 14,
+      "wav": "N015.wav",
+      "norm_wav": "N015_norm.wav",
+      "dur_s": 2.078
+    },
+    {
+      "id": "N016",
+      "num": 16,
+      "text": "三十二块 我宁可不要",
+      "tts_text": "三十二块我宁可不要",
+      "chars": 9,
+      "wav": "N016.wav",
+      "norm_wav": "N016_norm.wav",
+      "dur_s": 1.904
+    },
+    {
+      "id": "N017",
+      "num": 17,
+      "text": "可日子刚安稳一天 广播响了",
+      "tts_text": "可日子刚安稳一天广播响了",
+      "chars": 12,
+      "wav": "N017.wav",
+      "norm_wav": "N017_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N018",
+      "num": 18,
+      "text": "养狗的正发愁 黑虎先看明白了",
+      "tts_text": "养狗的正发愁黑虎先看明白了",
+      "chars": 13,
+      "wav": "N018.wav",
+      "norm_wav": "N018_norm.wav",
+      "dur_s": 2.694
+    },
+    {
+      "id": "N019",
+      "num": 19,
+      "text": "赵德贵不是别人 就是村里的赵主任",
+      "tts_text": "赵德贵不是别人，就是村里的赵主任",
+      "chars": 15,
+      "wav": "N019.wav",
+      "norm_wav": "N019_norm.wav",
+      "dur_s": 2.368
+    },
+    {
+      "id": "N020",
+      "num": 20,
+      "text": "赵主任早盯上了 他家的狗场",
+      "tts_text": "赵主任早盯上了，他家的狗场",
+      "chars": 12,
+      "wav": "N020.wav",
+      "norm_wav": "N020_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N021",
+      "num": 21,
+      "text": "公社命令顶不住 他只能放狗走",
+      "tts_text": "公社命令顶不住，他只能放狗走",
+      "chars": 13,
+      "wav": "N021.wav",
+      "norm_wav": "N021_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N022",
+      "num": 22,
+      "text": "他把黑虎领进后山 让它躲过这三天",
+      "tts_text": "他把黑虎领进后山，让它躲过这三天",
+      "chars": 15,
+      "wav": "N022.wav",
+      "norm_wav": "N022_norm.wav",
+      "dur_s": 2.508
+    },
+    {
+      "id": "N023",
+      "num": 23,
+      "text": "当天夜里 赵主任叫来俩跟班",
+      "tts_text": "当天夜里赵主任叫来俩跟班",
+      "chars": 12,
+      "wav": "N023.wav",
+      "norm_wav": "N023_norm.wav",
+      "dur_s": 2.264
+    },
+    {
+      "id": "N024",
+      "num": 24,
+      "text": "打狗没打成 他转头就要烧狗场",
+      "tts_text": "打狗没打成，他转头就要烧狗场",
+      "chars": 13,
+      "wav": "N024.wav",
+      "norm_wav": "N024_norm.wav",
+      "dur_s": 2.264
+    },
+    {
+      "id": "N025",
+      "num": 25,
+      "text": "可他不知道 黑虎根本没进山",
+      "tts_text": "可他不知道黑虎根本没进山",
+      "chars": 12,
+      "wav": "N025.wav",
+      "norm_wav": "N025_norm.wav",
+      "dur_s": 2.473
+    },
+    {
+      "id": "N026",
+      "num": 26,
+      "text": "它绕回狗场 藏在草垛后面",
+      "tts_text": "它绕回狗场藏在草垛后面",
+      "chars": 11,
+      "wav": "N026.wav",
+      "norm_wav": "N026_norm.wav",
+      "dur_s": 2.403
+    },
+    {
+      "id": "N027",
+      "num": 27,
+      "text": "黑虎记着仇呢 谁放火就找谁",
+      "tts_text": "黑虎记着仇呢，谁放火就找谁",
+      "chars": 12,
+      "wav": "N027.wav",
+      "norm_wav": "N027_norm.wav",
+      "dur_s": 2.403
+    },
+    {
+      "id": "N028",
+      "num": 28,
+      "text": "瘦子刚浇上油 一抬头黑虎站跟前了",
+      "tts_text": "瘦子刚浇上油，一抬头黑虎站跟前了",
+      "chars": 15,
+      "wav": "N028.wav",
+      "norm_wav": "N028_norm.wav",
+      "dur_s": 2.763
+    },
+    {
+      "id": "N029",
+      "num": 29,
+      "text": "吓得手一抖 一瓶油全浇进自己裤裆",
+      "tts_text": "吓得手一抖，一瓶油全浇进自己裤裆",
+      "chars": 15,
+      "wav": "N029.wav",
+      "norm_wav": "N029_norm.wav",
+      "dur_s": 2.728
+    },
+    {
+      "id": "N030",
+      "num": 30,
+      "text": "黑虎守着不让走 俩人全招了",
+      "tts_text": "黑虎守着不让走俩人全招了",
+      "chars": 12,
+      "wav": "N030.wav",
+      "norm_wav": "N030_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N031",
+      "num": 31,
+      "text": "是赵主任让干的",
+      "tts_text": "是赵主任让干的",
+      "chars": 7,
+      "wav": "N031.wav",
+      "norm_wav": "N031_norm.wav",
+      "dur_s": 1.544
+    },
+    {
+      "id": "N032",
+      "num": 32,
+      "text": "现场还落下了一只鞋",
+      "tts_text": "现场还落下了一只鞋",
+      "chars": 9,
+      "wav": "N032.wav",
+      "norm_wav": "N032_norm.wav",
+      "dur_s": 1.904
+    },
+    {
+      "id": "N033",
+      "num": 33,
+      "text": "养狗的拿着这只鞋 第二天进了村委会",
+      "tts_text": "养狗的拿着这只鞋，第二天进了村委会",
+      "chars": 16,
+      "wav": "N033.wav",
+      "norm_wav": "N033_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N034",
+      "num": 34,
+      "text": "鞋往桌上一放 问赵主任认不认识",
+      "tts_text": "鞋往桌上一放，问赵主任认不认识",
+      "chars": 14,
+      "wav": "N034.wav",
+      "norm_wav": "N034_norm.wav",
+      "dur_s": 2.403
+    },
+    {
+      "id": "N035",
+      "num": 35,
+      "text": "赵主任嘴硬 一只破鞋我哪认识",
+      "tts_text": "赵主任嘴硬一只破鞋我哪认识",
+      "chars": 13,
+      "wav": "N035.wav",
+      "norm_wav": "N035_norm.wav",
+      "dur_s": 2.659
+    },
+    {
+      "id": "N036",
+      "num": 36,
+      "text": "赵主任脸皮厚 张嘴又编",
+      "tts_text": "赵主任脸皮厚，张嘴又编",
+      "chars": 10,
+      "wav": "N036.wav",
+      "norm_wav": "N036_norm.wav",
+      "dur_s": 1.939
+    },
+    {
+      "id": "N037",
+      "num": 37,
+      "text": "他说昨晚在家点灯 裤腿上的油是煤油",
+      "tts_text": "他说昨晚在家点灯，裤腿上的油是煤油",
+      "chars": 16,
+      "wav": "N037.wav",
+      "norm_wav": "N037_norm.wav",
+      "dur_s": 2.659
+    },
+    {
+      "id": "N038",
+      "num": 38,
+      "text": "狗场浇的是桐油 你身上是桐油味",
+      "tts_text": "狗场浇的是桐油，你身上是桐油味",
+      "chars": 14,
+      "wav": "N038.wav",
+      "norm_wav": "N038_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N039",
+      "num": 39,
+      "text": "赵主任答不上来 起身想溜",
+      "tts_text": "赵主任答不上来起身想溜",
+      "chars": 11,
+      "wav": "N039.wav",
+      "norm_wav": "N039_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N040",
+      "num": 40,
+      "text": "他刚退到门口 黑虎堵在那了",
+      "tts_text": "他刚退到门口黑虎堵在那了",
+      "chars": 12,
+      "wav": "N040.wav",
+      "norm_wav": "N040_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N041",
+      "num": 41,
+      "text": "黑虎扑上去 一口叼走他另一只鞋",
+      "tts_text": "黑虎扑上去一口叼走他另一只鞋",
+      "chars": 14,
+      "wav": "N041.wav",
+      "norm_wav": "N041_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N042",
+      "num": 42,
+      "text": "赵主任爬起来还喊 我是治保主任",
+      "tts_text": "赵主任爬起来还喊我是治保主任",
+      "chars": 14,
+      "wav": "N042.wav",
+      "norm_wav": "N042_norm.wav",
+      "dur_s": 2.798
+    },
+    {
+      "id": "N043",
+      "num": 43,
+      "text": "可他忘了 老邻居的眼睛都尖着呢",
+      "tts_text": "可他忘了，老邻居的眼睛都尖着呢",
+      "chars": 14,
+      "wav": "N043.wav",
+      "norm_wav": "N043_norm.wav",
+      "dur_s": 2.299
+    },
+    {
+      "id": "N044",
+      "num": 44,
+      "text": "话音刚落 老人拄着拐进门了",
+      "tts_text": "话音刚落，老人拄着拐进门了",
+      "chars": 12,
+      "wav": "N044.wav",
+      "norm_wav": "N044_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N045",
+      "num": 45,
+      "text": "这一回 赵主任没法再嘴硬了",
+      "tts_text": "这一回赵主任没法再嘴硬了",
+      "chars": 12,
+      "wav": "N045.wav",
+      "norm_wav": "N045_norm.wav",
+      "dur_s": 2.473
+    },
+    {
+      "id": "N046",
+      "num": 46,
+      "text": "可为了狗场 他还不死心",
+      "tts_text": "可为了狗场他还不死心",
+      "chars": 10,
+      "wav": "N046.wav",
+      "norm_wav": "N046_norm.wav",
+      "dur_s": 2.334
+    },
+    {
+      "id": "N047",
+      "num": 47,
+      "text": "烧场不成 他转头就下毒",
+      "tts_text": "烧场不成他转头就下毒",
+      "chars": 10,
+      "wav": "N047.wav",
+      "norm_wav": "N047_norm.wav",
+      "dur_s": 2.368
+    },
+    {
+      "id": "N048",
+      "num": 48,
+      "text": "他弄来一包毒药 拌进肉里",
+      "tts_text": "他弄来一包毒药拌进肉里",
+      "chars": 11,
+      "wav": "N048.wav",
+      "norm_wav": "N048_norm.wav",
+      "dur_s": 2.264
+    },
+    {
+      "id": "N049",
+      "num": 49,
+      "text": "还跟俩跟班说 这药狗闻不出来",
+      "tts_text": "还跟俩跟班说这药狗闻不出来",
+      "chars": 13,
+      "wav": "N049.wav",
+      "norm_wav": "N049_norm.wav",
+      "dur_s": 2.438
+    }
+  ]
+}

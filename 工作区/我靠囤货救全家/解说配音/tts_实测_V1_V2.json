@@ -1,0 +1,472 @@
+{
+  "ver": "V1",
+  "engine": "IndexTTS-2.5",
+  "ref_audio": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\解说配音\\参考音色.wav",
+  "lang": "ZH",
+  "duration_factor": 0.87,
+  "loudnorm": "loudnorm=I=-13:TP=-2:LRA=11",
+  "count": 46,
+  "total_dur_s": 94.62,
+  "sentences": [
+    {
+      "id": "N001",
+      "num": 1,
+      "text": "楚家这个小丫头 有个怪毛病",
+      "tts_text": "楚家这个小丫头，有个怪毛病",
+      "chars": 12,
+      "wav": "N001.wav",
+      "norm_wav": "N001_norm.wav",
+      "dur_s": 2.113
+    },
+    {
+      "id": "N002",
+      "num": 2,
+      "text": "她怕饿",
+      "tts_text": "她怕饿",
+      "chars": 3,
+      "wav": "N002.wav",
+      "norm_wav": "N002_norm.wav",
+      "dur_s": 0.789
+    },
+    {
+      "id": "N003",
+      "num": 3,
+      "text": "怕到把半个地球的粮 都搬回了家",
+      "tts_text": "怕到把半个地球的粮，都搬回了家",
+      "chars": 14,
+      "wav": "N003.wav",
+      "norm_wav": "N003_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N004",
+      "num": 4,
+      "text": "大哥给她的副卡 她全拿去囤粮了",
+      "tts_text": "大哥给她的副卡，她全拿去囤粮了",
+      "chars": 14,
+      "wav": "N004.wav",
+      "norm_wav": "N004_norm.wav",
+      "dur_s": 2.287
+    },
+    {
+      "id": "N005",
+      "num": 5,
+      "text": "南半球 50 个海岛 全种上了大白菜",
+      "tts_text": "南半球，50，个海岛，全种上了大白菜",
+      "chars": 15,
+      "wav": "N005.wav",
+      "norm_wav": "N005_norm.wav",
+      "dur_s": 3.019
+    },
+    {
+      "id": "N006",
+      "num": 6,
+      "text": "东北的黑土地 包下来连夜收大米",
+      "tts_text": "东北的黑土地，包下来连夜收大米",
+      "chars": 14,
+      "wav": "N006.wav",
+      "norm_wav": "N006_norm.wav",
+      "dur_s": 2.183
+    },
+    {
+      "id": "N007",
+      "num": 7,
+      "text": "还建了 80 个大冷库 塞满黑猪肉",
+      "tts_text": "还建了，80，个大冷库，塞满黑猪肉",
+      "chars": 14,
+      "wav": "N007.wav",
+      "norm_wav": "N007_norm.wav",
+      "dur_s": 2.322
+    },
+    {
+      "id": "N008",
+      "num": 8,
+      "text": "旁人都笑她 大小姐活成了饭桶",
+      "tts_text": "旁人都笑她，大小姐活成了饭桶",
+      "chars": 13,
+      "wav": "N008.wav",
+      "norm_wav": "N008_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N009",
+      "num": 9,
+      "text": "可谁也没想到 末世真的来了",
+      "tts_text": "可谁也没想到，末世真的来了",
+      "chars": 12,
+      "wav": "N009.wav",
+      "norm_wav": "N009_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N010",
+      "num": 10,
+      "text": "外面到处是咬人的丧尸",
+      "tts_text": "外面到处是咬人的丧尸",
+      "chars": 10,
+      "wav": "N010.wav",
+      "norm_wav": "N010_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N011",
+      "num": 11,
+      "text": "市面上连一袋米 都换不到了",
+      "tts_text": "市面上连一袋米，都换不到了",
+      "chars": 12,
+      "wav": "N011.wav",
+      "norm_wav": "N011_norm.wav",
+      "dur_s": 1.869
+    },
+    {
+      "id": "N012",
+      "num": 12,
+      "text": "别人都慌着逃命 她反倒乐了",
+      "tts_text": "别人都慌着逃命，她反倒乐了",
+      "chars": 12,
+      "wav": "N012.wav",
+      "norm_wav": "N012_norm.wav",
+      "dur_s": 1.974
+    },
+    {
+      "id": "N013",
+      "num": 13,
+      "text": "悄悄把囤的粮 全藏了起来",
+      "tts_text": "悄悄把囤的粮，全藏了起来",
+      "chars": 11,
+      "wav": "N013.wav",
+      "norm_wav": "N013_norm.wav",
+      "dur_s": 1.904
+    },
+    {
+      "id": "N014",
+      "num": 14,
+      "text": "楚家仓库的粮 眼看就要见底",
+      "tts_text": "楚家仓库的粮，眼看就要见底",
+      "chars": 12,
+      "wav": "N014.wav",
+      "norm_wav": "N014_norm.wav",
+      "dur_s": 2.113
+    },
+    {
+      "id": "N015",
+      "num": 15,
+      "text": "全家宁可自己饿着 也要省口粮给她",
+      "tts_text": "全家宁可自己饿着，也要省口粮给她",
+      "chars": 15,
+      "wav": "N015.wav",
+      "norm_wav": "N015_norm.wav",
+      "dur_s": 2.357
+    },
+    {
+      "id": "N016",
+      "num": 16,
+      "text": "可他们不知道",
+      "tts_text": "可他们不知道",
+      "chars": 6,
+      "wav": "N016.wav",
+      "norm_wav": "N016_norm.wav",
+      "dur_s": 1.486
+    },
+    {
+      "id": "N017",
+      "num": 17,
+      "text": "这丫头的粮 够全家吃几辈子",
+      "tts_text": "这丫头的粮，够全家吃几辈子",
+      "chars": 12,
+      "wav": "N017.wav",
+      "norm_wav": "N017_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N018",
+      "num": 18,
+      "text": "末世才几天 死对头就带人上门了",
+      "tts_text": "末世才几天，死对头就带人上门了",
+      "chars": 14,
+      "wav": "N018.wav",
+      "norm_wav": "N018_norm.wav",
+      "dur_s": 2.392
+    },
+    {
+      "id": "N019",
+      "num": 19,
+      "text": "当年他追小丫头的二姐不成",
+      "tts_text": "当年他追小丫头的二姐不成",
+      "chars": 12,
+      "wav": "N019.wav",
+      "norm_wav": "N019_norm.wav",
+      "dur_s": 2.322
+    },
+    {
+      "id": "N020",
+      "num": 20,
+      "text": "下药使坏 被楚爸打断双腿",
+      "tts_text": "下药使坏，被楚爸打断双腿",
+      "chars": 11,
+      "wav": "N020.wav",
+      "norm_wav": "N020_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N021",
+      "num": 21,
+      "text": "两家从此结下死仇",
+      "tts_text": "两家从此结下死仇",
+      "chars": 8,
+      "wav": "N021.wav",
+      "norm_wav": "N021_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N022",
+      "num": 22,
+      "text": "他早把市面上的粮 全扫空了",
+      "tts_text": "他早把市面上的粮，全扫空了",
+      "chars": 12,
+      "wav": "N022.wav",
+      "norm_wav": "N022_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N023",
+      "num": 23,
+      "text": "今天上门 就是来看楚家笑话的",
+      "tts_text": "今天上门，就是来看楚家笑话的",
+      "chars": 13,
+      "wav": "N023.wav",
+      "norm_wav": "N023_norm.wav",
+      "dur_s": 2.078
+    },
+    {
+      "id": "N024",
+      "num": 24,
+      "text": "他抬来几箱长毛发霉的饼",
+      "tts_text": "他抬来几箱长毛发霉的饼",
+      "chars": 11,
+      "wav": "N024.wav",
+      "norm_wav": "N024_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N025",
+      "num": 25,
+      "text": "放话要二姐陪他几天",
+      "tts_text": "放话要二姐陪他几天",
+      "chars": 9,
+      "wav": "N025.wav",
+      "norm_wav": "N025_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N026",
+      "num": 26,
+      "text": "对头撂下狠话",
+      "tts_text": "对头撂下狠话",
+      "chars": 6,
+      "wav": "N026.wav",
+      "norm_wav": "N026_norm.wav",
+      "dur_s": 1.521
+    },
+    {
+      "id": "N027",
+      "num": 27,
+      "text": "一小时后 丧尸大军就到",
+      "tts_text": "一小时后，丧尸大军就到",
+      "chars": 10,
+      "wav": "N027.wav",
+      "norm_wav": "N027_norm.wav",
+      "dur_s": 1.8
+    },
+    {
+      "id": "N028",
+      "num": 28,
+      "text": "到时候门一破 一家老小谁都活不了",
+      "tts_text": "到时候门一破，一家老小谁都活不了",
+      "chars": 15,
+      "wav": "N028.wav",
+      "norm_wav": "N028_norm.wav",
+      "dur_s": 2.113
+    },
+    {
+      "id": "N029",
+      "num": 29,
+      "text": "二姐哭着要跟他走 换全家一条活路",
+      "tts_text": "二姐哭着要跟他走，换全家一条活路",
+      "chars": 15,
+      "wav": "N029.wav",
+      "norm_wav": "N029_norm.wav",
+      "dur_s": 2.218
+    },
+    {
+      "id": "N030",
+      "num": 30,
+      "text": "可对头又加码 要楚爸当众跪下认错",
+      "tts_text": "可对头又加码，要楚爸当众跪下认错",
+      "chars": 15,
+      "wav": "N030.wav",
+      "norm_wav": "N030_norm.wav",
+      "dur_s": 2.461
+    },
+    {
+      "id": "N031",
+      "num": 31,
+      "text": "为了女儿 楚爸膝盖一弯 就要跪下去",
+      "tts_text": "为了女儿，楚爸膝盖一弯，就要跪下去",
+      "chars": 15,
+      "wav": "N031.wav",
+      "norm_wav": "N031_norm.wav",
+      "dur_s": 2.426
+    },
+    {
+      "id": "N032",
+      "num": 32,
+      "text": "就在这时 小丫头叼着棒棒糖出来了",
+      "tts_text": "就在这时，小丫头叼着棒棒糖出来了",
+      "chars": 15,
+      "wav": "N032.wav",
+      "norm_wav": "N032_norm.wav",
+      "dur_s": 2.252
+    },
+    {
+      "id": "N033",
+      "num": 33,
+      "text": "她站到门口 指着对头就骂",
+      "tts_text": "她站到门口，指着对头就骂",
+      "chars": 11,
+      "wav": "N033.wav",
+      "norm_wav": "N033_norm.wav",
+      "dur_s": 1.765
+    },
+    {
+      "id": "N034",
+      "num": 34,
+      "text": "对头压根没把她放眼里",
+      "tts_text": "对头压根没把她放眼里",
+      "chars": 10,
+      "wav": "N034.wav",
+      "norm_wav": "N034_norm.wav",
+      "dur_s": 1.869
+    },
+    {
+      "id": "N035",
+      "num": 35,
+      "text": "还笑她是只会吃的废物",
+      "tts_text": "还笑她是只会吃的废物",
+      "chars": 10,
+      "wav": "N035.wav",
+      "norm_wav": "N035_norm.wav",
+      "dur_s": 2.009
+    },
+    {
+      "id": "N036",
+      "num": 36,
+      "text": "小丫头回他 我家粮吃都吃不完",
+      "tts_text": "小丫头回他，我家粮吃都吃不完",
+      "chars": 13,
+      "wav": "N036.wav",
+      "norm_wav": "N036_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N037",
+      "num": 37,
+      "text": "对头当场笑她饿疯了",
+      "tts_text": "对头当场笑她饿疯了",
+      "chars": 9,
+      "wav": "N037.wav",
+      "norm_wav": "N037_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N038",
+      "num": 38,
+      "text": "对头愣了半天还嘴硬",
+      "tts_text": "对头愣了半天还嘴硬",
+      "chars": 9,
+      "wav": "N038.wav",
+      "norm_wav": "N038_norm.wav",
+      "dur_s": 1.974
+    },
+    {
+      "id": "N039",
+      "num": 39,
+      "text": "说楚家仓库他早盯死了",
+      "tts_text": "说楚家仓库他早盯死了",
+      "chars": 10,
+      "wav": "N039.wav",
+      "norm_wav": "N039_norm.wav",
+      "dur_s": 2.218
+    },
+    {
+      "id": "N040",
+      "num": 40,
+      "text": "里头连老鼠都没有",
+      "tts_text": "里头连老鼠都没有",
+      "chars": 8,
+      "wav": "N040.wav",
+      "norm_wav": "N040_norm.wav",
+      "dur_s": 1.556
+    },
+    {
+      "id": "N041",
+      "num": 41,
+      "text": "她笑着摸出个遥控器 轻轻一按",
+      "tts_text": "她笑着摸出个遥控器，轻轻一按",
+      "chars": 13,
+      "wav": "N041.wav",
+      "norm_wav": "N041_norm.wav",
+      "dur_s": 2.078
+    },
+    {
+      "id": "N042",
+      "num": 42,
+      "text": "这丫头哪来这么多粮",
+      "tts_text": "这丫头哪来这么多粮",
+      "chars": 9,
+      "wav": "N042.wav",
+      "norm_wav": "N042_norm.wav",
+      "dur_s": 1.73
+    },
+    {
+      "id": "N043",
+      "num": 43,
+      "text": "原来她上辈子是个饿死鬼",
+      "tts_text": "原来她上辈子是个饿死鬼",
+      "chars": 11,
+      "wav": "N043.wav",
+      "norm_wav": "N043_norm.wav",
+      "dur_s": 2.183
+    },
+    {
+      "id": "N044",
+      "num": 44,
+      "text": "被阎王爷一脚踹来投胎",
+      "tts_text": "被阎王爷一脚踹来投胎",
+      "chars": 10,
+      "wav": "N044.wav",
+      "norm_wav": "N044_norm.wav",
+      "dur_s": 1.974
+    },
+    {
+      "id": "N045",
+      "num": 45,
+      "text": "饿怕了 才拼命囤粮",
+      "tts_text": "饿怕了，才拼命囤粮",
+      "chars": 8,
+      "wav": "N045.wav",
+      "norm_wav": "N045_norm.wav",
+      "dur_s": 1.521
+    },
+    {
+      "id": "N046",
+      "num": 46,
+      "text": "对头站在门外 眼睛都看直了",
+      "tts_text": "对头站在门外，眼睛都看直了",
+      "chars": 12,
+      "wav": "N046.wav",
+      "norm_wav": "N046_norm.wav",
+      "dur_s": 1.974
+    }
+  ]
+}

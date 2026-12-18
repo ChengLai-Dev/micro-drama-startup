@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-# 原片烧录字幕白芯字高/字幕带位置实测（本剧字幕位于画面中部，540x960 缩略帧上测量后 x2 还原为 1080x1920 坐标）
-# 用法: python script\分析_原字幕白芯测量.py [--eps 1,4,13] [--step 1]
+# 原片烧录字幕白芯字高/字幕带位置实测（原片事实，重新实测确认；供 ASS 字号反推）
+# 用法: python script\分析_原字幕白芯测量.py [--ep 1] [--step 2]
 # 输出: 分析\原字幕白芯测量.json + 分析\原字幕白芯测量.md
 import json
 import os
@@ -14,120 +14,123 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, "原片")
 OUT_JSON = os.path.join(ROOT, "分析", "原字幕白芯测量.json")
 OUT_MD = os.path.join(ROOT, "分析", "原字幕白芯测量.md")
-FRAME_TMP = r"D:\Code\temp\wktj_submeasure"
-SW, SH = 540, 960
-SCALE = 2
+FRAME_TMP = r"D:\Code\temp\dh_submeasure"
+W, H = 1080, 1920
 WHITE_MIN = 225
-# 字幕带搜索区（540x960 坐标）
-Y_LO, Y_HI = 500, 800
-MIN_ROW_WHITE = 12
 
 
 def grab_frame(src, t, out_jpg):
     subprocess.run(["ffmpeg", "-v", "error", "-ss", "%.3f" % t, "-i", src, "-frames:v", "1",
-                    "-vf", "scale=%d:%d" % (SW, SH), "-q:v", "1", "-y", out_jpg], check=True)
+                    "-q:v", "1", "-y", out_jpg], check=True)
 
 
 def measure_frame(jpg):
     im = Image.open(jpg).convert("RGB")
     a = np.asarray(im)
+    if a.shape[0] != H or a.shape[1] != W:
+        im = im.resize((W, H))
+        a = np.asarray(im)
     mn = a.min(axis=2)
-    white = (mn > WHITE_MIN)[Y_LO:Y_HI, 20:520]
-    rows = white.sum(axis=1)
-    ys = np.where(rows >= MIN_ROW_WHITE)[0]
+    white = mn > WHITE_MIN
+    # 只统计下半画面（字幕带） y>=1300
+    sub = white[1100:1450, :]
+    rows = sub.sum(axis=1)
+    cols = sub.sum(axis=0)
+    # 白芯行：该行白芯像素数 >= 30（单字笔画）/行
+    # 找连续段（允许 1-2 行间隙，如字内横画间）
+    ys = np.where(rows >= 25)[0]
     if len(ys) == 0:
         return None
+    # 聚类连续行段，合并间隙 <= 6 行
     bands = []
     s = ys[0]
     p = ys[0]
     for y in ys[1:]:
-        if y - p <= 3:
+        if y - p <= 6:
             p = y
         else:
             bands.append((s, p))
             s = y
             p = y
     bands.append((s, p))
-    # 字幕行带：高度 20-60（540 空间）→ 全分辨 40-120
-    bands = [b for b in bands if 18 <= (b[1] - b[0] + 1) <= 60]
+    # 取高度最大的 band 作为字幕行
+    bands = [b for b in bands if (b[1] - b[0] + 1) >= 20]
     if not bands:
         return None
-    y0, y1 = max(bands, key=lambda b: (b[1] - b[0] + 1))
-    xs = np.where(white[y0:y1 + 1].sum(axis=0) > 0)[0]
-    return {
-        "y0": int((y0 + Y_LO) * SCALE), "y1": int((y1 + Y_LO + 1) * SCALE),
-        "height_px": int((y1 - y0 + 1) * SCALE),
-        "x0": int((xs.min() + 20) * SCALE) if len(xs) else None,
-        "x1": int((xs.max() + 21) * SCALE) if len(xs) else None,
-        "width_px": int((xs.max() - xs.min() + 1) * SCALE) if len(xs) else 0,
-        "white_pixels": int(white[y0:y1 + 1].sum()),
-    }
+    # 若多行（双字幕），记录全部
+    out = []
+    for (y0, y1) in bands:
+        h = int(y1 - y0 + 1)
+        xs = np.where(cols[y0:y1 + 1] > 0)[0]
+        out.append({
+            "y0": int(y0 + 1100), "y1": int(y1 + 1100), "height_px": h,
+            "x0": int(xs.min()) if len(xs) else None, "x1": int(xs.max()) if len(xs) else None,
+            "width_px": int(xs.max() - xs.min() + 1) if len(xs) else 0,
+            "white_pixels": int(sub[y0:y1 + 1].sum()),
+        })
+    return out
 
 
-def measure_ep(ep, step):
+def main():
+    args = sys.argv[1:]
+    ep = int(args[args.index("--ep") + 1]) if "--ep" in args else 1
+    step = float(args[args.index("--step") + 1]) if "--step" in args else 2.0
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
     os.makedirs(FRAME_TMP, exist_ok=True)
+    # 获取时长
     r = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                         "-of", "csv=p=0", src], capture_output=True, text=True)
     dur = float(r.stdout.strip())
     samples = []
     t = 0.5
-    while t < dur - 0.3:
-        jpg = os.path.join(FRAME_TMP, "ep%02d_%07.2f.jpg" % (ep, t))
+    while t < dur - 0.5:
+        jpg = os.path.join(FRAME_TMP, "frame_%06.2f.jpg" % t)
         grab_frame(src, t, jpg)
-        b = measure_frame(jpg)
-        if b:
-            b["t"] = round(t, 2)
-            b["ep"] = ep
-            samples.append(b)
+        bands = measure_frame(jpg)
+        if bands:
+            # 取主字幕带（高度最大的）
+            b = max(bands, key=lambda x: x["height_px"])
+            b2 = dict(b)
+            b2["t"] = round(t, 2)
+            b2["n_bands"] = len(bands)
+            samples.append(b2)
         t += step
-    return samples
-
-
-def main():
-    args = sys.argv[1:]
-    eps = [int(x) for x in args[args.index("--eps") + 1].split(",")] if "--eps" in args else [1]
-    step = float(args[args.index("--step") + 1]) if "--step" in args else 1.0
-    all_samples = []
-    for ep in eps:
-        s = measure_ep(ep, step)
-        all_samples += s
-        print("ep%02d samples=%d" % (ep, len(s)), flush=True)
-    hs = sorted(x["height_px"] for x in all_samples)
-    y0s = sorted(x["y0"] for x in all_samples)
-    y1s = sorted(x["y1"] for x in all_samples)
-    n = len(all_samples)
-    # 只统计宽度合理的字幕行（排除误检：宽 < 80）
-    good = [x for x in all_samples if x["width_px"] >= 80]
-    hs2 = sorted(x["height_px"] for x in good)
-    y0g = sorted(x["y0"] for x in good)
-    y1g = sorted(x["y1"] for x in good)
+    hs = sorted(s["height_px"] for s in samples)
+    med = hs[len(hs) // 2] if hs else None
+    # 字幕带上下沿（中位数）
+    y0s = sorted(s["y0"] for s in samples)
+    y1s = sorted(s["y1"] for s in samples)
     res = {
-        "eps": eps, "white_min": WHITE_MIN, "step_s": step,
-        "sample_count": n, "good_count": len(good),
-        "height_px_median": hs2[len(hs2) // 2] if hs2 else None,
-        "height_px_p10_p90": [hs2[int(len(hs2) * 0.1)], hs2[int(len(hs2) * 0.9)]] if hs2 else None,
-        "band_y0_median": y0g[len(y0g) // 2] if y0g else None,
-        "band_y1_median": y1g[len(y1g) // 2] if y1g else None,
-        "band_center_y_median": int(round((y0g[len(y0g) // 2] + y1g[len(y1g) // 2]) / 2)) if y0g else None,
-        "samples": all_samples,
+        "ep": ep,
+        "white_min": WHITE_MIN,
+        "step_s": step,
+        "sample_count": len(samples),
+        "height_px_median": med,
+        "height_px_min": hs[0] if hs else None,
+        "height_px_max": hs[-1] if hs else None,
+        "height_px_p10_p90": [hs[int(len(hs) * 0.1)], hs[int(len(hs) * 0.9)]] if hs else None,
+        "band_y0_median": y0s[len(y0s) // 2] if y0s else None,
+        "band_y1_median": y1s[len(y1s) // 2] if y1s else None,
+        "band_center_y_median": int(round(((y0s[len(y0s) // 2] + y1s[len(y1s) // 2]) / 2))) if y0s else None,
+        "samples": samples,
     }
     with open(OUT_JSON, "w", encoding="utf-8") as f:
         json.dump(res, f, ensure_ascii=False, indent=2)
-    lines = ["# 原片烧录字幕白芯测量（eps=%s）" % ",".join(str(e) for e in eps), "",
-             "- 白芯阈值 min(r,g,b) > %d；采样间隔 %.1fs；有效样本 %d（宽≥80 的 %d 条）" % (WHITE_MIN, step, n, len(good)),
-             "- 白芯字高中位数：%s px（p10–p90：%s）" % (res["height_px_median"], res["height_px_p10_p90"]),
+    lines = ["# 原片烧录字幕白芯测量（ep%02d）" % ep, "",
+             "- 白芯阈值 min(r,g,b) > %d；采样间隔 %.1fs，有效样本 %d" % (WHITE_MIN, step, len(samples)),
+             "- 白芯字高中位数：%s px（范围 %s–%s）" % (med, res["height_px_min"], res["height_px_max"]),
              "- 字幕带 y 范围（中位数）：%s – %s，中心 y=%s" % (res["band_y0_median"], res["band_y1_median"], res["band_center_y_median"]),
-             "", "| ep | t(s) | y0 | y1 | 高px | x0 | x1 | 宽px | 白芯像素 |", "|---|---|---|---|---|---|---|---|---|"]
-    for s in all_samples[:200]:
-        lines.append("| %02d | %.2f | %d | %d | %d | %s | %s | %d | %d |" % (
-            s["ep"], s["t"], s["y0"], s["y1"], s["height_px"], s["x0"], s["x1"], s["width_px"], s["white_pixels"]))
+             "", "| t(s) | y0 | y1 | 高px | x0 | x1 | 宽px | 白芯像素 |", "|---|---|---|---|---|---|---|---|"]
+    for s in samples:
+        lines.append("| %.2f | %d | %d | %d | %s | %s | %d | %d |" % (
+            s["t"], s["y0"], s["y1"], s["height_px"], s["x0"], s["x1"], s["width_px"], s["white_pixels"]))
     with open(OUT_MD, "w", encoding="utf-8") as f:
         f.write("\n".join(lines) + "\n")
-    print("median_h=%s y0=%s y1=%s center=%s good=%d/%d" % (
-        res["height_px_median"], res["band_y0_median"], res["band_y1_median"], res["band_center_y_median"], len(good), n))
+    print("samples=%d median_h=%s y0=%s y1=%s" % (len(samples), med, res["band_y0_median"], res["band_y1_median"]))
+    print("DONE ->", OUT_JSON)
     return 0
 
 
 if __name__ == "__main__":
     sys.exit(main())
+

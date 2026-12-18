@@ -1,0 +1,6 @@
+used ep05: [('N011', 0, 48), ('N014', 174, 227), ('N015', 572, 631), ('O001', 227, 548), ('N016', 844, 869)]
+{'index': 2, 'start_frame': 94, 'end_frame_excl': 150, 'sub_frac': 0.64, 'bright_any': False, 'luma_max': 79.0}
+{'index': 3, 'start_frame': 150, 'end_frame_excl': 186, 'sub_frac': 0.75, 'bright_any': False, 'luma_max': 99.1}
+{'index': 4, 'start_frame': 186, 'end_frame_excl': 227, 'sub_frac': 0.88, 'bright_any': False, 'luma_max': 124.9}
+{'index': 5, 'start_frame': 227, 'end_frame_excl': 256, 'sub_frac': 0.5, 'bright_any': False, 'luma_max': 110.4}
+{'index': 6, 'start_frame': 256, 'end_frame_excl': 322, 'sub_frac': 0.85, 'bright_any': False, 'luma_max': 92.6}

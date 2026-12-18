@@ -2660,14 +2660,388 @@
     -49.6,
     -49.1
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 5.86,
+      "end": 10.68,
+      "text": "这是哪儿啊?好浓郁的灵气啊!",
+      "dur": 4.82,
+      "rms_db": -22.1,
+      "peak_db": -4.9,
+      "cps": 2.9,
+      "pause_before": 5.86
+    },
+    {
+      "id": 1,
+      "start": 10.72,
+      "end": 14.0,
+      "text": "你以魏烈天尊身份在四域之上,",
+      "dur": 3.28,
+      "rms_db": -14.4,
+      "peak_db": -1.1,
+      "cps": 4.3,
+      "pause_before": 0.04
+    },
+    {
+      "id": 2,
+      "start": 14.36,
+      "end": 17.14,
+      "text": "论魏格、大罗、金仙亦不及你。",
+      "dur": 2.78,
+      "rms_db": -13.8,
+      "peak_db": -0.6,
+      "cps": 5.0,
+      "pause_before": 0.36
+    },
+    {
+      "id": 3,
+      "start": 17.26,
+      "end": 21.78,
+      "text": "但论实力,你的法力却连孙悟空这等太乙散术都不如。",
+      "dur": 4.52,
+      "rms_db": -13.7,
+      "peak_db": -0.6,
+      "cps": 5.3,
+      "pause_before": 0.12
+    },
+    {
+      "id": 4,
+      "start": 21.84,
+      "end": 24.38,
+      "text": "能跟侯哥相提并论,我也是好起来了。",
+      "dur": 2.54,
+      "rms_db": -15.6,
+      "peak_db": -2.0,
+      "cps": 6.7,
+      "pause_before": 0.06
+    },
+    {
+      "id": 5,
+      "start": 24.72,
+      "end": 27.06,
+      "text": "堂堂天尊,统领三界众仙,",
+      "dur": 2.34,
+      "rms_db": -18.4,
+      "peak_db": -5.5,
+      "cps": 5.1,
+      "pause_before": 0.34
+    },
+    {
+      "id": 6,
+      "start": 27.9,
+      "end": 29.38,
+      "text": "岂能如此自暴自弃?",
+      "dur": 1.48,
+      "rms_db": -16.4,
+      "peak_db": -1.4,
+      "cps": 6.1,
+      "pause_before": 0.84
+    },
+    {
+      "id": 7,
+      "start": 31.14,
+      "end": 36.38,
+      "text": "哇!空气!给一点啊!",
+      "dur": 5.24,
+      "rms_db": -16.8,
+      "peak_db": -2.7,
+      "cps": 1.9,
+      "pause_before": 1.76
+    },
+    {
+      "id": 8,
+      "start": 36.54,
+      "end": 39.96,
+      "text": "潘桃园的灵芝仙草都是用日月精华浇灌而成。",
+      "dur": 3.42,
+      "rms_db": -19.7,
+      "peak_db": -5.8,
+      "cps": 5.8,
+      "pause_before": 0.16
+    },
+    {
+      "id": 9,
+      "start": 40.64,
+      "end": 43.76,
+      "text": "这道瀑布应该就是潘桃园的日月灵器了。",
+      "dur": 3.12,
+      "rms_db": -20.7,
+      "peak_db": -6.4,
+      "cps": 5.8,
+      "pause_before": 0.68
+    },
+    {
+      "id": 10,
+      "start": 44.02,
+      "end": 47.6,
+      "text": "看来瑶池是想安排我在此灌顶,修炼神通了。",
+      "dur": 3.58,
+      "rms_db": -21.9,
+      "peak_db": -5.7,
+      "cps": 5.6,
+      "pause_before": 0.26
+    },
+    {
+      "id": 11,
+      "start": 48.6,
+      "end": 52.82,
+      "text": "一本是界外穿越之体,不在三界五行之中。",
+      "dur": 4.22,
+      "rms_db": -16.3,
+      "peak_db": -2.1,
+      "cps": 4.5,
+      "pause_before": 1.0
+    },
+    {
+      "id": 12,
+      "start": 53.7,
+      "end": 58.0,
+      "text": "先前又得三清传授妙法,掌握穿梭一界神通。",
+      "dur": 4.3,
+      "rms_db": -15.2,
+      "peak_db": -0.8,
+      "cps": 4.7,
+      "pause_before": 0.88
+    },
+    {
+      "id": 13,
+      "start": 58.72,
+      "end": 61.0,
+      "text": "可谓冥冥中自有天意。",
+      "dur": 2.28,
+      "rms_db": -14.6,
+      "peak_db": -2.5,
+      "cps": 4.4,
+      "pause_before": 0.72
+    },
+    {
+      "id": 14,
+      "start": 63.18,
+      "end": 67.72,
+      "text": "对啊,五行之外,魂源之体,三清正统,法自大罗。",
+      "dur": 4.54,
+      "rms_db": -16.8,
+      "peak_db": -0.5,
+      "cps": 5.1,
+      "pause_before": 2.18
+    },
+    {
+      "id": 15,
+      "start": 68.26,
+      "end": 71.44,
+      "text": "成为大罗金仙的两个极难的条件,天尊已然具备。",
+      "dur": 3.18,
+      "rms_db": -18.3,
+      "peak_db": -4.4,
+      "cps": 6.9,
+      "pause_before": 0.54
+    },
+    {
+      "id": 16,
+      "start": 72.14,
+      "end": 76.2,
+      "text": "如今天尊只是修为不足,这月流江正可补全法力上的弱势。",
+      "dur": 4.06,
+      "rms_db": -18.0,
+      "peak_db": -3.1,
+      "cps": 6.4,
+      "pause_before": 0.7
+    },
+    {
+      "id": 17,
+      "start": 76.46,
+      "end": 80.3,
+      "text": "天尊位列大罗,可谓是天道使然,顺理成章。",
+      "dur": 3.84,
+      "rms_db": -16.4,
+      "peak_db": -0.5,
+      "cps": 5.2,
+      "pause_before": 0.26
+    },
+    {
+      "id": 18,
+      "start": 80.48,
+      "end": 84.02,
+      "text": "说得真好啊,这小词一套一套的,有我能理解的说法吗?",
+      "dur": 3.54,
+      "rms_db": -19.3,
+      "peak_db": -2.8,
+      "cps": 7.1,
+      "pause_before": 0.18
+    },
+    {
+      "id": 19,
+      "start": 84.02,
+      "end": 88.48,
+      "text": "成为大罗金仙,需要两个条件。",
+      "dur": 4.46,
+      "rms_db": -19.7,
+      "peak_db": -0.8,
+      "cps": 3.1,
+      "pause_before": 0.0
+    },
+    {
+      "id": 20,
+      "start": 89.0,
+      "end": 91.26,
+      "text": "其一,必须法自三清正统。",
+      "dur": 2.26,
+      "rms_db": -17.1,
+      "peak_db": -1.3,
+      "cps": 5.3,
+      "pause_before": 0.52
+    },
+    {
+      "id": 21,
+      "start": 91.64,
+      "end": 95.62,
+      "text": "金刚爪乃是天地间有形与无形,有为与无为的界限。",
+      "dur": 3.98,
+      "rms_db": -17.1,
+      "peak_db": -2.6,
+      "cps": 5.8,
+      "pause_before": 0.38
+    },
+    {
+      "id": 22,
+      "start": 96.38,
+      "end": 100.1,
+      "text": "这是三清大道妙法,严格来算,你是二代弟子。",
+      "dur": 3.72,
+      "rms_db": -17.1,
+      "peak_db": -1.0,
+      "cps": 5.6,
+      "pause_before": 0.76
+    },
+    {
+      "id": 23,
+      "start": 100.5,
+      "end": 102.38,
+      "text": "道统地位在前任天尊之上。",
+      "dur": 1.88,
+      "rms_db": -18.7,
+      "peak_db": -3.0,
+      "cps": 6.4,
+      "pause_before": 0.4
+    },
+    {
+      "id": 24,
+      "start": 102.8,
+      "end": 104.14,
+      "text": "王陵观说得没错。",
+      "dur": 1.34,
+      "rms_db": -15.0,
+      "peak_db": -2.1,
+      "cps": 6.0,
+      "pause_before": 0.42
+    },
+    {
+      "id": 25,
+      "start": 104.76,
+      "end": 111.3,
+      "text": "而成为大罗金仙的第二个条件,就是超脱三界之外,不在五行之中。",
+      "dur": 6.54,
+      "rms_db": -17.3,
+      "peak_db": -1.5,
+      "cps": 4.6,
+      "pause_before": 0.62
+    },
+    {
+      "id": 26,
+      "start": 112.02,
+      "end": 114.52,
+      "text": "这个我懂,穿越者自带这一项词条。",
+      "dur": 2.5,
+      "rms_db": -16.7,
+      "peak_db": -0.5,
+      "cps": 6.4,
+      "pause_before": 0.72
+    },
+    {
+      "id": 27,
+      "start": 114.7,
+      "end": 120.14,
+      "text": "按太阴的意思,要整治你的伤患,需用盘桃、酒汁、精丹、温养补解。",
+      "dur": 5.44,
+      "rms_db": -17.1,
+      "peak_db": -2.7,
+      "cps": 5.7,
+      "pause_before": 0.18
+    },
+    {
+      "id": 28,
+      "start": 120.62,
+      "end": 125.24,
+      "text": "可在我看来,两件仙天灵宝在体内损耗,非圣人不能承受。",
+      "dur": 4.62,
+      "rms_db": -16.6,
+      "peak_db": -1.1,
+      "cps": 5.6,
+      "pause_before": 0.48
+    },
+    {
+      "id": 29,
+      "start": 126.0,
+      "end": 126.56,
+      "text": "什么意思?",
+      "dur": 0.56,
+      "rms_db": -19.8,
+      "peak_db": -7.0,
+      "cps": 8.9,
+      "pause_before": 0.76
+    },
+    {
+      "id": 30,
+      "start": 127.1,
+      "end": 130.06,
+      "text": "意思很简单,你成胜不就是了。",
+      "dur": 2.96,
+      "rms_db": -17.8,
+      "peak_db": -4.0,
+      "cps": 4.7,
+      "pause_before": 0.54
+    },
+    {
+      "id": 31,
+      "start": 130.82,
+      "end": 131.42,
+      "text": "我吗?",
+      "dur": 0.6,
+      "rms_db": -15.7,
+      "peak_db": -4.1,
+      "cps": 5.0,
+      "pause_before": 0.76
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
+      "gap_end": 5.86,
+      "gap_len": 5.86,
+      "loudest_at": 10.7,
+      "loudest_rms_db": -8.4
+    },
+    {
+      "gap_start": 29.38,
+      "gap_end": 31.14,
+      "gap_len": 1.76,
+      "loudest_at": 30.45,
+      "loudest_rms_db": -8.1
+    },
+    {
+      "gap_start": 61.0,
+      "gap_end": 63.18,
+      "gap_len": 2.18,
+      "loudest_at": 63.0,
+      "loudest_rms_db": -8.5
+    },
+    {
+      "gap_start": 131.42,
       "gap_end": 132.75,
-      "gap_len": 132.75,
-      "loudest_at": 16.7,
-      "loudest_rms_db": -7.9
+      "gap_len": 1.33,
+      "loudest_at": 131.8,
+      "loudest_rms_db": -23.0
     }
   ]
 }

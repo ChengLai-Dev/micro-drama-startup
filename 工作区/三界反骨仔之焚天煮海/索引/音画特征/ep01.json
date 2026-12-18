@@ -1503,14 +1503,164 @@
     -57.5,
     -75.6
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 12.3,
+      "text": "东营诸神入侵三界后,现任御帝,则令孙悟空扬减,攻入宁州,以亚环游。",
+      "dur": 12.3,
+      "rms_db": -22.0,
+      "peak_db": -3.9,
+      "cps": 2.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 1,
+      "start": 31.66,
+      "end": 34.0,
+      "text": "看来,你是懒得装孙子了。",
+      "dur": 2.34,
+      "rms_db": -17.9,
+      "peak_db": -2.8,
+      "cps": 5.1,
+      "pause_before": 19.36
+    },
+    {
+      "id": 2,
+      "start": 36.2,
+      "end": 39.46,
+      "text": "我是武将,文斗的事交给张伟。",
+      "dur": 3.26,
+      "rms_db": -19.2,
+      "peak_db": -3.4,
+      "cps": 4.3,
+      "pause_before": 2.2
+    },
+    {
+      "id": 3,
+      "start": 50.74,
+      "end": 51.7,
+      "text": "哪里在?",
+      "dur": 0.96,
+      "rms_db": -14.3,
+      "peak_db": -1.6,
+      "cps": 4.2,
+      "pause_before": 11.28
+    },
+    {
+      "id": 4,
+      "start": 51.92,
+      "end": 52.9,
+      "text": "新入侵哪里?",
+      "dur": 0.98,
+      "rms_db": -12.0,
+      "peak_db": -0.6,
+      "cps": 6.1,
+      "pause_before": 0.22
+    },
+    {
+      "id": 5,
+      "start": 53.14,
+      "end": 54.42,
+      "text": "赶快找到他!",
+      "dur": 1.28,
+      "rms_db": -12.7,
+      "peak_db": -0.5,
+      "cps": 4.7,
+      "pause_before": 0.24
+    },
+    {
+      "id": 6,
+      "start": 62.3,
+      "end": 63.54,
+      "text": "大来的新入侵!",
+      "dur": 1.24,
+      "rms_db": -12.3,
+      "peak_db": -0.5,
+      "cps": 5.6,
+      "pause_before": 7.88
+    },
+    {
+      "id": 7,
+      "start": 64.06,
+      "end": 66.02,
+      "text": "竟然偷偷进来!",
+      "dur": 1.96,
+      "rms_db": -14.9,
+      "peak_db": -0.5,
+      "cps": 3.6,
+      "pause_before": 0.52
+    },
+    {
+      "id": 8,
+      "start": 66.52,
+      "end": 68.1,
+      "text": "偷偷潜入?",
+      "dur": 1.58,
+      "rms_db": -14.3,
+      "peak_db": -0.6,
+      "cps": 3.2,
+      "pause_before": 0.5
+    },
+    {
+      "id": 9,
+      "start": 68.68,
+      "end": 71.46,
+      "text": "就你们,也值得我偷偷潜入?",
+      "dur": 2.78,
+      "rms_db": -14.8,
+      "peak_db": -0.8,
+      "cps": 4.7,
+      "pause_before": 0.58
+    },
+    {
+      "id": 10,
+      "start": 71.84,
+      "end": 72.32,
+      "text": "抓住他!",
+      "dur": 0.48,
+      "rms_db": -12.3,
+      "peak_db": -0.6,
+      "cps": 8.3,
+      "pause_before": 0.38
+    }
+  ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 0.0,
-      "gap_end": 74.88,
-      "gap_len": 74.88,
+      "gap_start": 12.3,
+      "gap_end": 31.66,
+      "gap_len": 19.36,
+      "loudest_at": 15.65,
+      "loudest_rms_db": -9.7
+    },
+    {
+      "gap_start": 34.0,
+      "gap_end": 36.2,
+      "gap_len": 2.2,
+      "loudest_at": 35.05,
+      "loudest_rms_db": -10.0
+    },
+    {
+      "gap_start": 39.46,
+      "gap_end": 50.74,
+      "gap_len": 11.28,
+      "loudest_at": 51.35,
+      "loudest_rms_db": -11.0
+    },
+    {
+      "gap_start": 54.42,
+      "gap_end": 62.3,
+      "gap_len": 7.88,
       "loudest_at": 58.95,
       "loudest_rms_db": -8.2
+    },
+    {
+      "gap_start": 72.32,
+      "gap_end": 74.88,
+      "gap_len": 2.56,
+      "loudest_at": 73.55,
+      "loudest_rms_db": -10.6
     }
   ]
 }

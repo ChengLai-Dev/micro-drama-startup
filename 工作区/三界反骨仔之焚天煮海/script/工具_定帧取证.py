@@ -1,13 +1,13 @@
 # -*- coding: utf-8 -*-
-# 阶段4 定帧取证工具（三界反骨仔之焚天煮海，30fps / 1920x1080 / 原字幕白芯 y~911-957）
+# 阶段4 定帧取证工具（《三界反骨仔之焚天煮海》横屏 1920x1080 / 30fps 版）：三证（RMS 气口 / 逐帧字幕亮帧与落幕 / 逐帧口型 tile）
 # 用法:
 #   python script\工具_定帧取证.py rms  --ep 1 --start 20 --end 26
 #   python script\工具_定帧取证.py sub  --ep 1 --start 20 --end 26 [--json out.json]
-#   python script\工具_定帧取证.py tile --ep 1 --frame0 600 --frame1 680 --out 中间产物\定帧\ep01_600_680.jpg [--cols 8]
+#   python script\工具_定帧取证.py tile --ep 1 --start 20 --end 26 --out 中间产物\定帧\ep01_20_26.jpg [--cols 8]
 # 说明:
 #   rms : 50ms 窗 RMS(dB) 序列（来自 索引\音画特征\epNN.json 的 rms50_db），每行 10 窗（0.5s）
-#   sub : 逐帧量字幕带白芯(min(rgb)>225)行范围/宽度/像素数，输出每帧状态与变化点（--start/--end 为秒）
-#   tile: 逐帧（30fps，按帧号精确 select n）拼图，270x480 每格，带帧号/时间标注
+#   sub : 逐帧量字幕带(y 880-990)白芯(min(rgb)>225)行范围/宽度/像素数，输出每帧状态与变化点
+#   tile: 逐帧（30fps 每帧一格，480x270，带帧号/时间标注）拼图，供人工逐帧裁定口型与闪帧
 import json
 import os
 import subprocess
@@ -22,12 +22,13 @@ FEAT_DIR = os.path.join(ROOT, "索引", "音画特征")
 TMP_DIR = r"D:\Code\temp\sanjie_dingzhen"
 FPS = 30.0
 FONT_PATH = r"C:\Windows\Fonts\msyh.ttc"
-CROP_Y = 850
-CROP_H = 200
+W = 1920
+CROP_Y = 880
+CROP_H = 110
 WHITE_MIN = 225
 
 
-def load_feat(ep):
+def load_rms(ep):
     p = os.path.join(FEAT_DIR, "ep%02d.json" % ep)
     with open(p, encoding="utf-8") as f:
         return json.load(f)
@@ -37,11 +38,11 @@ def cmd_rms(args):
     ep = int(args[args.index("--ep") + 1])
     start = float(args[args.index("--start") + 1])
     end = float(args[args.index("--end") + 1])
-    ft = load_feat(ep)
+    ft = load_rms(ep)
     rms = ft["rms50_db"]
     i0 = int(round(start / 0.05))
     i1 = int(round(end / 0.05))
-    print("ep%02d dur=%.2fs 50ms RMS dB [%.2f, %.2f] (index=起始秒; 每行10窗=0.5s)" % (ep, ft["duration"], start, end))
+    print("ep%02d 50ms RMS dB [%.2f, %.2f] (index=起始秒; 每行10窗=0.5s)" % (ep, start, end))
     for i in range(i0, min(i1, len(rms)), 10):
         t = i * 0.05
         row = rms[i:i + 10]
@@ -57,7 +58,7 @@ def cmd_sub(args):
     out_json = args[args.index("--json") + 1] if "--json" in args else None
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
     dur = end - start
-    vf = "crop=1920:%d:0:%d" % (CROP_H, CROP_Y)
+    vf = "crop=%d:%d:0:%d" % (W, CROP_H, CROP_Y)
     cmd = ["ffmpeg", "-v", "error", "-ss", "%.3f" % start, "-t", "%.3f" % dur, "-i", src,
            "-vf", vf, "-f", "rawvideo", "-pix_fmt", "rgb24", "-"]
     r = subprocess.run(cmd, capture_output=True)
@@ -65,17 +66,17 @@ def cmd_sub(args):
         print(r.stderr.decode("utf-8", "ignore"))
         return 1
     buf = r.stdout
-    frame_bytes = 1920 * CROP_H * 3
+    frame_bytes = W * CROP_H * 3
     n = len(buf) // frame_bytes
     f0 = int(round(start * FPS))
     frames = []
     for k in range(n):
         a = np.frombuffer(buf, dtype=np.uint8, count=frame_bytes, offset=k * frame_bytes)
-        a = a.reshape(CROP_H, 1920, 3)
+        a = a.reshape(CROP_H, W, 3)
         mn = a.min(axis=2)
         white = mn > WHITE_MIN
         rows = white.sum(axis=1)
-        ys = np.where(rows >= 25)[0]
+        ys = np.where(rows >= 60)[0]
         info = {"frame": f0 + k, "t": round((f0 + k) / FPS, 2), "has": 0,
                 "y0": None, "y1": None, "h": None, "w": None, "px": 0,
                 "x0": None, "x1": None}
@@ -95,13 +96,13 @@ def cmd_sub(args):
             for (b0, b1) in bands:
                 h = int(b1 - b0 + 1)
                 abs_y0 = int(b0 + CROP_Y)
-                if 38 <= h <= 62 and 900 <= abs_y0 <= 965:
+                if 38 <= h <= 62 and 900 <= abs_y0 <= 925:
                     sub = white[b0:b1 + 1]
                     xs = np.where(sub.any(axis=0))[0]
                     px = int(sub.sum())
-                    if len(xs) and px >= 400:
+                    if len(xs) and px >= 1500:
                         w = int(xs.max() - xs.min() + 1)
-                        if w >= 80:
+                        if w >= 100:
                             cands.append((b0, b1, h, int(xs.min()), int(xs.max()), w, px))
             if cands:
                 b0, b1, h, x0, x1, w, px = max(cands, key=lambda c: c[6])
@@ -137,25 +138,26 @@ def cmd_sub(args):
 
 def cmd_tile(args):
     ep = int(args[args.index("--ep") + 1])
-    frame0 = int(args[args.index("--frame0") + 1])
-    frame1 = int(args[args.index("--frame1") + 1])  # inclusive
+    start = float(args[args.index("--start") + 1])
+    end = float(args[args.index("--end") + 1])
     out = args[args.index("--out") + 1]
     cols = int(args[args.index("--cols") + 1]) if "--cols" in args else 8
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
-    tmp = os.path.join(TMP_DIR, "tile_ep%02d_%d_%d" % (ep, frame0, frame1))
+    tmp = os.path.join(TMP_DIR, "tile_ep%02d" % ep)
     os.makedirs(tmp, exist_ok=True)
     for f in os.listdir(tmp):
         try:
             os.remove(os.path.join(tmp, f))
         except OSError:
             pass
-    cmd = ["ffmpeg", "-v", "error", "-i", src,
-           "-vf", "select='between(n\\,%d\\,%d)',scale=480:270" % (frame0, frame1),
-           "-vsync", "0", "-q:v", "3", "-y", os.path.join(tmp, "f%05d.jpg")]
+    dur = end - start
+    cmd = ["ffmpeg", "-v", "error", "-ss", "%.3f" % start, "-t", "%.3f" % dur, "-i", src,
+           "-vf", "scale=480:270", "-q:v", "3", "-y", os.path.join(tmp, "f%05d.jpg")]
     subprocess.run(cmd, check=True)
     files = sorted(os.listdir(tmp))
-    font = ImageFont.truetype(FONT_PATH, 20)
-    cw, chh, lh = 480, 270, 28
+    f0 = int(round(start * FPS))
+    font = ImageFont.truetype(FONT_PATH, 18)
+    cw, chh, lh = 480, 270, 26
     per_page = cols * 4
     for p in range(0, len(files), per_page):
         page = files[p:p + per_page]
@@ -164,7 +166,7 @@ def cmd_tile(args):
         d = ImageDraw.Draw(sheet)
         for i, f in enumerate(page):
             idx = p + i
-            fr = frame0 + idx
+            fr = f0 + idx
             im = Image.open(os.path.join(tmp, f)).convert("RGB")
             x, y = (i % cols) * cw, (i // cols) * (chh + lh)
             sheet.paste(im, (x, y))
@@ -174,7 +176,7 @@ def cmd_tile(args):
         os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
         sheet.save(path, quality=86)
         print("TILE ->", path)
-    print("frames=%d f_frame0=%d f_last=%d" % (len(files), frame0, frame0 + len(files) - 1))
+    print("frames=%d f0=%d f_last=%d" % (len(files), f0, f0 + len(files) - 1))
     return 0
 
 

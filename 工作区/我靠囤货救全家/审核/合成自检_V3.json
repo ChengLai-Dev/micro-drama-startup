@@ -1,0 +1,24 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\审核片_V3.mp4",
+  "encoder": "nvenc",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "24/1",
+    "nb_frames": 3811,
+    "duration": "158.791667"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "bitrate": "190277"
+  },
+  "container_duration": 158.791667,
+  "expected_frames": 3811,
+  "frames_match": true,
+  "duration_diff_s": 0.0,
+  "audible": true,
+  "ass_events": 62
+}

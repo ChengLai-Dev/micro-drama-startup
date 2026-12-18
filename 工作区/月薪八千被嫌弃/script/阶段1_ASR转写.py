@@ -15,6 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.dirname(os.path.dirname(ROOT))
 sys.path.insert(0, os.path.join(TOOLS, "tools"))
 from 通用GPU工具模板 import load_whisper_gpu, ProgressWriter  # noqa: E402
+from GPU队列 import gpu_slot  # noqa: E402
 
 SRC_DIR = os.path.join(ROOT, "原片")
 SUB_DIR = os.path.join(ROOT, "字幕")
@@ -101,15 +102,16 @@ def main():
     os.makedirs(SUB_DIR, exist_ok=True)
     os.makedirs(WAV_TMP, exist_ok=True)
     pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")
-    model = load_whisper_gpu(MODEL_PATH)
-    pw.step("model_loaded", "device=cuda")
-    for ep in eps:
-        out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
-        if os.path.exists(out_json) and not force:
-            print("ep%02d cached, skip" % ep, flush=True)
-            continue
-        transcribe_ep(model, ep, pw)
-    pw.step("done", "")
+    with gpu_slot("阶段1_ASR %s" % os.path.basename(ROOT), "eps=%s" % eps):
+        model = load_whisper_gpu(MODEL_PATH)
+        pw.step("model_loaded", "device=cuda")
+        for ep in eps:
+            out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
+            if os.path.exists(out_json) and not force:
+                print("ep%02d cached, skip" % ep, flush=True)
+                continue
+            transcribe_ep(model, ep, pw)
+        pw.step("done", "")
     print("ALL DONE", flush=True)
     return 0
 

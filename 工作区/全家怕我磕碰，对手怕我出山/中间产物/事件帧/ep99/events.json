@@ -646,9 +646,17 @@
       ]
     },
     {
+      "frame": 1908,
+      "time_s": 76.32,
+      "file": "ev_0080.jpg",
+      "reasons": [
+        "sub_change"
+      ]
+    },
+    {
       "frame": 1928,
       "time_s": 77.12,
-      "file": "ev_0080.jpg",
+      "file": "ev_0081.jpg",
       "reasons": [
         "audio_onset"
       ]
@@ -656,17 +664,9 @@
     {
       "frame": 1950,
       "time_s": 78.0,
-      "file": "ev_0081.jpg",
-      "reasons": [
-        "shot_start"
-      ]
-    },
-    {
-      "frame": 1962,
-      "time_s": 78.48,
       "file": "ev_0082.jpg",
       "reasons": [
-        "sub_change"
+        "shot_start"
       ]
     },
     {

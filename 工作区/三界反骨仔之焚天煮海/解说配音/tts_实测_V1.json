@@ -1,0 +1,312 @@
+{
+  "ver": "V1",
+  "engine": "IndexTTS-2.5",
+  "ref_audio": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\三界反骨仔之焚天煮海\\解说配音\\参考音色.wav",
+  "lang": "ZH",
+  "duration_factor": 0.9,
+  "loudnorm": "loudnorm=I=-13:TP=-2:LRA=11",
+  "count": 30,
+  "total_dur_s": 66.84,
+  "sentences": [
+    {
+      "id": "N001",
+      "num": 1,
+      "text": "暗处 一个老头提笔写下一首挽歌",
+      "tts_text": "暗处，一个老头提笔写下一首挽歌",
+      "chars": 14,
+      "wav": "N001.wav",
+      "norm_wav": "N001_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N002",
+      "num": 2,
+      "text": "一去无归返 客殁外庭汀",
+      "tts_text": "一去无归返，客<殁|MO4>外庭<汀|TING1>",
+      "chars": 10,
+      "wav": "N002.wav",
+      "norm_wav": "N002_norm.wav",
+      "dur_s": 1.823
+    },
+    {
+      "id": "N003",
+      "num": 3,
+      "text": "东瀛诸神入侵三界 天庭发兵反攻",
+      "tts_text": "东瀛诸神入侵三界，天庭发兵反攻",
+      "chars": 14,
+      "wav": "N003.wav",
+      "norm_wav": "N003_norm.wav",
+      "dur_s": 2.659
+    },
+    {
+      "id": "N004",
+      "num": 4,
+      "text": "大军还没出发 营里就传开一首挽歌",
+      "tts_text": "大军还没出发，营里就传开一首挽歌",
+      "chars": 15,
+      "wav": "N004.wav",
+      "norm_wav": "N004_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N005",
+      "num": 5,
+      "text": "站出来认罪的 竟是国主身边的军师",
+      "tts_text": "站出来认罪的，竟是国主身边的军师",
+      "chars": 15,
+      "wav": "N005.wav",
+      "norm_wav": "N005_norm.wav",
+      "dur_s": 2.473
+    },
+    {
+      "id": "N006",
+      "num": 6,
+      "text": "晴明先生 就是国主请来的算命先生",
+      "tts_text": "晴明先生，就是国主请来的算命先生",
+      "chars": 15,
+      "wav": "N006.wav",
+      "norm_wav": "N006_norm.wav",
+      "dur_s": 2.624
+    },
+    {
+      "id": "N007",
+      "num": 7,
+      "text": "原来 这首挽歌写的就是军师自己",
+      "tts_text": "原来，这首挽歌写的就是军师自己",
+      "chars": 14,
+      "wav": "N007.wav",
+      "norm_wav": "N007_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N008",
+      "num": 8,
+      "text": "他宁可咒自己",
+      "tts_text": "他宁可咒自己",
+      "chars": 6,
+      "wav": "N008.wav",
+      "norm_wav": "N008_norm.wav",
+      "dur_s": 1.753
+    },
+    {
+      "id": "N009",
+      "num": 9,
+      "text": "也要借一首挽歌 把大军吓退",
+      "tts_text": "也要借一首挽歌，把大军吓退",
+      "chars": 12,
+      "wav": "N009.wav",
+      "norm_wav": "N009_norm.wav",
+      "dur_s": 2.009
+    },
+    {
+      "id": "N010",
+      "num": 10,
+      "text": "可国主压根不信这个邪",
+      "tts_text": "可国主压根不信这个邪",
+      "chars": 10,
+      "wav": "N010.wav",
+      "norm_wav": "N010_norm.wav",
+      "dur_s": 2.299
+    },
+    {
+      "id": "N011",
+      "num": 11,
+      "text": "他不知道 大祸已经临头",
+      "tts_text": "他不知道，大祸已经临头",
+      "chars": 10,
+      "wav": "N011.wav",
+      "norm_wav": "N011_norm.wav",
+      "dur_s": 2.368
+    },
+    {
+      "id": "N012",
+      "num": 12,
+      "text": "可他还没得意多久 老家先出事了",
+      "tts_text": "可他还没得意多久，老家先出事了",
+      "chars": 14,
+      "wav": "N012.wav",
+      "norm_wav": "N012_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N013",
+      "num": 13,
+      "text": "他以为回军就能保住老家",
+      "tts_text": "他以为回军就能保住老家",
+      "chars": 11,
+      "wav": "N013.wav",
+      "norm_wav": "N013_norm.wav",
+      "dur_s": 2.113
+    },
+    {
+      "id": "N014",
+      "num": 14,
+      "text": "却不知这正是天尊算好的",
+      "tts_text": "却不知这正是天尊算好的",
+      "chars": 11,
+      "wav": "N014.wav",
+      "norm_wav": "N014_norm.wav",
+      "dur_s": 2.624
+    },
+    {
+      "id": "N015",
+      "num": 15,
+      "text": "老家一丢 军中更乱了",
+      "tts_text": "老家一丢，军中更乱了",
+      "chars": 9,
+      "wav": "N015.wav",
+      "norm_wav": "N015_norm.wav",
+      "dur_s": 1.683
+    },
+    {
+      "id": "N016",
+      "num": 16,
+      "text": "可天尊没急着打 反倒先来封赏",
+      "tts_text": "可天尊没急着打，反倒先来封赏",
+      "chars": 13,
+      "wav": "N016.wav",
+      "norm_wav": "N016_norm.wav",
+      "dur_s": 2.264
+    },
+    {
+      "id": "N017",
+      "num": 17,
+      "text": "这是给国主递台阶 跪下就完事",
+      "tts_text": "这是给国主递台阶，跪下就完事",
+      "chars": 13,
+      "wav": "N017.wav",
+      "norm_wav": "N017_norm.wav",
+      "dur_s": 2.299
+    },
+    {
+      "id": "N018",
+      "num": 18,
+      "text": "国主不但踹了台阶",
+      "tts_text": "国主不但踹了台阶",
+      "chars": 8,
+      "wav": "N018.wav",
+      "norm_wav": "N018_norm.wav",
+      "dur_s": 1.753
+    },
+    {
+      "id": "N019",
+      "num": 19,
+      "text": "这一下 把最后一条活路也堵死了",
+      "tts_text": "这一下，把最后一条活路也堵死了",
+      "chars": 14,
+      "wav": "N019.wav",
+      "norm_wav": "N019_norm.wav",
+      "dur_s": 2.148
+    },
+    {
+      "id": "N020",
+      "num": 20,
+      "text": "给脸不要 天尊也不跟他客气",
+      "tts_text": "给脸不要，天尊也不跟他客气",
+      "chars": 12,
+      "wav": "N020.wav",
+      "norm_wav": "N020_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N021",
+      "num": 21,
+      "text": "当年连大圣 都被搬山之法镇在三山下",
+      "tts_text": "当年连大圣，都被搬山之法镇在三山下",
+      "chars": 16,
+      "wav": "N021.wav",
+      "norm_wav": "N021_norm.wav",
+      "dur_s": 2.868
+    },
+    {
+      "id": "N022",
+      "num": 22,
+      "text": "如今 整座神山直接压到了头顶",
+      "tts_text": "如今，整座神山直接压到了头顶",
+      "chars": 13,
+      "wav": "N022.wav",
+      "norm_wav": "N022_norm.wav",
+      "dur_s": 2.438
+    },
+    {
+      "id": "N023",
+      "num": 23,
+      "text": "绕不过去 也跨不过去",
+      "tts_text": "绕不过去，也跨不过去",
+      "chars": 9,
+      "wav": "N023.wav",
+      "norm_wav": "N023_norm.wav",
+      "dur_s": 1.614
+    },
+    {
+      "id": "N024",
+      "num": 24,
+      "text": "连儿子都看明白了 这一仗根本没法打",
+      "tts_text": "连儿子都看明白了，这一仗根本没法打",
+      "chars": 16,
+      "wav": "N024.wav",
+      "norm_wav": "N024_norm.wav",
+      "dur_s": 2.624
+    },
+    {
+      "id": "N025",
+      "num": 25,
+      "text": "儿子一开口 把挽歌要了回来",
+      "tts_text": "儿子一开口，把挽歌要了回来",
+      "chars": 12,
+      "wav": "N025.wav",
+      "norm_wav": "N025_norm.wav",
+      "dur_s": 2.043
+    },
+    {
+      "id": "N026",
+      "num": 26,
+      "text": "当初他下令抓散播挽歌的人",
+      "tts_text": "当初他下令抓散播挽歌的人",
+      "chars": 12,
+      "wav": "N026.wav",
+      "norm_wav": "N026_norm.wav",
+      "dur_s": 2.543
+    },
+    {
+      "id": "N027",
+      "num": 27,
+      "text": "如今捧着这首挽歌的 却是他自己",
+      "tts_text": "如今捧着这首挽歌的，却是他自己",
+      "chars": 14,
+      "wav": "N027.wav",
+      "norm_wav": "N027_norm.wav",
+      "dur_s": 2.334
+    },
+    {
+      "id": "N028",
+      "num": 28,
+      "text": "可这首挽歌 还没唱完",
+      "tts_text": "可这首挽歌，还没唱完",
+      "chars": 9,
+      "wav": "N028.wav",
+      "norm_wav": "N028_norm.wav",
+      "dur_s": 1.718
+    },
+    {
+      "id": "N029",
+      "num": 29,
+      "text": "暗处的老头 又把它写了一遍",
+      "tts_text": "暗处的老头，又把它写了一遍",
+      "chars": 12,
+      "wav": "N029.wav",
+      "norm_wav": "N029_norm.wav",
+      "dur_s": 1.974
+    },
+    {
+      "id": "N030",
+      "num": 30,
+      "text": "天庭那边 顺着这首挽歌一查",
+      "tts_text": "天庭那边，顺着这首挽歌一查",
+      "chars": 12,
+      "wav": "N030.wav",
+      "norm_wav": "N030_norm.wav",
+      "dur_s": 2.078
+    }
+  ]
+}

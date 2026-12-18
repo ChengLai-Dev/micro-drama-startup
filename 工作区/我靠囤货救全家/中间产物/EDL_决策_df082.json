@@ -1,0 +1,2097 @@
+{
+  "version": "V1",
+  "drama": "我靠囤货救全家",
+  "fps": 24,
+  "total_frames": 3743,
+  "total_s": 155.96,
+  "segment_count": 55,
+  "generated_by": "script/阶段4_生成EDL.py",
+  "spec": "审核片 V1：46 N + 9 O = 55 段（解说词定稿 V1 的 8 处原声粗标中，ep12 下跪要求+「你！」与「好我跪+爸你不能跪」拆为 O003/O004 两簇；ep05 O001 扩含曼妮+京川匀口粮两句成完整回合；ep10 O002 只取李耀祖逼二姐句（未取 ep09 楚父回击，避免跨集倒跳）；其余按定稿顺序）；先词后画；N 段长=ceil((trim_s+0.12)*24)；O 段三证定帧；全片同集源帧零重叠；审核片/看片版保留原片烧录字幕（N 段双字幕注明）；停点 O009 ep15 42–43s「这这不可能！」",
+  "segments": [
+    {
+      "id": "N001",
+      "type": "N",
+      "num": 1,
+      "text": "楚家这个小丫头 有个怪毛病",
+      "trim_wav": "N001_trim.wav",
+      "trim_s": 1.72,
+      "frames": 45,
+      "out_start_frame": 0,
+      "source": {
+        "ep": 1,
+        "start_frame": 543,
+        "end_frame_excl": 588
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          14,
+          543,
+          588
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 140.2,
+      "selected_reason": "ep01 shot14 幼儿贝贝抱奶瓶（56帧）取前48：楚家小丫头童年画面引出「怪毛病」；段长=ceil((trim_s+0.12)*24)=ceil((1.72+0.12)*24)=45帧；跨1镜[[14, 543, 588]]；平均原字幕占比1.00；luma_max 140.2；无bright_any",
+      "reason": "先词后画：楚家这个小丫头 有个怪毛病",
+      "entry_frame": 543,
+      "entry_time_s": 22.62,
+      "exit_frame_excl": 588,
+      "exit_time_s": 24.5
+    },
+    {
+      "id": "N002",
+      "type": "N",
+      "num": 2,
+      "text": "她怕饿",
+      "trim_wav": "N002_trim.wav",
+      "trim_s": 0.63,
+      "frames": 18,
+      "out_start_frame": 45,
+      "source": {
+        "ep": 1,
+        "start_frame": 281,
+        "end_frame_excl": 299
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          281,
+          299
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 49.0,
+      "selected_reason": "ep01 shot6 干净无字幕（f275-303 28帧）中段取19：饿死鬼捧碗狼吞虎咽，配「她怕饿」；段长=ceil((trim_s+0.12)*24)=ceil((0.63+0.12)*24)=18帧；跨1镜[[6, 281, 299]]；平均原字幕占比0.00；luma_max 49.0；无bright_any",
+      "reason": "先词后画：她怕饿",
+      "entry_frame": 281,
+      "entry_time_s": 11.71,
+      "exit_frame_excl": 299,
+      "exit_time_s": 12.46
+    },
+    {
+      "id": "N003",
+      "type": "N",
+      "num": 3,
+      "text": "怕到把半个地球的粮 都搬回了家",
+      "trim_wav": "N003_trim.wav",
+      "trim_s": 2.04,
+      "frames": 52,
+      "out_start_frame": 63,
+      "source": {
+        "ep": 1,
+        "start_frame": 707,
+        "end_frame_excl": 759
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          18,
+          707,
+          736
+        ],
+        [
+          19,
+          736,
+          759
+        ]
+      ],
+      "sub_frac": 0.72,
+      "luma_max": 133.3,
+      "selected_reason": "ep01 shot18-19 小贝贝拉衣柜→满柜零食：配「怕到把半个地球的粮都搬回了家」；段长=ceil((trim_s+0.12)*24)=ceil((2.04+0.12)*24)=52帧；跨2镜[[18, 707, 736], [19, 736, 759]]；平均原字幕占比0.72；luma_max 133.3；无bright_any",
+      "reason": "先词后画：怕到把半个地球的粮 都搬回了家",
+      "entry_frame": 707,
+      "entry_time_s": 29.46,
+      "exit_frame_excl": 759,
+      "exit_time_s": 31.62
+    },
+    {
+      "id": "N004",
+      "type": "N",
+      "num": 4,
+      "text": "大哥给她的副卡 她全拿去囤粮了",
+      "trim_wav": "N004_trim.wav",
+      "trim_s": 2.1,
+      "frames": 54,
+      "out_start_frame": 115,
+      "source": {
+        "ep": 1,
+        "start_frame": 766,
+        "end_frame_excl": 820
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          20,
+          766,
+          807
+        ],
+        [
+          21,
+          807,
+          820
+        ]
+      ],
+      "sub_frac": 0.9,
+      "luma_max": 46.1,
+      "selected_reason": "ep01 shot20-21 华尔街大哥交易画面（连续两镜）：配「大哥给她的副卡全拿去囤粮」；段长=ceil((trim_s+0.12)*24)=ceil((2.10+0.12)*24)=54帧；跨2镜[[20, 766, 807], [21, 807, 820]]；平均原字幕占比0.90；luma_max 46.1；无bright_any",
+      "reason": "先词后画：大哥给她的副卡 她全拿去囤粮了",
+      "entry_frame": 766,
+      "entry_time_s": 31.92,
+      "exit_frame_excl": 820,
+      "exit_time_s": 34.17
+    },
+    {
+      "id": "N005",
+      "type": "N",
+      "num": 5,
+      "text": "南半球 50 个海岛 全种上了大白菜",
+      "trim_wav": "N005_trim.wav",
+      "trim_s": 2.869,
+      "frames": 72,
+      "out_start_frame": 169,
+      "source": {
+        "ep": 1,
+        "start_frame": 835,
+        "end_frame_excl": 907
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          22,
+          835,
+          866
+        ],
+        [
+          23,
+          866,
+          907
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 116.5,
+      "selected_reason": "ep01 shot22-24 海岛鸟瞰→菜地→收白菜（连续三镜）：配「南半球50个海岛全种上大白菜」；段长=ceil((trim_s+0.12)*24)=ceil((2.87+0.12)*24)=72帧；跨2镜[[22, 835, 866], [23, 866, 907]]；平均原字幕占比1.00；luma_max 116.5；无bright_any",
+      "reason": "先词后画：南半球 50 个海岛 全种上了大白菜",
+      "entry_frame": 835,
+      "entry_time_s": 34.79,
+      "exit_frame_excl": 907,
+      "exit_time_s": 37.79
+    },
+    {
+      "id": "N006",
+      "type": "N",
+      "num": 6,
+      "text": "东北的黑土地 包下来连夜收大米",
+      "trim_wav": "N006_trim.wav",
+      "trim_s": 2.04,
+      "frames": 52,
+      "out_start_frame": 241,
+      "source": {
+        "ep": 1,
+        "start_frame": 1050,
+        "end_frame_excl": 1102
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          27,
+          1050,
+          1102
+        ]
+      ],
+      "sub_frac": 0.93,
+      "luma_max": 103.2,
+      "selected_reason": "ep01 shot27 收割机在黑土地收割（74帧取54）：配「东北黑土地连夜收大米」；段长=ceil((trim_s+0.12)*24)=ceil((2.04+0.12)*24)=52帧；跨1镜[[27, 1050, 1102]]；平均原字幕占比0.93；luma_max 103.2；无bright_any",
+      "reason": "先词后画：东北的黑土地 包下来连夜收大米",
+      "entry_frame": 1050,
+      "entry_time_s": 43.75,
+      "exit_frame_excl": 1102,
+      "exit_time_s": 45.92
+    },
+    {
+      "id": "N007",
+      "type": "N",
+      "num": 7,
+      "text": "还建了 80 个大冷库 塞满黑猪肉",
+      "trim_wav": "N007_trim.wav",
+      "trim_s": 2.2,
+      "frames": 56,
+      "out_start_frame": 293,
+      "source": {
+        "ep": 1,
+        "start_frame": 1150,
+        "end_frame_excl": 1206
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          29,
+          1150,
+          1192
+        ],
+        [
+          30,
+          1192,
+          1206
+        ]
+      ],
+      "sub_frac": 0.98,
+      "luma_max": 143.8,
+      "selected_reason": "ep01 shot29-30 超大型冷库外景→冷库内挂肉：配「建了80个大冷库塞满黑猪肉」；段长=ceil((trim_s+0.12)*24)=ceil((2.20+0.12)*24)=56帧；跨2镜[[29, 1150, 1192], [30, 1192, 1206]]；平均原字幕占比0.98；luma_max 143.8；无bright_any",
+      "reason": "先词后画：还建了 80 个大冷库 塞满黑猪肉",
+      "entry_frame": 1150,
+      "entry_time_s": 47.92,
+      "exit_frame_excl": 1206,
+      "exit_time_s": 50.25
+    },
+    {
+      "id": "N008",
+      "type": "N",
+      "num": 8,
+      "text": "旁人都笑她 大小姐活成了饭桶",
+      "trim_wav": "N008_trim.wav",
+      "trim_s": 2.01,
+      "frames": 52,
+      "out_start_frame": 349,
+      "source": {
+        "ep": 1,
+        "start_frame": 1280,
+        "end_frame_excl": 1332
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          32,
+          1280,
+          1317
+        ],
+        [
+          33,
+          1317,
+          1332
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 144.3,
+      "selected_reason": "ep01 shot32-33 直升机旁贝贝吃鸡腿（原字幕饭桶）：配「旁人都笑她大小姐活成了饭桶」；段长=ceil((trim_s+0.12)*24)=ceil((2.01+0.12)*24)=52帧；跨2镜[[32, 1280, 1317], [33, 1317, 1332]]；平均原字幕占比1.00；luma_max 144.3；无bright_any",
+      "reason": "先词后画：旁人都笑她 大小姐活成了饭桶",
+      "entry_frame": 1280,
+      "entry_time_s": 53.33,
+      "exit_frame_excl": 1332,
+      "exit_time_s": 55.5
+    },
+    {
+      "id": "N009",
+      "type": "N",
+      "num": 9,
+      "text": "可谁也没想到 末世真的来了",
+      "trim_wav": "N009_trim.wav",
+      "trim_s": 1.76,
+      "frames": 46,
+      "out_start_frame": 401,
+      "source": {
+        "ep": 4,
+        "start_frame": 396,
+        "end_frame_excl": 442
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          396,
+          442
+        ]
+      ],
+      "sub_frac": 0.85,
+      "luma_max": 136.3,
+      "selected_reason": "ep04 shot12 电视插播紧急通知/病毒全面爆发（66帧取前48）：配「可谁也没想到末世真的来了」；段长=ceil((trim_s+0.12)*24)=ceil((1.76+0.12)*24)=46帧；跨1镜[[12, 396, 442]]；平均原字幕占比0.85；luma_max 136.3；无bright_any",
+      "reason": "先词后画：可谁也没想到 末世真的来了",
+      "entry_frame": 396,
+      "entry_time_s": 16.5,
+      "exit_frame_excl": 442,
+      "exit_time_s": 18.42
+    },
+    {
+      "id": "N010",
+      "type": "N",
+      "num": 10,
+      "text": "外面到处是咬人的丧尸",
+      "trim_wav": "N010_trim.wav",
+      "trim_s": 1.43,
+      "frames": 38,
+      "out_start_frame": 447,
+      "source": {
+        "ep": 2,
+        "start_frame": 1405,
+        "end_frame_excl": 1443
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          39,
+          1405,
+          1428
+        ],
+        [
+          40,
+          1428,
+          1443
+        ]
+      ],
+      "sub_frac": 0.52,
+      "luma_max": 113.6,
+      "selected_reason": "ep02 shot39-40 窗外丧尸扑人→众人惊呼（连续两镜）：配「外面到处是咬人的丧尸」；段长=ceil((trim_s+0.12)*24)=ceil((1.43+0.12)*24)=38帧；跨2镜[[39, 1405, 1428], [40, 1428, 1443]]；平均原字幕占比0.52；luma_max 113.6；无bright_any",
+      "reason": "先词后画：外面到处是咬人的丧尸",
+      "entry_frame": 1405,
+      "entry_time_s": 58.54,
+      "exit_frame_excl": 1443,
+      "exit_time_s": 60.12
+    },
+    {
+      "id": "N011",
+      "type": "N",
+      "num": 11,
+      "text": "市面上连一袋米 都换不到了",
+      "trim_wav": "N011_trim.wav",
+      "trim_s": 1.63,
+      "frames": 42,
+      "out_start_frame": 485,
+      "source": {
+        "ep": 5,
+        "start_frame": 0,
+        "end_frame_excl": 42
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          42
+        ]
+      ],
+      "sub_frac": 0.58,
+      "luma_max": 79.3,
+      "selected_reason": "ep05 shot0 楚京川报市面粮食被神秘买家清空（56帧取前46）：配「市面上连一袋米都换不到了」；段长=ceil((trim_s+0.12)*24)=ceil((1.63+0.12)*24)=42帧；跨1镜[[0, 0, 42]]；平均原字幕占比0.58；luma_max 79.3；无bright_any",
+      "reason": "先词后画：市面上连一袋米 都换不到了",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 42,
+      "exit_time_s": 1.75
+    },
+    {
+      "id": "N012",
+      "type": "N",
+      "num": 12,
+      "text": "别人都慌着逃命 她反倒乐了",
+      "trim_wav": "N012_trim.wav",
+      "trim_s": 1.77,
+      "frames": 46,
+      "out_start_frame": 527,
+      "source": {
+        "ep": 4,
+        "start_frame": 1240,
+        "end_frame_excl": 1286
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          32,
+          1240,
+          1285
+        ],
+        [
+          33,
+          1285,
+          1286
+        ]
+      ],
+      "sub_frac": 0.11,
+      "luma_max": 154.9,
+      "selected_reason": "ep04 shot32+shot33首1帧 贝贝白裙平静站立（sub_frac0.11 近干净）：配「别人都慌着逃命她反倒乐了」；段长=ceil((trim_s+0.12)*24)=ceil((1.77+0.12)*24)=46帧；跨2镜[[32, 1240, 1285], [33, 1285, 1286]]；平均原字幕占比0.11；luma_max 154.9；无bright_any",
+      "reason": "先词后画：别人都慌着逃命 她反倒乐了",
+      "entry_frame": 1240,
+      "entry_time_s": 51.67,
+      "exit_frame_excl": 1286,
+      "exit_time_s": 53.58
+    },
+    {
+      "id": "N013",
+      "type": "N",
+      "num": 13,
+      "text": "悄悄把囤的粮 全藏了起来",
+      "trim_wav": "N013_trim.wav",
+      "trim_s": 1.755,
+      "frames": 45,
+      "out_start_frame": 573,
+      "source": {
+        "ep": 4,
+        "start_frame": 1183,
+        "end_frame_excl": 1228
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          31,
+          1183,
+          1228
+        ]
+      ],
+      "sub_frac": 0.91,
+      "luma_max": 88.7,
+      "selected_reason": "ep04 shot31 贝贝低头（原字幕「还是先藏起来」）：配「悄悄把囤的粮全藏了起来」；段长=ceil((trim_s+0.12)*24)=ceil((1.75+0.12)*24)=45帧；跨1镜[[31, 1183, 1228]]；平均原字幕占比0.91；luma_max 88.7；无bright_any",
+      "reason": "先词后画：悄悄把囤的粮 全藏了起来",
+      "entry_frame": 1183,
+      "entry_time_s": 49.29,
+      "exit_frame_excl": 1228,
+      "exit_time_s": 51.17
+    },
+    {
+      "id": "N014",
+      "type": "N",
+      "num": 14,
+      "text": "楚家仓库的粮 眼看就要见底",
+      "trim_wav": "N014_trim.wav",
+      "trim_s": 1.88,
+      "frames": 48,
+      "out_start_frame": 618,
+      "source": {
+        "ep": 5,
+        "start_frame": 176,
+        "end_frame_excl": 224
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          3,
+          176,
+          186
+        ],
+        [
+          4,
+          186,
+          224
+        ]
+      ],
+      "sub_frac": 0.85,
+      "luma_max": 124.9,
+      "selected_reason": "ep05 shot3-4 楚京川/楚曼妮（原字幕「连一袋米都换不来」「最多还能撑一天」，至O1前止）：配「楚家仓库的粮眼看就要见底」；段长=ceil((trim_s+0.12)*24)=ceil((1.88+0.12)*24)=48帧；跨2镜[[3, 176, 186], [4, 186, 224]]；平均原字幕占比0.85；luma_max 124.9；无bright_any",
+      "reason": "先词后画：楚家仓库的粮 眼看就要见底",
+      "entry_frame": 176,
+      "entry_time_s": 7.33,
+      "exit_frame_excl": 224,
+      "exit_time_s": 9.33
+    },
+    {
+      "id": "N015",
+      "type": "N",
+      "num": 15,
+      "text": "全家宁可自己饿着 也要省口粮给她",
+      "trim_wav": "N015_trim.wav",
+      "trim_s": 2.163,
+      "frames": 55,
+      "out_start_frame": 666,
+      "source": {
+        "ep": 5,
+        "start_frame": 572,
+        "end_frame_excl": 627
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          13,
+          572,
+          627
+        ]
+      ],
+      "sub_frac": 0.81,
+      "luma_max": 138.8,
+      "selected_reason": "ep05 shot13 楚母在客厅（O1 后顺接全家匀口粮）：配「全家宁可自己饿着也要省口粮给她」；段长=ceil((trim_s+0.12)*24)=ceil((2.16+0.12)*24)=55帧；跨1镜[[13, 572, 627]]；平均原字幕占比0.81；luma_max 138.8；无bright_any",
+      "reason": "先词后画：全家宁可自己饿着 也要省口粮给她",
+      "entry_frame": 572,
+      "entry_time_s": 23.83,
+      "exit_frame_excl": 627,
+      "exit_time_s": 26.12
+    },
+    {
+      "id": "O001",
+      "type": "O",
+      "text": "ep05 楚父「一天 这件事先瞒下来 不能让贝贝知道 / 贝贝从小最怕饿 要是让她知道 会承受不住的」+ 楚曼妮「我平时吃的少 把我那份匀出来 让给贝贝」+ 楚京川「不行 要省也该从我这个当大哥的开始」；入点 f227=镜头边界（≤字幕亮帧f234，预卷7帧/距起音9.86约0.4s）；出口取f548（尾帧f547，字幕f536落、声落f535≈22.3s），下句楚母「别争了」f548字幕亮/f549起音，气口仅12帧<15，扩下一回合须含整场争口粮对话，故回调小余量至f548（受限原因：整场对话连续、下句无缝衔接）",
+      "frames": 321,
+      "out_start_frame": 721,
+      "source": {
+        "ep": 5,
+        "start_frame": 227,
+        "end_frame_excl": 548
+      },
+      "shot_count": 8,
+      "shot_frames": [
+        [
+          5,
+          227,
+          256
+        ],
+        [
+          6,
+          256,
+          322
+        ],
+        [
+          7,
+          322,
+          396
+        ],
+        [
+          8,
+          396,
+          422
+        ],
+        [
+          9,
+          422,
+          478
+        ],
+        [
+          10,
+          478,
+          501
+        ],
+        [
+          11,
+          501,
+          531
+        ],
+        [
+          12,
+          531,
+          548
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 227,
+        "subtitle_frame": 234,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 7,
+        "pre_roll_s": 0.292,
+        "speech_onset_s": 9.86,
+        "pre_roll_to_speech_frames": 10,
+        "prev_subtitle_last_frame": 536
+      },
+      "exit_audit": {
+        "exit_frame_excl": 548,
+        "last_frame": 547,
+        "subtitle_last_frame": 536,
+        "clean_margin_frames_after_subtitle": 11,
+        "margin_ge_15": false,
+        "note": "ep05 楚父「一天 这件事先瞒下来 不能让贝贝知道 / 贝贝从小最怕饿 要是让她知道 会承受不住的」+ 楚曼妮「我平时吃的少 把我那份匀出来 让给贝贝」+ 楚京川「不行 要省也该从我这个当大哥的开始」；入点 f227=镜头边界（≤字幕亮帧f234，预卷7帧/距起音9.86约0.4s）；出口取f548（尾帧f547，字幕f536落、声落f535≈22.3s），下句楚母「别争了」f548字幕亮/f549起音，气口仅12帧<15，扩下一回合须含整场争口粮对话，故回调小余量至f548（受限原因：整场对话连续、下句无缝衔接）"
+      },
+      "selected_reason": "ep05 楚父「一天 这件事先瞒下来 不能让贝贝知道 / 贝贝从小最怕饿 要是让她知道 会承受不住的」+ 楚曼妮「我平时吃的少 把我那份匀出来 让给贝贝」+ 楚京川「不行 要省也该从我这个当大哥的开始」；入点 f227=镜头边界（≤字幕亮帧f234，预卷7帧/距起音9.86约0.4s）；出口取f548（尾帧f547，字幕f536落、声落f535≈22.3s），下句楚母「别争了」f548字幕亮/f549起音，气口仅12帧<15，扩下一回合须含整场争口粮对话，故回调小余量至f548（受限原因：整场对话连续、下句无缝衔接）",
+      "reason": "原声三证定帧：ep05 楚父「一天 这件事先瞒下来 不能让贝贝知道 / 贝贝从小最怕饿 要是让她知道 会承受不住的」+ 楚曼妮「我平时吃的少 把我那份匀出来 让给贝贝」+ 楚京川「不行 要省也该从我这个当大哥的开始」；入点 f227=镜头边界（≤字幕亮帧f234，预卷7帧/距起音9.86约0.4s）；出口取f548（尾帧f547，字幕f536落、声落f535≈22.3s），下句楚母「别争了」f548字幕亮/f549起音，气口仅12帧<15，扩下一回合须含整场争口粮对话，故回调小余量至f548（受限原因：整场对话连续、下句无缝衔接）",
+      "entry_frame": 227,
+      "entry_time_s": 9.46,
+      "exit_frame_excl": 548,
+      "exit_time_s": 22.83
+    },
+    {
+      "id": "N016",
+      "type": "N",
+      "num": 16,
+      "text": "可他们不知道",
+      "trim_wav": "N016_trim.wav",
+      "trim_s": 0.88,
+      "frames": 24,
+      "out_start_frame": 1042,
+      "source": {
+        "ep": 5,
+        "start_frame": 844,
+        "end_frame_excl": 868
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          18,
+          844,
+          868
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 151.7,
+      "selected_reason": "ep05 shot18 干净无字幕（26帧）：贝贝拿叉子现身，配「可他们不知道」；段长=ceil((trim_s+0.12)*24)=ceil((0.88+0.12)*24)=24帧；跨1镜[[18, 844, 868]]；平均原字幕占比0.00；luma_max 151.7；无bright_any",
+      "reason": "先词后画：可他们不知道",
+      "entry_frame": 844,
+      "entry_time_s": 35.17,
+      "exit_frame_excl": 868,
+      "exit_time_s": 36.17
+    },
+    {
+      "id": "N017",
+      "type": "N",
+      "num": 17,
+      "text": "这丫头的粮 够全家吃几辈子",
+      "trim_wav": "N017_trim.wav",
+      "trim_s": 1.8,
+      "frames": 47,
+      "out_start_frame": 1066,
+      "source": {
+        "ep": 16,
+        "start_frame": 0,
+        "end_frame_excl": 47
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          47
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 77.1,
+      "selected_reason": "ep16 shot0 干净无字幕（65帧取49）：蓝色货架满仓通道，配「这丫头的粮够全家吃几辈子」；段长=ceil((trim_s+0.12)*24)=ceil((1.80+0.12)*24)=47帧；跨1镜[[0, 0, 47]]；平均原字幕占比0.00；luma_max 77.1；无bright_any",
+      "reason": "先词后画：这丫头的粮 够全家吃几辈子",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 47,
+      "exit_time_s": 1.96
+    },
+    {
+      "id": "N018",
+      "type": "N",
+      "num": 18,
+      "text": "末世才几天 死对头就带人上门了",
+      "trim_wav": "N018_trim.wav",
+      "trim_s": 2.34,
+      "frames": 60,
+      "out_start_frame": 1113,
+      "source": {
+        "ep": 9,
+        "start_frame": 0,
+        "end_frame_excl": 60
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          0,
+          0,
+          53
+        ],
+        [
+          1,
+          53,
+          60
+        ]
+      ],
+      "sub_frac": 0.41,
+      "luma_max": 161.9,
+      "selected_reason": "ep09 shot0-1 李耀祖带打手跳下军车（连续两镜）：配「末世才几天死对头就带人上门了」；段长=ceil((trim_s+0.12)*24)=ceil((2.34+0.12)*24)=60帧；跨2镜[[0, 0, 53], [1, 53, 60]]；平均原字幕占比0.41；luma_max 161.9；无bright_any",
+      "reason": "先词后画：末世才几天 死对头就带人上门了",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 60,
+      "exit_time_s": 2.5
+    },
+    {
+      "id": "N019",
+      "type": "N",
+      "num": 19,
+      "text": "当年他追小丫头的二姐不成",
+      "trim_wav": "N019_trim.wav",
+      "trim_s": 1.53,
+      "frames": 40,
+      "out_start_frame": 1173,
+      "source": {
+        "ep": 9,
+        "start_frame": 60,
+        "end_frame_excl": 100
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          60,
+          100
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 99.5,
+      "selected_reason": "ep09 shot1 贝贝隔窗画外（原字幕「当年疯狂纠缠我二姐」）：配「当年他追小丫头的二姐不成」；段长=ceil((trim_s+0.12)*24)=ceil((1.53+0.12)*24)=40帧；跨1镜[[1, 60, 100]]；平均原字幕占比0.80；luma_max 99.5；无bright_any",
+      "reason": "先词后画：当年他追小丫头的二姐不成",
+      "entry_frame": 60,
+      "entry_time_s": 2.5,
+      "exit_frame_excl": 100,
+      "exit_time_s": 4.17
+    },
+    {
+      "id": "N020",
+      "type": "N",
+      "num": 20,
+      "text": "下药使坏 被楚爸打断双腿",
+      "trim_wav": "N020_trim.wav",
+      "trim_s": 1.88,
+      "frames": 48,
+      "out_start_frame": 1213,
+      "source": {
+        "ep": 9,
+        "start_frame": 102,
+        "end_frame_excl": 150
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          102,
+          150
+        ]
+      ],
+      "sub_frac": 0.9,
+      "luma_max": 132.4,
+      "selected_reason": "ep09 shot2 贝贝（原字幕「背地里耍阴招下药」）：配「下药使坏被楚爸打断双腿」；段长=ceil((trim_s+0.12)*24)=ceil((1.88+0.12)*24)=48帧；跨1镜[[2, 102, 150]]；平均原字幕占比0.90；luma_max 132.4；无bright_any",
+      "reason": "先词后画：下药使坏 被楚爸打断双腿",
+      "entry_frame": 102,
+      "entry_time_s": 4.25,
+      "exit_frame_excl": 150,
+      "exit_time_s": 6.25
+    },
+    {
+      "id": "N021",
+      "type": "N",
+      "num": 21,
+      "text": "两家从此结下死仇",
+      "trim_wav": "N021_trim.wav",
+      "trim_s": 1.55,
+      "frames": 41,
+      "out_start_frame": 1261,
+      "source": {
+        "ep": 9,
+        "start_frame": 193,
+        "end_frame_excl": 234
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          193,
+          234
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 115.2,
+      "selected_reason": "ep09 shot4 贝贝（原字幕「自此两家结下死仇」）：配「两家从此结下死仇」；段长=ceil((trim_s+0.12)*24)=ceil((1.55+0.12)*24)=41帧；跨1镜[[4, 193, 234]]；平均原字幕占比0.80；luma_max 115.2；无bright_any",
+      "reason": "先词后画：两家从此结下死仇",
+      "entry_frame": 193,
+      "entry_time_s": 8.04,
+      "exit_frame_excl": 234,
+      "exit_time_s": 9.75
+    },
+    {
+      "id": "N022",
+      "type": "N",
+      "num": 22,
+      "text": "他早把市面上的粮 全扫空了",
+      "trim_wav": "N022_trim.wav",
+      "trim_s": 1.83,
+      "frames": 47,
+      "out_start_frame": 1302,
+      "source": {
+        "ep": 9,
+        "start_frame": 552,
+        "end_frame_excl": 599
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          552,
+          599
+        ]
+      ],
+      "sub_frac": 0.77,
+      "luma_max": 84.4,
+      "selected_reason": "ep09 shot12 李耀祖隔栏得意仰头：配「他早把市面上的粮全扫空了」；段长=ceil((trim_s+0.12)*24)=ceil((1.83+0.12)*24)=47帧；跨1镜[[12, 552, 599]]；平均原字幕占比0.77；luma_max 84.4；无bright_any",
+      "reason": "先词后画：他早把市面上的粮 全扫空了",
+      "entry_frame": 552,
+      "entry_time_s": 23.0,
+      "exit_frame_excl": 599,
+      "exit_time_s": 24.96
+    },
+    {
+      "id": "N023",
+      "type": "N",
+      "num": 23,
+      "text": "今天上门 就是来看楚家笑话的",
+      "trim_wav": "N023_trim.wav",
+      "trim_s": 2.01,
+      "frames": 52,
+      "out_start_frame": 1349,
+      "source": {
+        "ep": 9,
+        "start_frame": 330,
+        "end_frame_excl": 382
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          330,
+          382
+        ]
+      ],
+      "sub_frac": 0.45,
+      "luma_max": 87.7,
+      "selected_reason": "ep09 shot7 李耀祖仰头得意（原字幕「风水轮流转」）：配「今天上门就是来看楚家笑话的」；段长=ceil((trim_s+0.12)*24)=ceil((2.01+0.12)*24)=52帧；跨1镜[[7, 330, 382]]；平均原字幕占比0.45；luma_max 87.7；无bright_any",
+      "reason": "先词后画：今天上门 就是来看楚家笑话的",
+      "entry_frame": 330,
+      "entry_time_s": 13.75,
+      "exit_frame_excl": 382,
+      "exit_time_s": 15.92
+    },
+    {
+      "id": "N024",
+      "type": "N",
+      "num": 24,
+      "text": "他抬来几箱长毛发霉的饼",
+      "trim_wav": "N024_trim.wav",
+      "trim_s": 1.53,
+      "frames": 40,
+      "out_start_frame": 1401,
+      "source": {
+        "ep": 10,
+        "start_frame": 345,
+        "end_frame_excl": 385
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          7,
+          345,
+          358
+        ],
+        [
+          8,
+          358,
+          385
+        ]
+      ],
+      "sub_frac": 0.36,
+      "luma_max": 126.9,
+      "selected_reason": "ep10 shot7-8 打手抬纸箱→长毛发霉的饼特写：配「他抬来几箱长毛发霉的饼」；段长=ceil((trim_s+0.12)*24)=ceil((1.53+0.12)*24)=40帧；跨2镜[[7, 345, 358], [8, 358, 385]]；平均原字幕占比0.36；luma_max 126.9；无bright_any",
+      "reason": "先词后画：他抬来几箱长毛发霉的饼",
+      "entry_frame": 345,
+      "entry_time_s": 14.38,
+      "exit_frame_excl": 385,
+      "exit_time_s": 16.04
+    },
+    {
+      "id": "N025",
+      "type": "N",
+      "num": 25,
+      "text": "放话要二姐陪他几天",
+      "trim_wav": "N025_trim.wav",
+      "trim_s": 1.44,
+      "frames": 38,
+      "out_start_frame": 1441,
+      "source": {
+        "ep": 11,
+        "start_frame": 1226,
+        "end_frame_excl": 1264
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          25,
+          1226,
+          1264
+        ]
+      ],
+      "sub_frac": 0.44,
+      "luma_max": 110.6,
+      "selected_reason": "ep11 shot25 楚曼妮含泪特写：配「放话要二姐陪他几天」；段长=ceil((trim_s+0.12)*24)=ceil((1.44+0.12)*24)=38帧；跨1镜[[25, 1226, 1264]]；平均原字幕占比0.44；luma_max 110.6；无bright_any",
+      "reason": "先词后画：放话要二姐陪他几天",
+      "entry_frame": 1226,
+      "entry_time_s": 51.08,
+      "exit_frame_excl": 1264,
+      "exit_time_s": 52.67
+    },
+    {
+      "id": "O002",
+      "type": "O",
+      "text": "ep10 李耀祖「楚董事长 想要粮很简单 让你的宝贝女儿楚曼妮陪老子玩几天」；入点f527（≤字幕亮帧f536，预卷9帧/距起音10帧）；出口f698=镜头边界（字幕f688落、声落≈28.68，净余9帧只因下句「只要把小爷伺候尽兴了」f698换镜/f702字幕亮，气口9帧<15，回调小余量至镜头边界）",
+      "frames": 171,
+      "out_start_frame": 1479,
+      "source": {
+        "ep": 10,
+        "start_frame": 527,
+        "end_frame_excl": 698
+      },
+      "shot_count": 4,
+      "shot_frames": [
+        [
+          13,
+          527,
+          547
+        ],
+        [
+          14,
+          547,
+          586
+        ],
+        [
+          15,
+          586,
+          658
+        ],
+        [
+          16,
+          658,
+          698
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 527,
+        "subtitle_frame": 536,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 9,
+        "pre_roll_s": 0.375,
+        "speech_onset_s": 22.38,
+        "pre_roll_to_speech_frames": 10,
+        "prev_subtitle_last_frame": 688
+      },
+      "exit_audit": {
+        "exit_frame_excl": 698,
+        "last_frame": 697,
+        "subtitle_last_frame": 688,
+        "clean_margin_frames_after_subtitle": 9,
+        "margin_ge_15": false,
+        "note": "ep10 李耀祖「楚董事长 想要粮很简单 让你的宝贝女儿楚曼妮陪老子玩几天」；入点f527（≤字幕亮帧f536，预卷9帧/距起音10帧）；出口f698=镜头边界（字幕f688落、声落≈28.68，净余9帧只因下句「只要把小爷伺候尽兴了」f698换镜/f702字幕亮，气口9帧<15，回调小余量至镜头边界）"
+      },
+      "selected_reason": "ep10 李耀祖「楚董事长 想要粮很简单 让你的宝贝女儿楚曼妮陪老子玩几天」；入点f527（≤字幕亮帧f536，预卷9帧/距起音10帧）；出口f698=镜头边界（字幕f688落、声落≈28.68，净余9帧只因下句「只要把小爷伺候尽兴了」f698换镜/f702字幕亮，气口9帧<15，回调小余量至镜头边界）",
+      "reason": "原声三证定帧：ep10 李耀祖「楚董事长 想要粮很简单 让你的宝贝女儿楚曼妮陪老子玩几天」；入点f527（≤字幕亮帧f536，预卷9帧/距起音10帧）；出口f698=镜头边界（字幕f688落、声落≈28.68，净余9帧只因下句「只要把小爷伺候尽兴了」f698换镜/f702字幕亮，气口9帧<15，回调小余量至镜头边界）",
+      "entry_frame": 527,
+      "entry_time_s": 21.96,
+      "exit_frame_excl": 698,
+      "exit_time_s": 29.08
+    },
+    {
+      "id": "N026",
+      "type": "N",
+      "num": 26,
+      "text": "对头撂下狠话",
+      "trim_wav": "N026_trim.wav",
+      "trim_s": 0.84,
+      "frames": 24,
+      "out_start_frame": 1650,
+      "source": {
+        "ep": 11,
+        "start_frame": 838,
+        "end_frame_excl": 862
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          18,
+          838,
+          862
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 97.8,
+      "selected_reason": "ep11 shot18 李耀祖隔栏放话（77帧取前25）：配「对头撂下狠话」；段长=ceil((trim_s+0.12)*24)=ceil((0.84+0.12)*24)=24帧；跨1镜[[18, 838, 862]]；平均原字幕占比0.80；luma_max 97.8；无bright_any",
+      "reason": "先词后画：对头撂下狠话",
+      "entry_frame": 838,
+      "entry_time_s": 34.92,
+      "exit_frame_excl": 862,
+      "exit_time_s": 35.92
+    },
+    {
+      "id": "N027",
+      "type": "N",
+      "num": 27,
+      "text": "一小时后 丧尸大军就到",
+      "trim_wav": "N027_trim.wav",
+      "trim_s": 1.675,
+      "frames": 44,
+      "out_start_frame": 1674,
+      "source": {
+        "ep": 11,
+        "start_frame": 863,
+        "end_frame_excl": 907
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          18,
+          863,
+          907
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 97.8,
+      "selected_reason": "ep11 shot18 续（同镜后46帧）：配「一小时后丧尸大军就到」；段长=ceil((trim_s+0.12)*24)=ceil((1.68+0.12)*24)=44帧；跨1镜[[18, 863, 907]]；平均原字幕占比0.80；luma_max 97.8；无bright_any",
+      "reason": "先词后画：一小时后 丧尸大军就到",
+      "entry_frame": 863,
+      "entry_time_s": 35.96,
+      "exit_frame_excl": 907,
+      "exit_time_s": 37.79
+    },
+    {
+      "id": "N028",
+      "type": "N",
+      "num": 28,
+      "text": "到时候门一破 一家老小谁都活不了",
+      "trim_wav": "N028_trim.wav",
+      "trim_s": 2.13,
+      "frames": 54,
+      "out_start_frame": 1718,
+      "source": {
+        "ep": 10,
+        "start_frame": 1238,
+        "end_frame_excl": 1292
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          27,
+          1238,
+          1292
+        ]
+      ],
+      "sub_frac": 0.85,
+      "luma_max": 77.0,
+      "selected_reason": "ep10 shot27 李耀祖放狠话（原字幕「你们一个都活不了」）：配「到时候门破一家老小谁都活不了」；段长=ceil((trim_s+0.12)*24)=ceil((2.13+0.12)*24)=54帧；跨1镜[[27, 1238, 1292]]；平均原字幕占比0.85；luma_max 77.0；无bright_any",
+      "reason": "先词后画：到时候门一破 一家老小谁都活不了",
+      "entry_frame": 1238,
+      "entry_time_s": 51.58,
+      "exit_frame_excl": 1292,
+      "exit_time_s": 53.83
+    },
+    {
+      "id": "N029",
+      "type": "N",
+      "num": 29,
+      "text": "二姐哭着要跟他走 换全家一条活路",
+      "trim_wav": "N029_trim.wav",
+      "trim_s": 2.3,
+      "frames": 59,
+      "out_start_frame": 1772,
+      "source": {
+        "ep": 12,
+        "start_frame": 278,
+        "end_frame_excl": 337
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          6,
+          278,
+          337
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 89.8,
+      "selected_reason": "ep12 shot6 楚曼妮含泪（原字幕「所有人因为我而死」）：配「二姐哭着要跟他走换全家一条活路」；段长=ceil((trim_s+0.12)*24)=ceil((2.30+0.12)*24)=59帧；跨1镜[[6, 278, 337]]；平均原字幕占比1.00；luma_max 89.8；无bright_any",
+      "reason": "先词后画：二姐哭着要跟他走 换全家一条活路",
+      "entry_frame": 278,
+      "entry_time_s": 11.58,
+      "exit_frame_excl": 337,
+      "exit_time_s": 14.04
+    },
+    {
+      "id": "N030",
+      "type": "N",
+      "num": 30,
+      "text": "可对头又加码 要楚爸当众跪下认错",
+      "trim_wav": "N030_trim.wav",
+      "trim_s": 2.38,
+      "frames": 60,
+      "out_start_frame": 1831,
+      "source": {
+        "ep": 12,
+        "start_frame": 479,
+        "end_frame_excl": 539
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          9,
+          479,
+          539
+        ]
+      ],
+      "sub_frac": 1.0,
+      "luma_max": 112.1,
+      "selected_reason": "ep12 shot9 楚父隔栏近景（O3 前一句）：配「可对头又加码要楚爸当众跪下认错」；段长=ceil((trim_s+0.12)*24)=ceil((2.38+0.12)*24)=60帧；跨1镜[[9, 479, 539]]；平均原字幕占比1.00；luma_max 112.1；无bright_any",
+      "reason": "先词后画：可对头又加码 要楚爸当众跪下认错",
+      "entry_frame": 479,
+      "entry_time_s": 19.96,
+      "exit_frame_excl": 539,
+      "exit_time_s": 22.46
+    },
+    {
+      "id": "O003",
+      "type": "O",
+      "text": "ep12 李耀祖「好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们」+ 楚景川「你！」；入点f593=镜头边界（≤字幕亮帧f597，距起音25.04约8帧0.33s）；出口f849=镜头边界（字幕「你」f810落、声落≈33.7，净余38帧≥15；含f813-849楚父拦人无台词动作，不跨闪白）",
+      "frames": 256,
+      "out_start_frame": 1891,
+      "source": {
+        "ep": 12,
+        "start_frame": 593,
+        "end_frame_excl": 849
+      },
+      "shot_count": 4,
+      "shot_frames": [
+        [
+          10,
+          593,
+          702
+        ],
+        [
+          11,
+          702,
+          798
+        ],
+        [
+          12,
+          798,
+          813
+        ],
+        [
+          13,
+          813,
+          849
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 593,
+        "subtitle_frame": 597,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 4,
+        "pre_roll_s": 0.167,
+        "speech_onset_s": 25.04,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": 810
+      },
+      "exit_audit": {
+        "exit_frame_excl": 849,
+        "last_frame": 848,
+        "subtitle_last_frame": 810,
+        "clean_margin_frames_after_subtitle": 38,
+        "margin_ge_15": true,
+        "note": "ep12 李耀祖「好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们」+ 楚景川「你！」；入点f593=镜头边界（≤字幕亮帧f597，距起音25.04约8帧0.33s）；出口f849=镜头边界（字幕「你」f810落、声落≈33.7，净余38帧≥15；含f813-849楚父拦人无台词动作，不跨闪白）"
+      },
+      "selected_reason": "ep12 李耀祖「好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们」+ 楚景川「你！」；入点f593=镜头边界（≤字幕亮帧f597，距起音25.04约8帧0.33s）；出口f849=镜头边界（字幕「你」f810落、声落≈33.7，净余38帧≥15；含f813-849楚父拦人无台词动作，不跨闪白）",
+      "reason": "原声三证定帧：ep12 李耀祖「好啊 楚董事长想当英雄 可以 现在立刻给老子跪下 当着所有人的面 跟我说爸爸我错了 我就考虑考虑放了你们」+ 楚景川「你！」；入点f593=镜头边界（≤字幕亮帧f597，距起音25.04约8帧0.33s）；出口f849=镜头边界（字幕「你」f810落、声落≈33.7，净余38帧≥15；含f813-849楚父拦人无台词动作，不跨闪白）",
+      "entry_frame": 593,
+      "entry_time_s": 24.71,
+      "exit_frame_excl": 849,
+      "exit_time_s": 35.38
+    },
+    {
+      "id": "N031",
+      "type": "N",
+      "num": 31,
+      "text": "为了女儿 楚爸膝盖一弯 就要跪下去",
+      "trim_wav": "N031_trim.wav",
+      "trim_s": 2.2,
+      "frames": 56,
+      "out_start_frame": 2147,
+      "source": {
+        "ep": 13,
+        "start_frame": 45,
+        "end_frame_excl": 101
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          2,
+          45,
+          101
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 83.5,
+      "selected_reason": "ep13 shot1-2 楚景川护父怒吼（原字幕「不能向这畜生低头」）：配「为了女儿楚爸膝盖一弯就要跪下去」；段长=ceil((trim_s+0.12)*24)=ceil((2.20+0.12)*24)=56帧；跨1镜[[2, 45, 101]]；平均原字幕占比0.80；luma_max 83.5；无bright_any",
+      "reason": "先词后画：为了女儿 楚爸膝盖一弯 就要跪下去",
+      "entry_frame": 45,
+      "entry_time_s": 1.88,
+      "exit_frame_excl": 101,
+      "exit_time_s": 4.21
+    },
+    {
+      "id": "O004",
+      "type": "O",
+      "text": "ep12 楚父「好，我跪！」+ 楚景川「爸！你不能跪！」；入点f849=镜头边界（≤字幕亮帧f862，预卷13帧/距起音15帧）；出口f965=镜头边界，紧贴字幕落幕f964（净余0帧，受限：下镜f965起闪白 L217，不得跨入闪白）",
+      "frames": 116,
+      "out_start_frame": 2203,
+      "source": {
+        "ep": 12,
+        "start_frame": 849,
+        "end_frame_excl": 965
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          14,
+          849,
+          911
+        ],
+        [
+          15,
+          911,
+          934
+        ],
+        [
+          16,
+          934,
+          965
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 849,
+        "subtitle_frame": 862,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 13,
+        "pre_roll_s": 0.542,
+        "speech_onset_s": 35.98,
+        "pre_roll_to_speech_frames": 15,
+        "prev_subtitle_last_frame": 964
+      },
+      "exit_audit": {
+        "exit_frame_excl": 965,
+        "last_frame": 964,
+        "subtitle_last_frame": 964,
+        "clean_margin_frames_after_subtitle": 0,
+        "margin_ge_15": false,
+        "note": "ep12 楚父「好，我跪！」+ 楚景川「爸！你不能跪！」；入点f849=镜头边界（≤字幕亮帧f862，预卷13帧/距起音15帧）；出口f965=镜头边界，紧贴字幕落幕f964（净余0帧，受限：下镜f965起闪白 L217，不得跨入闪白）"
+      },
+      "selected_reason": "ep12 楚父「好，我跪！」+ 楚景川「爸！你不能跪！」；入点f849=镜头边界（≤字幕亮帧f862，预卷13帧/距起音15帧）；出口f965=镜头边界，紧贴字幕落幕f964（净余0帧，受限：下镜f965起闪白 L217，不得跨入闪白）",
+      "reason": "原声三证定帧：ep12 楚父「好，我跪！」+ 楚景川「爸！你不能跪！」；入点f849=镜头边界（≤字幕亮帧f862，预卷13帧/距起音15帧）；出口f965=镜头边界，紧贴字幕落幕f964（净余0帧，受限：下镜f965起闪白 L217，不得跨入闪白）",
+      "entry_frame": 849,
+      "entry_time_s": 35.38,
+      "exit_frame_excl": 965,
+      "exit_time_s": 40.21
+    },
+    {
+      "id": "N032",
+      "type": "N",
+      "num": 32,
+      "text": "就在这时 小丫头叼着棒棒糖出来了",
+      "trim_wav": "N032_trim.wav",
+      "trim_s": 2.23,
+      "frames": 57,
+      "out_start_frame": 2319,
+      "source": {
+        "ep": 13,
+        "start_frame": 829,
+        "end_frame_excl": 886
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          19,
+          829,
+          886
+        ]
+      ],
+      "sub_frac": 0.73,
+      "luma_max": 138.0,
+      "selected_reason": "ep13 shot19 贝贝玻璃门后叼棒棒糖亮相（76帧取前60）：配「就在这时小丫头叼着棒棒糖出来了」；段长=ceil((trim_s+0.12)*24)=ceil((2.23+0.12)*24)=57帧；跨1镜[[19, 829, 886]]；平均原字幕占比0.73；luma_max 138.0；无bright_any",
+      "reason": "先词后画：就在这时 小丫头叼着棒棒糖出来了",
+      "entry_frame": 829,
+      "entry_time_s": 34.54,
+      "exit_frame_excl": 886,
+      "exit_time_s": 36.92
+    },
+    {
+      "id": "N033",
+      "type": "N",
+      "num": 33,
+      "text": "她站到门口 指着对头就骂",
+      "trim_wav": "N033_trim.wav",
+      "trim_s": 1.76,
+      "frames": 46,
+      "out_start_frame": 2376,
+      "source": {
+        "ep": 13,
+        "start_frame": 1070,
+        "end_frame_excl": 1116
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          24,
+          1070,
+          1103
+        ],
+        [
+          25,
+          1103,
+          1116
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 146.2,
+      "selected_reason": "ep13 shot24-25 贝贝拿棒棒糖走到铁门口：配「她站到门口指着对头就骂」；段长=ceil((trim_s+0.12)*24)=ceil((1.76+0.12)*24)=46帧；跨2镜[[24, 1070, 1103], [25, 1103, 1116]]；平均原字幕占比0.00；luma_max 146.2；无bright_any",
+      "reason": "先词后画：她站到门口 指着对头就骂",
+      "entry_frame": 1070,
+      "entry_time_s": 44.58,
+      "exit_frame_excl": 1116,
+      "exit_time_s": 46.5
+    },
+    {
+      "id": "O005",
+      "type": "O",
+      "text": "ep13 楚贝贝「李耀祖，我看你是垃圾吃多了，连脑子都被腌坏了！」；入点f1276=镜头边界（≤字幕亮帧f1287，预卷11帧/距起音12帧）；出口f1371（字幕f1360落、声落≈56.7，净余10帧，受限：f1371起 luma 升至136→199 闪白，回调至闪白前）",
+      "frames": 95,
+      "out_start_frame": 2422,
+      "source": {
+        "ep": 13,
+        "start_frame": 1276,
+        "end_frame_excl": 1371
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          29,
+          1276,
+          1298
+        ],
+        [
+          30,
+          1298,
+          1335
+        ],
+        [
+          31,
+          1335,
+          1371
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1276,
+        "subtitle_frame": 1287,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 11,
+        "pre_roll_s": 0.458,
+        "speech_onset_s": 53.68,
+        "pre_roll_to_speech_frames": 12,
+        "prev_subtitle_last_frame": 1360
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1371,
+        "last_frame": 1370,
+        "subtitle_last_frame": 1360,
+        "clean_margin_frames_after_subtitle": 10,
+        "margin_ge_15": false,
+        "note": "ep13 楚贝贝「李耀祖，我看你是垃圾吃多了，连脑子都被腌坏了！」；入点f1276=镜头边界（≤字幕亮帧f1287，预卷11帧/距起音12帧）；出口f1371（字幕f1360落、声落≈56.7，净余10帧，受限：f1371起 luma 升至136→199 闪白，回调至闪白前）"
+      },
+      "selected_reason": "ep13 楚贝贝「李耀祖，我看你是垃圾吃多了，连脑子都被腌坏了！」；入点f1276=镜头边界（≤字幕亮帧f1287，预卷11帧/距起音12帧）；出口f1371（字幕f1360落、声落≈56.7，净余10帧，受限：f1371起 luma 升至136→199 闪白，回调至闪白前）",
+      "reason": "原声三证定帧：ep13 楚贝贝「李耀祖，我看你是垃圾吃多了，连脑子都被腌坏了！」；入点f1276=镜头边界（≤字幕亮帧f1287，预卷11帧/距起音12帧）；出口f1371（字幕f1360落、声落≈56.7，净余10帧，受限：f1371起 luma 升至136→199 闪白，回调至闪白前）",
+      "entry_frame": 1276,
+      "entry_time_s": 53.17,
+      "exit_frame_excl": 1371,
+      "exit_time_s": 57.12
+    },
+    {
+      "id": "N034",
+      "type": "N",
+      "num": 34,
+      "text": "对头压根没把她放眼里",
+      "trim_wav": "N034_trim.wav",
+      "trim_s": 1.22,
+      "frames": 33,
+      "out_start_frame": 2517,
+      "source": {
+        "ep": 14,
+        "start_frame": 186,
+        "end_frame_excl": 219
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          5,
+          186,
+          219
+        ]
+      ],
+      "sub_frac": 0.88,
+      "luma_max": 87.6,
+      "selected_reason": "ep14 shot5 李耀祖隔栏轻蔑（40帧取33）：配「对头压根没把她放眼里」；段长=ceil((trim_s+0.12)*24)=ceil((1.22+0.12)*24)=33帧；跨1镜[[5, 186, 219]]；平均原字幕占比0.88；luma_max 87.6；无bright_any",
+      "reason": "先词后画：对头压根没把她放眼里",
+      "entry_frame": 186,
+      "entry_time_s": 7.75,
+      "exit_frame_excl": 219,
+      "exit_time_s": 9.12
+    },
+    {
+      "id": "N035",
+      "type": "N",
+      "num": 35,
+      "text": "还笑她是只会吃的废物",
+      "trim_wav": "N035_trim.wav",
+      "trim_s": 1.35,
+      "frames": 36,
+      "out_start_frame": 2550,
+      "source": {
+        "ep": 14,
+        "start_frame": 273,
+        "end_frame_excl": 309
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          7,
+          273,
+          309
+        ]
+      ],
+      "sub_frac": 0.73,
+      "luma_max": 75.9,
+      "selected_reason": "ep14 shot7 李耀祖隔栏说话（54帧取36）：配「还笑她是只会吃的废物」；段长=ceil((trim_s+0.12)*24)=ceil((1.35+0.12)*24)=36帧；跨1镜[[7, 273, 309]]；平均原字幕占比0.73；luma_max 75.9；无bright_any",
+      "reason": "先词后画：还笑她是只会吃的废物",
+      "entry_frame": 273,
+      "entry_time_s": 11.38,
+      "exit_frame_excl": 309,
+      "exit_time_s": 12.88
+    },
+    {
+      "id": "N036",
+      "type": "N",
+      "num": 36,
+      "text": "小丫头回他 我家粮吃都吃不完",
+      "trim_wav": "N036_trim.wav",
+      "trim_s": 1.98,
+      "frames": 51,
+      "out_start_frame": 2586,
+      "source": {
+        "ep": 14,
+        "start_frame": 426,
+        "end_frame_excl": 477
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          11,
+          426,
+          477
+        ]
+      ],
+      "sub_frac": 0.76,
+      "luma_max": 114.3,
+      "selected_reason": "ep14 shot11 贝贝（原字幕「可是我们家的粮食吃都吃不完」）：配「小丫头回他我家粮吃都吃不完」；段长=ceil((trim_s+0.12)*24)=ceil((1.98+0.12)*24)=51帧；跨1镜[[11, 426, 477]]；平均原字幕占比0.76；luma_max 114.3；无bright_any",
+      "reason": "先词后画：小丫头回他 我家粮吃都吃不完",
+      "entry_frame": 426,
+      "entry_time_s": 17.75,
+      "exit_frame_excl": 477,
+      "exit_time_s": 19.88
+    },
+    {
+      "id": "N037",
+      "type": "N",
+      "num": 37,
+      "text": "对头当场笑她饿疯了",
+      "trim_wav": "N037_trim.wav",
+      "trim_s": 1.53,
+      "frames": 40,
+      "out_start_frame": 2637,
+      "source": {
+        "ep": 14,
+        "start_frame": 515,
+        "end_frame_excl": 555
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          12,
+          515,
+          555
+        ]
+      ],
+      "sub_frac": 0.53,
+      "luma_max": 93.6,
+      "selected_reason": "ep14 shot12 李耀祖仰头大笑（原字幕「哈哈哈我看你是饿疯了」）：配「对头当场笑她饿疯了」；段长=ceil((trim_s+0.12)*24)=ceil((1.53+0.12)*24)=40帧；跨1镜[[12, 515, 555]]；平均原字幕占比0.53；luma_max 93.6；无bright_any",
+      "reason": "先词后画：对头当场笑她饿疯了",
+      "entry_frame": 515,
+      "entry_time_s": 21.46,
+      "exit_frame_excl": 555,
+      "exit_time_s": 23.12
+    },
+    {
+      "id": "O006",
+      "type": "O",
+      "text": "ep14 李耀祖「别以为我不知道，你楚家的存量最多只能撑4天」+ 楚贝贝「爸，我那一万吨五常大米，50个海岛的大白菜，还有80个冷库的黑猪肉，还不够咱家吃一辈子」+ 李耀祖瞪眼愣住（f1196-1224 无台词反应）；入点f903（≤字幕亮帧f909，预卷6帧/距起音约8.5帧0.35s）；出口f1225（字幕f1194落，净余30帧≥15；f1227起闪白，避开）",
+      "frames": 322,
+      "out_start_frame": 2677,
+      "source": {
+        "ep": 14,
+        "start_frame": 903,
+        "end_frame_excl": 1225
+      },
+      "shot_count": 8,
+      "shot_frames": [
+        [
+          20,
+          903,
+          925
+        ],
+        [
+          21,
+          925,
+          993
+        ],
+        [
+          22,
+          993,
+          1010
+        ],
+        [
+          23,
+          1010,
+          1048
+        ],
+        [
+          24,
+          1048,
+          1111
+        ],
+        [
+          25,
+          1111,
+          1157
+        ],
+        [
+          26,
+          1157,
+          1196
+        ],
+        [
+          27,
+          1196,
+          1225
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 903,
+        "subtitle_frame": 909,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 6,
+        "pre_roll_s": 0.25,
+        "speech_onset_s": 37.98,
+        "pre_roll_to_speech_frames": 9,
+        "prev_subtitle_last_frame": 1194
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1225,
+        "last_frame": 1224,
+        "subtitle_last_frame": 1194,
+        "clean_margin_frames_after_subtitle": 30,
+        "margin_ge_15": true,
+        "note": "ep14 李耀祖「别以为我不知道，你楚家的存量最多只能撑4天」+ 楚贝贝「爸，我那一万吨五常大米，50个海岛的大白菜，还有80个冷库的黑猪肉，还不够咱家吃一辈子」+ 李耀祖瞪眼愣住（f1196-1224 无台词反应）；入点f903（≤字幕亮帧f909，预卷6帧/距起音约8.5帧0.35s）；出口f1225（字幕f1194落，净余30帧≥15；f1227起闪白，避开）"
+      },
+      "selected_reason": "ep14 李耀祖「别以为我不知道，你楚家的存量最多只能撑4天」+ 楚贝贝「爸，我那一万吨五常大米，50个海岛的大白菜，还有80个冷库的黑猪肉，还不够咱家吃一辈子」+ 李耀祖瞪眼愣住（f1196-1224 无台词反应）；入点f903（≤字幕亮帧f909，预卷6帧/距起音约8.5帧0.35s）；出口f1225（字幕f1194落，净余30帧≥15；f1227起闪白，避开）",
+      "reason": "原声三证定帧：ep14 李耀祖「别以为我不知道，你楚家的存量最多只能撑4天」+ 楚贝贝「爸，我那一万吨五常大米，50个海岛的大白菜，还有80个冷库的黑猪肉，还不够咱家吃一辈子」+ 李耀祖瞪眼愣住（f1196-1224 无台词反应）；入点f903（≤字幕亮帧f909，预卷6帧/距起音约8.5帧0.35s）；出口f1225（字幕f1194落，净余30帧≥15；f1227起闪白，避开）",
+      "entry_frame": 903,
+      "entry_time_s": 37.62,
+      "exit_frame_excl": 1225,
+      "exit_time_s": 51.04
+    },
+    {
+      "id": "N038",
+      "type": "N",
+      "num": 38,
+      "text": "对头愣了半天还嘴硬",
+      "trim_wav": "N038_trim.wav",
+      "trim_s": 1.26,
+      "frames": 34,
+      "out_start_frame": 2999,
+      "source": {
+        "ep": 15,
+        "start_frame": 44,
+        "end_frame_excl": 78
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          44,
+          78
+        ]
+      ],
+      "sub_frac": 0.38,
+      "luma_max": 107.4,
+      "selected_reason": "ep15 shot1 李耀祖指着贝贝大笑（38帧取35）：配「对头愣了半天还嘴硬」；段长=ceil((trim_s+0.12)*24)=ceil((1.26+0.12)*24)=34帧；跨1镜[[1, 44, 78]]；平均原字幕占比0.38；luma_max 107.4；无bright_any",
+      "reason": "先词后画：对头愣了半天还嘴硬",
+      "entry_frame": 44,
+      "entry_time_s": 1.83,
+      "exit_frame_excl": 78,
+      "exit_time_s": 3.25
+    },
+    {
+      "id": "N039",
+      "type": "N",
+      "num": 39,
+      "text": "说楚家仓库他早盯死了",
+      "trim_wav": "N039_trim.wav",
+      "trim_s": 1.55,
+      "frames": 41,
+      "out_start_frame": 3033,
+      "source": {
+        "ep": 15,
+        "start_frame": 116,
+        "end_frame_excl": 157
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          3,
+          116,
+          157
+        ]
+      ],
+      "sub_frac": 0.9,
+      "luma_max": 86.2,
+      "selected_reason": "ep15 shot3 李耀祖（原字幕「早就被我派人盯死了」）：配「说楚家仓库他早盯死了」；段长=ceil((trim_s+0.12)*24)=ceil((1.55+0.12)*24)=41帧；跨1镜[[3, 116, 157]]；平均原字幕占比0.90；luma_max 86.2；无bright_any",
+      "reason": "先词后画：说楚家仓库他早盯死了",
+      "entry_frame": 116,
+      "entry_time_s": 4.83,
+      "exit_frame_excl": 157,
+      "exit_time_s": 6.54
+    },
+    {
+      "id": "N040",
+      "type": "N",
+      "num": 40,
+      "text": "里头连老鼠都没有",
+      "trim_wav": "N040_trim.wav",
+      "trim_s": 1.02,
+      "frames": 28,
+      "out_start_frame": 3074,
+      "source": {
+        "ep": 15,
+        "start_frame": 166,
+        "end_frame_excl": 194
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          4,
+          166,
+          194
+        ]
+      ],
+      "sub_frac": 0.91,
+      "luma_max": 133.1,
+      "selected_reason": "ep15 shot4 李耀祖仰脸（56帧取29，原字幕「里面除了几箱过期罐头」）：配「里头连老鼠都没有」；段长=ceil((trim_s+0.12)*24)=ceil((1.02+0.12)*24)=28帧；跨1镜[[4, 166, 194]]；平均原字幕占比0.91；luma_max 133.1；无bright_any",
+      "reason": "先词后画：里头连老鼠都没有",
+      "entry_frame": 166,
+      "entry_time_s": 6.92,
+      "exit_frame_excl": 194,
+      "exit_time_s": 8.08
+    },
+    {
+      "id": "O007",
+      "type": "O",
+      "text": "ep15 楚贝贝「谁说我家只有一个仓库啊？」；入点f239（跨shot5尾1帧，≤字幕亮帧f245，预卷6帧/距起音10.28约8帧0.33s）；出口f299（字幕f277落、声落≈11.6，净余21帧≥15；下句李耀祖「行啊」f300字幕亮，不连续切）",
+      "frames": 60,
+      "out_start_frame": 3102,
+      "source": {
+        "ep": 15,
+        "start_frame": 239,
+        "end_frame_excl": 299
+      },
+      "shot_count": 3,
+      "shot_frames": [
+        [
+          5,
+          239,
+          240
+        ],
+        [
+          6,
+          240,
+          284
+        ],
+        [
+          7,
+          284,
+          299
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 239,
+        "subtitle_frame": 245,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 6,
+        "pre_roll_s": 0.25,
+        "speech_onset_s": 10.28,
+        "pre_roll_to_speech_frames": 8,
+        "prev_subtitle_last_frame": 277
+      },
+      "exit_audit": {
+        "exit_frame_excl": 299,
+        "last_frame": 298,
+        "subtitle_last_frame": 277,
+        "clean_margin_frames_after_subtitle": 21,
+        "margin_ge_15": true,
+        "note": "ep15 楚贝贝「谁说我家只有一个仓库啊？」；入点f239（跨shot5尾1帧，≤字幕亮帧f245，预卷6帧/距起音10.28约8帧0.33s）；出口f299（字幕f277落、声落≈11.6，净余21帧≥15；下句李耀祖「行啊」f300字幕亮，不连续切）"
+      },
+      "selected_reason": "ep15 楚贝贝「谁说我家只有一个仓库啊？」；入点f239（跨shot5尾1帧，≤字幕亮帧f245，预卷6帧/距起音10.28约8帧0.33s）；出口f299（字幕f277落、声落≈11.6，净余21帧≥15；下句李耀祖「行啊」f300字幕亮，不连续切）",
+      "reason": "原声三证定帧：ep15 楚贝贝「谁说我家只有一个仓库啊？」；入点f239（跨shot5尾1帧，≤字幕亮帧f245，预卷6帧/距起音10.28约8帧0.33s）；出口f299（字幕f277落、声落≈11.6，净余21帧≥15；下句李耀祖「行啊」f300字幕亮，不连续切）",
+      "entry_frame": 239,
+      "entry_time_s": 9.96,
+      "exit_frame_excl": 299,
+      "exit_time_s": 12.46
+    },
+    {
+      "id": "N041",
+      "type": "N",
+      "num": 41,
+      "text": "她笑着摸出个遥控器 轻轻一按",
+      "trim_wav": "N041_trim.wav",
+      "trim_s": 1.927,
+      "frames": 50,
+      "out_start_frame": 3162,
+      "source": {
+        "ep": 15,
+        "start_frame": 357,
+        "end_frame_excl": 407
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          8,
+          357,
+          407
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 120.6,
+      "selected_reason": "ep15 shot8 干净无字幕（60帧取54）：贝贝低头摸遥控器：配「她笑着摸出个遥控器轻轻一按」；段长=ceil((trim_s+0.12)*24)=ceil((1.93+0.12)*24)=50帧；跨1镜[[8, 357, 407]]；平均原字幕占比0.00；luma_max 120.6；无bright_any",
+      "reason": "先词后画：她笑着摸出个遥控器 轻轻一按",
+      "entry_frame": 357,
+      "entry_time_s": 14.88,
+      "exit_frame_excl": 407,
+      "exit_time_s": 16.96
+    },
+    {
+      "id": "O008",
+      "type": "O",
+      "text": "ep15 楚贝贝「好啊」→ 按遥控器红钮（f497-519）→ 草坪下合金仓门升起（f519-618）→ 蓝光货架满仓（f618-697）→ 李耀祖盯看（f697-754，无台词动作段）；入点f468（≤字幕亮帧f476，预卷8帧）；出口f755（紧接下句李耀祖「这…庄园下面什么时候有这种东西」f755字幕亮；无台词动作段完整）",
+      "frames": 287,
+      "out_start_frame": 3212,
+      "source": {
+        "ep": 15,
+        "start_frame": 468,
+        "end_frame_excl": 755
+      },
+      "shot_count": 7,
+      "shot_frames": [
+        [
+          10,
+          468,
+          497
+        ],
+        [
+          11,
+          497,
+          519
+        ],
+        [
+          12,
+          519,
+          573
+        ],
+        [
+          13,
+          573,
+          618
+        ],
+        [
+          14,
+          618,
+          697
+        ],
+        [
+          15,
+          697,
+          749
+        ],
+        [
+          16,
+          749,
+          755
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 468,
+        "subtitle_frame": 476,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.333,
+        "speech_onset_s": 20.24,
+        "pre_roll_to_speech_frames": 18,
+        "prev_subtitle_last_frame": 494
+      },
+      "exit_audit": {
+        "exit_frame_excl": 755,
+        "last_frame": 754,
+        "subtitle_last_frame": 494,
+        "clean_margin_frames_after_subtitle": 260,
+        "margin_ge_15": true,
+        "note": "ep15 楚贝贝「好啊」→ 按遥控器红钮（f497-519）→ 草坪下合金仓门升起（f519-618）→ 蓝光货架满仓（f618-697）→ 李耀祖盯看（f697-754，无台词动作段）；入点f468（≤字幕亮帧f476，预卷8帧）；出口f755（紧接下句李耀祖「这…庄园下面什么时候有这种东西」f755字幕亮；无台词动作段完整）"
+      },
+      "selected_reason": "ep15 楚贝贝「好啊」→ 按遥控器红钮（f497-519）→ 草坪下合金仓门升起（f519-618）→ 蓝光货架满仓（f618-697）→ 李耀祖盯看（f697-754，无台词动作段）；入点f468（≤字幕亮帧f476，预卷8帧）；出口f755（紧接下句李耀祖「这…庄园下面什么时候有这种东西」f755字幕亮；无台词动作段完整）",
+      "reason": "原声三证定帧：ep15 楚贝贝「好啊」→ 按遥控器红钮（f497-519）→ 草坪下合金仓门升起（f519-618）→ 蓝光货架满仓（f618-697）→ 李耀祖盯看（f697-754，无台词动作段）；入点f468（≤字幕亮帧f476，预卷8帧）；出口f755（紧接下句李耀祖「这…庄园下面什么时候有这种东西」f755字幕亮；无台词动作段完整）",
+      "entry_frame": 468,
+      "entry_time_s": 19.5,
+      "exit_frame_excl": 755,
+      "exit_time_s": 31.46
+    },
+    {
+      "id": "N042",
+      "type": "N",
+      "num": 42,
+      "text": "这丫头哪来这么多粮",
+      "trim_wav": "N042_trim.wav",
+      "trim_s": 1.35,
+      "frames": 36,
+      "out_start_frame": 3499,
+      "source": {
+        "ep": 16,
+        "start_frame": 65,
+        "end_frame_excl": 101
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          1,
+          65,
+          101
+        ]
+      ],
+      "sub_frac": 0.0,
+      "luma_max": 109.0,
+      "selected_reason": "ep16 shot1 干净无字幕（70帧取36）：冷库挂满肉：配「这丫头哪来这么多粮」；段长=ceil((trim_s+0.12)*24)=ceil((1.35+0.12)*24)=36帧；跨1镜[[1, 65, 101]]；平均原字幕占比0.00；luma_max 109.0；无bright_any",
+      "reason": "先词后画：这丫头哪来这么多粮",
+      "entry_frame": 65,
+      "entry_time_s": 2.71,
+      "exit_frame_excl": 101,
+      "exit_time_s": 4.21
+    },
+    {
+      "id": "N043",
+      "type": "N",
+      "num": 43,
+      "text": "原来她上辈子是个饿死鬼",
+      "trim_wav": "N043_trim.wav",
+      "trim_s": 1.59,
+      "frames": 42,
+      "out_start_frame": 3535,
+      "source": {
+        "ep": 1,
+        "start_frame": 0,
+        "end_frame_excl": 42
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          0,
+          0,
+          42
+        ]
+      ],
+      "sub_frac": 0.78,
+      "luma_max": 63.5,
+      "selected_reason": "ep01 shot0-1 地府忘川画面（原字幕「我是地府里最让阎王爷」）：配「原来她上辈子是个饿死鬼」；段长=ceil((trim_s+0.12)*24)=ceil((1.59+0.12)*24)=42帧；跨1镜[[0, 0, 42]]；平均原字幕占比0.78；luma_max 63.5；无bright_any",
+      "reason": "先词后画：原来她上辈子是个饿死鬼",
+      "entry_frame": 0,
+      "entry_time_s": 0.0,
+      "exit_frame_excl": 42,
+      "exit_time_s": 1.75
+    },
+    {
+      "id": "N044",
+      "type": "N",
+      "num": 44,
+      "text": "被阎王爷一脚踹来投胎",
+      "trim_wav": "N044_trim.wav",
+      "trim_s": 1.57,
+      "frames": 41,
+      "out_start_frame": 3577,
+      "source": {
+        "ep": 1,
+        "start_frame": 417,
+        "end_frame_excl": 458
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          10,
+          417,
+          432
+        ],
+        [
+          11,
+          432,
+          458
+        ]
+      ],
+      "sub_frac": 0.42,
+      "luma_max": 85.1,
+      "selected_reason": "ep01 shot10-11 阎王爷→轮回漩涡（连续两镜）：配「被阎王爷一脚踹来投胎」；段长=ceil((trim_s+0.12)*24)=ceil((1.57+0.12)*24)=41帧；跨2镜[[10, 417, 432], [11, 432, 458]]；平均原字幕占比0.42；luma_max 85.1；无bright_any",
+      "reason": "先词后画：被阎王爷一脚踹来投胎",
+      "entry_frame": 417,
+      "entry_time_s": 17.38,
+      "exit_frame_excl": 458,
+      "exit_time_s": 19.08
+    },
+    {
+      "id": "N045",
+      "type": "N",
+      "num": 45,
+      "text": "饿怕了 才拼命囤粮",
+      "trim_wav": "N045_trim.wav",
+      "trim_s": 1.44,
+      "frames": 38,
+      "out_start_frame": 3618,
+      "source": {
+        "ep": 1,
+        "start_frame": 345,
+        "end_frame_excl": 383
+      },
+      "shot_count": 2,
+      "shot_frames": [
+        [
+          8,
+          345,
+          374
+        ],
+        [
+          9,
+          374,
+          383
+        ]
+      ],
+      "sub_frac": 0.75,
+      "luma_max": 57.1,
+      "selected_reason": "ep01 shot8-9 饿死鬼贝贝捧碗（连续两镜）：配「饿怕了才拼命囤粮」；段长=ceil((trim_s+0.12)*24)=ceil((1.44+0.12)*24)=38帧；跨2镜[[8, 345, 374], [9, 374, 383]]；平均原字幕占比0.75；luma_max 57.1；无bright_any",
+      "reason": "先词后画：饿怕了 才拼命囤粮",
+      "entry_frame": 345,
+      "entry_time_s": 14.38,
+      "exit_frame_excl": 383,
+      "exit_time_s": 15.96
+    },
+    {
+      "id": "N046",
+      "type": "N",
+      "num": 46,
+      "text": "对头站在门外 眼睛都看直了",
+      "trim_wav": "N046_trim.wav",
+      "trim_s": 1.755,
+      "frames": 45,
+      "out_start_frame": 3656,
+      "source": {
+        "ep": 15,
+        "start_frame": 755,
+        "end_frame_excl": 800
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          16,
+          755,
+          800
+        ]
+      ],
+      "sub_frac": 0.83,
+      "luma_max": 104.4,
+      "selected_reason": "ep15 shot16 李耀祖盯地下仓门（原字幕「庄园下面什么时候有这种东西」，紧接O8尾f755续播）：配「对头站在门外眼睛都看直了」；段长=ceil((trim_s+0.12)*24)=ceil((1.75+0.12)*24)=45帧；跨1镜[[16, 755, 800]]；平均原字幕占比0.83；luma_max 104.4；无bright_any",
+      "reason": "先词后画：对头站在门外 眼睛都看直了",
+      "entry_frame": 755,
+      "entry_time_s": 31.46,
+      "exit_frame_excl": 800,
+      "exit_time_s": 33.33
+    },
+    {
+      "id": "O009",
+      "type": "O",
+      "text": "ep15 李耀祖「这这不可能！」（停点收尾）；入点f1002=镜头边界（≤字幕亮帧f1010，预卷8帧）；出口f1044（字幕f1039落、声落≈43.34，净余4帧，受限：f1044起 luma 100→113→145 闪白，回调至闪白前）",
+      "frames": 42,
+      "out_start_frame": 3701,
+      "source": {
+        "ep": 15,
+        "start_frame": 1002,
+        "end_frame_excl": 1044
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          21,
+          1002,
+          1044
+        ]
+      ],
+      "entry_audit": {
+        "entry_frame": 1002,
+        "subtitle_frame": 1010,
+        "entry_le_subtitle": true,
+        "pre_roll_frames": 8,
+        "pre_roll_s": 0.333,
+        "speech_onset_s": 42.13,
+        "pre_roll_to_speech_frames": 9,
+        "prev_subtitle_last_frame": 1039
+      },
+      "exit_audit": {
+        "exit_frame_excl": 1044,
+        "last_frame": 1043,
+        "subtitle_last_frame": 1039,
+        "clean_margin_frames_after_subtitle": 4,
+        "margin_ge_15": false,
+        "note": "ep15 李耀祖「这这不可能！」（停点收尾）；入点f1002=镜头边界（≤字幕亮帧f1010，预卷8帧）；出口f1044（字幕f1039落、声落≈43.34，净余4帧，受限：f1044起 luma 100→113→145 闪白，回调至闪白前）"
+      },
+      "selected_reason": "ep15 李耀祖「这这不可能！」（停点收尾）；入点f1002=镜头边界（≤字幕亮帧f1010，预卷8帧）；出口f1044（字幕f1039落、声落≈43.34，净余4帧，受限：f1044起 luma 100→113→145 闪白，回调至闪白前）",
+      "reason": "原声三证定帧：ep15 李耀祖「这这不可能！」（停点收尾）；入点f1002=镜头边界（≤字幕亮帧f1010，预卷8帧）；出口f1044（字幕f1039落、声落≈43.34，净余4帧，受限：f1044起 luma 100→113→145 闪白，回调至闪白前）",
+      "entry_frame": 1002,
+      "entry_time_s": 41.75,
+      "exit_frame_excl": 1044,
+      "exit_time_s": 43.5
+    }
+  ],
+  "deletion_registry": [
+    {
+      "candidate": "ep09 29–32s 楚父「就算我楚家断粮 全都饿死 也绝不向你这种畜生低头」（定稿 O 粗标第二句）",
+      "type": "原声点",
+      "reason": "位于 ep10 22–28 李耀祖逼婚句之前（时间线在前），放 O002 后会跨集倒跳；单放需另起一簇且压节奏；解说已交代楚爸宁死不从（N26「对头撂下狠话」语境），弃选登记"
+    },
+    {
+      "candidate": "ep12 33–36s 楚景川「你！」后楚父拦人段",
+      "type": "原声段尾",
+      "reason": "已并入 O003 尾部（f798-849，含「你！」+拦人无台词动作，出口余量38帧）"
+    },
+    {
+      "candidate": "ep16–ep19 合金墙/高压电网/80多个仓库等后续剧情",
+      "type": "原片大回合",
+      "reason": "留作停点后钩子（选线决策主动不讲）；仅借用 ep16 f0–49、f65–101 两处无台词仓库空镜作 N017/N042 囤货画面"
+    },
+    {
+      "candidate": "ep02–03 生日宴贵妇、保安变异；ep06–08 大哥试探、装甲车撞门",
+      "type": "原片大回合",
+      "reason": "选线决策主动不讲，避免信息绕晕；ep02 仅借 f1405–1443 窗外丧尸扑人 1.5s 作 N010 画面"
+    },
+    {
+      "candidate": "定稿 O 粗标 ep15 20–32 中「好啊」之前的 19–20s 李耀祖「那你倒是把粮食拿出来」等句",
+      "type": "原声点",
+      "reason": "O008 从「好啊」f468 起，只取亮仓动作段；前句留给 N040/N041 解说"
+    }
+  ],
+  "frame_ledger": {
+    "N_count": 46,
+    "O_count": 9,
+    "N_frames": 2073,
+    "O_frames": 1670,
+    "total_frames": 3743,
+    "total_s": 155.96,
+    "tts_trim_total_s": 79.84,
+    "O_total_s": 69.58,
+    "O_share": 0.4462
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "bgm_path": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\BGM\\TimeBack_剪映缓存_54b1a82e.mp3",
+  "bgm_source_duration_s": 244.729,
+  "bgm_start_offset_s": 12.0,
+  "bgm_start_note": "沿用历史剪映缓存口径：跳过前 12s 近无声前奏，从 12.0s 起播",
+  "bed": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\成片音轨.wav",
+  "total_frames": 3813,
+  "film_duration_s": 158.875,
+  "target_rms_dbfs": -28.0,
+  "source_active_rms_db": -13.77,
+  "gain_db": -14.23,
+  "bgm_active_rms_after_gain_db": -27.98,
+  "bgm_rule": "发布版默认全片 BGM 开启；仅当 O 段同时满足“高潮片段+该段原片原本已有 BGM”才关我们的 BGM",
+  "stop_qualification": {
+    "stop_o_ids": [],
+    "note": "本版未对任何 O 段判定为“高潮且原片自带 BGM”双条件齐备，按规则全片 BGM 保持开启（O 段为原片全电平，BGM 仍在）"
+  },
+  "final_o_id": "O009",
+  "final_o_bgm_on": true,
+  "o_stem_checks": [
+    {
+      "id": "O001",
+      "out_s": [
+        31.54,
+        44.92
+      ],
+      "bgm_rms_dbfs": -32.29,
+      "bgm_on": true
+    },
+    {
+      "id": "O002",
+      "out_s": [
+        64.0,
+        71.12
+      ],
+      "bgm_rms_dbfs": -26.48,
+      "bgm_on": true
+    },
+    {
+      "id": "O003",
+      "out_s": [
+        81.38,
+        92.04
+      ],
+      "bgm_rms_dbfs": -25.6,
+      "bgm_on": true
+    },
+    {
+      "id": "O004",
+      "out_s": [
+        94.5,
+        99.33
+      ],
+      "bgm_rms_dbfs": -26.6,
+      "bgm_on": true
+    },
+    {
+      "id": "O005",
+      "out_s": [
+        103.58,
+        107.54
+      ],
+      "bgm_rms_dbfs": -26.48,
+      "bgm_on": true
+    },
+    {
+      "id": "O006",
+      "out_s": [
+        114.25,
+        127.67
+      ],
+      "bgm_rms_dbfs": -30.82,
+      "bgm_on": true
+    },
+    {
+      "id": "O007",
+      "out_s": [
+        132.21,
+        134.71
+      ],
+      "bgm_rms_dbfs": -27.15,
+      "bgm_on": true
+    },
+    {
+      "id": "O008",
+      "out_s": [
+        136.92,
+        148.88
+      ],
+      "bgm_rms_dbfs": -26.51,
+      "bgm_on": true
+    },
+    {
+      "id": "O009",
+      "out_s": [
+        157.12,
+        158.88
+      ],
+      "bgm_rms_dbfs": -28.3,
+      "bgm_on": true
+    }
+  ],
+  "mix_peak_raw": 37445.2,
+  "clip_count_raw": 35332,
+  "clip_count": 0,
+  "mix_rms_dbfs": -15.65,
+  "mix_stem_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_BGM声部.wav",
+  "mix_saved": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_混音音轨.wav"
+}

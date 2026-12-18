@@ -1,34 +1,38 @@
 # -*- coding: utf-8 -*-
-# 阶段5 合成审核片（单 pass 帧精确）：EDL → ASS 双字幕 + 音轨(0电平静音N段/TTS + O段全电平) + 单 pass concat + 一次编码
-# 口径（2026-12-17 对标参考片语速节奏版）：TTS 入场 0.05s、N 段长=ceil((trim+0.12)*25)、相邻 N 句间静音≈0.12s；
-#   ASS 字号 88（白芯高≈64px 对齐原字幕）、MarginV 649（解说白芯底 f1261 在原字幕顶 f1270 上方 9px）、粗体白字黑边；
-#   O 段源片全电平 atrim 按帧(44100/25=1764 sample/帧)，0.08s 淡入淡出；整片仅片尾 0.3s 淡出（落在 O005 句尾余气）。
+# 阶段5 合成审核片（单 pass 帧精确）：EDL → ASS 双字幕（解说字幕置于原片烧录字幕带上方）+ 音轨（N 段 TTS/0电平 + O 段全电平）+ 单 pass concat + 一次编码
+# 本剧口径（25fps 原片 1080x1920）：TTS 入场 0.05s；N 段长=ceil((trim_s+0.12)*25)；
+#   ASS 字号 89（白芯高 64px，对齐原字幕实测 64px）、MarginV 650（解说白芯底 y1260 在原字幕白芯顶 y1270 上方 10px）、粗体白字黑描边（Outlin 4 / Shadow 0）；单行不换行（超宽拆分事件）
+#   O 段源片全电平 atrim 按帧 round(f*44100/25)，0.08s 淡入淡出；整片仅片尾 0.15s 淡出（落在 O12 句尾余气）。
 # 用法: python script\阶段5_合成.py [--encoder nvenc|x264] [--out 审核片_V1.mp4]
 import json, math, os, subprocess, sys, wave
 import numpy as np
 from PIL import ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TMP = os.path.join(ROOT, '中间产物')
-EDL = os.path.join(TMP, 'EDL_决策.json')
-OUT_DIR = os.path.join(ROOT, '成片')
-SR = 48000; SRC_SR = 44100; FPS = 25
+TMP = os.path.join(ROOT, "中间产物")
+EDL = os.path.join(TMP, "EDL_决策.json")
+OUT_DIR = os.path.join(ROOT, "成片")
+SR = 48000
+SRC_SR = 44100
+FPS = 25
 SPF = SR // FPS  # 1920
-SRC_SPF = SRC_SR // FPS  # 1764
 LEAD = int(0.05 * SR)  # 2400
-FONT_DIR_REL = '../字体'
-ASS_NAME = 'sub_view.ass'
-ASS_FS = 88
-ASS_MV = 649
+FONT_DIR_REL = "../字体"
+ASS_NAME = "sub_view.ass"
+ASS_FS = 89
+ASS_MV = 650
 ASS_MAX_W = 952
+_PIL_FS = 67  # PIL 渲染宽度≈libass FS89 的白芯宽（按 FS100→75px 比例）
 _FONT = None
 
-
 def tc(t):
-    if t < 0: t = 0
-    cs = int(round(t * 100)); h = cs // 360000; cs %= 360000; m = cs // 6000; cs %= 6000; s = cs // 100; c = cs % 100
+    if t < 0:
+        t = 0
+    cs = int(round(t * 100))
+    h = cs // 360000; cs %= 360000
+    m = cs // 6000; cs %= 6000
+    s = cs // 100; c = cs % 100
     return '%d:%02d:%02d.%02d' % (h, m, s, c)
-
 
 ASS_HEAD = """[Script Info]
 ScriptType: v4.00+
@@ -47,10 +51,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 
 
 def split_display(text):
-    """按最终样式实测宽度拆单行显示事件（保留语义空格，禁超宽）。"""
+    """按最终样式实测宽度拆单行显示事件（保留语义空格；超宽则分行拆成顺序事件）。"""
     global _FONT
     if _FONT is None:
-        _FONT = ImageFont.truetype(os.path.join(ROOT, '字体', 'msyhbd.ttc'), 66)
+        _FONT = ImageFont.truetype(os.path.join(ROOT, '字体', 'msyhbd.ttc'), _PIL_FS)
     tokens = []
     for tok in text.split():
         w = _FONT.getlength(tok)
@@ -63,20 +67,24 @@ def split_display(text):
                     tokens.append(cur); cur = ch
                 else:
                     cur += ch
-            if cur: tokens.append(cur)
-    lines = []; cur = ''
+            if cur:
+                tokens.append(cur)
+    lines = []
+    cur = ''
     for tok in tokens:
         cand = tok if not cur else cur + ' ' + tok
         if cur and _FONT.getlength(cand) > ASS_MAX_W:
             lines.append(cur); cur = tok
         else:
             cur = cand
-    if cur: lines.append(cur)
+    if cur:
+        lines.append(cur)
     return lines
 
 
 def build_ass(edl):
-    lines = [ASS_HEAD]; events = []
+    lines = [ASS_HEAD]
+    events = []
     for sg in edl['segments']:
         if sg['type'] != 'N':
             continue
@@ -85,12 +93,15 @@ def build_ass(edl):
         start = t0 + 0.05
         end = min(seg_end - 0.02, t0 + 0.05 + sg['trim_s'] + 0.05)
         parts = split_display(sg['text'])
-        weights = [max(1, len(p.replace(' ', ''))) for p in parts]; tot = sum(weights); acc = 0
+        weights = [max(1, len(p.replace(' ', ''))) for p in parts]
+        tot = sum(weights); acc = 0
         for part, w in zip(parts, weights):
-            ps = start + (end - start) * acc / tot; acc += w; pe = start + (end - start) * acc / tot
-            # ASS 文本：无需转义字符；保留语义空格
+            ps = start + (end - start) * acc / tot
+            acc += w
+            pe = start + (end - start) * acc / tot
             lines.append('Dialogue: 0,%s,%s,Default,,0,0,0,,%s\n' % (tc(ps), tc(pe), part))
-            events.append({'id': sg['id'], 'text': part, 'start': round(ps, 2), 'end': round(pe, 2), 'width_px': round(_FONT.getlength(part), 1) if _FONT else None})
+            events.append({'id': sg['id'], 'text': part, 'start': round(ps, 2), 'end': round(pe, 2),
+                           'width_px': round(_FONT.getlength(part), 1) if _FONT else None})
     ass_path = os.path.join(TMP, ASS_NAME)
     with open(ass_path, 'w', encoding='utf-8', newline='\n') as f:
         f.write(''.join(lines))
@@ -100,13 +111,16 @@ def build_ass(edl):
 def read_wav_i16(path):
     w = wave.open(path, 'rb'); ch = w.getnchannels(); sr = w.getframerate(); n = w.getnframes()
     a = np.frombuffer(w.readframes(n), dtype=np.int16); w.close()
-    if ch == 1: a = np.repeat(a, 2)
+    if ch == 1:
+        a = np.repeat(a, 2)
     return a.reshape(-1, 2), sr
 
 
 def build_o_audio(sg, o_dir):
-    ep = sg['source']['ep']; src = os.path.join(ROOT, '原片', '第%d集.mp4' % ep)
-    i0 = sg['source']['start_frame'] * SRC_SPF; i1 = sg['source']['end_frame_excl'] * SRC_SPF
+    ep = sg['source']['ep']
+    src = os.path.join(ROOT, '原片', '第%d集.mp4' % ep)
+    i0 = int(round(sg['source']['start_frame'] * SRC_SR / FPS))
+    i1 = int(round(sg['source']['end_frame_excl'] * SRC_SR / FPS))
     dur = (i1 - i0) / SRC_SR
     out = os.path.join(o_dir, 'O_%s.wav' % sg['id'])
     af = ('atrim=start_sample=%d:end_sample=%d,asetpts=PTS-STARTPTS,'
@@ -126,7 +140,8 @@ def build_audio(edl):
         if sg['type'] == 'N':
             wav = os.path.join(ROOT, '解说配音', sg['trim_wav'])
             a, sr = read_wav_i16(wav)
-            if sr != SR: raise RuntimeError('unexpected sr %s' % wav)
+            if sr != SR:
+                raise RuntimeError('unexpected sr %s' % wav)
             off = sg['out_start_frame'] * SPF + LEAD
             if off + len(a) > (sg['out_start_frame'] + sg['frames']) * SPF:
                 raise RuntimeError('TTS overflow %s' % sg['id'])
@@ -135,13 +150,13 @@ def build_audio(edl):
             wav = build_o_audio(sg, o_dir)
             a, sr = read_wav_i16(wav)
             exp = sg['frames'] * SPF
-            if len(a) > exp: a = a[:exp]
-            elif len(a) < exp: a = np.vstack([a, np.zeros((exp - len(a), 2), dtype=np.int16)])
+            if len(a) > exp:
+                a = a[:exp]
+            elif len(a) < exp:
+                a = np.vstack([a, np.zeros((exp - len(a), 2), dtype=np.int16)])
             off = sg['out_start_frame'] * SPF
             track[off:off + exp] = a
-        # T: silence
-    # 整片片尾淡出 0.3s（只落在 O005 句尾余气，不切末字）
-    fade = int(0.3 * SR)
+    fade = int(0.15 * SR)
     ramp = np.linspace(1.0, 0.0, fade).astype(np.float32)
     track[-fade:] = (track[-fade:].astype(np.float32) * ramp[:, None]).astype(np.int16)
     out = os.path.join(TMP, '成片音轨.wav')
@@ -160,9 +175,10 @@ def run_render(edl, audio_wav, out_mp4, encoder='nvenc'):
     cmd = ['ffmpeg', '-v', 'error', '-stats', '-y']
     fg = []; idx = 0
     for sg in segs:
-        ep = sg['source']['ep']; src = os.path.join(ROOT, '原片', '第%d集.mp4' % ep)
+        ep = sg['source']['ep']
+        src = os.path.join(ROOT, '原片', '第%d集.mp4' % ep)
         S = sg['source']['start_frame']; L = sg['frames']
-        ss = max(0.0, (S - 0.5) / FPS)
+        ss = S / FPS
         cmd += ['-ss', '%.4f' % ss, '-i', src]
         fg.append('[%d:v]trim=end_frame=%d,setpts=PTS-STARTPTS[v%d]' % (idx, L, idx)); idx += 1
     cmd += ['-i', audio_wav]
@@ -191,7 +207,8 @@ def probe(path):
 def main():
     args = sys.argv[1:]
     enc = args[args.index('--encoder') + 1] if '--encoder' in args else 'nvenc'
-    if enc not in ('nvenc', 'x264'): raise SystemExit('unknown encoder')
+    if enc not in ('nvenc', 'x264'):
+        raise SystemExit('unknown encoder')
     out_mp4 = os.path.join(OUT_DIR, args[args.index('--out') + 1] if '--out' in args else '审核片_V1.mp4')
     edl = json.load(open(EDL, encoding='utf-8'))
     print('EDL total_frames=%d total=%.2fs segs=%d' % (edl['total_frames'], edl['total_s'], edl['segment_count']))
@@ -211,7 +228,6 @@ def main():
              'duration_diff_s': round(dur - edl['total_frames'] / FPS, 3), 'audible': os.path.getsize(out_mp4) > 1000,
              'ass_events': len(events)}
     json.dump(check, open(os.path.join(TMP, '合成自检.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
-    # 保存 ASS 事件表
     json.dump(events, open(os.path.join(TMP, 'ass_events.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=2)
     print(json.dumps(check, ensure_ascii=False, indent=2))
     return 0

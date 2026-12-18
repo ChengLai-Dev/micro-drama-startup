@@ -1,0 +1,345 @@
+{
+  "N001": {
+    "tts_text": "集市上，屠夫要当众杀一条大狗",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N002": {
+    "tts_text": "他举起刀，数到二就要下手",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N003": {
+    "tts_text": "一条狗，居然开口说了人话",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N004": {
+    "tts_text": "还点了屠夫的名",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N005": {
+    "tts_text": "围观的人都说，这狗哭了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N006": {
+    "tts_text": "刀要落下，有人喊了一声等一下",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N007": {
+    "tts_text": "他是养狗的，兜里就三十二块钱",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N008": {
+    "tts_text": "屠夫张口要五十",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N009": {
+    "tts_text": "他不慌不忙，/，给屠夫算了一笔账",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N010": {
+    "tts_text": "你二十块收的，/，卖不掉就砸手里了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N011": {
+    "tts_text": "屠夫听完，居然真把价降了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N012": {
+    "tts_text": "屠夫松了绳，把狗交了出去",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N013": {
+    "tts_text": "一条快没命的狗，就这么有了家",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N014": {
+    "tts_text": "进了家门，先立规矩",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N015": {
+    "tts_text": "你要是咬人，/，我现在就把你送回去",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N016": {
+    "tts_text": "三十二块，我宁可不要",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N017": {
+    "tts_text": "可日子刚安稳一天，广播响了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N018": {
+    "tts_text": "养狗的正发愁，黑虎先看明白了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N019": {
+    "tts_text": "赵德贵不是别人，/，就是村里的赵主任",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N020": {
+    "tts_text": "赵主任早盯上了，/，他家的狗场",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N021": {
+    "tts_text": "公社命令顶不住，/，他只能放狗走",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N022": {
+    "tts_text": "他把黑虎领进后山，/，让它躲过这三天",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N023": {
+    "tts_text": "当天夜里，赵主任叫来俩跟班",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N024": {
+    "tts_text": "打狗没打成，/，他转头就要烧狗场",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N025": {
+    "tts_text": "可他不知道，黑虎根本没进山",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N026": {
+    "tts_text": "它绕回狗场，藏在草垛后面",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N027": {
+    "tts_text": "黑虎记着仇呢，/，谁放火就找谁",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N028": {
+    "tts_text": "瘦子刚浇上油，/，一抬头黑虎站跟前了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N029": {
+    "tts_text": "吓得手一抖，/，一瓶油全浇进自己裤裆",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N030": {
+    "tts_text": "黑虎守着不让走，俩人全招了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N031": {
+    "tts_text": "是赵主任让干的",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N032": {
+    "tts_text": "现场还落下了一只鞋",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N033": {
+    "tts_text": "养狗的拿着这只鞋，/，第二天进了村委会",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N034": {
+    "tts_text": "鞋往桌上一放，/，问赵主任认不认识",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N035": {
+    "tts_text": "赵主任嘴硬，一只破鞋我哪认识",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N036": {
+    "tts_text": "赵主任脸皮厚，/，张嘴又编",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N037": {
+    "tts_text": "他说昨晚在家点灯，/，裤腿上的油是煤油",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N038": {
+    "tts_text": "狗场浇的是桐油，/，你身上是桐油味",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N039": {
+    "tts_text": "赵主任答不上来，起身想溜",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N040": {
+    "tts_text": "他刚退到门口，黑虎堵在那了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N041": {
+    "tts_text": "黑虎扑上去，一口叼走他另一只鞋",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N042": {
+    "tts_text": "赵主任爬起来还喊，/，我是治保主任",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N043": {
+    "tts_text": "可他忘了，/，老邻居的眼睛都尖着呢",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N044": {
+    "tts_text": "话音刚落，/，老人拄着拐进门了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N045": {
+    "tts_text": "这一回，赵主任没法再嘴硬了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N046": {
+    "tts_text": "可为了狗场，他还不死心",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N047": {
+    "tts_text": "烧场不成，他转头就下毒",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N048": {
+    "tts_text": "他弄来一包毒药，拌进肉里",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  },
+  "N049": {
+    "tts_text": "还跟俩跟班说，这药狗闻不出来",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.9
+  }
+}

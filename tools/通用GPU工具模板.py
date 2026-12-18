@@ -8,6 +8,9 @@
 # - encoder_args(name): 返回 ffmpeg 编码参数；nvenc 参数已过《月薪八千》样本验收
 #   （工作区\月薪八千被嫌弃\分析\流程优化_验收\NVENC样本验收.md），未验收/发布母带显式传 x264
 # - ProgressWriter(path): 子 Agent 进度落盘（当前步/命令/pid/耗时），主 Agent 巡检用
+# - GPU 任务串行：新 GPU 脚本必须在加载模型/CUDA 初始化前 `from GPU队列 import gpu_slot`
+#   （同目录 tools\GPU队列.py），用 `with gpu_slot("任务名", "参数")` 包住 GPU 段；未内置队列的
+#   命令用 `python tools\工具_GPU队列.py run -- <原命令>` 包装（references\04 §4.6）。
 import os
 import sys
 import time

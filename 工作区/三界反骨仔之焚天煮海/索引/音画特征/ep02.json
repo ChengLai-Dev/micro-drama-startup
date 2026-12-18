@@ -2881,14 +2881,308 @@
     -65.8,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 30.0,
+      "end": 33.6,
+      "text": "你确实挺厉害的。",
+      "dur": 3.6,
+      "rms_db": -15.3,
+      "peak_db": -0.1,
+      "cps": 2.2,
+      "pause_before": 30.0
+    },
+    {
+      "id": 1,
+      "start": 33.72,
+      "end": 35.9,
+      "text": "似乎,我必须要严肃。",
+      "dur": 2.18,
+      "rms_db": -16.2,
+      "peak_db": -3.2,
+      "cps": 4.6,
+      "pause_before": 0.12
+    },
+    {
+      "id": 2,
+      "start": 38.32,
+      "end": 41.0,
+      "text": "嘿嘿,开玩笑吧。",
+      "dur": 2.68,
+      "rms_db": -14.5,
+      "peak_db": -0.7,
+      "cps": 3.0,
+      "pause_before": 2.42
+    },
+    {
+      "id": 3,
+      "start": 60.32,
+      "end": 61.44,
+      "text": "不可能。",
+      "dur": 1.12,
+      "rms_db": -17.8,
+      "peak_db": -0.5,
+      "cps": 3.6,
+      "pause_before": 19.32
+    },
+    {
+      "id": 4,
+      "start": 62.96,
+      "end": 64.06,
+      "text": "这男人有什么问题。",
+      "dur": 1.1,
+      "rms_db": -14.3,
+      "peak_db": -0.7,
+      "cps": 8.2,
+      "pause_before": 1.52
+    },
+    {
+      "id": 5,
+      "start": 69.06,
+      "end": 70.0,
+      "text": "时间差不多了。",
+      "dur": 0.94,
+      "rms_db": -13.3,
+      "peak_db": -0.8,
+      "cps": 7.4,
+      "pause_before": 5.0
+    },
+    {
+      "id": 6,
+      "start": 73.18,
+      "end": 75.0,
+      "text": "是时候清理垃圾了。",
+      "dur": 1.82,
+      "rms_db": -13.4,
+      "peak_db": -0.4,
+      "cps": 4.9,
+      "pause_before": 3.18
+    },
+    {
+      "id": 7,
+      "start": 81.08,
+      "end": 83.78,
+      "text": "刀法不兴,神通不离谱。",
+      "dur": 2.7,
+      "rms_db": -11.2,
+      "peak_db": -0.4,
+      "cps": 4.1,
+      "pause_before": 6.08
+    },
+    {
+      "id": 8,
+      "start": 84.94,
+      "end": 86.78,
+      "text": "把身催入神石池盾。",
+      "dur": 1.84,
+      "rms_db": -10.8,
+      "peak_db": -0.2,
+      "cps": 4.9,
+      "pause_before": 1.16
+    },
+    {
+      "id": 9,
+      "start": 87.58,
+      "end": 88.34,
+      "text": "这都接不住。",
+      "dur": 0.76,
+      "rms_db": -10.7,
+      "peak_db": -0.5,
+      "cps": 7.9,
+      "pause_before": 0.8
+    },
+    {
+      "id": 10,
+      "start": 88.34,
+      "end": 90.54,
+      "text": "想与我同台较量。",
+      "dur": 2.2,
+      "rms_db": -11.6,
+      "peak_db": 0.0,
+      "cps": 3.6,
+      "pause_before": 0.0
+    },
+    {
+      "id": 11,
+      "start": 90.88,
+      "end": 95.1,
+      "text": "做你的黄梁美梦。",
+      "dur": 4.22,
+      "rms_db": -12.7,
+      "peak_db": -0.2,
+      "cps": 1.9,
+      "pause_before": 0.34
+    },
+    {
+      "id": 12,
+      "start": 109.48,
+      "end": 111.66,
+      "text": "这么认真干嘛?",
+      "dur": 2.18,
+      "rms_db": -16.0,
+      "peak_db": -0.6,
+      "cps": 3.2,
+      "pause_before": 14.38
+    },
+    {
+      "id": 13,
+      "start": 113.32,
+      "end": 115.12,
+      "text": "我让你承担这些承诺。",
+      "dur": 1.8,
+      "rms_db": -15.1,
+      "peak_db": -1.2,
+      "cps": 5.6,
+      "pause_before": 1.66
+    },
+    {
+      "id": 14,
+      "start": 119.08,
+      "end": 121.52,
+      "text": "名爱的河,死者的军队。",
+      "dur": 2.44,
+      "rms_db": -13.5,
+      "peak_db": -0.9,
+      "cps": 4.5,
+      "pause_before": 3.96
+    },
+    {
+      "id": 15,
+      "start": 122.42,
+      "end": 123.14,
+      "text": "听到我的呼叫。",
+      "dur": 0.72,
+      "rms_db": -11.2,
+      "peak_db": -0.9,
+      "cps": 9.7,
+      "pause_before": 0.9
+    },
+    {
+      "id": 16,
+      "start": 127.22,
+      "end": 128.1,
+      "text": "出现在这个世界。",
+      "dur": 0.88,
+      "rms_db": -22.4,
+      "peak_db": -9.3,
+      "cps": 9.1,
+      "pause_before": 4.08
+    },
+    {
+      "id": 17,
+      "start": 132.06,
+      "end": 133.78,
+      "text": "恶心的工作人员,",
+      "dur": 1.72,
+      "rms_db": -14.3,
+      "peak_db": -0.7,
+      "cps": 4.7,
+      "pause_before": 3.96
+    },
+    {
+      "id": 18,
+      "start": 133.92,
+      "end": 134.7,
+      "text": "接受神的罚黄。",
+      "dur": 0.78,
+      "rms_db": -13.3,
+      "peak_db": -1.1,
+      "cps": 9.0,
+      "pause_before": 0.14
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 143.75,
-      "gap_len": 143.75,
+      "gap_end": 30.0,
+      "gap_len": 30.0,
+      "loudest_at": 22.1,
+      "loudest_rms_db": -7.8
+    },
+    {
+      "gap_start": 35.9,
+      "gap_end": 38.32,
+      "gap_len": 2.42,
+      "loudest_at": 39.35,
+      "loudest_rms_db": -10.5
+    },
+    {
+      "gap_start": 41.0,
+      "gap_end": 60.32,
+      "gap_len": 19.32,
+      "loudest_at": 48.05,
+      "loudest_rms_db": -7.5
+    },
+    {
+      "gap_start": 61.44,
+      "gap_end": 62.96,
+      "gap_len": 1.52,
+      "loudest_at": 63.7,
+      "loudest_rms_db": -11.4
+    },
+    {
+      "gap_start": 64.06,
+      "gap_end": 69.06,
+      "gap_len": 5.0,
+      "loudest_at": 69.2,
+      "loudest_rms_db": -9.8
+    },
+    {
+      "gap_start": 70.0,
+      "gap_end": 73.18,
+      "gap_len": 3.18,
+      "loudest_at": 73.3,
+      "loudest_rms_db": -8.6
+    },
+    {
+      "gap_start": 75.0,
+      "gap_end": 81.08,
+      "gap_len": 6.08,
       "loudest_at": 79.45,
       "loudest_rms_db": -6.1
+    },
+    {
+      "gap_start": 95.1,
+      "gap_end": 109.48,
+      "gap_len": 14.38,
+      "loudest_at": 100.0,
+      "loudest_rms_db": -7.8
+    },
+    {
+      "gap_start": 111.66,
+      "gap_end": 113.32,
+      "gap_len": 1.66,
+      "loudest_at": 113.35,
+      "loudest_rms_db": -10.3
+    },
+    {
+      "gap_start": 115.12,
+      "gap_end": 119.08,
+      "gap_len": 3.96,
+      "loudest_at": 121.1,
+      "loudest_rms_db": -8.8
+    },
+    {
+      "gap_start": 123.14,
+      "gap_end": 127.22,
+      "gap_len": 4.08,
+      "loudest_at": 126.05,
+      "loudest_rms_db": -7.8
+    },
+    {
+      "gap_start": 128.1,
+      "gap_end": 132.06,
+      "gap_len": 3.96,
+      "loudest_at": 132.55,
+      "loudest_rms_db": -9.5
+    },
+    {
+      "gap_start": 134.7,
+      "gap_end": 143.75,
+      "gap_len": 9.05,
+      "loudest_at": 141.1,
+      "loudest_rms_db": -7.8
     }
   ]
 }

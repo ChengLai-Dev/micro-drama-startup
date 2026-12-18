@@ -1381,217 +1381,179 @@
   "segments": [
     {
       "id": 0,
-      "start": 25.66,
-      "end": 27.3,
-      "text": "【未经著作权人许可 】",
-      "dur": 1.64,
-      "rms_db": -14.5,
+      "start": 37.6,
+      "end": 39.52,
+      "text": "有话,当面说。",
+      "dur": 1.92,
+      "rms_db": -15.5,
       "peak_db": 0.0,
-      "cps": 6.1,
-      "pause_before": 25.66
+      "cps": 3.6,
+      "pause_before": 37.6
     },
     {
       "id": 1,
-      "start": 30.96,
-      "end": 33.16,
-      "text": "【别这么紧张。】",
-      "dur": 2.2,
-      "rms_db": -17.1,
-      "peak_db": -0.0,
-      "cps": 3.6,
-      "pause_before": 3.66
+      "start": 39.7,
+      "end": 41.86,
+      "text": "查电话房,查全部暗线。",
+      "dur": 2.16,
+      "rms_db": -11.0,
+      "peak_db": 0.0,
+      "cps": 5.1,
+      "pause_before": 0.18
     },
     {
       "id": 2,
-      "start": 33.16,
-      "end": 34.88,
-      "text": "【陆先生对你真好。】",
-      "dur": 1.72,
-      "rms_db": -19.1,
-      "peak_db": -0.8,
-      "cps": 5.8,
-      "pause_before": 0.0
+      "start": 42.16,
+      "end": 43.56,
+      "text": "今晚知道夫人身份的人,",
+      "dur": 1.4,
+      "rms_db": -11.7,
+      "peak_db": -0.0,
+      "cps": 7.9,
+      "pause_before": 0.3
     },
     {
       "id": 3,
-      "start": 34.88,
-      "end": 37.76,
-      "text": "【就是不知道。】",
-      "dur": 2.88,
-      "rms_db": -15.3,
+      "start": 43.72,
+      "end": 45.06,
+      "text": "一个也不准擅自离家。",
+      "dur": 1.34,
+      "rms_db": -9.7,
       "peak_db": 0.0,
-      "cps": 2.8,
-      "pause_before": 0.0
+      "cps": 7.5,
+      "pause_before": 0.16
     },
     {
       "id": 4,
-      "start": 37.76,
-      "end": 39.62,
-      "text": "【有话,当面说。】",
-      "dur": 1.86,
-      "rms_db": -15.4,
+      "start": 47.12,
+      "end": 48.86,
+      "text": "别使劲了,伤口又开了。",
+      "dur": 1.74,
+      "rms_db": -11.2,
       "peak_db": 0.0,
-      "cps": 4.8,
-      "pause_before": 0.0
+      "cps": 6.3,
+      "pause_before": 2.06
     },
     {
       "id": 5,
-      "start": 39.62,
-      "end": 41.92,
-      "text": "【查电话房,查全部暗线。】",
-      "dur": 2.3,
-      "rms_db": -10.9,
+      "start": 50.2,
+      "end": 51.08,
+      "text": "你先告诉我,",
+      "dur": 0.88,
+      "rms_db": -12.7,
       "peak_db": 0.0,
-      "cps": 5.7,
-      "pause_before": 0.0
+      "cps": 6.8,
+      "pause_before": 1.34
     },
     {
       "id": 6,
-      "start": 41.92,
-      "end": 43.68,
-      "text": "【今晚知道夫人身份的人,】",
-      "dur": 1.76,
-      "rms_db": -12.5,
+      "start": 51.56,
+      "end": 52.48,
+      "text": "打算怎么办。",
+      "dur": 0.92,
+      "rms_db": -15.3,
       "peak_db": -0.0,
-      "cps": 7.4,
-      "pause_before": 0.0
+      "cps": 6.5,
+      "pause_before": 0.48
     },
     {
       "id": 7,
-      "start": 43.68,
-      "end": 46.88,
-      "text": "【一个也不准擅自离家。】",
-      "dur": 3.2,
-      "rms_db": -12.7,
+      "start": 55.12,
+      "end": 55.98,
+      "text": "查谁做的。",
+      "dur": 0.86,
+      "rms_db": -10.6,
       "peak_db": 0.0,
-      "cps": 3.7,
-      "pause_before": 0.0
+      "cps": 5.8,
+      "pause_before": 2.64
     },
     {
       "id": 8,
-      "start": 46.88,
-      "end": 50.06,
-      "text": "【别使劲了,伤口又开了。】",
-      "dur": 3.18,
-      "rms_db": -13.3,
+      "start": 56.28,
+      "end": 59.98,
+      "text": "再查,沈、周、陆三家近三年的海外汇捆。",
+      "dur": 3.7,
+      "rms_db": -12.0,
       "peak_db": 0.0,
-      "cps": 4.1,
-      "pause_before": 0.0
+      "cps": 5.1,
+      "pause_before": 0.3
     },
     {
       "id": 9,
-      "start": 50.06,
-      "end": 51.64,
-      "text": "【你先告诉我,】",
-      "dur": 1.58,
-      "rms_db": -13.6,
+      "start": 59.98,
+      "end": 61.5,
+      "text": "不要怕,钱装底单。",
+      "dur": 1.52,
+      "rms_db": -13.1,
       "peak_db": 0.0,
-      "cps": 5.1,
+      "cps": 5.9,
       "pause_before": 0.0
     },
     {
       "id": 10,
-      "start": 51.64,
-      "end": 54.84,
-      "text": "【打算怎么办。】",
-      "dur": 3.2,
-      "rms_db": -17.7,
-      "peak_db": -0.0,
-      "cps": 2.5,
-      "pause_before": 0.0
+      "start": 61.8,
+      "end": 62.84,
+      "text": "别惊动外国人。",
+      "dur": 1.04,
+      "rms_db": -11.5,
+      "peak_db": 0.0,
+      "cps": 6.7,
+      "pause_before": 0.3
     },
     {
       "id": 11,
-      "start": 54.84,
-      "end": 56.3,
-      "text": "【查谁做的。】",
-      "dur": 1.46,
-      "rms_db": -12.0,
-      "peak_db": 0.0,
-      "cps": 4.8,
-      "pause_before": 0.0
-    },
-    {
-      "id": 12,
-      "start": 56.3,
-      "end": 57.3,
-      "text": "【再查,】",
-      "dur": 1.0,
-      "rms_db": -15.9,
-      "peak_db": 0.0,
-      "cps": 5.0,
-      "pause_before": 0.0
-    },
-    {
-      "id": 13,
-      "start": 57.3,
-      "end": 59.98,
-      "text": "【沈、周、陆三家近三年的】",
-      "dur": 2.68,
-      "rms_db": -11.2,
-      "peak_db": 0.0,
-      "cps": 4.9,
-      "pause_before": 0.0
-    },
-    {
-      "id": 14,
-      "start": 59.98,
-      "end": 61.82,
-      "text": "【查,钱装底单。】",
-      "dur": 1.84,
+      "start": 64.52,
+      "end": 66.32,
+      "text": "妈,你要做什么?",
+      "dur": 1.8,
       "rms_db": -13.1,
       "peak_db": 0.0,
-      "cps": 4.9,
-      "pause_before": 0.0
-    },
-    {
-      "id": 15,
-      "start": 61.82,
-      "end": 64.58,
-      "text": "【别惊动外国人。】",
-      "dur": 2.76,
-      "rms_db": -14.7,
-      "peak_db": 0.0,
-      "cps": 3.3,
-      "pause_before": 0.0
-    },
-    {
-      "id": 16,
-      "start": 64.58,
-      "end": 65.44,
-      "text": "【妈,】",
-      "dur": 0.86,
-      "rms_db": -13.4,
-      "peak_db": 0.0,
-      "cps": 4.7,
-      "pause_before": 0.0
-    },
-    {
-      "id": 17,
-      "start": 65.44,
-      "end": 67.48,
-      "text": "【你要做什么?】",
-      "dur": 2.04,
-      "rms_db": -14.6,
-      "peak_db": 0.0,
-      "cps": 3.9,
-      "pause_before": 0.0
+      "cps": 4.4,
+      "pause_before": 1.68
     }
   ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 25.66,
-      "gap_len": 25.66,
+      "gap_end": 37.6,
+      "gap_len": 37.6,
       "loudest_at": 4.25,
       "loudest_rms_db": -2.9
     },
     {
-      "gap_start": 27.3,
-      "gap_end": 30.96,
-      "gap_len": 3.66,
-      "loudest_at": 29.5,
-      "loudest_rms_db": -6.1
+      "gap_start": 45.06,
+      "gap_end": 47.12,
+      "gap_len": 2.06,
+      "loudest_at": 47.95,
+      "loudest_rms_db": -4.4
+    },
+    {
+      "gap_start": 48.86,
+      "gap_end": 50.2,
+      "gap_len": 1.34,
+      "loudest_at": 50.25,
+      "loudest_rms_db": -7.0
+    },
+    {
+      "gap_start": 52.48,
+      "gap_end": 55.12,
+      "gap_len": 2.64,
+      "loudest_at": 55.45,
+      "loudest_rms_db": -4.8
+    },
+    {
+      "gap_start": 62.84,
+      "gap_end": 64.52,
+      "gap_len": 1.68,
+      "loudest_at": 64.7,
+      "loudest_rms_db": -4.9
+    },
+    {
+      "gap_start": 66.32,
+      "gap_end": 68.61,
+      "gap_len": 2.29,
+      "loudest_at": 66.6,
+      "loudest_rms_db": -13.4
     }
   ]
 }

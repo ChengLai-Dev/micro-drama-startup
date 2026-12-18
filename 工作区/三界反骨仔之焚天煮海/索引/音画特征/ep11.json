@@ -1725,12 +1725,261 @@
     -17.5,
     -21.5
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 32.56,
+      "end": 34.48,
+      "text": "拚命抗衡。",
+      "dur": 1.92,
+      "rms_db": -13.2,
+      "peak_db": -0.8,
+      "cps": 2.6,
+      "pause_before": 32.56
+    },
+    {
+      "id": 1,
+      "start": 35.64,
+      "end": 39.06,
+      "text": "举起大胆的攻击,",
+      "dur": 3.42,
+      "rms_db": -10.2,
+      "peak_db": -0.3,
+      "cps": 2.3,
+      "pause_before": 1.16
+    },
+    {
+      "id": 2,
+      "start": 39.06,
+      "end": 41.84,
+      "text": "如同一当 개战道。",
+      "dur": 2.78,
+      "rms_db": -13.9,
+      "peak_db": -1.0,
+      "cps": 2.9,
+      "pause_before": 0.0
+    },
+    {
+      "id": 3,
+      "start": 41.84,
+      "end": 46.36,
+      "text": "滚胜的能力,",
+      "dur": 4.52,
+      "rms_db": -14.9,
+      "peak_db": -2.9,
+      "cps": 1.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 4,
+      "start": 48.66,
+      "end": 48.74,
+      "text": "远离大陆。",
+      "dur": 0.08,
+      "rms_db": -11.8,
+      "peak_db": -0.5,
+      "cps": 62.5,
+      "pause_before": 2.3
+    },
+    {
+      "id": 5,
+      "start": 48.74,
+      "end": 49.92,
+      "text": "重大地带进力的人,",
+      "dur": 1.18,
+      "rms_db": -13.1,
+      "peak_db": -0.6,
+      "cps": 7.6,
+      "pause_before": 0.0
+    },
+    {
+      "id": 6,
+      "start": 50.42,
+      "end": 51.82,
+      "text": "都游览不暇,",
+      "dur": 1.4,
+      "rms_db": -13.0,
+      "peak_db": -0.6,
+      "cps": 4.3,
+      "pause_before": 0.5
+    },
+    {
+      "id": 7,
+      "start": 51.88,
+      "end": 52.92,
+      "text": "只好 Aegis。",
+      "dur": 1.04,
+      "rms_db": -14.5,
+      "peak_db": -0.9,
+      "cps": 7.7,
+      "pause_before": 0.06
+    },
+    {
+      "id": 8,
+      "start": 54.42,
+      "end": 55.9,
+      "text": "他没有三层战力,",
+      "dur": 1.48,
+      "rms_db": -14.8,
+      "peak_db": -2.8,
+      "cps": 5.4,
+      "pause_before": 1.5
+    },
+    {
+      "id": 9,
+      "start": 56.82,
+      "end": 58.86,
+      "text": "只仅是地上守护的初步,",
+      "dur": 2.04,
+      "rms_db": -16.2,
+      "peak_db": -1.8,
+      "cps": 5.4,
+      "pause_before": 0.92
+    },
+    {
+      "id": 10,
+      "start": 60.06,
+      "end": 63.3,
+      "text": "這地區有這麼多的土地仙人",
+      "dur": 3.24,
+      "rms_db": -13.1,
+      "peak_db": -0.2,
+      "cps": 3.7,
+      "pause_before": 1.2
+    },
+    {
+      "id": 11,
+      "start": 64.88,
+      "end": 67.62,
+      "text": "咦 那不就太過了嗎",
+      "dur": 2.74,
+      "rms_db": -14.8,
+      "peak_db": -0.0,
+      "cps": 2.9,
+      "pause_before": 1.58
+    },
+    {
+      "id": 12,
+      "start": 67.62,
+      "end": 70.32,
+      "text": "在這地區 真正的戰鬥方式",
+      "dur": 2.7,
+      "rms_db": -14.1,
+      "peak_db": -1.0,
+      "cps": 4.1,
+      "pause_before": 0.0
+    },
+    {
+      "id": 13,
+      "start": 70.32,
+      "end": 73.6,
+      "text": "納尼克斯卡米是非常恐怖的",
+      "dur": 3.28,
+      "rms_db": -15.8,
+      "peak_db": -1.0,
+      "cps": 3.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 14,
+      "start": 73.6,
+      "end": 75.12,
+      "text": "這場戰爭就要結束",
+      "dur": 1.52,
+      "rms_db": -14.2,
+      "peak_db": -1.2,
+      "cps": 5.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 15,
+      "start": 75.12,
+      "end": 76.86,
+      "text": "納尼克斯卡米就要結束",
+      "dur": 1.74,
+      "rms_db": -14.0,
+      "peak_db": -1.7,
+      "cps": 5.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 16,
+      "start": 76.86,
+      "end": 80.56,
+      "text": "納尼克斯卡米就要結束",
+      "dur": 3.7,
+      "rms_db": -15.4,
+      "peak_db": -0.6,
+      "cps": 2.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 17,
+      "start": 80.56,
+      "end": 81.58,
+      "text": "納尼克斯卡米就要結束",
+      "dur": 1.02,
+      "rms_db": -25.6,
+      "peak_db": -10.7,
+      "cps": 9.8,
+      "pause_before": 0.0
+    },
+    {
+      "id": 18,
+      "start": 81.58,
+      "end": 83.8,
+      "text": "如果他把納尼克斯卡米殺死",
+      "dur": 2.22,
+      "rms_db": -15.4,
+      "peak_db": -2.3,
+      "cps": 5.4,
+      "pause_before": 0.0
+    },
+    {
+      "id": 19,
+      "start": 83.8,
+      "end": 85.42,
+      "text": "那就是不就...",
+      "dur": 1.62,
+      "rms_db": -14.9,
+      "peak_db": -1.7,
+      "cps": 4.9,
+      "pause_before": 0.0
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 85.98,
-      "gap_len": 85.98,
+      "gap_end": 32.56,
+      "gap_len": 32.56,
+      "loudest_at": 26.95,
+      "loudest_rms_db": -7.0
+    },
+    {
+      "gap_start": 46.36,
+      "gap_end": 48.66,
+      "gap_len": 2.3,
+      "loudest_at": 48.6,
+      "loudest_rms_db": -10.2
+    },
+    {
+      "gap_start": 52.92,
+      "gap_end": 54.42,
+      "gap_len": 1.5,
+      "loudest_at": 52.95,
+      "loudest_rms_db": -8.9
+    },
+    {
+      "gap_start": 58.86,
+      "gap_end": 60.06,
+      "gap_len": 1.2,
+      "loudest_at": 61.0,
+      "loudest_rms_db": -8.0
+    },
+    {
+      "gap_start": 63.3,
+      "gap_end": 64.88,
+      "gap_len": 1.58,
       "loudest_at": 64.15,
       "loudest_rms_db": -6.9
     }

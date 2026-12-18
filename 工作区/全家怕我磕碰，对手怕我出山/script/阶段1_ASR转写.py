@@ -1,11 +1,12 @@
 # -*- coding: utf-8 -*-
 # 阶段1-A GPU ASR 逐集转写（faster-whisper-medium / device=cuda 强制）
-# 用法: python script\阶段1_ASR转写.py [--ep 1,2,...] [--force]
+# 用法: python script\阶段1_ASR转写.py [--ep 82,83,...] [--force]
 # 输入: 原片\第N集.mp4
 # 输出: 字幕\epNN.json（含 segments 句级时间戳与文本）、字幕\epNN.txt、字幕\_进度_asr.json
 # 缓存: 字幕\epNN.json 已存在且非 --force 则跳过
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -15,12 +16,22 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TOOLS = os.path.dirname(os.path.dirname(ROOT))
 sys.path.insert(0, os.path.join(TOOLS, "tools"))
 from 通用GPU工具模板 import load_whisper_gpu, ProgressWriter  # noqa: E402
+from GPU队列 import gpu_slot  # noqa: E402
 
 SRC_DIR = os.path.join(ROOT, "原片")
 SUB_DIR = os.path.join(ROOT, "字幕")
 MODEL_PATH = r"D:\Users\Administrator\AppData\Local\VideoCaptioner\AppData\models\faster-whisper-medium"
 WAV_TMP = r"D:\Code\temp\qjpk_audio"
 PROGRESS = os.path.join(SUB_DIR, "_进度_asr.json")
+
+
+def discover_eps():
+    eps = []
+    for name in os.listdir(SRC_DIR):
+        m = re.match(r"^第(\d+)集\.mp4$", name, re.I)
+        if m:
+            eps.append(int(m.group(1)))
+    return sorted(set(eps))
 
 
 def decode_wav(src, wav_path):
@@ -93,23 +104,23 @@ def transcribe_ep(model, ep, pw):
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    eps = []
     if "--ep" in args:
         eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
     else:
-        eps = list(range(82, 107))
+        eps = discover_eps()
     os.makedirs(SUB_DIR, exist_ok=True)
     os.makedirs(WAV_TMP, exist_ok=True)
     pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")
-    model = load_whisper_gpu(MODEL_PATH)
-    pw.step("model_loaded", "device=cuda")
-    for ep in eps:
-        out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
-        if os.path.exists(out_json) and not force:
-            print("ep%02d cached, skip" % ep, flush=True)
-            continue
-        transcribe_ep(model, ep, pw)
-    pw.step("done", "")
+    with gpu_slot("阶段1_ASR %s" % os.path.basename(ROOT), "eps=%s" % eps):
+        model = load_whisper_gpu(MODEL_PATH)
+        pw.step("model_loaded", "device=cuda")
+        for ep in eps:
+            out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
+            if os.path.exists(out_json) and not force:
+                print("ep%02d cached, skip" % ep, flush=True)
+                continue
+            transcribe_ep(model, ep, pw)
+        pw.step("done", "")
     print("ALL DONE", flush=True)
     return 0
 

@@ -739,13 +739,6 @@
         "loudest_rms_db": -6.2
       },
       {
-        "gap_start": 22.0,
-        "gap_end": 23.56,
-        "gap_len": 1.56,
-        "loudest_at": 23.6,
-        "loudest_rms_db": -7.4
-      },
-      {
         "gap_start": 48.8,
         "gap_end": 50.82,
         "gap_len": 2.02,

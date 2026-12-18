@@ -1,0 +1,61 @@
+{
+  "input": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\发布版_V5.mp4",
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\发布版_V5_CTA.mp4",
+  "source_video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "nb_frames": 3813,
+    "duration_s": 158.875,
+    "has_audio": true
+  },
+  "card": {
+    "frames": 144,
+    "duration_s": 6.0,
+    "poster_png": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\成片\\发布版_V5_CTA_片尾字卡.png",
+    "duration_requested_s": 6.0,
+    "rule21_min_5s": true,
+    "avatar": "D:\\Code\\opencode-workspace\\短剧创业\\头像\\晚晚追剧日记_仓鼠MOSS-B站姿参考编辑_seed1002_circle.png",
+    "nickname": "晚晚推剧",
+    "text_main": "关注我",
+    "text_sub": "看更多精彩短剧",
+    "timeline_s": {
+      "tap": 2.15,
+      "follow": 2.1999999999999997,
+      "sheen_windows": [
+        [
+          1.35,
+          1.82
+        ],
+        [
+          2.95,
+          3.45
+        ]
+      ]
+    }
+  },
+  "bg_source": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_去字幕_视频_V5.mp4",
+  "bg_image": null,
+  "bg_time": 158.275,
+  "encoder": "x264",
+  "out_video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "nb_frames": 3957,
+    "duration_s": 164.875,
+    "has_audio": true
+  },
+  "out_audio": {
+    "codec": "aac",
+    "sample_rate": "48000",
+    "channels": 2,
+    "duration_s": "164.875000"
+  },
+  "expected_total_frames": 3957,
+  "expected_total_duration_s": 164.875,
+  "frames_match": true,
+  "duration_match": true,
+  "size": 117009629,
+  "status": "OK"
+}

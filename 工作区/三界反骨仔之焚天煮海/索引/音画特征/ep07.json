@@ -2462,14 +2462,328 @@
     -38.1,
     -42.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 3.88,
+      "text": "从来如此,便对吗?",
+      "dur": 3.88,
+      "rms_db": -19.7,
+      "peak_db": -4.1,
+      "cps": 2.3,
+      "pause_before": 0.0
+    },
+    {
+      "id": 1,
+      "start": 4.9,
+      "end": 10.64,
+      "text": "天神不能造福众生,却要使各地遍布穷困,真是盗款天罡啊!",
+      "dur": 5.74,
+      "rms_db": -16.6,
+      "peak_db": -0.4,
+      "cps": 4.7,
+      "pause_before": 1.02
+    },
+    {
+      "id": 2,
+      "start": 10.7,
+      "end": 16.18,
+      "text": "今日,三界诸神接管此处,你们这些吸血鬼的好日子到头了!",
+      "dur": 5.48,
+      "rms_db": -17.8,
+      "peak_db": -0.5,
+      "cps": 4.9,
+      "pause_before": 0.06
+    },
+    {
+      "id": 3,
+      "start": 16.4,
+      "end": 17.42,
+      "text": "凶者是弱者,我侍卫!",
+      "dur": 1.02,
+      "rms_db": -17.1,
+      "peak_db": -0.9,
+      "cps": 9.8,
+      "pause_before": 0.22
+    },
+    {
+      "id": 4,
+      "start": 18.02,
+      "end": 19.38,
+      "text": "何处都一样的理屈!",
+      "dur": 1.36,
+      "rms_db": -16.1,
+      "peak_db": -1.2,
+      "cps": 6.6,
+      "pause_before": 0.6
+    },
+    {
+      "id": 5,
+      "start": 21.18,
+      "end": 25.32,
+      "text": "你们的心体仅仅是轻软的,神仅仅是悲痛的!",
+      "dur": 4.14,
+      "rms_db": -18.7,
+      "peak_db": -1.0,
+      "cps": 4.8,
+      "pause_before": 1.8
+    },
+    {
+      "id": 6,
+      "start": 25.76,
+      "end": 30.44,
+      "text": "这小领儿无大义,貌似神熟,实则随时准备对抗。",
+      "dur": 4.68,
+      "rms_db": -18.9,
+      "peak_db": -1.6,
+      "cps": 4.7,
+      "pause_before": 0.44
+    },
+    {
+      "id": 7,
+      "start": 30.74,
+      "end": 34.24,
+      "text": "敢说不敢认的东西,站出来!",
+      "dur": 3.5,
+      "rms_db": -18.0,
+      "peak_db": -0.7,
+      "cps": 3.7,
+      "pause_before": 0.3
+    },
+    {
+      "id": 8,
+      "start": 47.5,
+      "end": 51.3,
+      "text": "强者亮剑向更强者,弱者拔刀向更弱者。",
+      "dur": 3.8,
+      "rms_db": -18.0,
+      "peak_db": -0.8,
+      "cps": 4.7,
+      "pause_before": 13.26
+    },
+    {
+      "id": 9,
+      "start": 51.3,
+      "end": 55.96,
+      "text": "三界众神未必都干净,但漫天神佛皆以天庭强者自居。",
+      "dur": 4.66,
+      "rms_db": -17.4,
+      "peak_db": -0.9,
+      "cps": 5.2,
+      "pause_before": 0.0
+    },
+    {
+      "id": 10,
+      "start": 56.14,
+      "end": 59.84,
+      "text": "和你一样,像农夫争利的丢脸士,自食身份的神还做不出来!",
+      "dur": 3.7,
+      "rms_db": -16.8,
+      "peak_db": -1.5,
+      "cps": 7.3,
+      "pause_before": 0.18
+    },
+    {
+      "id": 11,
+      "start": 60.92,
+      "end": 62.02,
+      "text": "有旨意!",
+      "dur": 1.1,
+      "rms_db": -17.5,
+      "peak_db": -1.9,
+      "cps": 3.6,
+      "pause_before": 1.08
+    },
+    {
+      "id": 12,
+      "start": 63.5,
+      "end": 67.3,
+      "text": "修行神力应有几出,令此地诸神散尽凡间财产。",
+      "dur": 3.8,
+      "rms_db": -15.3,
+      "peak_db": -1.0,
+      "cps": 5.5,
+      "pause_before": 1.48
+    },
+    {
+      "id": 13,
+      "start": 67.5,
+      "end": 71.62,
+      "text": "从此以后,不许以信仰名义向凡间征税,断其神力来源。",
+      "dur": 4.12,
+      "rms_db": -15.5,
+      "peak_db": -1.6,
+      "cps": 6.1,
+      "pause_before": 0.2
+    },
+    {
+      "id": 14,
+      "start": 72.02,
+      "end": 74.58,
+      "text": "为者,以五雷法击溃神魂。",
+      "dur": 2.56,
+      "rms_db": -14.9,
+      "peak_db": -0.7,
+      "cps": 4.7,
+      "pause_before": 0.4
+    },
+    {
+      "id": 15,
+      "start": 74.94,
+      "end": 77.04,
+      "text": "遵,定蓄天尊寓意。",
+      "dur": 2.1,
+      "rms_db": -14.6,
+      "peak_db": -1.3,
+      "cps": 4.3,
+      "pause_before": 0.36
+    },
+    {
+      "id": 16,
+      "start": 79.08,
+      "end": 81.6,
+      "text": "如果王爷在这个宝宝中奉承英雄,",
+      "dur": 2.52,
+      "rms_db": -15.7,
+      "peak_db": -1.6,
+      "cps": 6.0,
+      "pause_before": 2.04
+    },
+    {
+      "id": 17,
+      "start": 82.28,
+      "end": 83.86,
+      "text": "各地神都会看到,而会出现反抗。",
+      "dur": 1.58,
+      "rms_db": -12.5,
+      "peak_db": -0.5,
+      "cps": 9.5,
+      "pause_before": 0.68
+    },
+    {
+      "id": 18,
+      "start": 86.46,
+      "end": 89.14,
+      "text": "不错,你们真懂事。",
+      "dur": 2.68,
+      "rms_db": -16.5,
+      "peak_db": -0.5,
+      "cps": 3.4,
+      "pause_before": 2.6
+    },
+    {
+      "id": 19,
+      "start": 92.42,
+      "end": 96.48,
+      "text": "不用我一个个揪出来杀,你们自己跳出来找死。",
+      "dur": 4.06,
+      "rms_db": -15.6,
+      "peak_db": -0.9,
+      "cps": 5.2,
+      "pause_before": 3.28
+    },
+    {
+      "id": 20,
+      "start": 97.44,
+      "end": 99.04,
+      "text": "不是很懂事吗?",
+      "dur": 1.6,
+      "rms_db": -18.9,
+      "peak_db": -1.5,
+      "cps": 4.4,
+      "pause_before": 0.96
+    },
+    {
+      "id": 21,
+      "start": 103.4,
+      "end": 106.28,
+      "text": "外面的神是杀死的,怎么占局呢?",
+      "dur": 2.88,
+      "rms_db": -20.7,
+      "peak_db": -6.9,
+      "cps": 5.2,
+      "pause_before": 4.36
+    },
+    {
+      "id": 22,
+      "start": 107.04,
+      "end": 116.12,
+      "text": "神,请你快点离开这座宝宝的宝宝。",
+      "dur": 9.08,
+      "rms_db": -23.6,
+      "peak_db": -4.6,
+      "cps": 1.8,
+      "pause_before": 0.76
+    },
+    {
+      "id": 23,
+      "start": 116.56,
+      "end": 118.56,
+      "text": "王爷,我对你感到很抱歉。",
+      "dur": 2.0,
+      "rms_db": -17.0,
+      "peak_db": -3.2,
+      "cps": 6.0,
+      "pause_before": 0.44
+    }
+  ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 0.0,
-      "gap_end": 122.83,
-      "gap_len": 122.83,
+      "gap_start": 19.38,
+      "gap_end": 21.18,
+      "gap_len": 1.8,
+      "loudest_at": 22.75,
+      "loudest_rms_db": -11.5
+    },
+    {
+      "gap_start": 34.24,
+      "gap_end": 47.5,
+      "gap_len": 13.26,
+      "loudest_at": 34.65,
+      "loudest_rms_db": -10.6
+    },
+    {
+      "gap_start": 62.02,
+      "gap_end": 63.5,
+      "gap_len": 1.48,
+      "loudest_at": 65.1,
+      "loudest_rms_db": -9.3
+    },
+    {
+      "gap_start": 77.04,
+      "gap_end": 79.08,
+      "gap_len": 2.04,
+      "loudest_at": 81.35,
+      "loudest_rms_db": -10.4
+    },
+    {
+      "gap_start": 83.86,
+      "gap_end": 86.46,
+      "gap_len": 2.6,
+      "loudest_at": 87.05,
+      "loudest_rms_db": -8.6
+    },
+    {
+      "gap_start": 89.14,
+      "gap_end": 92.42,
+      "gap_len": 3.28,
       "loudest_at": 92.35,
       "loudest_rms_db": -8.3
+    },
+    {
+      "gap_start": 99.04,
+      "gap_end": 103.4,
+      "gap_len": 4.36,
+      "loudest_at": 100.7,
+      "loudest_rms_db": -14.8
+    },
+    {
+      "gap_start": 118.56,
+      "gap_end": 122.83,
+      "gap_len": 4.27,
+      "loudest_at": 118.7,
+      "loudest_rms_db": -15.4
     }
   ]
 }

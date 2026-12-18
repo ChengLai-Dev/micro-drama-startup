@@ -10,6 +10,7 @@ import sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC_DIR = os.path.join(ROOT, "原片")
 OUT_PATH = os.path.join(ROOT, "分析", "素材清单.json")
+DRAMA = "黑虎守村记"
 
 
 def probe(path):
@@ -70,7 +71,7 @@ def main():
             fps, episodes[-1]["acodec"], bool(sub)), flush=True)
 
     out = {
-        "drama": "黑虎守村记",
+        "drama": DRAMA,
         "episode_count": len(episodes),
         "spec_summary": {
             "width": sorted(set(e["width"] for e in episodes)),

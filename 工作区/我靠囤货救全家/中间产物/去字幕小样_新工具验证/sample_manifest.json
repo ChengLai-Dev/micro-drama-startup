@@ -1,0 +1,306 @@
+{
+ "out_dir": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证",
+ "samples": [
+  {
+   "ep": 12,
+   "src_frame": 934,
+   "seg_id": "O004",
+   "risk_score": 0.5085,
+   "metrics": {
+    "white_ratio": 0.464,
+    "bright_ratio": 0.573,
+    "luma": 140.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51435,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00934_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00934_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 935,
+   "seg_id": "O004",
+   "risk_score": 0.4988,
+   "metrics": {
+    "white_ratio": 0.453,
+    "bright_ratio": 0.563,
+    "luma": 138.7
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51425,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00935_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00935_clean.jpg"
+  },
+  {
+   "ep": 9,
+   "src_frame": 52,
+   "seg_id": "N018",
+   "risk_score": 0.3673,
+   "metrics": {
+    "white_ratio": 0.301,
+    "bright_ratio": 0.328,
+    "luma": 152.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 34590,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00052_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00052_clean.jpg"
+  },
+  {
+   "ep": 9,
+   "src_frame": 51,
+   "seg_id": "N018",
+   "risk_score": 0.3671,
+   "metrics": {
+    "white_ratio": 0.301,
+    "bright_ratio": 0.328,
+    "luma": 152.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 33849,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00051_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00051_clean.jpg"
+  },
+  {
+   "ep": 9,
+   "src_frame": 122,
+   "seg_id": "N020",
+   "risk_score": 0.3569,
+   "metrics": {
+    "white_ratio": 0.299,
+    "bright_ratio": 0.318,
+    "luma": 144.2
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 83578,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00122_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00122_clean.jpg"
+  },
+  {
+   "ep": 9,
+   "src_frame": 124,
+   "seg_id": "N020",
+   "risk_score": 0.3566,
+   "metrics": {
+    "white_ratio": 0.298,
+    "bright_ratio": 0.317,
+    "luma": 144.3
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 83590,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00124_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00124_clean.jpg"
+  },
+  {
+   "ep": 5,
+   "src_frame": 536,
+   "seg_id": "O001",
+   "risk_score": 0.312,
+   "metrics": {
+    "white_ratio": 0.247,
+    "bright_ratio": 0.273,
+    "luma": 137.7
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 100452,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep05_f00536_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep05_f00536_clean.jpg"
+  },
+  {
+   "ep": 9,
+   "src_frame": 104,
+   "seg_id": "N019",
+   "risk_score": 0.3112,
+   "metrics": {
+    "white_ratio": 0.247,
+    "bright_ratio": 0.267,
+    "luma": 138.3
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 55641,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00104_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep09_f00104_clean.jpg"
+  },
+  {
+   "ep": 5,
+   "src_frame": 534,
+   "seg_id": "O001",
+   "risk_score": 0.3108,
+   "metrics": {
+    "white_ratio": 0.245,
+    "bright_ratio": 0.272,
+    "luma": 137.6
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 99804,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep05_f00534_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep05_f00534_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 435,
+   "seg_id": "N030",
+   "risk_score": 0.3106,
+   "metrics": {
+    "white_ratio": 0.272,
+    "bright_ratio": 0.277,
+    "luma": 117.1
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 112437,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00435_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00435_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 936,
+   "seg_id": "O004",
+   "risk_score": 0.4878,
+   "metrics": {
+    "white_ratio": 0.442,
+    "bright_ratio": 0.551,
+    "luma": 136.6
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51446,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00936_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00936_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 937,
+   "seg_id": "O004",
+   "risk_score": 0.476,
+   "metrics": {
+    "white_ratio": 0.43,
+    "bright_ratio": 0.537,
+    "luma": 134.2
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51439,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00937_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00937_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 938,
+   "seg_id": "O004",
+   "risk_score": 0.468,
+   "metrics": {
+    "white_ratio": 0.424,
+    "bright_ratio": 0.525,
+    "luma": 132.0
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51445,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00938_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00938_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 939,
+   "seg_id": "O004",
+   "risk_score": 0.4599,
+   "metrics": {
+    "white_ratio": 0.415,
+    "bright_ratio": 0.518,
+    "luma": 130.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51407,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00939_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00939_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 940,
+   "seg_id": "O004",
+   "risk_score": 0.4482,
+   "metrics": {
+    "white_ratio": 0.403,
+    "bright_ratio": 0.505,
+    "luma": 128.0
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51376,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00940_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00940_clean.jpg"
+  },
+  {
+   "ep": 12,
+   "src_frame": 941,
+   "seg_id": "O004",
+   "risk_score": 0.4361,
+   "metrics": {
+    "white_ratio": 0.391,
+    "bright_ratio": 0.491,
+    "luma": 125.6
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 51324,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00941_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\去字幕小样_新工具验证\\ep12_f00941_clean.jpg"
+  }
+ ],
+ "forced_candidates": {
+  "total_frames_scanned": 3813,
+  "candidate_ranges": [
+   {
+    "ep": 5,
+    "start_frame": 7,
+    "end_frame_excl": 11,
+    "frames": 4,
+    "white_px_min": 2129,
+    "white_px_max": 2129,
+    "glyph_comps_max": 1,
+    "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+   },
+   {
+    "ep": 5,
+    "start_frame": 234,
+    "end_frame_excl": 250,
+    "frames": 16,
+    "white_px_min": 2131,
+    "white_px_max": 2148,
+    "glyph_comps_max": 1,
+    "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+   },
+   {
+    "ep": 10,
+    "start_frame": 358,
+    "end_frame_excl": 360,
+    "frames": 2,
+    "white_px_min": 2857,
+    "white_px_max": 3246,
+    "glyph_comps_max": 1,
+    "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+   },
+   {
+    "ep": 15,
+    "start_frame": 753,
+    "end_frame_excl": 760,
+    "frames": 7,
+    "white_px_min": 4162,
+    "white_px_max": 4608,
+    "glyph_comps_max": 2,
+    "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+   }
+  ]
+ }
+}

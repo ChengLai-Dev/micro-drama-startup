@@ -2011,14 +2011,305 @@
     -180.0,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 0.0,
+      "end": 9.74,
+      "text": "悟空,你换来黑白无常,拘了敌人的魂魄押往阴司,让判官仔细拷问。",
+      "dur": 9.74,
+      "rms_db": -17.3,
+      "peak_db": -0.8,
+      "cps": 3.2,
+      "pause_before": 0.0
+    },
+    {
+      "id": 1,
+      "start": 14.34,
+      "end": 15.18,
+      "text": "领命。",
+      "dur": 0.84,
+      "rms_db": -24.0,
+      "peak_db": -7.4,
+      "cps": 3.6,
+      "pause_before": 4.6
+    },
+    {
+      "id": 2,
+      "start": 15.54,
+      "end": 17.66,
+      "text": "真君放心,小的们这就办。",
+      "dur": 2.12,
+      "rms_db": -26.0,
+      "peak_db": -8.0,
+      "cps": 5.7,
+      "pause_before": 0.36
+    },
+    {
+      "id": 3,
+      "start": 22.02,
+      "end": 22.9,
+      "text": "不哭不哭。",
+      "dur": 0.88,
+      "rms_db": -20.4,
+      "peak_db": -6.1,
+      "cps": 5.7,
+      "pause_before": 4.36
+    },
+    {
+      "id": 4,
+      "start": 25.26,
+      "end": 27.8,
+      "text": "出来出来出来,死都死了还赖着做甚。",
+      "dur": 2.54,
+      "rms_db": -19.7,
+      "peak_db": -3.8,
+      "cps": 6.7,
+      "pause_before": 2.36
+    },
+    {
+      "id": 5,
+      "start": 28.28,
+      "end": 28.84,
+      "text": "继续。",
+      "dur": 0.56,
+      "rms_db": -20.0,
+      "peak_db": -5.7,
+      "cps": 5.4,
+      "pause_before": 0.48
+    },
+    {
+      "id": 6,
+      "start": 30.86,
+      "end": 32.06,
+      "text": "还不出来。",
+      "dur": 1.2,
+      "rms_db": -18.5,
+      "peak_db": -2.7,
+      "cps": 4.2,
+      "pause_before": 2.02
+    },
+    {
+      "id": 7,
+      "start": 32.38,
+      "end": 32.88,
+      "text": "再打。",
+      "dur": 0.5,
+      "rms_db": -18.8,
+      "peak_db": -3.1,
+      "cps": 6.0,
+      "pause_before": 0.32
+    },
+    {
+      "id": 8,
+      "start": 34.28,
+      "end": 35.96,
+      "text": "这不就出来了吗?",
+      "dur": 1.68,
+      "rms_db": -23.5,
+      "peak_db": -9.8,
+      "cps": 4.8,
+      "pause_before": 1.4
+    },
+    {
+      "id": 9,
+      "start": 37.92,
+      "end": 39.68,
+      "text": "多谢侯大仙,谢谢侯大仙。",
+      "dur": 1.76,
+      "rms_db": -17.8,
+      "peak_db": -4.2,
+      "cps": 6.8,
+      "pause_before": 1.96
+    },
+    {
+      "id": 10,
+      "start": 40.42,
+      "end": 41.04,
+      "text": "好说。",
+      "dur": 0.62,
+      "rms_db": -20.0,
+      "peak_db": -5.0,
+      "cps": 4.8,
+      "pause_before": 0.74
+    },
+    {
+      "id": 11,
+      "start": 44.3,
+      "end": 45.3,
+      "text": "都听清楚了吗?",
+      "dur": 1.0,
+      "rms_db": -21.8,
+      "peak_db": -6.8,
+      "cps": 7.0,
+      "pause_before": 3.26
+    },
+    {
+      "id": 12,
+      "start": 45.5,
+      "end": 47.26,
+      "text": "真君有旨,小的明白。",
+      "dur": 1.76,
+      "rms_db": -18.5,
+      "peak_db": -2.0,
+      "cps": 5.7,
+      "pause_before": 0.2
+    },
+    {
+      "id": 13,
+      "start": 50.34,
+      "end": 51.54,
+      "text": "确实明白了吗?",
+      "dur": 1.2,
+      "rms_db": -18.5,
+      "peak_db": -3.1,
+      "cps": 5.8,
+      "pause_before": 3.08
+    },
+    {
+      "id": 14,
+      "start": 52.42,
+      "end": 56.84,
+      "text": "真君务虑,十八层地狱走一圈,衬陀也会张口喊冤。",
+      "dur": 4.42,
+      "rms_db": -17.1,
+      "peak_db": -1.2,
+      "cps": 5.2,
+      "pause_before": 0.88
+    },
+    {
+      "id": 15,
+      "start": 56.84,
+      "end": 61.12,
+      "text": "定会拷问出外来神奇的神力体系,军队部署。",
+      "dur": 4.28,
+      "rms_db": -20.8,
+      "peak_db": -5.7,
+      "cps": 4.7,
+      "pause_before": 0.0
+    },
+    {
+      "id": 16,
+      "start": 61.54,
+      "end": 66.64,
+      "text": "近来枉死之人迫多,让阎王妥当安抚冤魂。",
+      "dur": 5.1,
+      "rms_db": -18.6,
+      "peak_db": -4.7,
+      "cps": 3.7,
+      "pause_before": 0.42
+    },
+    {
+      "id": 17,
+      "start": 67.3,
+      "end": 68.84,
+      "text": "过阵子我去问候他。",
+      "dur": 1.54,
+      "rms_db": -17.9,
+      "peak_db": -5.1,
+      "cps": 5.8,
+      "pause_before": 0.66
+    },
+    {
+      "id": 18,
+      "start": 76.0,
+      "end": 77.38,
+      "text": "明白,话一定带到。",
+      "dur": 1.38,
+      "rms_db": -19.8,
+      "peak_db": -4.6,
+      "cps": 6.5,
+      "pause_before": 7.16
+    },
+    {
+      "id": 19,
+      "start": 86.84,
+      "end": 87.36,
+      "text": "嗯。",
+      "dur": 0.52,
+      "rms_db": -23.5,
+      "peak_db": -13.2,
+      "cps": 3.8,
+      "pause_before": 9.46
+    }
+  ],
   "gaps_gt_1.2s": [
     {
-      "gap_start": 0.0,
+      "gap_start": 9.74,
+      "gap_end": 14.34,
+      "gap_len": 4.6,
+      "loudest_at": 11.3,
+      "loudest_rms_db": -16.8
+    },
+    {
+      "gap_start": 17.66,
+      "gap_end": 22.02,
+      "gap_len": 4.36,
+      "loudest_at": 22.45,
+      "loudest_rms_db": -12.3
+    },
+    {
+      "gap_start": 22.9,
+      "gap_end": 25.26,
+      "gap_len": 2.36,
+      "loudest_at": 24.85,
+      "loudest_rms_db": -13.1
+    },
+    {
+      "gap_start": 28.84,
+      "gap_end": 30.86,
+      "gap_len": 2.02,
+      "loudest_at": 30.6,
+      "loudest_rms_db": -8.7
+    },
+    {
+      "gap_start": 32.88,
+      "gap_end": 34.28,
+      "gap_len": 1.4,
+      "loudest_at": 33.1,
+      "loudest_rms_db": -10.5
+    },
+    {
+      "gap_start": 35.96,
+      "gap_end": 37.92,
+      "gap_len": 1.96,
+      "loudest_at": 39.15,
+      "loudest_rms_db": -11.4
+    },
+    {
+      "gap_start": 41.04,
+      "gap_end": 44.3,
+      "gap_len": 3.26,
+      "loudest_at": 45.45,
+      "loudest_rms_db": -13.4
+    },
+    {
+      "gap_start": 47.26,
+      "gap_end": 50.34,
+      "gap_len": 3.08,
+      "loudest_at": 50.4,
+      "loudest_rms_db": -13.4
+    },
+    {
+      "gap_start": 68.84,
+      "gap_end": 76.0,
+      "gap_len": 7.16,
+      "loudest_at": 76.1,
+      "loudest_rms_db": -15.4
+    },
+    {
+      "gap_start": 77.38,
+      "gap_end": 86.84,
+      "gap_len": 9.46,
+      "loudest_at": 78.75,
+      "loudest_rms_db": -13.6
+    },
+    {
+      "gap_start": 87.36,
       "gap_end": 100.29,
-      "gap_len": 100.29,
-      "loudest_at": 7.6,
-      "loudest_rms_db": -7.4
+      "gap_len": 12.93,
+      "loudest_at": 89.9,
+      "loudest_rms_db": -13.5
     }
   ]
 }

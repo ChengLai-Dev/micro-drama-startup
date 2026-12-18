@@ -17,6 +17,18 @@ import subprocess
 import sys
 import time
 
+# 2026-12-18 接入全局 GPU 队列（tools\GPU队列.py）：多会话同时发起 GPU 任务时阻塞排队，按 FIFO 串行执行
+_TQ = os.path.dirname(os.path.abspath(__file__))
+while _TQ and not os.path.isfile(os.path.join(_TQ, "tools", "GPU队列.py")):
+    _parent = os.path.dirname(_TQ)
+    if _parent == _TQ:
+        break
+    _TQ = _parent
+_TQ = os.path.join(_TQ, "tools")
+if _TQ not in sys.path:
+    sys.path.insert(0, _TQ)
+from GPU队列 import gpu_slot  # noqa: E402
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SCRIPT_DIR = os.path.join(ROOT, "解说词")
 VOICE_DIR = os.path.join(ROOT, "解说配音")
@@ -146,23 +158,24 @@ def main():
         todo.append(r)
 
     if todo:
-        sys.path.insert(0, args.engine_root)
-        os.environ.setdefault("USE_MODELSCOPE", "true")
-        from indextts.infer_v2_5 import IndexTTS2
-        cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
-        t0 = time.time()
-        tts = IndexTTS2(cfg_path=cfg, model_dir=args.model_dir, use_bf16=True,
-                        use_cuda_kernel=False, use_torch_compile=False, use_qwen_emo=False)
-        print("model loaded %.1fs (todo=%d)" % (time.time() - t0, len(todo)), flush=True)
-        for r in todo:
-            wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
-            t1 = time.time()
-            tts.infer(spk_audio_prompt=ref_audio, text=r["tts_text"], lang=args.lang,
-                      output_path=wav, duration_factor=args.duration_factor, verbose=False)
-            manifest[r["id"]] = key_of(r)
-            with open(manifest_path, "w", encoding="utf-8") as f:
-                json.dump(manifest, f, ensure_ascii=False, indent=2)
-            print("tts ok %s %.1fs %s" % (r["id"], time.time() - t1, r["tts_text"]), flush=True)
+        with gpu_slot("阶段5_TTS %s %s" % (os.path.basename(ROOT), args.ver), "todo=%d" % len(todo)):
+            sys.path.insert(0, args.engine_root)
+            os.environ.setdefault("USE_MODELSCOPE", "true")
+            from indextts.infer_v2_5 import IndexTTS2
+            cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
+            t0 = time.time()
+            tts = IndexTTS2(cfg_path=cfg, model_dir=args.model_dir, use_bf16=True,
+                            use_cuda_kernel=False, use_torch_compile=False, use_qwen_emo=False)
+            print("model loaded %.1fs (todo=%d)" % (time.time() - t0, len(todo)), flush=True)
+            for r in todo:
+                wav = os.path.join(VOICE_DIR, r["id"] + ".wav")
+                t1 = time.time()
+                tts.infer(spk_audio_prompt=ref_audio, text=r["tts_text"], lang=args.lang,
+                          output_path=wav, duration_factor=args.duration_factor, verbose=False)
+                manifest[r["id"]] = key_of(r)
+                with open(manifest_path, "w", encoding="utf-8") as f:
+                    json.dump(manifest, f, ensure_ascii=False, indent=2)
+                print("tts ok %s %.1fs %s" % (r["id"], time.time() - t1, r["tts_text"]), flush=True)
 
     out = []
     for r in rows:

@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 # IndexTTS-2.5 本地配音（零样本克隆；支持 <字|PINYIN> 强制读音，如 <饿|E4>）
 # 部署目录: D:\Code\downloads\index-tts  模型: checkpoints_25
+# 2026-12-18 接入全局 GPU 队列（tools\GPU队列.py）：多会话同时调用时阻塞排队，同一时刻只跑一个 GPU 任务
 # 用法:
 #   .venv\Scripts\python.exe tools\工具_IndexTTS配音.py --prompt ref.wav --text "一伙枪手闯进家门" --out out.wav
 #   .venv\Scripts\python.exe tools\工具_IndexTTS配音.py --prompt ref.wav --text-file in.txt --out-dir out_dir
@@ -9,6 +10,11 @@ import argparse
 import os
 import sys
 import time
+
+_HERE = os.path.dirname(os.path.abspath(__file__))
+if _HERE not in sys.path:
+    sys.path.insert(0, _HERE)
+from GPU队列 import gpu_slot  # noqa: E402
 
 ROOT = r"D:\Code\downloads\index-tts"
 sys.path.insert(0, ROOT)
@@ -33,50 +39,51 @@ def main():
     args = ap.parse_args()
 
     cfg = args.cfg or os.path.join(args.model_dir, "config.yaml")
-    from indextts.infer_v2_5 import IndexTTS2
+    with gpu_slot("IndexTTS配音", " ".join(sys.argv[1:])[:200]):
+        from indextts.infer_v2_5 import IndexTTS2
 
-    t0 = time.time()
-    tts = IndexTTS2(
-        cfg_path=cfg,
-        model_dir=args.model_dir,
-        use_bf16=True,
-        use_cuda_kernel=False,
-        use_torch_compile=False,
-        use_qwen_emo=bool(args.use_emo_text or args.emo_text),
-    )
-    print("model loaded %.1fs" % (time.time() - t0), flush=True)
-
-    jobs = []
-    if args.text_file:
-        with open(args.text_file, encoding="utf-8") as f:
-            for i, line in enumerate(f, 1):
-                s = line.strip()
-                if s:
-                    jobs.append(("%03d" % i, s))
-    else:
-        jobs.append(("out", args.text))
-
-    if args.out_dir:
-        os.makedirs(args.out_dir, exist_ok=True)
-
-    for name, text in jobs:
-        out = args.out if (args.out and len(jobs) == 1) else os.path.join(args.out_dir, name + ".wav")
-        if not out:
-            raise SystemExit("need --out (single) or --out-dir (multi)")
-        t1 = time.time()
-        tts.infer(
-            spk_audio_prompt=args.prompt,
-            text=text,
-            lang=args.lang,
-            output_path=out,
-            duration_factor=args.duration_factor,
-            emo_alpha=args.emo_alpha,
-            emo_text=args.emo_text,
-            use_emo_text=args.use_emo_text,
-            use_random=args.use_random,
-            verbose=False,
+        t0 = time.time()
+        tts = IndexTTS2(
+            cfg_path=cfg,
+            model_dir=args.model_dir,
+            use_bf16=True,
+            use_cuda_kernel=False,
+            use_torch_compile=False,
+            use_qwen_emo=bool(args.use_emo_text or args.emo_text),
         )
-        print("gen %s %.1fs -> %s" % (name, time.time() - t1, out), flush=True)
+        print("model loaded %.1fs" % (time.time() - t0), flush=True)
+
+        jobs = []
+        if args.text_file:
+            with open(args.text_file, encoding="utf-8") as f:
+                for i, line in enumerate(f, 1):
+                    s = line.strip()
+                    if s:
+                        jobs.append(("%03d" % i, s))
+        else:
+            jobs.append(("out", args.text))
+
+        if args.out_dir:
+            os.makedirs(args.out_dir, exist_ok=True)
+
+        for name, text in jobs:
+            out = args.out if (args.out and len(jobs) == 1) else os.path.join(args.out_dir, name + ".wav")
+            if not out:
+                raise SystemExit("need --out (single) or --out-dir (multi)")
+            t1 = time.time()
+            tts.infer(
+                spk_audio_prompt=args.prompt,
+                text=text,
+                lang=args.lang,
+                output_path=out,
+                duration_factor=args.duration_factor,
+                emo_alpha=args.emo_alpha,
+                emo_text=args.emo_text,
+                use_emo_text=args.use_emo_text,
+                use_random=args.use_random,
+                verbose=False,
+            )
+            print("gen %s %.1fs -> %s" % (name, time.time() - t1, out), flush=True)
 
 
 if __name__ == "__main__":

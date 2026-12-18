@@ -1,0 +1,116 @@
+{
+  "drama": "我靠囤货救全家",
+  "version": "发布版_V5（本地测试，不发布）",
+  "date": "2026-12-18",
+  "output": "成片/发布版_V5.mp4",
+  "video": {
+    "width": 1080,
+    "height": 1920,
+    "fps": "24/1",
+    "codec": "h264",
+    "pix_fmt": "yuv420p",
+    "nb_frames": 3813,
+    "duration_s": 158.875,
+    "encoder": "x264 crf17 preset fast (ASS+BGM 封装) -> NVENC p4 cq23 (水印叠加)"
+  },
+  "audio": {
+    "codec": "aac",
+    "sample_rate": 48000,
+    "channels": 2,
+    "bitrate": 196437,
+    "source": "N段TTS(IndexTTS-2.5 df=0.87, trim) + O段原片全电平 + BGM Time Back"
+  },
+  "edl": "中间产物/EDL_决策.json（46 N + 9 O = 55 段；N 2143 帧 + O 1670 帧 = 3813 帧）",
+  "subtitle": {
+    "track": "单轨 ASS（无原片字幕）",
+    "ass": "中间产物/sub_release.ass",
+    "events": {
+      "n_events": 62,
+      "o_events": 39,
+      "total": 101
+    },
+    "font": "Microsoft YaHei",
+    "FZ": 100,
+    "bold": true,
+    "outline": 4,
+    "MarginV": 589,
+    "white_core_y": [
+      1250,
+      1319
+    ],
+    "max_width_px": 946,
+    "safe_width_px": 952,
+    "no_space": true,
+    "writing_rule": "`/`=句内停顿（字幕不显示）；空格=排版（送读删除不停顿）"
+  },
+  "original_subtitle_removal": {
+    "method": "STTN-det 宽掩码 15×15×2（tools/去字幕_STTN_通用.py）",
+    "config": "分析/去字幕配置.json",
+    "fps": 24,
+    "band_y": [
+      1233,
+      1337
+    ],
+    "window_y0": 1144,
+    "window_h": 304,
+    "clean_master": "中间产物/发布版_去字幕_视频_V5.mp4",
+    "frames": 3813,
+    "residual_check": "SubtitleMasker 全 3813 帧残留 0 帧；另 RapidOCR(GPU) 每 2 帧共 1907 帧扫字幕带仅 39 个命中且逐条目检全为画面自然文字/误检（零食包装、摆件、皮带扣、『奈何桥』石碑刻字）；55 段 150 帧字幕带接触表逐页目检无残字/涂抹块",
+    "source_swaps_for_residual": {
+      "N001": "ep01 f543-591(婴儿米色床品 STTN 灰白残影可见) -> ep13 f930-978(贝贝叼棒棒糖近景，深背景 STTN 干净)；48帧",
+      "N008": "ep01 f1280-1334(残留可见) -> ep14 f226-281",
+      "N014": "ep05 f174-227(楚曼妮条纹白衬衫 STTN 涂抹残留) -> ep05 f97-150(楚京川黑西装深背景)；53帧",
+      "N030": "ep12 f479-539(残留可测) -> ep12 f419-479"
+    },
+    "residual_patch": "2026-12-18 稳健掩码全片重跑：script/重跑发布版去字幕_稳健掩码_V5.py（按当前 EDL 55 段从原片重跑 STTN-det；基础掩码活跃帧放宽 seed 为 white mn>200/sat<75 且 dark<135 的 21×21 邻域并集原掩码；基础掩码整帧=0 的单字/双字字幕强制段 ep05 f7-10「爸」、ep05 f234-249「一天」、ep15 f749-763「这」用整行矩形掩码全段连续帧消字）→ 母带 V5；旧 V4 的 5 段 45 帧残字补丁已被本重跑覆盖并逐帧复核",
+    "note": "V1–V4 因 SubtitleMasker 描边 dark_thresh=95 漏 seed 及单字/双字字幕整帧返回 0，存在多处白色笔画/整字残留（实测 V4 仍残留 N007/N009/N014/N015/N019/N020/N021/N025/O004/O007/O008 尾『这』/N046『这』等；旧版 0 帧残留判定用同一弱 masker，存在漏检盲区）；V5 稳健掩码重跑后 55 段字幕带接触表 + 强制段专项 + OCR 扫描均干净"
+  },
+  "o_subtitles": {
+    "source": "script/阶段8_发布版合成.py O_SUBS（逐帧字幕带 strip 实读，原片字幕显示区间）",
+    "segments": 9,
+    "events": 39,
+    "note": "发布版 O 段画面上的台词是按 O_SUBS 原显示区间重新烧进单轨 ASS 的（与原字幕同位同文），不是未去除的原字幕"
+  },
+  "bgm": {
+    "file": "BGM/TimeBack_剪映缓存_54b1a82e.mp3",
+    "source": "剪映曲库缓存（沿用历史发布版同曲）",
+    "start_offset_s": 12.0,
+    "gain_db": -14.23,
+    "target_rms_dbfs": -28.0,
+    "active_rms_dbfs": -27.98,
+    "rule": "默认全片开启；仅当 O 段同时满足“高潮片段+该段原片原本已有 BGM”才停乐",
+    "stop_o_ids": [],
+    "all_o_bgm_on": true,
+    "final_o_bgm_on": true,
+    "clip_count": 0
+  },
+  "watermark": {
+    "tool": "tools/工具_水印叠加.py",
+    "asset": "水印/晚晚推剧_水印透明图.png",
+    "size": [
+      162,
+      38
+    ],
+    "opacity": 0.2,
+    "path": "edge",
+    "step_px_per_frame": 1,
+    "phase_frames": 0,
+    "encoder": "nvenc p4 cq23",
+    "audio": "copy",
+    "report": "中间产物/发布版_水印报告_V5.json"
+  },
+  "cta": {
+    "included": false,
+    "note": "测试版默认不加片尾 CTA 字卡"
+  },
+  "qc": {
+    "release_qc": "审核/发布版复检_V5.json",
+    "passed": true,
+    "errors": [],
+    "warnings": [],
+    "whisper_o_transcript_fail": 0,
+    "loudness_diff_db": 8.25,
+    "n_gap_worst_db": -100.0
+  },
+  "status": "本地测试版（账号 0 粉、未接任何剧任务，不可发布）"
+}

@@ -1,0 +1,571 @@
+{
+ "time": "2026-12-18 14:57:32",
+ "edl": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\EDL_决策.json",
+ "top_n": 3,
+ "risk_rank": [
+  {
+   "id": "N020",
+   "ep": 9,
+   "src_start": 105,
+   "frames": 50,
+   "risk": 0.3173,
+   "white_ratio": 0.254,
+   "luma": 139.3,
+   "text": "下药使坏 被楚爸打断双腿"
+  },
+  {
+   "id": "N030",
+   "ep": 12,
+   "src_start": 419,
+   "frames": 60,
+   "risk": 0.2561,
+   "white_ratio": 0.213,
+   "luma": 108.0,
+   "text": "可对头又加码 要楚爸当众跪下认错"
+  },
+  {
+   "id": "N015",
+   "ep": 5,
+   "src_start": 572,
+   "frames": 59,
+   "risk": 0.251,
+   "white_ratio": 0.108,
+   "luma": 158.8,
+   "text": "全家宁可自己饿着 也要省口粮给她"
+  },
+  {
+   "id": "N021",
+   "ep": 9,
+   "src_start": 193,
+   "frames": 39,
+   "risk": 0.2239,
+   "white_ratio": 0.129,
+   "luma": 138.2,
+   "text": "两家从此结下死仇"
+  },
+  {
+   "id": "N019",
+   "ep": 9,
+   "src_start": 61,
+   "frames": 44,
+   "risk": 0.2124,
+   "white_ratio": 0.154,
+   "luma": 111.8,
+   "text": "当年他追小丫头的二姐不成"
+  },
+  {
+   "id": "N034",
+   "ep": 14,
+   "src_start": 186,
+   "frames": 34,
+   "risk": 0.2063,
+   "white_ratio": 0.165,
+   "luma": 93.3,
+   "text": "对头压根没把她放眼里"
+  },
+  {
+   "id": "N007",
+   "ep": 1,
+   "src_start": 1150,
+   "frames": 57,
+   "risk": 0.2042,
+   "white_ratio": 0.121,
+   "luma": 129.9,
+   "text": "还建了80个大冷库 塞满黑猪肉"
+  },
+  {
+   "id": "N025",
+   "ep": 11,
+   "src_start": 1226,
+   "frames": 41,
+   "risk": 0.2036,
+   "white_ratio": 0.108,
+   "luma": 124.8,
+   "text": "放话要二姐陪他几天"
+  },
+  {
+   "id": "N009",
+   "ep": 4,
+   "src_start": 396,
+   "frames": 52,
+   "risk": 0.2026,
+   "white_ratio": 0.124,
+   "luma": 124.2,
+   "text": "可谁也没想到 末世真的来了"
+  },
+  {
+   "id": "N032",
+   "ep": 13,
+   "src_start": 829,
+   "frames": 57,
+   "risk": 0.1836,
+   "white_ratio": 0.096,
+   "luma": 132.4,
+   "text": "就在这时 小丫头叼着棒棒糖出来了"
+  },
+  {
+   "id": "N044",
+   "ep": 1,
+   "src_start": 417,
+   "frames": 38,
+   "risk": 0.1823,
+   "white_ratio": 0.148,
+   "luma": 77.3,
+   "text": "被阎王爷一脚踹来投胎"
+  },
+  {
+   "id": "N040",
+   "ep": 15,
+   "src_start": 166,
+   "frames": 29,
+   "risk": 0.1808,
+   "white_ratio": 0.144,
+   "luma": 81.2,
+   "text": "里头连老鼠都没有"
+  },
+  {
+   "id": "N041",
+   "ep": 15,
+   "src_start": 357,
+   "frames": 53,
+   "risk": 0.1778,
+   "white_ratio": 0.062,
+   "luma": 122.7,
+   "text": "她笑着摸出个遥控器 轻轻一按"
+  },
+  {
+   "id": "N029",
+   "ep": 12,
+   "src_start": 278,
+   "frames": 56,
+   "risk": 0.1764,
+   "white_ratio": 0.141,
+   "luma": 80.0,
+   "text": "二姐哭着要跟他走 换全家一条活路"
+  },
+  {
+   "id": "N003",
+   "ep": 1,
+   "src_start": 707,
+   "frames": 56,
+   "risk": 0.1676,
+   "white_ratio": 0.109,
+   "luma": 98.8,
+   "text": "怕到把半个地球的粮 都搬回了家"
+  },
+  {
+   "id": "N016",
+   "ep": 5,
+   "src_start": 844,
+   "frames": 25,
+   "risk": 0.1669,
+   "white_ratio": 0.05,
+   "luma": 146.1,
+   "text": "可他们不知道"
+  },
+  {
+   "id": "N043",
+   "ep": 1,
+   "src_start": 0,
+   "frames": 38,
+   "risk": 0.1637,
+   "white_ratio": 0.14,
+   "luma": 65.0,
+   "text": "原来她上辈子是个饿死鬼"
+  },
+  {
+   "id": "N046",
+   "ep": 15,
+   "src_start": 755,
+   "frames": 51,
+   "risk": 0.1523,
+   "white_ratio": 0.14,
+   "luma": 49.3,
+   "text": "大哥抬头一看 眼睛都看直了"
+  },
+  {
+   "id": "N006",
+   "ep": 1,
+   "src_start": 1050,
+   "frames": 54,
+   "risk": 0.1488,
+   "white_ratio": 0.132,
+   "luma": 54.4,
+   "text": "东北的黑土地 包下来连夜收大米"
+  },
+  {
+   "id": "N028",
+   "ep": 10,
+   "src_start": 1238,
+   "frames": 54,
+   "risk": 0.1467,
+   "white_ratio": 0.101,
+   "luma": 83.4,
+   "text": "到时候门一破 一家老小谁都活不了"
+  },
+  {
+   "id": "N005",
+   "ep": 1,
+   "src_start": 835,
+   "frames": 58,
+   "risk": 0.146,
+   "white_ratio": 0.123,
+   "luma": 60.2,
+   "text": "南半球50个海岛 全种上了大白菜"
+  },
+  {
+   "id": "N035",
+   "ep": 14,
+   "src_start": 282,
+   "frames": 37,
+   "risk": 0.1434,
+   "white_ratio": 0.115,
+   "luma": 64.8,
+   "text": "还笑她是只会吃的废物"
+  },
+  {
+   "id": "N013",
+   "ep": 4,
+   "src_start": 1183,
+   "frames": 48,
+   "risk": 0.1429,
+   "white_ratio": 0.079,
+   "luma": 101.5,
+   "text": "悄悄把囤的粮 全藏了起来"
+  },
+  {
+   "id": "N027",
+   "ep": 11,
+   "src_start": 869,
+   "frames": 45,
+   "risk": 0.1419,
+   "white_ratio": 0.104,
+   "luma": 74.0,
+   "text": "一小时后 丧尸大军就到"
+  },
+  {
+   "id": "N039",
+   "ep": 15,
+   "src_start": 116,
+   "frames": 45,
+   "risk": 0.1384,
+   "white_ratio": 0.102,
+   "luma": 71.3,
+   "text": "说楚家仓库他早盯死了"
+  },
+  {
+   "id": "N026",
+   "ep": 11,
+   "src_start": 838,
+   "frames": 31,
+   "risk": 0.1381,
+   "white_ratio": 0.101,
+   "luma": 73.0,
+   "text": "对头撂下狠话"
+  },
+  {
+   "id": "N036",
+   "ep": 14,
+   "src_start": 426,
+   "frames": 54,
+   "risk": 0.1279,
+   "white_ratio": 0.06,
+   "luma": 100.5,
+   "text": "小丫头回他 我家粮吃都吃不完"
+  },
+  {
+   "id": "N022",
+   "ep": 9,
+   "src_start": 552,
+   "frames": 51,
+   "risk": 0.1274,
+   "white_ratio": 0.087,
+   "luma": 73.3,
+   "text": "他早把市面上的粮 全扫空了"
+  },
+  {
+   "id": "N031",
+   "ep": 13,
+   "src_start": 45,
+   "frames": 59,
+   "risk": 0.1269,
+   "white_ratio": 0.11,
+   "luma": 49.2,
+   "text": "为了女儿 楚爸膝盖一弯 就要跪下去"
+  },
+  {
+   "id": "N012",
+   "ep": 4,
+   "src_start": 1240,
+   "frames": 50,
+   "risk": 0.1251,
+   "white_ratio": 0.018,
+   "luma": 125.8,
+   "text": "别人都慌着逃命 她反倒乐了"
+  },
+  {
+   "id": "N008",
+   "ep": 14,
+   "src_start": 226,
+   "frames": 55,
+   "risk": 0.1207,
+   "white_ratio": 0.069,
+   "luma": 82.9,
+   "text": "旁人都笑她 大小姐活成了饭桶"
+  },
+  {
+   "id": "N018",
+   "ep": 9,
+   "src_start": 0,
+   "frames": 61,
+   "risk": 0.1198,
+   "white_ratio": 0.072,
+   "luma": 76.0,
+   "text": "末世才几天 死对头就带人上门了"
+  },
+  {
+   "id": "N045",
+   "ep": 1,
+   "src_start": 345,
+   "frames": 39,
+   "risk": 0.1188,
+   "white_ratio": 0.077,
+   "luma": 71.9,
+   "text": "饿怕了 才拼命囤粮"
+  },
+  {
+   "id": "N004",
+   "ep": 1,
+   "src_start": 766,
+   "frames": 56,
+   "risk": 0.1092,
+   "white_ratio": 0.103,
+   "luma": 33.0,
+   "text": "大哥给她的副卡 她全拿去囤粮了"
+  },
+  {
+   "id": "N024",
+   "ep": 10,
+   "src_start": 345,
+   "frames": 41,
+   "risk": 0.1075,
+   "white_ratio": 0.025,
+   "luma": 111.5,
+   "text": "他抬来几箱长毛发霉的饼"
+  },
+  {
+   "id": "N001",
+   "ep": 13,
+   "src_start": 930,
+   "frames": 48,
+   "risk": 0.1051,
+   "white_ratio": 0.05,
+   "luma": 82.8,
+   "text": "楚家这个小丫头 有个怪毛病"
+  },
+  {
+   "id": "N010",
+   "ep": 2,
+   "src_start": 1405,
+   "frames": 45,
+   "risk": 0.104,
+   "white_ratio": 0.054,
+   "luma": 75.8,
+   "text": "外面到处是咬人的丧尸"
+  },
+  {
+   "id": "N011",
+   "ep": 5,
+   "src_start": 0,
+   "frames": 48,
+   "risk": 0.0941,
+   "white_ratio": 0.067,
+   "luma": 51.8,
+   "text": "市面上连一袋米 都换不到了"
+  },
+  {
+   "id": "N014",
+   "ep": 5,
+   "src_start": 97,
+   "frames": 53,
+   "risk": 0.091,
+   "white_ratio": 0.06,
+   "luma": 54.3,
+   "text": "楚家仓库的粮 眼看就要见底"
+  },
+  {
+   "id": "N033",
+   "ep": 13,
+   "src_start": 1070,
+   "frames": 45,
+   "risk": 0.0879,
+   "white_ratio": 0.012,
+   "luma": 95.8,
+   "text": "她站到门口 指着对头就骂"
+  },
+  {
+   "id": "N023",
+   "ep": 9,
+   "src_start": 330,
+   "frames": 53,
+   "risk": 0.087,
+   "white_ratio": 0.03,
+   "luma": 80.2,
+   "text": "今天上门 就是来看楚家笑话的"
+  },
+  {
+   "id": "N038",
+   "ep": 15,
+   "src_start": 44,
+   "frames": 35,
+   "risk": 0.059,
+   "white_ratio": 0.019,
+   "luma": 55.9,
+   "text": "对头愣了半天还嘴硬"
+  },
+  {
+   "id": "N037",
+   "ep": 14,
+   "src_start": 515,
+   "frames": 36,
+   "risk": 0.0551,
+   "white_ratio": 0.021,
+   "luma": 49.0,
+   "text": "对头当场笑她饿疯了"
+  },
+  {
+   "id": "N042",
+   "ep": 16,
+   "src_start": 65,
+   "frames": 32,
+   "risk": 0.053,
+   "white_ratio": 0.0,
+   "luma": 67.5,
+   "text": "这丫头哪来这么多粮"
+  },
+  {
+   "id": "N017",
+   "ep": 16,
+   "src_start": 0,
+   "frames": 53,
+   "risk": 0.0325,
+   "white_ratio": 0.0,
+   "luma": 41.0,
+   "text": "这丫头的粮 够全家吃几辈子"
+  },
+  {
+   "id": "N002",
+   "ep": 1,
+   "src_start": 281,
+   "frames": 18,
+   "risk": 0.0283,
+   "white_ratio": 0.0,
+   "luma": 36.1,
+   "text": "她怕饿"
+  }
+ ],
+ "flagged": [
+  {
+   "flagged": {
+    "id": "N020",
+    "ep": 9,
+    "src_start": 105,
+    "frames": 50,
+    "risk": 0.3173,
+    "white_ratio": 0.254,
+    "luma": 139.3,
+    "text": "下药使坏 被楚爸打断双腿"
+   },
+   "candidates": [
+    {
+     "ep": 9,
+     "start_frame": 685,
+     "end_frame_excl": 735,
+     "shot_index": 14,
+     "shot_start": 685,
+     "shot_end": 736,
+     "luma_max": 89.0,
+     "sub_frac": 1.0,
+     "single_shot": true,
+     "note": "同长度40帧内单镜连续；无 bright；与同集其他 EDL 段无重叠；优先低 luma_max"
+    },
+    {
+     "ep": 9,
+     "start_frame": 610,
+     "end_frame_excl": 660,
+     "shot_index": 13,
+     "shot_start": 610,
+     "shot_end": 685,
+     "luma_max": 106.5,
+     "sub_frac": 0.73,
+     "single_shot": true,
+     "note": "同长度40帧内单镜连续；无 bright；与同集其他 EDL 段无重叠；优先低 luma_max"
+    }
+   ]
+  },
+  {
+   "flagged": {
+    "id": "N030",
+    "ep": 12,
+    "src_start": 419,
+    "frames": 60,
+    "risk": 0.2561,
+    "white_ratio": 0.213,
+    "luma": 108.0,
+    "text": "可对头又加码 要楚爸当众跪下认错"
+   },
+   "candidates": [
+    {
+     "ep": 12,
+     "start_frame": 129,
+     "end_frame_excl": 189,
+     "shot_index": 3,
+     "shot_start": 129,
+     "shot_end": 192,
+     "luma_max": 91.8,
+     "sub_frac": 0.85,
+     "single_shot": true,
+     "note": "同长度40帧内单镜连续；无 bright；与同集其他 EDL 段无重叠；优先低 luma_max"
+    },
+    {
+     "ep": 12,
+     "start_frame": 359,
+     "end_frame_excl": 419,
+     "shot_index": 8,
+     "shot_start": 359,
+     "shot_end": 479,
+     "luma_max": 92.7,
+     "sub_frac": 0.88,
+     "single_shot": true,
+     "note": "同长度40帧内单镜连续；无 bright；与同集其他 EDL 段无重叠；优先低 luma_max"
+    },
+    {
+     "ep": 12,
+     "start_frame": 479,
+     "end_frame_excl": 539,
+     "shot_index": 9,
+     "shot_start": 479,
+     "shot_end": 593,
+     "luma_max": 112.1,
+     "sub_frac": 1.0,
+     "single_shot": true,
+     "note": "同长度40帧内单镜连续；无 bright；与同集其他 EDL 段无重叠；优先低 luma_max"
+    }
+   ]
+  },
+  {
+   "flagged": {
+    "id": "N015",
+    "ep": 5,
+    "src_start": 572,
+    "frames": 59,
+    "risk": 0.251,
+    "white_ratio": 0.108,
+    "luma": 158.8,
+    "text": "全家宁可自己饿着 也要省口粮给她"
+   },
+   "candidates": []
+  }
+ ],
+ "note": "只报告不改 EDL；换镜后由主 Agent 用 script\\阶段4_生成EDL.py 的 N_MAP 改源镜并重跑 EDL（确认总帧数不变/同集零重叠/无 bright）"
+}

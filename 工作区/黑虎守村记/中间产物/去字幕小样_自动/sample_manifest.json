@@ -1,0 +1,265 @@
+{
+ "out_dir": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动",
+ "samples": [
+  {
+   "ep": 8,
+   "src_frame": 793,
+   "seg_id": "O011",
+   "risk_score": 0.1721,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59985,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00793_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00793_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 794,
+   "seg_id": "O011",
+   "risk_score": 0.1721,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59984,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00794_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00794_clean.jpg"
+  },
+  {
+   "ep": 6,
+   "src_frame": 1823,
+   "seg_id": "O008",
+   "risk_score": 0.1683,
+   "metrics": {
+    "white_ratio": 0.121,
+    "bright_ratio": 0.127,
+    "luma": 89.1
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 65813,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep06_f01823_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep06_f01823_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 795,
+   "seg_id": "O011",
+   "risk_score": 0.172,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59985,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00795_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00795_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 797,
+   "seg_id": "O011",
+   "risk_score": 0.172,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59985,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00797_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00797_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 798,
+   "seg_id": "O011",
+   "risk_score": 0.1719,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59985,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00798_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00798_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 796,
+   "seg_id": "O011",
+   "risk_score": 0.1719,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.4
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59984,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00796_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00796_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 799,
+   "seg_id": "O011",
+   "risk_score": 0.1718,
+   "metrics": {
+    "white_ratio": 0.117,
+    "bright_ratio": 0.125,
+    "luma": 97.3
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 59984,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00799_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00799_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 698,
+   "seg_id": "O011",
+   "risk_score": 0.1687,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.129,
+    "luma": 88.3
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70235,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00698_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00698_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 697,
+   "seg_id": "O011",
+   "risk_score": 0.1686,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.129,
+    "luma": 88.3
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70234,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00697_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00697_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 699,
+   "seg_id": "O011",
+   "risk_score": 0.1685,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.129,
+    "luma": 88.1
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70235,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00699_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00699_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 696,
+   "seg_id": "O011",
+   "risk_score": 0.1685,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.128,
+    "luma": 88.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70232,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00696_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00696_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 694,
+   "seg_id": "O011",
+   "risk_score": 0.1685,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.128,
+    "luma": 88.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70232,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00694_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00694_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 706,
+   "seg_id": "O011",
+   "risk_score": 0.1684,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.129,
+    "luma": 88.0
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70236,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00706_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00706_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 695,
+   "seg_id": "O011",
+   "risk_score": 0.1684,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.128,
+    "luma": 88.5
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70232,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00695_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00695_clean.jpg"
+  },
+  {
+   "ep": 8,
+   "src_frame": 700,
+   "seg_id": "O011",
+   "risk_score": 0.1684,
+   "metrics": {
+    "white_ratio": 0.122,
+    "bright_ratio": 0.129,
+    "luma": 88.0
+   },
+   "manual": false,
+   "mask_active": true,
+   "mask_px": 70235,
+   "compare": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00700_compare.jpg",
+   "clean_full": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\黑虎守村记\\中间产物\\去字幕小样_自动\\ep08_f00700_clean.jpg"
+  }
+ ],
+ "forced_candidates": {
+  "total_frames_scanned": 5018,
+  "candidate_ranges": []
+ }
+}

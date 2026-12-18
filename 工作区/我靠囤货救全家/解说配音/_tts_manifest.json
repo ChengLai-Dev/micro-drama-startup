@@ -1,315 +1,321 @@
 {
-  "N003": {
-    "tts_text": "买岛她用来种菜，买地她用来种粮，建冷库她用来囤肉",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N004": {
-    "tts_text": "整个圈子都笑她，好好一个千金，养成个饭桶",
+  "N001": {
+    "tts_text": "楚家这个小丫头，有个怪毛病",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N002": {
-    "tts_text": "别人家千金有钱买车买包，她有钱只往家里搬吃的",
+    "tts_text": "她怕饿",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N003": {
+    "tts_text": "怕到把半个地球的粮，都搬回了家",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N004": {
+    "tts_text": "大哥给她的副卡，她全拿去囤粮了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N005": {
-    "tts_text": "家里人护着她，也只当她是个啥都不懂的小吃货",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N007": {
-    "tts_text": "一夜之间，千亿家产，全成了废纸",
+    "tts_text": "南半球50个海岛全<种|ZHONG4>上了大白菜",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N006": {
-    "tts_text": "可谁也没想到，末世真的来了",
+    "tts_text": "东北的黑土地，包下来连夜收大米",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
-  "N001": {
-    "tts_text": "千亿豪门的小女儿，打小只有一样怕的，就是饿",
+  "N007": {
+    "tts_text": "还建了80个大冷库，塞满黑猪肉",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N008": {
-    "tts_text": "外面丧尸成群，有钱也换不来一口粮",
+    "tts_text": "旁人都笑她，大小姐活成了饭桶",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N009": {
-    "tts_text": "家里存的粮，只够全家再撑一天",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N011": {
-    "tts_text": "这些话，全被身后的小女儿听见了",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N012": {
-    "tts_text": "她端着叉子，只问了一句，爸，你们在说什么",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N014": {
-    "tts_text": "这样的一家人，值得她亮出底牌",
+    "tts_text": "可谁也没想到，末世真的来了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N010": {
-    "tts_text": "一家人饿着肚子，却争着把口粮让给她",
+    "tts_text": "外面到处是咬人的丧尸",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N011": {
+    "tts_text": "市面上连一袋米，都换不到了",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N012": {
+    "tts_text": "别人都慌着逃命，她反倒乐了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N013": {
-    "tts_text": "末世刚爆发那晚，爸爸把她护在身后，说天塌下来他顶着",
+    "tts_text": "悄悄把囤的粮，全藏了起来",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
-  "N016": {
-    "tts_text": "当年他追二姐不成，背地里给二姐下药，被爸爸撞见，当场打断了他双腿",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N018": {
-    "tts_text": "他搬出两箱发霉泡面，要二姐拿身子陪他几天，才肯赏口吃的",
+  "N014": {
+    "tts_text": "楚家仓库的粮，眼看就要见底",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N015": {
-    "tts_text": "谁知没等全家喘口气，门外就来了个老冤家",
+    "tts_text": "全家宁可自己饿着，也要省口粮给她",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N016": {
+    "tts_text": "可他们不知道",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N017": {
-    "tts_text": "末世一来，他提前囤了粮，带着武装堵上门",
+    "tts_text": "这丫头的粮，够全家吃几辈子",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N018": {
+    "tts_text": "末世才几天，死对头就带人上门了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N019": {
-    "tts_text": "爸爸宁可全家饿死也不低头，二姐含泪说，我跟你走",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N021": {
-    "tts_text": "爸爸红着眼说，打断你腿的是我，跟二姐没关系",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N022": {
-    "tts_text": "说完他闭上眼，膝盖一弯，就要跪下去",
+    "tts_text": "当年他追小丫头的二姐不成",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N020": {
-    "tts_text": "富少却得寸进尺，指着爸爸说，跪下，当众认错",
+    "tts_text": "下药使坏，被楚爸打断双腿",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N021": {
+    "tts_text": "两家从此结下死仇",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N022": {
+    "tts_text": "他早把市面上的粮，全扫空了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N023": {
-    "tts_text": "就在这一刻，一个懒洋洋的声音，从门里飘了出来",
+    "tts_text": "今天上门，就是来看楚家笑话的",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N024": {
-    "tts_text": "正是那个饭桶小女儿，叼着棒棒糖走了出来",
+    "tts_text": "他抬来几箱长毛发霉的饼",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N025": {
-    "tts_text": "富少笑她，一个光知道吃的废物小傻子也敢嘴硬",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N027": {
-    "tts_text": "她掰着手指头，当众报出一串数字",
+    "tts_text": "放话要二姐陪他几天",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N026": {
-    "tts_text": "她只回了一句，可我们家的粮食，吃都吃不完啊",
+    "tts_text": "对头撂下狠话",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N027": {
+    "tts_text": "一小时后，丧尸大军就到",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N028": {
-    "tts_text": "富少笑容僵在脸上，还嘴硬说楚家仓库连老鼠都没有",
+    "tts_text": "到时候门一破，一家老小谁都活不了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N029": {
-    "tts_text": "她笑笑说，谁说我家只有一个仓库啊",
+    "tts_text": "二姐哭着要跟他走，换全家一条活路",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N030": {
-    "tts_text": "掏出遥控器一按，草坪裂开，地下大仓库升起",
+    "tts_text": "可对头又加码，要楚爸当众跪下认错",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N031": {
-    "tts_text": "仓门一开冷气直冒，满仓货架望不到头",
+    "tts_text": "为了女儿，楚爸膝盖一弯，就要跪下去",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N032": {
-    "tts_text": "她一脸无辜，就囤了亿点点而已",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N035": {
-    "tts_text": "她再按一下，门口升起合金墙，装甲车当场撞瘪",
-    "engine": "IndexTTS-2.5",
-    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
-    "lang": "ZH",
-    "duration_factor": 0.87
-  },
-  "N034": {
-    "tts_text": "富少急红了眼，拔枪就喊抢，装甲车猛撞向大门",
+    "tts_text": "就在这时，小丫头叼着棒棒糖出来了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N033": {
-    "tts_text": "这样的仓库她有80多个，还有海岛，有农场，还有发电站",
+    "tts_text": "她站到门口，指着对头就骂",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
-  "N037": {
-    "tts_text": "她站上墙头喊，都怪你太吵，把丧尸全引来了，快逃命吧",
+  "N034": {
+    "tts_text": "对头压根没把她放眼里",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N035": {
+    "tts_text": "还笑她是只会吃的废物",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N036": {
-    "tts_text": "这墙是她花大价钱定做的，撞不烂，炮轰不穿，撞坏了还能自己修好",
+    "tts_text": "小丫头回他，我家粮吃都吃不完",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N037": {
+    "tts_text": "对头当场笑她饿疯了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N038": {
-    "tts_text": "手下都慌了，车废了，路断了，跟着他抢粮分物资的指望也泡汤了",
+    "tts_text": "对头愣了半天还嘴硬",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
+  },
+  "N039": {
+    "tts_text": "说楚家仓库他早盯死了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N040": {
-    "tts_text": "手下刚架上梯子，富少爬到一半",
+    "tts_text": "里头连老鼠都没有",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N041": {
-    "tts_text": "她探出头笑眯眯说，忘了提醒，这墙还自带高压电网",
+    "tts_text": "她笑着摸出个遥控器，轻轻一按",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N042": {
-    "tts_text": "刚才那下只是小电疗，给各位开开胃",
+    "tts_text": "这丫头哪来这么多粮",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N043": {
-    "tts_text": "丧尸已经压到墙下，她慢悠悠补了一句",
+    "tts_text": "原来她上辈子是个饿死鬼",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",
     "duration_factor": 0.87
   },
   "N044": {
-    "tts_text": "她探出头笑眯眯说忘了提醒这墙还自带高压电网",
-    "voice": "zh-CN-YunxiNeural",
-    "rate": "+30%"
-  },
-  "N046": {
-    "tts_text": "丧尸已经压到墙下她慢悠悠补了一句",
-    "voice": "zh-CN-YunxiNeural",
-    "rate": "+30%"
+    "tts_text": "被阎王爷一脚踹来投胎",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
   },
   "N045": {
-    "tts_text": "刚才那下只是小电疗给各位开开胃",
-    "voice": "zh-CN-YunxiNeural",
-    "rate": "+30%"
+    "tts_text": "饿怕了，才拼命囤粮",
+    "engine": "IndexTTS-2.5",
+    "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
+    "lang": "ZH",
+    "duration_factor": 0.87
   },
-  "N039": {
-    "tts_text": "富少骂退手下，不就是一面破墙，架梯子翻进去",
+  "N046": {
+    "tts_text": "大哥抬头一看，眼睛都看直了",
     "engine": "IndexTTS-2.5",
     "ref_sha256": "04159d507f7415a02b289e1da0daf727bbd75bed8d57765bee26660fae4e53ad",
     "lang": "ZH",

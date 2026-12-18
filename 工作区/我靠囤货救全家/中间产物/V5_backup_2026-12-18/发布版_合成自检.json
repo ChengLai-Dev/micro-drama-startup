@@ -1,0 +1,23 @@
+{
+  "output": "D:\\Code\\opencode-workspace\\短剧创业\\工作区\\我靠囤货救全家\\中间产物\\发布版_无字幕_成品_V5.mp4",
+  "video": {
+    "codec": "h264",
+    "w": 1080,
+    "h": 1920,
+    "fps": "24/1",
+    "nb_frames": 3813,
+    "duration": "158.875000"
+  },
+  "audio": {
+    "codec": "aac",
+    "sr": "48000",
+    "ch": 2,
+    "bitrate": "196437"
+  },
+  "duration": "158.875000",
+  "expected_frames": 3813,
+  "frames_match": true,
+  "ass_events": 101,
+  "o_events": 39,
+  "size": 114904235
+}

@@ -1,0 +1,39 @@
+{
+  "version": "tmp",
+  "drama": "我靠囤货救全家",
+  "fps": 24,
+  "total_frames": 48,
+  "segments": [
+    {
+      "id": "N001",
+      "type": "N",
+      "num": 1,
+      "text": "楚家这个小丫头 有个怪毛病",
+      "trim_wav": "N001_trim.wav",
+      "trim_s": 1.84,
+      "frames": 48,
+      "out_start_frame": 0,
+      "source": {
+        "ep": 13,
+        "start_frame": 930,
+        "end_frame_excl": 978
+      },
+      "shot_count": 1,
+      "shot_frames": [
+        [
+          20,
+          930,
+          978
+        ]
+      ],
+      "sub_frac": 0.8,
+      "luma_max": 90.5,
+      "selected_reason": "ep13 shot20 贝贝叼棒棒糖眨眼特写（73帧取48，2026-12-18 发布版去字幕修正：原 ep01 f543–591 婴儿米色床品 STTN 残留灰白字块可见，换本镜——黑发/深背景/粉裙 STTN 样张干净；配「楚家这个小丫头 有个怪毛病」）；段长=ceil((trim_s+0.12)*24)=ceil((1.84+0.12)*24)=48帧；跨1镜[[20, 930, 978]]；平均原字幕占比0.80；luma_max 90.5；无bright_any",
+      "reason": "先词后画：楚家这个小丫头 有个怪毛病",
+      "entry_frame": 930,
+      "entry_time_s": 38.75,
+      "exit_frame_excl": 978,
+      "exit_time_s": 40.75
+    }
+  ]
+}

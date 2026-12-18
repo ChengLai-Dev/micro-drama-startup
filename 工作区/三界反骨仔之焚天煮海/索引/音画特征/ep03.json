@@ -2480,14 +2480,316 @@
     -76.3,
     -180.0
   ],
-  "segments": [],
+  "segments": [
+    {
+      "id": 0,
+      "start": 6.14,
+      "end": 10.48,
+      "text": "在神庭都城之中, 竟连个像样的天将都没有。",
+      "dur": 4.34,
+      "rms_db": -15.6,
+      "peak_db": -0.1,
+      "cps": 4.6,
+      "pause_before": 6.14
+    },
+    {
+      "id": 1,
+      "start": 10.94,
+      "end": 14.34,
+      "text": "一开从复充来的战士, 非常强。",
+      "dur": 3.4,
+      "rms_db": -16.5,
+      "peak_db": -0.4,
+      "cps": 4.1,
+      "pause_before": 0.46
+    },
+    {
+      "id": 2,
+      "start": 15.68,
+      "end": 20.16,
+      "text": "这是不妙的。",
+      "dur": 4.48,
+      "rms_db": -18.6,
+      "peak_db": -0.7,
+      "cps": 1.3,
+      "pause_before": 1.34
+    },
+    {
+      "id": 3,
+      "start": 20.16,
+      "end": 24.74,
+      "text": "如果继续战斗, 肯定会死掉的。",
+      "dur": 4.58,
+      "rms_db": -13.1,
+      "peak_db": -0.2,
+      "cps": 3.1,
+      "pause_before": 0.0
+    },
+    {
+      "id": 4,
+      "start": 25.3,
+      "end": 26.88,
+      "text": "这就结束了。",
+      "dur": 1.58,
+      "rms_db": -17.1,
+      "peak_db": -1.4,
+      "cps": 3.8,
+      "pause_before": 0.56
+    },
+    {
+      "id": 5,
+      "start": 31.74,
+      "end": 33.2,
+      "text": "等一等!",
+      "dur": 1.46,
+      "rms_db": -23.2,
+      "peak_db": -9.9,
+      "cps": 2.7,
+      "pause_before": 4.86
+    },
+    {
+      "id": 6,
+      "start": 33.86,
+      "end": 35.54,
+      "text": "请稍等一等。",
+      "dur": 1.68,
+      "rms_db": -17.3,
+      "peak_db": -1.8,
+      "cps": 3.6,
+      "pause_before": 0.66
+    },
+    {
+      "id": 7,
+      "start": 36.34,
+      "end": 37.44,
+      "text": "我将要復活。",
+      "dur": 1.1,
+      "rms_db": -17.9,
+      "peak_db": -4.3,
+      "cps": 5.5,
+      "pause_before": 0.8
+    },
+    {
+      "id": 8,
+      "start": 38.84,
+      "end": 40.48,
+      "text": "城内还有很多市民。",
+      "dur": 1.64,
+      "rms_db": -17.8,
+      "peak_db": -3.6,
+      "cps": 5.5,
+      "pause_before": 1.4
+    },
+    {
+      "id": 9,
+      "start": 42.16,
+      "end": 45.94,
+      "text": "请,请不要用神的力量。",
+      "dur": 3.78,
+      "rms_db": -18.4,
+      "peak_db": -0.5,
+      "cps": 2.9,
+      "pause_before": 1.68
+    },
+    {
+      "id": 10,
+      "start": 46.5,
+      "end": 51.58,
+      "text": "尤其是, 我的脚踏国的战士一旦受伤, 只会被高马河派困。",
+      "dur": 5.08,
+      "rms_db": -18.2,
+      "peak_db": -1.5,
+      "cps": 5.1,
+      "pause_before": 0.56
+    },
+    {
+      "id": 11,
+      "start": 59.02,
+      "end": 61.78,
+      "text": "请,请不要用神的力量, 只会被高马河派困。",
+      "dur": 2.76,
+      "rms_db": -17.9,
+      "peak_db": -3.7,
+      "cps": 7.2,
+      "pause_before": 7.44
+    },
+    {
+      "id": 12,
+      "start": 62.54,
+      "end": 65.58,
+      "text": "你等是否无辜, 应由天尊判断。",
+      "dur": 3.04,
+      "rms_db": -17.2,
+      "peak_db": -3.1,
+      "cps": 4.6,
+      "pause_before": 0.76
+    },
+    {
+      "id": 13,
+      "start": 66.74,
+      "end": 69.48,
+      "text": "我受到的委托, 是大腿儿的。",
+      "dur": 2.74,
+      "rms_db": -13.0,
+      "peak_db": -0.2,
+      "cps": 4.7,
+      "pause_before": 1.16
+    },
+    {
+      "id": 14,
+      "start": 74.84,
+      "end": 80.0,
+      "text": "此届神庭文田五夕, 竟敢犯我四海,令人发笑。",
+      "dur": 5.16,
+      "rms_db": -19.6,
+      "peak_db": -2.0,
+      "cps": 4.1,
+      "pause_before": 5.36
+    },
+    {
+      "id": 15,
+      "start": 96.96,
+      "end": 100.56,
+      "text": "三只眼变得更强了, 又在气头上。",
+      "dur": 3.6,
+      "rms_db": -14.7,
+      "peak_db": -0.5,
+      "cps": 4.2,
+      "pause_before": 16.96
+    },
+    {
+      "id": 16,
+      "start": 100.64,
+      "end": 103.98,
+      "text": "看来, 那些人要撑到他气消才能活命。",
+      "dur": 3.34,
+      "rms_db": -13.9,
+      "peak_db": -0.9,
+      "cps": 5.1,
+      "pause_before": 0.08
+    },
+    {
+      "id": 17,
+      "start": 105.5,
+      "end": 109.16,
+      "text": "此处神庭倾巢而出, 我们扑空了。",
+      "dur": 3.66,
+      "rms_db": -13.9,
+      "peak_db": -0.7,
+      "cps": 4.1,
+      "pause_before": 1.52
+    },
+    {
+      "id": 18,
+      "start": 110.9,
+      "end": 113.56,
+      "text": "听到吗? 杨戬在教训小辈。",
+      "dur": 2.66,
+      "rms_db": -14.1,
+      "peak_db": -0.5,
+      "cps": 4.5,
+      "pause_before": 1.74
+    },
+    {
+      "id": 19,
+      "start": 114.44,
+      "end": 116.3,
+      "text": "我等已经镇压此地。",
+      "dur": 1.86,
+      "rms_db": -13.6,
+      "peak_db": -0.6,
+      "cps": 4.8,
+      "pause_before": 0.88
+    },
+    {
+      "id": 20,
+      "start": 116.98,
+      "end": 120.36,
+      "text": "听到了, 猴哥。 一届传讯有些延迟。",
+      "dur": 3.38,
+      "rms_db": -17.5,
+      "peak_db": -0.3,
+      "cps": 4.7,
+      "pause_before": 0.68
+    }
+  ],
   "gaps_gt_1.2s": [
     {
       "gap_start": 0.0,
-      "gap_end": 123.72,
-      "gap_len": 123.72,
+      "gap_end": 6.14,
+      "gap_len": 6.14,
       "loudest_at": 3.55,
       "loudest_rms_db": -6.1
+    },
+    {
+      "gap_start": 14.34,
+      "gap_end": 15.68,
+      "gap_len": 1.34,
+      "loudest_at": 16.4,
+      "loudest_rms_db": -9.3
+    },
+    {
+      "gap_start": 26.88,
+      "gap_end": 31.74,
+      "gap_len": 4.86,
+      "loudest_at": 29.2,
+      "loudest_rms_db": -9.3
+    },
+    {
+      "gap_start": 37.44,
+      "gap_end": 38.84,
+      "gap_len": 1.4,
+      "loudest_at": 39.7,
+      "loudest_rms_db": -12.0
+    },
+    {
+      "gap_start": 40.48,
+      "gap_end": 42.16,
+      "gap_len": 1.68,
+      "loudest_at": 44.4,
+      "loudest_rms_db": -12.1
+    },
+    {
+      "gap_start": 51.58,
+      "gap_end": 59.02,
+      "gap_len": 7.44,
+      "loudest_at": 61.3,
+      "loudest_rms_db": -14.8
+    },
+    {
+      "gap_start": 69.48,
+      "gap_end": 74.84,
+      "gap_len": 5.36,
+      "loudest_at": 72.2,
+      "loudest_rms_db": -10.5
+    },
+    {
+      "gap_start": 80.0,
+      "gap_end": 96.96,
+      "gap_len": 16.96,
+      "loudest_at": 96.55,
+      "loudest_rms_db": -6.6
+    },
+    {
+      "gap_start": 103.98,
+      "gap_end": 105.5,
+      "gap_len": 1.52,
+      "loudest_at": 108.15,
+      "loudest_rms_db": -7.1
+    },
+    {
+      "gap_start": 109.16,
+      "gap_end": 110.9,
+      "gap_len": 1.74,
+      "loudest_at": 111.25,
+      "loudest_rms_db": -8.8
+    },
+    {
+      "gap_start": 120.36,
+      "gap_end": 123.72,
+      "gap_len": 3.36,
+      "loudest_at": 120.65,
+      "loudest_rms_db": -25.4
     }
   ]
 }

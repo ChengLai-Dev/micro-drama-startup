@@ -1,0 +1,45 @@
+{
+ "total_frames_scanned": 3813,
+ "candidate_ranges": [
+  {
+   "ep": 5,
+   "start_frame": 7,
+   "end_frame_excl": 11,
+   "frames": 4,
+   "white_px_min": 2129,
+   "white_px_max": 2129,
+   "glyph_comps_max": 1,
+   "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+  },
+  {
+   "ep": 5,
+   "start_frame": 234,
+   "end_frame_excl": 250,
+   "frames": 16,
+   "white_px_min": 2131,
+   "white_px_max": 2148,
+   "glyph_comps_max": 1,
+   "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+  },
+  {
+   "ep": 10,
+   "start_frame": 358,
+   "end_frame_excl": 360,
+   "frames": 2,
+   "white_px_min": 2857,
+   "white_px_max": 3246,
+   "glyph_comps_max": 1,
+   "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+  },
+  {
+   "ep": 15,
+   "start_frame": 753,
+   "end_frame_excl": 760,
+   "frames": 7,
+   "white_px_min": 4162,
+   "white_px_max": 4608,
+   "glyph_comps_max": 2,
+   "note": "候选：基础掩码=0 且白芯/字形几何像单行字幕，待目检后填 forced_rects"
+  }
+ ]
+}

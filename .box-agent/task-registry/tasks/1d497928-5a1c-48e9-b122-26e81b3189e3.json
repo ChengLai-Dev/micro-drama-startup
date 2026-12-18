@@ -1,0 +1,745 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "artifact_f3f4f9456c9444087c1a6ca8",
+      "current_revision_id": "revision_0cf190a1d0659604f218c784",
+      "filename": "主观目标.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "tools/主观目标.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_0cf190a1d0659604f218c784",
+          "produced_at": "2026-12-17T20:03:12+08:00",
+          "sha256": "10e65e016c315ca13c19bbdeafc900d5ab4fdd9f9feb0637d8ab206bc82e83da",
+          "size": 3250,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_8db0b64c3f07a885db42432d",
+      "current_revision_id": "revision_869ed6e36a8382a1bcab8e3f",
+      "filename": "模板_派活_主Agent.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "tools/模板_派活_主Agent.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_869ed6e36a8382a1bcab8e3f",
+          "produced_at": "2026-12-17T20:03:18+08:00",
+          "sha256": "ac3774445819d9b9256f9284fd06e0680d3e22cfb59b902bbfc08172d7262623",
+          "size": 2717,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_2b9310858b045621dd587068",
+      "current_revision_id": "revision_ee6507334f34c028386e81d4",
+      "filename": "模板_选线决策.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "tools/模板_选线决策.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_ee6507334f34c028386e81d4",
+          "produced_at": "2026-12-17T20:03:24+08:00",
+          "sha256": "3603ee2cbc0ff957a0a4cb6bc0559ae61997eb9bbb51ef463eb19e59648f7f47",
+          "size": 3220,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_52a31fd81fbdc0a8c86e59f7",
+      "current_revision_id": "revision_41c5e55643e591c6f1a0d359",
+      "filename": "模板_接收端预检_主Agent.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "tools/模板_接收端预检_主Agent.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_41c5e55643e591c6f1a0d359",
+          "produced_at": "2026-12-17T20:03:30+08:00",
+          "sha256": "bfafc5213d53ac1aff33bd7c5e6337b0fd523fa8d54aba59872b01f12c0fcf82",
+          "size": 4695,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_ad320c782f6fba455a516a19",
+      "current_revision_id": "revision_16394eed2cf759e280a9ba6b",
+      "filename": "工具_派活前哨.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_派活前哨.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_00a1732b1e9f59b38b273c8a",
+          "produced_at": "2026-12-17T20:04:21+08:00",
+          "sha256": "1f1467f750b6943c35a6f3e3c650bef92aa8939b767535e9df042e9ef53584c8",
+          "size": 7864,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_6386796c080fccde3d1b2bc8",
+          "produced_at": "2026-12-17T20:05:55+08:00",
+          "sha256": "6c25bae7d994b1c89afceb13968dd6d3709e384e5fa5419cd18b9679e7afc308",
+          "size": 7858,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_2361e0df9cfd0f85041eb7c1",
+          "produced_at": "2026-12-17T20:26:33+08:00",
+          "sha256": "dbf38020765054a2ec41fd21e12deff5910f5ae526711a8d310ba46b7e6c8c16",
+          "size": 8131,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_84fd5dea947045cd1cd66931",
+          "produced_at": "2026-12-17T20:26:39+08:00",
+          "sha256": "8a616b52b19c464b808e6b8c5402954258ac594cd580cf4179f8671b2b22055c",
+          "size": 8205,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_46de7bfcf3245a90504725ae",
+          "produced_at": "2026-12-17T20:26:51+08:00",
+          "sha256": "820f3466207899d32a84ab7589078f27ce88772eb3cc51bd7b7d09faf6d43208",
+          "size": 8199,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_af3b351b56093ac7bd1562af",
+          "produced_at": "2026-12-17T20:26:57+08:00",
+          "sha256": "f34a81e4f0d8f4b03b12bed7c371a1119fdd87068948054914fd14ed0c07d207",
+          "size": 8358,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_20ba86fa9e48360e4b17e3d8",
+          "produced_at": "2026-12-17T20:27:09+08:00",
+          "sha256": "2f2824602105174e35eaa1b79909b56f9b43dfc2dc267388b2630e834500e767",
+          "size": 9239,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_6291937f4af8a640a3d5e9d0",
+          "produced_at": "2026-12-17T20:27:53+08:00",
+          "sha256": "0979d0b18cbb48a8f21cc91f4df730ad8acb2556735c95c1405f7d1ce48e19ae",
+          "size": 9474,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_56298757691b3ae1daac69a7",
+          "produced_at": "2026-12-17T20:27:59+08:00",
+          "sha256": "fb0522f27acf13310694d5f90ee1a96036e381dd9472c6f4ee753a5edbfd8c48",
+          "size": 9652,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_7b7c291be86f067a058a1cde",
+          "produced_at": "2026-12-17T20:29:58+08:00",
+          "sha256": "8950d2903267ee2115155b14beb47b45ec05cc697172a60fe7af73b87a6c9e8e",
+          "size": 10153,
+          "turn_id": "78a2ec0f-ac78-42ad-a1a9-13063fd48cbb"
+        },
+        {
+          "artifact_revision_id": "revision_16394eed2cf759e280a9ba6b",
+          "produced_at": "2026-12-17T20:30:04+08:00",
+          "sha256": "5dabcb1fc5af33693299fb6cd036df7e9794486e8f16e010239a4748b0eb5493",
+          "size": 10493,
+          "turn_id": "78a2ec0f-ac78-42ad-a1a9-13063fd48cbb"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_84d190da09cdcb962584c8d4",
+      "current_revision_id": "revision_bd6ace06b6b09b93a586cc8a",
+      "filename": "工具_范围对账.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_范围对账.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_bd6ace06b6b09b93a586cc8a",
+          "produced_at": "2026-12-17T20:04:27+08:00",
+          "sha256": "1f02b04c9c18aab6b47320efb4db3d69a3a157d01810073b06d6bfa994ef3f97",
+          "size": 12900,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_a20547d4e0aa1f0e0c628fe8",
+      "current_revision_id": "revision_8ed31f87c3683db802bf3c02",
+      "filename": "工具_接收端预检.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_接收端预检.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_974c0b52bd45e0c7229040c8",
+          "produced_at": "2026-12-17T20:05:20+08:00",
+          "sha256": "1cec28d2636e9a05e3e87df6eefca13f73ad712657bfa5bae3eea263f49533d0",
+          "size": 24698,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_625a136c56f4154b251feac4",
+          "produced_at": "2026-12-17T20:05:30+08:00",
+          "sha256": "9d554ad9a96ba314559e4af112ae331b27d3af232e3432dd1b1f635450f586b4",
+          "size": 24606,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_651d5ef1e133fbe8019ab568",
+          "produced_at": "2026-12-17T20:17:40+08:00",
+          "sha256": "bf0cb5ac84de2a7f7cec13687521414e29eb4141876ae43969a67912af2d6f66",
+          "size": 24709,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_76646d1cb7f7168eaeb3a472",
+          "produced_at": "2026-12-17T20:17:52+08:00",
+          "sha256": "c962103f79e1746ff2f8416ca1afef036f7cdd1243b97a9bae6e2b61c73b34c1",
+          "size": 24720,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_cb48c2bf667dcc12f6d5c583",
+          "produced_at": "2026-12-17T20:17:58+08:00",
+          "sha256": "183f52a7c49f2ce178328a79d52801f40c25302284ff3a2485d8d1f0e3020b99",
+          "size": 25052,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_a64e06bffa1c6053f824426e",
+          "produced_at": "2026-12-17T20:18:04+08:00",
+          "sha256": "b60f90a778491a2943d4b348d4445df84276140698911292ef48274c5572c7d2",
+          "size": 25260,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_8ed31f87c3683db802bf3c02",
+          "produced_at": "2026-12-17T20:18:10+08:00",
+          "sha256": "606b1fc8952e75f4744888191562c330796d0977341d422d06a9820f31fb165d",
+          "size": 25345,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_dc8807c87b7af8315d71f961",
+      "current_revision_id": "revision_d10d97676bd0b3ae0904e36b",
+      "filename": "笔记_01.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_01.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_d10d97676bd0b3ae0904e36b",
+          "produced_at": "2026-12-17T20:07:24+08:00",
+          "sha256": "5a2cf56f5285d3751f9a125b994c421a2217ec587228960b5c453d6314fefbd6",
+          "size": 534,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_052924f2f2c83181f603678e",
+      "current_revision_id": "revision_624b387e15d3dd18aef4086d",
+      "filename": "笔记_02.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_02.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_624b387e15d3dd18aef4086d",
+          "produced_at": "2026-12-17T20:08:54+08:00",
+          "sha256": "2d214234dbcd50b63daea120ca6442ac8bea8e5c2e07e7e17725a65669b3f720",
+          "size": 840,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_73e4e52c99be0d17eb956f49",
+      "current_revision_id": "revision_76ad95111aa0c6bf3b3fb631",
+      "filename": "笔记_03.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_03.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_76ad95111aa0c6bf3b3fb631",
+          "produced_at": "2026-12-17T20:09:34+08:00",
+          "sha256": "5da8b9e7aec872899f7220a37a3ca3cb05eaeb438903f6759b73da8a57736497",
+          "size": 741,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_9181f987900147bb434c25e7",
+      "current_revision_id": "revision_11d1b1f0597b56642abce4f2",
+      "filename": "笔记_04.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_04.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_11d1b1f0597b56642abce4f2",
+          "produced_at": "2026-12-17T20:10:06+08:00",
+          "sha256": "1631dd8fde8e4e434c943f29a3337c3bf2dd5ee269a709b41353bb544dd31815",
+          "size": 738,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_05c5fd29b82d1f60f152332b",
+      "current_revision_id": "revision_d416bbbeb53fb52689e74d2a",
+      "filename": "笔记_05.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_05.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_d416bbbeb53fb52689e74d2a",
+          "produced_at": "2026-12-17T20:11:05+08:00",
+          "sha256": "aeb37c1b67b6fd1aa8f4a842c58ddd3d4ee291853a652e1b5a13e00e2187a4b1",
+          "size": 1065,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_a3b3fea24c5fa963aac6aa78",
+      "current_revision_id": "revision_8528b058461ada1754409631",
+      "filename": "笔记_06.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_06.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_8528b058461ada1754409631",
+          "produced_at": "2026-12-17T20:11:46+08:00",
+          "sha256": "86aff69f39efcf64b7c9e31dc2997260bbe065850f758a6bedddfa1232b2d0a5",
+          "size": 1044,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_e794c3441026e1fbe98f974b",
+      "current_revision_id": "revision_b8a0dfcc4bc32a7179bb4e68",
+      "filename": "笔记_07.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_07.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_b8a0dfcc4bc32a7179bb4e68",
+          "produced_at": "2026-12-17T20:12:32+08:00",
+          "sha256": "0bffd76a9a69cd91405553163b161e7c0ab46a1d6b1ab626f898fdc48b2b760f",
+          "size": 615,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_0c857f042995493f136083cb",
+      "current_revision_id": "revision_a2a2dbe6a362e6faf85ea5aa",
+      "filename": "笔记_08.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_08.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_a2a2dbe6a362e6faf85ea5aa",
+          "produced_at": "2026-12-17T20:13:11+08:00",
+          "sha256": "861cff6af898f68d421918d425835ddc918f05d351d285af5ef1a7cfc1b8d728",
+          "size": 1247,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_20e36ce86091be457121e098",
+      "current_revision_id": "revision_1c346ad07c3237b56adc119a",
+      "filename": "笔记_09.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_09.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_1c346ad07c3237b56adc119a",
+          "produced_at": "2026-12-17T20:14:13+08:00",
+          "sha256": "30d79d21153f5e37b05107108600b9d4c577728ea890d3a273898782c4bb21fd",
+          "size": 856,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_a2de3542e409afeabcb68866",
+      "current_revision_id": "revision_90551e8963b64c0e5d9eee16",
+      "filename": "笔记_10.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_10.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_90551e8963b64c0e5d9eee16",
+          "produced_at": "2026-12-17T20:14:53+08:00",
+          "sha256": "12ab64e5f14d43e0be1d329897eb18feb82e2ff854f960dafb901b95f942ab87",
+          "size": 923,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_13e5e31fca9a9cb9ed758b64",
+      "current_revision_id": "revision_170c716dcadf6019d0de55d1",
+      "filename": "笔记_11.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_11.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_170c716dcadf6019d0de55d1",
+          "produced_at": "2026-12-17T20:15:55+08:00",
+          "sha256": "c1b4342ee5b351638b3a634e08693f4bb6119504ff892ab8aa4554b4a1dfa5e6",
+          "size": 566,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_f1c131ae5dd7db4442d68f77",
+      "current_revision_id": "revision_53956b32b945a2b4e70f357b",
+      "filename": "笔记_12.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_12.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_53956b32b945a2b4e70f357b",
+          "produced_at": "2026-12-17T20:16:49+08:00",
+          "sha256": "c0ea99a0a690e702ceeb1efb258f6e543f0334026d80ae317fad9fc110f52b6f",
+          "size": 851,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_02deec71c1480a7a228059e1",
+      "current_revision_id": "revision_dcf523a0d757b30f43507e73",
+      "filename": "笔记_13.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "工作区/我靠囤货救全家/审核/接收端预检/笔记_13.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_dcf523a0d757b30f43507e73",
+          "produced_at": "2026-12-17T20:17:34+08:00",
+          "sha256": "5f40739504f5aa0d9982288a93b85e7216c35e1ef2ea6d138db6680c4ed993e0",
+          "size": 1275,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_c54ce13a99b22f2c5e4e0c88",
+      "current_revision_id": "revision_4368dd95334370c333abaa6d",
+      "filename": "AGENTS.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "AGENTS.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_cd0f8062cbd8b8f75df5a25c",
+          "produced_at": "2026-12-17T20:19:09+08:00",
+          "sha256": "b7a2dbfb52491b117f07e1f03370f59eaa9fc8037e4e999110b2b41ba2b15b66",
+          "size": 40236,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_daa71523f8e4000b3fd6ea37",
+          "produced_at": "2026-12-17T20:19:31+08:00",
+          "sha256": "555e684177f79695e7995bdae117b03e7d0e3e7bb08244dc28b0541c19d9265c",
+          "size": 40623,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_88e5f52722c092afa57c48b6",
+          "produced_at": "2026-12-17T20:19:44+08:00",
+          "sha256": "4b6a908502e482d18cd1850a9e9aca8c89dd4ebb5c88bff219e3766546d8b822",
+          "size": 40810,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_35eb88c7a7168371876cdd4e",
+          "produced_at": "2026-12-17T20:20:03+08:00",
+          "sha256": "63b7e6ab29555e1a1a3058b91fed180d9bb15d946b3df734787e718f683de51c",
+          "size": 41353,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_74c351b88ced14d763b0887d",
+          "produced_at": "2026-12-17T20:20:26+08:00",
+          "sha256": "f9f4f2eaa9bfc4542d1bd3b57d55a949dbe57cce61e40da0cdd7dabefee14344",
+          "size": 41726,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_d219357befb872767f6e752f",
+          "produced_at": "2026-12-17T20:20:47+08:00",
+          "sha256": "9135199105ebe9db72f17abd50d5dd70f6c4479b667a0ac7315b26881a1bf440",
+          "size": 42058,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_64221ec368471e632fee0780",
+          "produced_at": "2026-12-17T20:21:11+08:00",
+          "sha256": "57836a81a9f4c88f3656db13cd686a137385b0852b132b3720bf59be84d5fb8a",
+          "size": 42369,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_a8e87b1819334e48f25a1c41",
+          "produced_at": "2026-12-17T20:21:26+08:00",
+          "sha256": "29f02b51c7334319d59d103d20c0a642b7c9a4d48cad86955cb2720f89af6068",
+          "size": 42543,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_1cf810160d151d0299771c4e",
+          "produced_at": "2026-12-17T20:21:32+08:00",
+          "sha256": "2c40fa06b754abe74166eff97f605bced662a8a6c52f438c71ebfe87b42b57c9",
+          "size": 42756,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_c0aaecfc8808c8220f8befde",
+          "produced_at": "2026-12-17T20:21:50+08:00",
+          "sha256": "3868888b05b97a45c697d78b4d4ff054ec7c606d3966c928b3436c751b70548f",
+          "size": 42996,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_aab29af1f09fcccea4dfb31f",
+          "produced_at": "2026-12-17T20:22:03+08:00",
+          "sha256": "b13d772bbee4844b8e60a9a4cebcb1e05f123acaf708b0762f28482e51443718",
+          "size": 44402,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_6ce1b852a300e5e14a6e57ff",
+          "produced_at": "2026-12-17T20:22:27+08:00",
+          "sha256": "9f6db98d7df1adf174ebdcc17cb8c2302a3e9ac992d43362eda086028a1915ee",
+          "size": 48019,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_30ba306cc27ed6720d9bdf21",
+          "produced_at": "2026-12-17T20:22:42+08:00",
+          "sha256": "cc5ffe5cf47df9647c3936d0d74498171ea2531d5281ad16566bb93a02a6c45c",
+          "size": 48019,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_775075fcb6d5aed7c0b2c33a",
+          "produced_at": "2026-12-17T20:23:04+08:00",
+          "sha256": "05bef40201ce4e5dcb1259f22878e7cacf4c1518e3be60e5d250482a5138f198",
+          "size": 48019,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_c19fe39775f6196c78f3026e",
+          "produced_at": "2026-12-17T20:23:51+08:00",
+          "sha256": "8d9abac6e97b7c8c893363a546cbfa6913de723f593baa234d1366b857b8a082",
+          "size": 48095,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_f8eaa9ea5c52d452be548629",
+          "produced_at": "2026-12-17T20:24:04+08:00",
+          "sha256": "33335a2a7ab74afc6c90cd28accbe8c8ba1ffb0845ebd2c060a33ea8e7fc72c5",
+          "size": 48454,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_95d4799d9d26a025453495ae",
+          "produced_at": "2026-12-17T20:24:24+08:00",
+          "sha256": "5243cd627790ee38966d332f6f89697a9c4c053c3dd1b132d4e6001ee9dc70a7",
+          "size": 48904,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_0dd1ae7671ffcd18213350d0",
+          "produced_at": "2026-12-17T20:24:38+08:00",
+          "sha256": "d44e452f1a5db17c56bad1f41cf9fb43faa6597b1c986e2a014e01cbd85c405f",
+          "size": 49785,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_ba51cd08012ada4484f6dfd8",
+          "produced_at": "2026-12-17T20:25:26+08:00",
+          "sha256": "efaf0de2b306825c25c87d069a3ad16f5f08b4cfd5617d4d8804e6258e94217c",
+          "size": 49797,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_4368dd95334370c333abaa6d",
+          "produced_at": "2026-12-17T20:25:43+08:00",
+          "sha256": "ebedf85954edfb30d0453871e41219b76faad9ceaf87df1dc363050f6c60d02c",
+          "size": 49858,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_d1d7b4b4692ea5b55410143b",
+      "current_revision_id": "revision_0e76c776cbc7b832c61059a2",
+      "filename": "06-解说版流程.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "references/06-解说版流程.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_07622d95d795604839758175",
+          "produced_at": "2026-12-17T20:19:24+08:00",
+          "sha256": "0547f278e791a66d82de162247a4acabd0ffc69f39a660bdb7f5d169dc69f8ec",
+          "size": 36658,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_29d27ae6df7809774ab2a1d9",
+          "produced_at": "2026-12-17T20:19:50+08:00",
+          "sha256": "001c19bcac1b7e44f618883b04d0d763607a823b050f76dbbd7c27d7d810df23",
+          "size": 36850,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_52cadbdeb91f19d57ed71699",
+          "produced_at": "2026-12-17T20:20:09+08:00",
+          "sha256": "1d7fe0d4cec493549d6f607805adfc9590ef33f6657c68191f18a7e54075d790",
+          "size": 37118,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_23802918606256f35fbb64ee",
+          "produced_at": "2026-12-17T20:20:32+08:00",
+          "sha256": "3afbc58cd970cc70dfffe97ed7ddbdd355d9d13702aac3dd6c49ea5113456d28",
+          "size": 37343,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_e0836e0eafab525385c87759",
+          "produced_at": "2026-12-17T20:20:53+08:00",
+          "sha256": "617e119fa7b5b4cf8a9e4d9b36512c52173c0c8e7209f87608f2cb8f2e2c9a16",
+          "size": 37529,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_f8c330ba4ee00d5ab86a67e9",
+          "produced_at": "2026-12-17T20:21:04+08:00",
+          "sha256": "b852b8d93b0b3434e8ed97024fb99139211ad2a9e9dd9fa7db83552e27bca73f",
+          "size": 37718,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_b36936265b6e63e0a29a1756",
+          "produced_at": "2026-12-17T20:23:17+08:00",
+          "sha256": "372c7ae4aa7e7a77386731f3346e876ed9e429792a68d1c25d342980d10ec013",
+          "size": 38186,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_48dd0760989ff448a5d285ce",
+          "produced_at": "2026-12-17T20:23:29+08:00",
+          "sha256": "c4f7ad20a2f31a2bcf365b944b12ea8dba76b5e77fa80929c1f2e2ab0b806a7f",
+          "size": 38514,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_637c1f853830c9fe807cc9e2",
+          "produced_at": "2026-12-17T20:23:45+08:00",
+          "sha256": "e41a48bf08711035545090ef6d9f63384122f7344f5cbe5c1b70a24a26036096",
+          "size": 39183,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_18e098217887d68865fbbc70",
+          "produced_at": "2026-12-17T20:24:10+08:00",
+          "sha256": "774a33c792c3a262bf1c0e1846474ea20cc2fb11dcda7e067b2a106107da4d0f",
+          "size": 39275,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_9c48bea31462ae052e0fd6e4",
+          "produced_at": "2026-12-17T20:25:32+08:00",
+          "sha256": "9fc1268e310e4c6f7945608f536fecb2c01d4ac9940bf203190bc74cc0f083d6",
+          "size": 39275,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_4fb1cb3751c977be4bbce80c",
+          "produced_at": "2026-12-17T20:25:49+08:00",
+          "sha256": "4ecdb33560c169bf150a6c79fe3fe7dbe774a526b31a3bb619aac7207ba964d3",
+          "size": 39307,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_0e76c776cbc7b832c61059a2",
+          "produced_at": "2026-12-17T20:26:00+08:00",
+          "sha256": "db47739a1a661ad03afe13faf21df6138be6f29a73cf000c2c6398794585772f",
+          "size": 39344,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_abc6c35b7e8d2c5b1afa877d",
+      "current_revision_id": "revision_a494fd2281f3003a435927ca",
+      "filename": "模板_创作Agent_自由版.md",
+      "kind": "document",
+      "mime": "text/markdown",
+      "rel_path": "tools/模板_创作Agent_自由版.md",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_850bbf491ba66ddb055e7f84",
+          "produced_at": "2026-12-17T20:24:58+08:00",
+          "sha256": "3db9ed2812a20fcbd161c3a74b40f22a32bfc9c561dcd6e33a1e9a49015f62cf",
+          "size": 3506,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_d574e3572301eb27f025c426",
+          "produced_at": "2026-12-17T20:28:20+08:00",
+          "sha256": "701097e601a3e410eed445cb0027e5462ed6b03d7c56fb91c0d11872f9395750",
+          "size": 3638,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        },
+        {
+          "artifact_revision_id": "revision_a494fd2281f3003a435927ca",
+          "produced_at": "2026-12-17T20:28:30+08:00",
+          "sha256": "a5c05d48cd68b7bcf9d0d933d41dd82dc32634c4d17aaabe4209561904450387",
+          "size": 3701,
+          "turn_id": "2774a7f7-e284-43d6-bd51-8ab509be7b54"
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-17T11:50:11.249763+00:00",
+  "current_turn_id": "d2bbb921-d360-4802-8c40-67ec5e3699d7",
+  "execution_status": "error",
+  "schema_version": 3,
+  "session_id": "1d497928-5a1c-48e9-b122-26e81b3189e3",
+  "task_id": "1d497928-5a1c-48e9-b122-26e81b3189e3",
+  "updated_at": "2026-12-17T12:52:41.698791+00:00"
+}
