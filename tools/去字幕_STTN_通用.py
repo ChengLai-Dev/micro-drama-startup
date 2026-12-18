@@ -1,28 +1,29 @@
 # -*- coding: utf-8 -*-
-"""
+r"""
 STTN-det 去原片烧录字幕 通用版（配置驱动｜CUDA 强制｜NVENC 强制｜支持小样验收）
 ================================================================================
-用法示例：
+用法示例（配置必须用该剧 calibrate 后的 工作区\<剧名>\分析\去字幕配置.json；通用模板不含像素标定，不能直接跑）：
+  0) 新剧先标定：python tools\\工具_去字幕一键.py --drama-dir 工作区\\<剧名> --step calibrate
   1) 小样验收（硬规则32：必须先用小样确认，再跑全片）：
-     python tools\\去字幕_STTN_通用.py --config tools\\去字幕_STTN_通用_配置模板.json ^
-       --source-dir "工作区\\某剧\\原片" --sample 1:1391,1:1455,2:541,2:1062 ^
-       --sample-out-dir "工作区\\某剧\\中间产物\\去字幕小样"
+     python tools\\去字幕_STTN_通用.py --drama-dir "工作区\\<剧名>" ^
+       --sample 1:1391,1:1455,2:541,2:1062 ^
+       --sample-out-dir "工作区\\<剧名>\\中间产物\\去字幕小样"
 
   2) 全片（按 EDL 只处理入选画面，只对检出字幕字形的帧跑 STTN，其余帧原样保留；输出新路径拒绝覆盖）：
-     python tools\\去字幕_STTN_通用.py --config tools\\去字幕_STTN_通用_配置模板.json ^
-       --edl "工作区\\某剧\\中间产物\\EDL_决策.json" --source-dir "工作区\\某剧\\原片" ^
-       --out "工作区\\某剧\\中间产物\\发布版_去字幕_视频_V1.mp4" ^
-       --progress "工作区\\某剧\\中间产物\\进度_去字幕.json"
+     python tools\\去字幕_STTN_通用.py --drama-dir "工作区\\<剧名>" ^
+       --edl "工作区\\<剧名>\\中间产物\\EDL_决策.json" ^
+       --out "工作区\\<剧名>\\中间产物\\发布版_去字幕_视频_V1.mp4" ^
+       --progress "工作区\\<剧名>\\中间产物\\进度_去字幕.json"
 
   3) 整条视频模式（不再按 EDL 拼源）：
-     python tools\\去字幕_STTN_通用.py --config ... --video "input.mp4" --out "clean.mp4"
+     python tools\\去字幕_STTN_通用.py --config "工作区\\<剧名>\\分析\\去字幕配置.json" --video "input.mp4" --out "clean.mp4"
 
-换剧注意：分辨率/帧率/字幕带 y 范围/字心/白芯阈值/主字形尺寸等都必须按新剧实测改 config，
-先跑小样看图通过后才许全片；母带按 _V1/_V2 版本化，不覆盖唯一可用母带（AGENTS 硬规则32）。
+换剧注意：先用 字幕带标定.py / 工具_去字幕一键.py --step calibrate 生成该剧 分析\\去字幕配置.json（含 width/height/fps/band_*/row_*/primary_*/glyph_*/window_* 与 _calibrated）；工具会校验配置键与源宽高/fps 一致，不一致或未标定直接拒绝。先跑小样看图通过后才许全片；母带按 _V1/_V2 版本化，不覆盖唯一可用母带（AGENTS 硬规则32）。
 """
 import argparse
 import json
 import os
+import re
 import subprocess
 import sys
 import time
@@ -36,21 +37,19 @@ _HERE = os.path.dirname(os.path.abspath(__file__))
 if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
 from GPU队列 import gpu_slot  # noqa: E402
+from 剧配置 import probe_video, pattern_to_regex, resolve_source_path  # noqa: E402
 
 DEFAULT_CFG = {
-    # ---- 画面/帧率 ----
-    "width": 1080,
-    "height": 1920,
-    "fps": 25,
-    # ---- STTN 模型/目录（可改成自己机器上的路径）----
-    "sttn_code_dir": r"D:\Code\temp\narr_v1\sttn_test",
-    "model_weights": r"D:\Code\temp\vsr_src\backend\models\sttn-det\sttn.pth",
+    # ---- 算法/模型默认（通用，不含任何剧的字幕带像素标定）----
+    # 字幕带/字形尺寸（width,height,fps,band_*,row_*,primary_*,glyph_*,cluster_gap,center_x,window_*）
+    # 必须由该剧 字幕带标定.py / 工具_去字幕一键.py --step calibrate 写入该剧配置；模板不携带。
+    # ---- STTN 模型/目录（可用环境变量 STTN_CODE_DIR / STTN_MODEL_WEIGHTS 或 CLI --config 覆盖）----
+    "sttn_code_dir": os.environ.get("STTN_CODE_DIR", r"D:\Code\temp\narr_v1\sttn_test"),
+    "model_weights": os.environ.get("STTN_MODEL_WEIGHTS", r"D:\Code\temp\vsr_src\backend\models\sttn-det\sttn.pth"),
     # ---- 输出编码（强制 NVENC，不回退 x264）----
     "nvenc_preset": "p4",
     "nvenc_cq": 19,
-    # ---- 固定窗口 & 模型输入 ----
-    "window_y0": 1260,
-    "window_h": 300,
+    # ---- 模型输入/窗口（window_y0/window_h 属标定值，见 REQUIRED_CALIB_KEYS）----
     "model_w": 432,
     "model_h": 240,
     "stride": 5,
@@ -59,43 +58,26 @@ DEFAULT_CFG = {
     "model_mask_thresh": 6,          # 低分辨率 mask 阈值(0-255)，>6 即保留并再膨胀，防细笔画丢点
     "model_mask_dilate": 1,          # 低分辨率 3x3 膨胀次数
     "blend_sigma": 1.2,
+    "selective_context": 3,
     # ---- 可选：镜头边界表（若有，EDL 段在镜头边界处再切块，避免 STTN 跨切镜混帧；格式同 索引\镜头表.json）----
     "shot_table": None,
     # ---- 处理粒度 ----
     "max_task_frames": 420,          # 单个内存块最大帧数（EDL 长段/整视频自动切块）
-    # ---- 字幕掩码标定参数（本模板为《月薪八千被嫌弃》1080x1920 标定值，新剧必须重标）----
-    "band_y0": 1345,
-    "band_y1": 1445,
-    "white_thresh": 225,             # 判主字形白芯的 min(rgb) 阈值
-    "sat_max": 55,                   # 判白芯的 max-min 饱和度阈值
-    "primary_min_area": 250,
-    "primary_min_w": 6,
-    "primary_max_w": 135,
-    "primary_min_h": 32,
-    "primary_max_h": 95,
-    "primary_max_fill": 0.90,
-    "glyph_bottom_min": 1418,
-    "glyph_bottom_max": 1434,
-    "glyph_center_y_min": 1362,
-    "glyph_center_y_max": 1430,
-    "glyph_top_split_y": 1358,       # 字顶高于此值的须高≥ glyph_top_min_h（收白底/白裙粘连整字）
-    "glyph_top_min_h": 60,
-    "cluster_gap": 200,              # 主字形按 x 聚类最大间隔
-    "min_primary": 2,                # 一行至少几个主字形才判有字幕
-    "center_x": 540,                 # 字幕行为居中对称时用；非居中字幕把 center_symmetry=false
     "center_symmetry": True,
-    "line_x_pad_left": 16,
-    "line_x_pad_right": 18,
-    "row_y0": 1350,                  # 行包围盒纵向固定范围（覆盖字幕白芯全高）
-    "row_y1": 1443,
-    "low_white_thresh": 205,         # 行盒内种子白芯阈值（略放宽收细笔画）
-    "low_sat_max": 70,
-    "dark_thresh": 95,               # 近黑描边判定
-    "near_dark_kernel": 19,          # 描边邻域膨胀核
-    "dilate_kernel": 15,             # 宽掩码 15×15（硬规则：模型掩码与合成掩码同宽）
-    "dilate_iters": 2,
     "source_pattern": "第{ep}集.mp4",
 }
+
+# 必须由该剧标定产出的键（模板不再提供；缺任何一项就拒绝跑）
+REQUIRED_CALIB_KEYS = [
+    "width", "height", "fps",
+    "band_y0", "band_y1", "white_thresh", "sat_max",
+    "primary_min_area", "primary_min_w", "primary_max_w", "primary_min_h", "primary_max_h",
+    "primary_max_fill", "glyph_bottom_min", "glyph_bottom_max", "glyph_center_y_min",
+    "glyph_center_y_max", "glyph_top_split_y", "glyph_top_min_h", "cluster_gap",
+    "min_primary", "center_x", "line_x_pad_left", "line_x_pad_right",
+    "row_y0", "row_y1", "low_white_thresh", "low_sat_max", "dark_thresh",
+    "near_dark_kernel", "window_y0", "window_h", "dilate_kernel", "dilate_iters",
+]
 
 K3 = np.ones((3, 3), np.uint8)
 
@@ -103,8 +85,56 @@ K3 = np.ones((3, 3), np.uint8)
 def deep_update(base, override):
     out = dict(base)
     for k, v in (override or {}).items():
+        if str(k).startswith("_"):
+            continue
         out[k] = v
     return out
+
+
+def missing_calib_keys(cfg):
+    return [k for k in REQUIRED_CALIB_KEYS if cfg.get(k) in (None, "")]
+
+
+def validate_calibrated(cfg, config_path=""):
+    miss = missing_calib_keys(cfg)
+    if miss:
+        raise SystemExit(
+            "[去字幕] 配置缺少字幕带标定参数 %s（%s）。\n"
+            "  通用配置模板不再携带任何剧的像素标定值；请先跑：\n"
+            "    python tools\\工具_去字幕一键.py --drama-dir 工作区\\<剧名> --step calibrate\n"
+            "  或 python tools\\字幕带标定.py --source 工作区\\<剧名>\\原片 --out-config 工作区\\<剧名>\\分析\\去字幕配置.json"
+            % (miss[:8], config_path or "未指定配置"))
+
+
+def _first_source(source_dir, pattern):
+    rx = pattern_to_regex(pattern)
+    for n in sorted(os.listdir(source_dir)):
+        if rx.match(n):
+            return os.path.join(source_dir, n)
+    return None
+
+
+def validate_cfg_against_source(cfg, source_dir=None, video=None):
+    """校验 cfg 的 width/height/fps 与实际源一致；不一致拒绝跑（禁止拿别剧标定硬套）。"""
+    if not source_dir and not video:
+        return
+    if video:
+        probe = probe_video(video)
+    else:
+        first = _first_source(source_dir, cfg.get("source_pattern", "第{ep}集.mp4"))
+        if not first:
+            raise SystemExit("[去字幕] 源目录找不到匹配 %s 的文件: %s" % (cfg.get("source_pattern"), source_dir))
+        probe = probe_video(first)
+    mism = []
+    if int(cfg["width"]) != int(probe["width"]) or int(cfg["height"]) != int(probe["height"]):
+        mism.append("分辨率 cfg=%dx%d 实际=%dx%d" % (cfg["width"], cfg["height"], probe["width"], probe["height"]))
+    if abs(float(cfg["fps"]) - float(probe["fps"])) > 0.02:
+        mism.append("帧率 cfg=%s 实际=%.3f" % (cfg["fps"], probe["fps"]))
+    if mism:
+        raise SystemExit(
+            "[去字幕] 配置标定与源视频规格不一致（%s）：%s\n"
+            "  请对当前剧重跑：python tools\\工具_去字幕一键.py --drama-dir 工作区\\<剧名> --step calibrate --recalibrate"
+            % ("；".join(mism), probe["path"]))
 
 
 def require_cuda():
@@ -271,9 +301,7 @@ class STTNInpainter:
 
 
 def load_frames_from_source(source_dir, pattern, ep, s, e):
-    path = os.path.join(source_dir, pattern.format(ep=ep))
-    if not os.path.exists(path):
-        raise SystemExit("源视频不存在: " + path)
+    path = resolve_source_path(source_dir, pattern, ep)
     cap = cv2.VideoCapture(path)
     cap.set(cv2.CAP_PROP_POS_FRAMES, int(s))
     frames = []
@@ -376,7 +404,7 @@ def sample_mode(cfg, args):
             ep, fr = tok.split(":")
             samples.append((int(ep), int(fr)))
     for ep, f in samples:
-        path = os.path.join(args.source_dir, cfg["source_pattern"].format(ep=ep))
+        path = resolve_source_path(args.source_dir, cfg["source_pattern"], ep)
         cap = cv2.VideoCapture(path)
         total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) + 0.5)
         ctx = max(0, int(cfg.get("selective_context", 3)))
@@ -505,9 +533,10 @@ def full_mode(cfg, args):
 
 def main():
     ap = argparse.ArgumentParser(description="STTN-det 去原片烧录字幕 通用版（配置驱动／CUDA强制／NVENC强制）")
-    ap.add_argument("--config", default=os.path.join(os.path.dirname(os.path.abspath(__file__)), "去字幕_STTN_通用_配置模板.json"),
-                    help="配置文件 JSON（不给则用工具同目录模板）")
-    ap.add_argument("--source-dir", default=os.path.join(ROOT, "工作区", "月薪八千被嫌弃", "原片"))
+    ap.add_argument("--config", default=None,
+                    help="该剧标定后配置 JSON（默认 --drama-dir 的 分析\\去字幕配置.json；不会自动套用含别剧像素的模板）")
+    ap.add_argument("--drama-dir", default=None, help="剧工作区目录（自动推导原片与配置）")
+    ap.add_argument("--source-dir", default=None, help="原片目录（默认 <drama-dir>\\原片）")
     ap.add_argument("--edl", default=None)
     ap.add_argument("--shot-table", default=None,
                     help="可选：镜头边界表 JSON（格式同 索引\\镜头表.json），EDL 段在镜头边界处切块")
@@ -518,17 +547,36 @@ def main():
     ap.add_argument("--sample", action="append", default=[], help="小样帧 ep:frame，可逗号分隔/多次传，如 --sample 1:1391,2:1062")
     ap.add_argument("--sample-out-dir", default=None)
     args = ap.parse_args()
-    cfg = dict(DEFAULT_CFG)
-    if args.config and os.path.exists(args.config):
-        cfg = deep_update(cfg, json.load(open(args.config, encoding="utf-8")))
-    elif args.config and os.path.isfile(args.config):
-        raise SystemExit("配置文件不存在: " + args.config)
+    if args.config is None:
+        if args.drama_dir:
+            args.config = os.path.join(os.path.abspath(args.drama_dir), "分析", "去字幕配置.json")
+        else:
+            args.config = os.path.join(os.path.dirname(os.path.abspath(__file__)),
+                                       "去字幕_STTN_通用_配置模板.json")
+    if not os.path.isfile(args.config):
+        raise SystemExit("[去字幕] 配置文件不存在: %s\n  先跑 python tools\\工具_去字幕一键.py --drama-dir 工作区\\<剧名> --step calibrate"
+                         % args.config)
+    with open(args.config, encoding="utf-8") as f:
+        cfg = deep_update(dict(DEFAULT_CFG), json.load(f))
+    validate_calibrated(cfg, args.config)
+    if args.source_dir is None and args.drama_dir:
+        args.source_dir = os.path.join(os.path.abspath(args.drama_dir), "原片")
+    if args.sample:
+        if not args.source_dir:
+            raise SystemExit("[去字幕] sample 模式需要 --source-dir 或 --drama-dir")
+        if not args.sample_out_dir:
+            raise SystemExit("小样模式需 --sample-out-dir")
+        validate_cfg_against_source(cfg, source_dir=args.source_dir)
+    elif args.video:
+        validate_cfg_against_source(cfg, video=args.video)
+    else:
+        if not args.source_dir:
+            raise SystemExit("[去字幕] 全片 EDL 模式需要 --source-dir 或 --drama-dir")
+        validate_cfg_against_source(cfg, source_dir=args.source_dir)
     if args.progress is None:
         args.progress = os.path.join(os.path.dirname(os.path.abspath(args.out or "out.mp4")), "进度_去字幕.json")
     with gpu_slot("去字幕_STTN", os.path.basename(args.out or args.sample_out_dir or "")):
         if args.sample:
-            if not args.sample_out_dir:
-                raise SystemExit("小样模式需 --sample-out-dir")
             return sample_mode(cfg, args)
         if not args.out:
             raise SystemExit("全片模式需 --out")

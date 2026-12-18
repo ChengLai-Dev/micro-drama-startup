@@ -1,0 +1,10 @@
+{
+  "_说明": "账号默认配置（tools\\工具_水印叠加.py / tools\\工具_片尾CTA字卡.py 等读取；改账号只改这里，命令行参数可临时覆盖）。相对路径以仓库根为基准。2026-12-18 自原脚本默认值迁出。",
+  "nickname": "晚晚推剧",
+  "avatar": "头像/晚晚追剧日记_仓鼠MOSS-B站姿参考编辑_seed1002.png",
+  "avatar_circle": "头像/晚晚追剧日记_仓鼠MOSS-B站姿参考编辑_seed1002_circle.png",
+  "watermark_asset_out": "水印/晚晚推剧_水印透明图.png",
+  "cta_text_main": "关注我",
+  "cta_text_sub": "看更多精彩短剧",
+  "cta_duration_s": 6.0
+}

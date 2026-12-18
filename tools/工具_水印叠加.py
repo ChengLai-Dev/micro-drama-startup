@@ -23,8 +23,28 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-DEFAULT_AVATAR = os.path.join(ROOT, "头像", "晚晚追剧日记_仓鼠MOSS-B站姿参考编辑_seed1002.png")
-DEFAULT_FONT = r"C:\Windows\Fonts\msyhbd.ttc"
+if os.path.join(ROOT, "tools") not in sys.path:
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+from 剧配置 import load_account_config, account_path  # noqa: E402
+
+FONT_CANDIDATES = [
+    r"C:\Windows\Fonts\msyhbd.ttc",
+    r"C:\Windows\Fonts\msyh.ttc",
+    r"C:\Windows\Fonts\simhei.ttf",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/System/Library/Fonts/PingFang.ttc",
+]
+
+
+def resolve_font(arg=None, account=None):
+    cands = [arg] if arg else []
+    if (account or {}).get("watermark_font"):
+        cands.append(account_path(account, "watermark_font", ROOT))
+    cands += FONT_CANDIDATES
+    for p in cands:
+        if p and os.path.isfile(p):
+            return p
+    raise SystemExit("找不到可用字体（--font 或 账号配置.json watermark_font 或系统字体候选均缺失）")
 
 
 def probe_video(path):
@@ -127,12 +147,13 @@ def build_watermark_png(text, avatar_path, font_path, out_png, base_short, scale
 
 
 def main():
+    account = load_account_config(ROOT)
     ap = argparse.ArgumentParser()
     ap.add_argument("--input", required=True)
     ap.add_argument("--output", required=True)
-    ap.add_argument("--text", default="晚晚推剧")
-    ap.add_argument("--avatar", default=DEFAULT_AVATAR)
-    ap.add_argument("--font", default=DEFAULT_FONT)
+    ap.add_argument("--text", default=None, help="水印文字（默认取 账号配置.json nickname）")
+    ap.add_argument("--avatar", default=None, help="圆形头像图（默认取 账号配置.json avatar）")
+    ap.add_argument("--font", default=None, help="字体文件（默认取 账号配置.json watermark_font 或系统候选）")
     ap.add_argument("--opacity", type=float, default=0.20)
     ap.add_argument("--scale", type=float, default=0.40)
     ap.add_argument("--layout", choices=["middle", "right"], default="middle",
@@ -146,15 +167,30 @@ def main():
     ap.add_argument("--margin", type=float, default=0.025, help="edge 四边贴边边距(占对应边比例)")
     ap.add_argument("--top", type=float, default=0.05, help="bounce 顶部安全边距(占高比例)")
     ap.add_argument("--safe-bottom", type=float, default=0.58, help="bounce 水位底边不越过此高度比例（避让字幕带）")
-    ap.add_argument("--asset-out", default=os.path.join(ROOT, "水印", "晚晚推剧_水印透明图.png"))
+    ap.add_argument("--asset-out", default=None, help="水印透明 PNG 输出（默认取 账号配置.json watermark_asset_out）")
     ap.add_argument("--report", default=None)
     ap.add_argument("--encoder", choices=["nvenc", "x264"], default="nvenc")
     ap.add_argument("--ss", type=float, default=None, help="仅截取片段起点(秒)")
     ap.add_argument("--duration", type=float, default=None, help="仅截取片段时长(秒)")
     args = ap.parse_args()
-
+    if args.text is None:
+        args.text = account.get("nickname")
+        if not args.text:
+            raise SystemExit("缺少水印文字：请传 --text 或在 账号配置.json 配置 nickname")
+    if args.avatar is None:
+        args.avatar = account_path(account, "avatar", ROOT) or account_path(account, "avatar_circle", ROOT)
+        if not args.avatar:
+            raise SystemExit("缺少头像：请传 --avatar 或在 账号配置.json 配置 avatar")
+    if args.font is None:
+        args.font = resolve_font(None, account)
+    if args.asset_out is None:
+        args.asset_out = account_path(account, "watermark_asset_out", ROOT) or \
+            os.path.join(ROOT, "水印", "水印透明图.png")
     if not os.path.isfile(args.input):
         print("ERR: 输入不存在: " + args.input)
+        sys.exit(2)
+    if not os.path.isfile(args.avatar):
+        print("ERR: 头像不存在: " + args.avatar)
         sys.exit(2)
     probed_w, probed_h, fps, fps_str = probe_video(args.input)
     # 片段裁剪时水印尺寸/安全区按整片分辨率算即可（由输入探测到）

@@ -18,12 +18,27 @@ import json
 
 
 def ensure_cublas_path():
-    extra = [
-        r"D:\Users\Administrator\AppData\Local\VideoCaptioner\resource\bin\Faster-Whisper-XXL\_xxl_data\torch\lib",
-        r"D:\Users\Administrator\AppData\Local\VideoCaptioner\resource\bin\Faster-Whisper-XXL\_xxl_data\ctranslate2",
-    ]
+    """把 VideoCaptioner 自带 cuBLAS/cTranslate2 DLL 目录加入 PATH。
+    路径来源优先级：环境变量 WHISPER_LIB_DIRS（os.pathsep 分隔）> VIDEOCAPTIONER_HOME > 本机默认目录。"""
+    extra = []
+    env_dirs = os.environ.get("WHISPER_LIB_DIRS")
+    if env_dirs:
+        extra += [p for p in env_dirs.split(os.pathsep) if p]
+    home = os.environ.get("VIDEOCAPTIONER_HOME", r"D:\Users\Administrator\AppData\Local\VideoCaptioner")
+    if home:
+        h = home
+        if os.path.isdir(os.path.join(h, "resource", "bin", "Faster-Whisper-XXL")):
+            base_x = os.path.join(h, "resource", "bin", "Faster-Whisper-XXL")
+        elif os.path.basename(os.path.normpath(h)) == "Faster-Whisper-XXL":
+            base_x = h
+        else:
+            base_x = os.path.join(h, "resource", "bin", "Faster-Whisper-XXL") \
+                if os.path.basename(os.path.normpath(h)) == "VideoCaptioner" else h
+        extra += [os.path.join(base_x, "_xxl_data", "torch", "lib"),
+                  os.path.join(base_x, "_xxl_data", "ctranslate2")]
+    extra = [p for p in extra if p and os.path.isdir(p)]
     cur = os.environ.get("PATH", "")
-    parts = [p for p in extra if p and p not in cur]
+    parts = [p for p in extra if p not in cur]
     if parts:
         os.environ["PATH"] = os.pathsep.join(parts + [cur]) if cur else os.pathsep.join(parts)
 

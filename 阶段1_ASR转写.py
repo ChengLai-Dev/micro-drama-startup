@@ -1,27 +1,46 @@
 # -*- coding: utf-8 -*-
-# 阶段1-A GPU ASR 逐集转写（faster-whisper-medium / device=cuda 强制）
-# 用法: python script\阶段1_ASR转写.py [--ep 1,2,...] [--force]
-# 输入: 原片\第N集.mp4
-# 输出: 字幕\epNN.json（含 segments 句级时间戳与文本）、字幕\epNN.txt、字幕\_进度_asr.json
+# 阶段1-A GPU ASR 逐集转写（faster-whisper-medium / device=cuda 强制；通用：集数/源命名/临时目录不写死）
+# 用法: python 阶段1_ASR转写.py [--drama-dir 工作区\<剧名>] [--ep 1,2,...] [--force] [--model 路径]
+# 输入: <剧>\原片\<源文件>（自动扫描 第N集.mp4 / epNN.mp4 等）
+# 输出: <剧>\字幕\epNN.json（segments 句级时间戳与文本）、字幕\epNN.txt、字幕\_进度_asr.json
 # 缓存: 字幕\epNN.json 已存在且非 --force 则跳过
+import argparse
 import json
 import os
 import subprocess
 import sys
+import tempfile
 import time
 import wave
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-TOOLS = os.path.dirname(os.path.dirname(ROOT))
-sys.path.insert(0, os.path.join(TOOLS, "tools"))
+REPO_ROOT = os.path.dirname(os.path.abspath(__file__))
+if os.path.join(REPO_ROOT, "tools") not in sys.path:
+    sys.path.insert(0, os.path.join(REPO_ROOT, "tools"))
 from 通用GPU工具模板 import load_whisper_gpu, ProgressWriter  # noqa: E402
 from GPU队列 import gpu_slot  # noqa: E402
+from 剧配置 import resolve_drama_dir, discover_sources, drama_name, find_repo_root, probe_video  # noqa: E402
 
-SRC_DIR = os.path.join(ROOT, "原片")
-SUB_DIR = os.path.join(ROOT, "字幕")
-MODEL_PATH = r"D:\Users\Administrator\AppData\Local\VideoCaptioner\AppData\models\faster-whisper-medium"
-WAV_TMP = r"D:\Code\temp\yqbj_audio"
-PROGRESS = os.path.join(SUB_DIR, "_进度_asr.json")
+try:
+    REPO_ROOT = find_repo_root()
+except SystemExit:
+    pass
+
+# 模型路径：--model > 环境变量 > 本机默认候选
+MODEL_CANDIDATES = [
+    os.environ.get("WHISPER_MODEL_PATH") or "",
+    os.environ.get("WHISPER_MODEL") or "",
+    r"D:\Users\Administrator\AppData\Local\VideoCaptioner\AppData\models\faster-whisper-medium",
+]
+
+
+def resolve_model_path(arg=None):
+    cands = [arg] if arg else []
+    cands += MODEL_CANDIDATES
+    for p in cands:
+        if p and os.path.exists(p):
+            return p
+    raise SystemExit("[阶段1-ASR] 找不到 Whisper 模型：请传 --model 或设 WHISPER_MODEL_PATH。候选=%s"
+                     % [p for p in cands if p])
 
 
 def decode_wav(src, wav_path):
@@ -35,10 +54,9 @@ def decode_wav(src, wav_path):
     return np.frombuffer(frames, dtype=np.int16).astype(np.float32) / 32768.0
 
 
-def transcribe_ep(model, ep, pw):
-    src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
-    out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
-    wav_path = os.path.join(WAV_TMP, "ep%02d.wav" % ep)
+def transcribe_ep(model, ep, src, sub_dir, wav_tmp, pw):
+    out_json = os.path.join(sub_dir, "ep%02d.json" % ep)
+    wav_path = os.path.join(wav_tmp, "ep%02d.wav" % ep)
     t0 = time.time()
     pw.step("decode_ep%02d" % ep, src)
     audio = decode_wav(src, wav_path)
@@ -69,7 +87,7 @@ def transcribe_ep(model, ep, pw):
         })
     data = {
         "ep": ep,
-        "source": "第%d集.mp4" % ep,
+        "source": os.path.basename(src),
         "duration": round(dur, 3),
         "language": info.language,
         "language_probability": round(info.language_probability, 3),
@@ -77,10 +95,10 @@ def transcribe_ep(model, ep, pw):
         "device": "cuda",
         "segments": segs,
     }
-    os.makedirs(SUB_DIR, exist_ok=True)
+    os.makedirs(sub_dir, exist_ok=True)
     with open(out_json, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
-    with open(os.path.join(SUB_DIR, "ep%02d.txt" % ep), "w", encoding="utf-8") as f:
+    with open(os.path.join(sub_dir, "ep%02d.txt" % ep), "w", encoding="utf-8") as f:
         for s in segs:
             f.write("[%6.2f-%6.2f] %s\n" % (s["start"], s["end"], s["text"]))
     try:
@@ -91,27 +109,39 @@ def transcribe_ep(model, ep, pw):
     return data
 
 
-def main():
-    args = sys.argv[1:]
-    force = "--force" in args
-    eps = []
-    if "--ep" in args:
-        eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
-    else:
-        eps = list(range(1, 31))
-    os.makedirs(SUB_DIR, exist_ok=True)
-    os.makedirs(WAV_TMP, exist_ok=True)
-    pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")
-    with gpu_slot("阶段1_ASR %s" % os.path.basename(ROOT), "eps=%s" % eps):
-        model = load_whisper_gpu(MODEL_PATH)
-        pw.step("model_loaded", "device=cuda")
-        for ep in eps:
-            out_json = os.path.join(SUB_DIR, "ep%02d.json" % ep)
-            if os.path.exists(out_json) and not force:
-                print("ep%02d cached, skip" % ep, flush=True)
-                continue
-            transcribe_ep(model, ep, pw)
-        pw.step("done", "")
+def main(argv=None):
+    ap = argparse.ArgumentParser(description="阶段1-A ASR 逐集转写（GPU 强制；集数/源文件名自动扫描）")
+    ap.add_argument("--drama-dir", default=None, help="剧工作区目录（默认 DRAMA_DIR / 当前剧）")
+    ap.add_argument("--ep", default=None, help="集号逗号列表（默认该剧全部集）")
+    ap.add_argument("--force", action="store_true")
+    ap.add_argument("--model", default=None, help="Whisper 模型目录（默认 WHISPER_MODEL_PATH 或本机默认）")
+    args = ap.parse_args(argv)
+    drama_dir = resolve_drama_dir(args.drama_dir, script_file=__file__, repo_root=REPO_ROOT)
+    disc = discover_sources(drama_dir)
+    all_eps = disc["episodes"]
+    eps = [int(x) for x in args.ep.split(",") if x.strip()] if args.ep else all_eps
+    missing = [e for e in eps if e not in disc["sources"]]
+    if missing:
+        raise SystemExit("[阶段1-ASR] 原片里没有这些集: %s（已有 %s）" % (missing, all_eps))
+    sub_dir = os.path.join(drama_dir, "字幕")
+    wav_tmp = os.path.join(tempfile.gettempdir(), "drama_asr_audio", drama_name(drama_dir))
+    progress_path = os.path.join(sub_dir, "_进度_asr.json")
+    os.makedirs(sub_dir, exist_ok=True)
+    os.makedirs(wav_tmp, exist_ok=True)
+    model_path = resolve_model_path(args.model)
+    pw = ProgressWriter(progress_path, "阶段1_ASR转写")
+    pending = [ep for ep in eps
+               if args.force or not os.path.exists(os.path.join(sub_dir, "ep%02d.json" % ep))]
+    for ep in eps:
+        if ep not in pending:
+            print("ep%02d cached, skip" % ep, flush=True)
+    if pending:
+        with gpu_slot("阶段1_ASR %s" % drama_name(drama_dir), "eps=%s" % pending):
+            model = load_whisper_gpu(model_path)
+            pw.step("model_loaded", "device=cuda")
+            for ep in pending:
+                transcribe_ep(model, ep, disc["sources"][ep], sub_dir, wav_tmp, pw)
+            pw.step("done", "")
     print("ALL DONE", flush=True)
     return 0
 

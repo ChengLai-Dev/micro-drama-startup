@@ -7,10 +7,10 @@
   python tools\\工具_文案批检.py 解说词定稿_V3.md --watch "只松半句,一口没付"
 
 检查（全部只报数不修改）:
-  - 句数/字数/预估时长(@5.9字/秒)/句长分布/长句>13字
+  - 句数/字数/预估时长(@--cps 字/秒，默认 7.0)/句长分布/长句>13字
   - 人名出现次数（--names 给名单；解说正文应为 0）
   - 转折/钩子词占比（参考片约 20%，仅作体感指标）
-  - 连续无原声区间估算（md 中 `| — | [O] ...` 原声标记切段；每句=字数/5.9+0.4s；**仅记录提示，不作硬规则**——参考片自己也不统一）
+  - 连续无原声区间估算（md 中 `| — | [O] ...` 原声标记切段；每句=字数/cps+0.4s；**仅记录提示，不作硬规则**——参考片自己也不统一）
   - 可疑缩略/病句扫描（--watch 关键词表）
 """
 import json
@@ -58,7 +58,7 @@ def main():
     if not sents:
         print("no sentences parsed")
         return 1
-    cps = 5.9
+    cps = float(args[args.index("--cps") + 1]) if "--cps" in args else 7.0
     lens = [len([c for c in t if not c.isspace()]) for _, t in sents]
     est = [round(l / cps + 0.4, 2) for l in lens]
     res = {

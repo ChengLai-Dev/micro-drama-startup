@@ -1,0 +1,43 @@
+{
+  "_说明": "步骤8/9 机检与发布版复检配置（自月薪八千旧脚本常量迁出）",
+  "qc": {
+    "n_tts_min_extra_s": 0.4,
+    "o_prep_min_frames": 7,
+    "o_prep_warn_frames": 8,
+    "o_margin_min_frames": 15,
+    "compare_top_frac": 1.0,
+    "flash_luma": 190.0,
+    "max_width": 952.0,
+    "enable_speech_speed_check": false,
+    "enable_cut_short_check": false,
+    "tts_lead_s": 0.25,
+    "silence_head_guard_s": 0.2,
+    "silence_tail_guard_s": 0.05,
+    "font_px": 72
+  },
+  "release_qc": {
+    "max_width": 952.0,
+    "require_no_spaces": false,
+    "residual_check_mode": "legacy_band",
+    "residual_legacy": {
+      "band_y0": 1320,
+      "band_y1": 1500,
+      "white_thresh": 225,
+      "row_min_px": 25,
+      "glyph_h_min": 55,
+      "glyph_h_max": 78,
+      "glyph_top_min": 1352,
+      "glyph_top_max": 1372,
+      "min_px": 800,
+      "min_w": 80
+    },
+    "enable_cut_short_check": false,
+    "enable_watermark_check": false,
+    "n_silence": {
+      "tts_lead_s": 0.25,
+      "head_guard_s": 0.2,
+      "tail_guard_s": 0.05
+    },
+    "o_expected_file": ""
+  }
+}

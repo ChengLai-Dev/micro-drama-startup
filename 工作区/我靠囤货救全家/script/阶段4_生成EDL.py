@@ -6,14 +6,14 @@ import argparse, json, math, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP = os.path.join(ROOT, "中间产物")
-BASE = os.path.dirname(os.path.dirname(ROOT))
-TOOLS = os.path.join(BASE, "tools")
-if TOOLS not in sys.path:
-    sys.path.insert(0, TOOLS)
+_TOOLS = os.path.join(ROOT, "..", "..", "tools")
+if os.path.isdir(_TOOLS) and os.path.abspath(_TOOLS) not in sys.path:
+    sys.path.insert(0, os.path.abspath(_TOOLS))
+from 剧配置 import load_profile  # noqa: E402
+_PROFILE = load_profile(ROOT)
+FPS = float(_PROFILE["fps"])
 # 2026-12-18 阶段4 preflight：写 EDL 前强制过「连切/短残留/N跨镜/O首尾残片」通用检查
 from 工具_连切与短镜检查 import analyze_edl as cut_short_analyze, render_markdown as cut_short_md  # noqa: E402
-
-FPS = 24
 
 # N 段源镜：(ep, start_frame, end_frame_excl, 选择理由)
 N_MAP = {
@@ -144,7 +144,7 @@ def main(argv=None):
     tts_list = json.load(open(os.path.join(ROOT, "解说配音", "tts_裁剪_V1.json"), encoding="utf-8"))["sentences"]
     tts = {s["id"]: s for s in tts_list}
     ep_tot = {}
-    for ep in range(1, 20):
+    for ep in _PROFILE["episodes"]:
         ep_tot[ep] = json.load(open(os.path.join(ROOT, "索引", "镜头表", "ep%02d.json" % ep), encoding="utf-8"))["total_frames"]
     # 组装顺序：按定稿第 3 节顺序（N/O 交替，O 位置来自定稿粗标）
     order = ["N001", "N002", "N003", "N004", "N005", "N006", "N007", "N008", "N009", "N010", "N011", "N012", "N013",

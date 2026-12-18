@@ -1,0 +1,30 @@
+{
+  "_说明": "步骤8/9 机检与发布版复检配置（2026-12-18 自囤货旧脚本常量迁出；策略值非剧名）",
+  "qc": {
+    "n_tts_min_extra_s": 0.12,
+    "o_prep_min_frames": 7,
+    "o_prep_warn_frames": 8,
+    "o_margin_min_frames": 15,
+    "compare_top_frac": 0.552,
+    "flash_luma": 190.0,
+    "max_width": 952.0,
+    "enable_speech_speed_check": true,
+    "enable_cut_short_check": true,
+    "tts_lead_s": 0.05,
+    "silence_head_guard_s": 0.04,
+    "silence_tail_guard_s": 0.01
+  },
+  "release_qc": {
+    "max_width": 952.0,
+    "require_no_spaces": true,
+    "residual_check_mode": "masker",
+    "enable_cut_short_check": true,
+    "enable_watermark_check": true,
+    "n_silence": {
+      "tts_lead_s": 0.05,
+      "head_guard_s": 0.04,
+      "tail_guard_s": 0.01
+    },
+    "o_expected_file": "中间产物/O台词原文.json"
+  }
+}

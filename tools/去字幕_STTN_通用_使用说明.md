@@ -2,7 +2,8 @@
 
 适用：Cocos 之外通用的短剧/视频原片烧录白色字幕去除（单行白字黑描边、底部居中或非居中）。
 口径：CUDA 强制、NVENC 强制、不回退 CPU/x264；不覆盖旧母带（版本化）；先标定 → 硬样本小样目检 → 再跑全片（AGENTS 硬规则 32）。
-> 2026-12-18 升级把《我靠囤货救全家》V5 去字幕残影根治的经验固化为通用能力：**一键入口 `工具_去字幕一键.py` ＋ 稳健掩码 `去字幕_稳健掩码.py` ＋ 独立验收 `去字幕_独立验收.py`**。旧的 `去字幕_STTN_通用.py` 单工具用法保持兼容（配置模板旧字段全部保留，新字段多出来的块旧工具会忽略）。
+> 2026-12-18 升级把《我靠囤货救全家》V5 去字幕残影根治的经验固化为通用能力：**一键入口 `工具_去字幕一键.py` ＋ 稳健掩码 `去字幕_稳健掩码.py` ＋ 独立验收 `去字幕_独立验收.py`**。`去字幕_STTN_通用.py` 单工具入口保留，但**配置必须用该剧 calibrate 后的 `分析\去字幕配置.json`**（模板不再含像素标定值，直接拿模板传 `--config` 会报缺标定键退出）。
+> 2026-12-18 通用化修正：**通用模板 `去字幕_STTN_通用_配置模板.json` 只保留算法/模型/编码默认值，不再携带任何剧的像素标定值**（width/height/fps/band_*/row_*/primary_*/glyph_*/window_*/center_x/cluster_gap）。标定值只来自该剧 `分析\去字幕配置.json`（由 `字幕带标定.py`/`calibrate` 写出，带 `_calibrated: true` 与 width/height/fps/source_pattern）。`sample/run/qa/patch/suggest` 若该剧未标定或分辨率/fps 与源不符会直接拒绝，不再静默套用别剧参数；独立验收时间轴按 EDL/cfg fps 换算（不再写死 24fps），稳健掩码/QA 的像素类默认值按 `height/1920` 自动缩放（显式配置不缩放）。
 
 ## 文件表
 
@@ -12,7 +13,7 @@
 | `tools\去字幕_稳健掩码.py` | 稳健掩码模块：基础掩码活跃帧放宽 seed（灰描边/细笔画）；`forced_rects` 单字/双字整行矩形掩码；`forced 候选自动发现`（默认只报告）。`--selftest` |
 | `tools\去字幕_独立验收.py` | 独立验收模块：原片 vs 母带差异残字检测（弱 masker 之外的第二判据）＋ GPU RapidOCR 逐条分类＋全段字幕带拼页。`--selftest` |
 | `tools\去字幕_STTN_通用.py` | 底层 STTN-det 执行器（掩码/推理/小样/EDL 片段/整条视频模式）；一键入口复用其切块、推理、进度、NVENC 口径 |
-| `tools\去字幕_STTN_通用_配置模板.json` | 配置模板：旧字段（字幕带/字形/窗口/膨胀等）＋ 新增 `robust_mask`、`qa`、`hard_sample` 三块 |
+| `tools\去字幕_STTN_通用_配置模板.json` | 通用**算法默认模板**（不含任何剧像素标定；新剧标定值写在该剧 `分析\去字幕配置.json`；可配置 `robust_mask`/`qa`/`hard_sample` 非像素开关） |
 | `tools\字幕带标定.py` | 换剧自动测原字幕白芯带/字高并生成配置与 `字幕带标定_preview.jpg`（一键入口 calibrate 自动调用） |
 
 ## 换剧标准 4 步（最简命令，在仓库根执行）
@@ -45,7 +46,7 @@ python tools\工具_去字幕一键.py --drama-dir "工作区\<剧名>" --step q
 
 | step | 做什么 | 产物 / 注意 |
 |---|---|---|
-| `calibrate` | 复用已有配置只打印（不改文件）；配置不存在或缺关键参数时调用 `字幕带标定.py` 自动标定并把 `fps/width/height` 从 EDL/原片写入配置（不硬编码 25）；补全新配置块；打印白芯带/建议值 | `分析\去字幕配置.json`、`分析\字幕带标定_preview.jpg` |
+| `calibrate` | 检查该剧配置是否齐（缺文件/缺标定键/分辨率或 fps 与源不符 → 自动重新标定，`--recalibrate` 强制）；已有完整且规格一致的标签配置只打印不改文件；`字幕带标定.py` 自动探测源宽高/fps 与命名，写 `width/height/fps/source_pattern/_calibrated`；重标定时保留旧配置里的 `robust_mask.forced_rects` 等手填块 | `分析\去字幕配置.json`、`分析\字幕带标定_preview.jpg` |
 | `sample` | 从 EDL 各段字幕活跃帧按风险分（字幕带白芯/低饱和占比 0.55＋亮像素占比 0.25＋平均亮度 0.20）排序挑 `hard_sample.count`（默认 16，建议 12–20）个最高风险帧，每段最多 `max_per_seg` 防扎堆；支持 `--extra-sample`；同时输出 forced 候选提示；用**稳健掩码**跑 STTN 出源/掩码/去字三格对比图 | `中间产物\去字幕小样_自动[_V2..]\epXX_fNNNNN_compare.jpg`、`_clean.jpg`、`sample_manifest.json`、`forced候选.json`；已存在目录自动版本化，显式 `--sample-out-dir` 已存在需 `--force` |
 | `run` | 复用 `去字幕_STTN_通用.py` 的 EDL 切块（镜头边界+`max_task_frames`）/进度 json/NVENC p4 cq19 口径，用 `RobustMasker` 从原片整片去字幕；输出帧数强制等于 `edl.total_frames`；NVENC 失败非零退出不回退 | `中间产物\发布版_去字幕_视频_V{N}.mp4`（默认自增版本，拒绝覆盖；显式 `--out` 已存在需 `--force`）、`进度_去字幕_<out名>.json`、`forced候选_<out名>.json` |
 | `qa` | **独立验收**：① 逐帧独立差异残字检测（不依赖去字幕掩码）② RapidOCR(GPU) 每 `ocr_interval` 帧（默认 2）扫字幕带，显式 CUDA provider 自检失败即退出 ③ 命中逐条分类 `字幕残留/画面自然文字/误检/待核` ④ 全段每段 3 个原字幕活跃帧裁字幕带拼页 | `审核\发布版抽检\<母带名>_qa.json`、`_qa.md`、`字幕带抽检_<母带名>\page_XX.jpg`、`抽检清单.json`、`_ocr_cache\*.json`；残字 0 且待核 0 → PASS(exit 0)，否则 exit 1 |
@@ -54,7 +55,7 @@ python tools\工具_去字幕一键.py --drama-dir "工作区\<剧名>" --step q
 
 ## 稳健掩码配置（`配置模板` → `robust_mask` 块；可被剧配置 `分析\去字幕配置.json` 同名块覆盖）
 
-> 下列默认值参考《我靠囤货救全家》V5 实战（2026-12-18）。换剧可沿用，但 `band_*/row_*/primary_*/glyph_*` 必须用该剧标定值；硬样本小样通过后再跑全片。
+> 下列默认值参考《我靠囤货救全家》V5 实战（2026-12-18）。换剧可沿用（像素类默认值会按该剧 `height/1920` 自动缩放），但 `band_*/row_*/primary_*/glyph_*` 必须用该剧标定值；硬样本小样通过后再跑全片。
 
 | 键 | 参考默认 | 说明 |
 |---|---|---|

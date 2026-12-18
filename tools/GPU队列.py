@@ -17,7 +17,7 @@
     # 嵌套调用（外层已持锁，子进程继承 GPU_QUEUE_TOKEN）会直接放行，避免死锁。
 
 环境变量：
-    GPU_QUEUE_DIR      状态目录（默认 D:\\Code\\temp\\gpu_queue，无 D:\\Code\\temp 时用系统临时目录）
+    GPU_QUEUE_DIR      状态目录（默认系统临时目录下的 gpu_queue；旧默认 D:\Code\temp\gpu_queue 可通过该变量保持）
     GPU_QUEUE_TIMEOUT  排队最长等待秒数；默认 0=不超时（由 OpenCode shell 自动转后台）
     GPU_QUEUE_TOKEN    内部使用：持有者写入，子进程继承后跳过重复申请
     GPU_QUEUE_POLL     轮询间隔秒，默认 0.5
@@ -49,14 +49,23 @@ class GpuQueueTimeout(RuntimeError):
     pass
 
 
+LEGACY_QUEUE_DIR = r"D:\Code\temp\gpu_queue"
+_legacy_warned = False
+
+
 def queue_dir():
+    global _legacy_warned
     d = os.environ.get(DIR_ENV)
     if not d:
-        base = r"D:\Code\temp"
-        if os.name == "nt" and os.path.isdir(base):
-            d = os.path.join(base, "gpu_queue")
-        else:
-            d = os.path.join(tempfile.gettempdir(), "gpu_queue")
+        d = os.path.join(tempfile.gettempdir(), "gpu_queue")
+        if not _legacy_warned and os.name == "nt" and os.path.isdir(LEGACY_QUEUE_DIR):
+            tdir = os.path.join(LEGACY_QUEUE_DIR, "tickets")
+            has_tickets = os.path.isdir(tdir) and any(n.endswith(".json") for n in os.listdir(tdir))
+            if os.path.exists(os.path.join(LEGACY_QUEUE_DIR, "holder.json")) or has_tickets:
+                _legacy_warned = True
+                print("[GPU队列] 注意：旧队列目录 %s 里仍有票据/持有者，而本进程用的是 %s；两边互不可见，"
+                      "会导致 GPU 任务并发。请统一设 GPU_QUEUE_DIR。" % (LEGACY_QUEUE_DIR, d),
+                      file=sys.stderr, flush=True)
     d = os.path.abspath(d)
     os.makedirs(os.path.join(d, "tickets"), exist_ok=True)
     return d

@@ -10,6 +10,9 @@
   python tools\\字幕带标定.py --source "工作区\\某剧\\原片\\第1集.mp4" --step 2.0
   python tools\\字幕带标定.py --source ... --out-config "工作区\\某剧\\分析\\去字幕配置.json"
 
+宽/高/帧率默认从第一个源视频自动探测（--width/--height/--fps 仅用于显式覆盖）；
+输出配置带 _calibrated=true、width/height/fps/source_pattern 与标定时间，供通用去字幕工具校验。
+
 流程（AGENTS 硬规则32）：
   1) 跑本工具得到字幕带测量 + 建议配置；看输出目录里的 *_band_preview.jpg 确认框选的是字幕行；
   2) 人工改好配置（至少核对 band_y0/y1、primary_*、glyph_*、window_y0/h）；
@@ -19,12 +22,18 @@ import argparse
 import glob
 import json
 import os
+import re
 import sys
+import time
 
 import cv2
 import numpy as np
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if os.path.join(ROOT, "tools") not in sys.path:
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+from 剧配置 import pattern_glob  # noqa: E402
+
 DEFAULT_TEMPLATE = os.path.join(ROOT, "tools", "去字幕_STTN_通用_配置模板.json")
 
 
@@ -37,13 +46,51 @@ def imwrite_u(path, img):
         f.write(buf.tobytes())
 
 
+def _infer_pattern(files, default):
+    if not files:
+        return default
+    base = os.path.basename(files[0])
+    m = re.match(r"^第(0*\d+)集(\.[A-Za-z0-9]+)$", base)
+    if m:
+        raw = m.group(1)
+        pad = len(raw) if raw.startswith("0") else 0
+        return ("第{ep:0%dd}集%s" % (pad, m.group(2))) if pad else ("第{ep}集%s" % m.group(2))
+    m2 = re.match(r"^ep(0*\d+)(\.[A-Za-z0-9]+)$", base, re.I)
+    if m2:
+        raw = m2.group(1)
+        pad = len(raw) if raw.startswith("0") else 0
+        return ("ep{ep:0%dd}%s" % (pad, m2.group(2))) if pad else ("ep{ep}%s" % m2.group(2))
+    return default
+
+
 def list_sources(source, pattern, eps):
+    """返回 (files, used_pattern)。始终从实际文件名反推补零宽度（如 第001集→第{ep:03d}集）。"""
     if os.path.isfile(source):
-        return [source]
-    files = sorted(glob.glob(os.path.join(source, pattern.replace("{ep}", "*"))))
+        return [source], pattern
+    files = sorted(glob.glob(os.path.join(source, pattern_glob(pattern))))
+    used = _infer_pattern(files, pattern)
+    if not files:
+        vid = (".mp4", ".mov", ".mkv")
+        allv = sorted(os.path.join(source, n) for n in os.listdir(source)
+                      if os.path.splitext(n)[1].lower() in vid)
+        zh = [f for f in allv if re.match(r"^第0*\d+集\.", os.path.basename(f))]
+        ep = [f for f in allv if re.match(r"^ep0*\d+\.", os.path.basename(f), re.I)]
+        files = zh or ep or allv
+        used = _infer_pattern(files, pattern)
     if eps:
-        return [f for f in files if any(("第%d集" % e) in os.path.basename(f) or ("ep%02d" % e) in os.path.basename(f) for e in eps)]
-    return files
+        out = []
+        for f in files:
+            b = os.path.basename(f)
+            ok = False
+            for e in eps:
+                if ("第%d集" % e) in b or ("第%02d集" % e) in b or \
+                        re.search(r"ep0*%d\." % e, b, re.I):
+                    ok = True
+                    break
+            if ok:
+                out.append(f)
+        files = out
+    return files, used
 
 
 def measure_frame(frame, W, H, args):
@@ -97,8 +144,9 @@ def main():
     ap.add_argument("--ep", default="", help="只测指定集，如 1,2,3（默认目录下全部匹配文件，最多 max-files 个）")
     ap.add_argument("--max-files", type=int, default=3, help="目录模式下最多取几个视频文件")
     ap.add_argument("--step", type=float, default=2.0, help="抽帧间隔秒，默认 2.0")
-    ap.add_argument("--width", type=int, default=1080)
-    ap.add_argument("--height", type=int, default=1920)
+    ap.add_argument("--width", type=int, default=None, help="画面宽（默认探测第一个源视频）")
+    ap.add_argument("--height", type=int, default=None, help="画面高（默认探测第一个源视频）")
+    ap.add_argument("--fps", type=float, default=None, help="帧率（默认探测第一个源视频）")
     ap.add_argument("--white-thresh", type=int, default=225, help="白芯阈值 min(r,g,b)，默认 225")
     ap.add_argument("--sat-max", type=int, default=55, help="白芯饱和度上限 max-min，默认 55")
     ap.add_argument("--region-frac", type=float, default=0.55, help="只在下半画面(从该比例往下)找字幕带，默认 0.55")
@@ -108,11 +156,33 @@ def main():
     args = ap.parse_args()
 
     eps = [int(x) for x in args.ep.split(",") if x.strip().isdigit()] if args.ep else []
-    srcs = list_sources(args.source, args.pattern, eps)[:args.max_files]
+    srcs, pattern_used = list_sources(args.source, args.pattern, eps)
+    srcs = srcs[:args.max_files]
     if not srcs:
         raise SystemExit("找不到源视频: %s (pattern=%s)" % (args.source, args.pattern))
     out_dir = args.out_dir or (os.path.dirname(os.path.abspath(srcs[0])) if len(srcs) == 1 else os.path.abspath(args.source))
     os.makedirs(out_dir, exist_ok=True)
+
+    # 宽/高/帧率：未显式给定时探测第一个源视频，不默认 1080x1920/25fps
+    cap0 = cv2.VideoCapture(srcs[0])
+    if not cap0.isOpened():
+        raise SystemExit("打不开源视频: " + srcs[0])
+    detected_w = int(cap0.get(cv2.CAP_PROP_FRAME_WIDTH) or 0)
+    detected_h = int(cap0.get(cv2.CAP_PROP_FRAME_HEIGHT) or 0)
+    detected_fps = float(cap0.get(cv2.CAP_PROP_FPS) or 0.0)
+    cap0.release()
+    if args.width is None:
+        if detected_w <= 0:
+            raise SystemExit("无法探测源视频宽度，请用 --width 显式指定: " + srcs[0])
+        args.width = detected_w
+    if args.height is None:
+        if detected_h <= 0:
+            raise SystemExit("无法探测源视频高度，请用 --height 显式指定: " + srcs[0])
+        args.height = detected_h
+    if args.fps is None:
+        args.fps = detected_fps if detected_fps > 0 else None
+    if not args.fps or args.fps <= 0:
+        raise SystemExit("无法探测源视频帧率，请用 --fps 显式指定: " + srcs[0])
 
     samples = []
     preview_done = False
@@ -121,7 +191,7 @@ def main():
         if not cap.isOpened():
             print("WARN 打不开: " + src, flush=True)
             continue
-        fps = float(cap.get(cv2.CAP_PROP_FPS) or 25.0)
+        fps = float(cap.get(cv2.CAP_PROP_FPS) or args.fps)
         total = int(cap.get(cv2.CAP_PROP_FRAME_COUNT) + 0.5)
         step_frames = max(1, int(round(fps * args.step)))
         idx = int(round(fps * 0.5))
@@ -180,6 +250,8 @@ def main():
     win_h = max(64, min(H - win_y0, (win_h // 8) * 8))
     suggested = {
         "width": W, "height": H,
+        "fps": round(float(args.fps), 4),
+        "source_pattern": pattern_used,
         "band_y0": int(band_y0), "band_y1": int(band_y1),
         "white_thresh": args.white_thresh, "sat_max": args.sat_max,
         "primary_min_area": max(60, int(round(0.055 * h_med * h_med))),
@@ -195,18 +267,24 @@ def main():
         "glyph_top_split_y": max(0, y0_med - max(2, int(round(h_med * 0.04)))),
         "glyph_top_min_h": int(round(h_med * 0.88)),
         "cluster_gap": int(round(h_med * 3.0)),
+        "min_primary": 2,
         "center_x": int(round(cx_med)),
         "center_symmetry": True,
+        "line_x_pad_left": int(round(16 * H / 1920.0)),
+        "line_x_pad_right": int(round(18 * H / 1920.0)),
         "row_y0": int(row_y0), "row_y1": int(row_y1),
         "low_white_thresh": max(120, args.white_thresh - 20), "low_sat_max": min(120, args.sat_max + 15),
         "dark_thresh": 95,
         "near_dark_kernel": int(round(h_med * 0.28)) | 1,
-        "dilate_kernel": 15, "dilate_iters": 2,
+        "dilate_kernel": max(3, int(round(15 * H / 1920.0)) | 1),
+        "dilate_iters": 2,
         "window_y0": int(win_y0), "window_h": int(win_h),
     }
     res = {
         "sources": [os.path.basename(s) for s in srcs],
         "sample_count": len(samples),
+        "width": W, "height": H, "fps": round(float(args.fps), 4),
+        "source_pattern": pattern_used,
         "white_thresh": args.white_thresh, "sat_max": args.sat_max, "step_s": args.step,
         "height_px": {"median": h_med, "p10": pct(hs, 0.1), "p90": pct(hs, 0.9), "min": min(hs), "max": max(hs)},
         "band_y0_median": y0_med, "band_y1_median": y1_med,
@@ -225,6 +303,9 @@ def main():
         if os.path.exists(args.template):
             cfg = json.load(open(args.template, encoding="utf-8"))
         cfg.update(suggested)
+        cfg["_calibrated"] = True
+        cfg["_calibrated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+        os.makedirs(os.path.dirname(os.path.abspath(args.out_config)), exist_ok=True)
         with open(args.out_config, "w", encoding="utf-8") as f:
             json.dump(cfg, f, ensure_ascii=False, indent=2)
         print("配置已写出（仍需核对/小样验收）: " + args.out_config)

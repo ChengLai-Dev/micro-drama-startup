@@ -78,11 +78,29 @@ def deep_update(base, override):
     return out
 
 
-def get_robust_cfg(cfg):
+def _scaled_robust_defaults(cfg):
+    """默认像素参数按 cfg.height/1920 等比缩放（1080x1920 标定基准）；显式写在 robust_mask 里的值不缩放。"""
+    H = float(cfg.get("height") or 0)
     r = dict(ROBUST_DEFAULTS)
+    if H <= 0:
+        return r
+    s = H / 1920.0
+    for k in ("bbox_pad_left", "bbox_pad_right", "bbox_pad_top", "bbox_pad_bottom",
+              "forced_pad_left", "forced_pad_right", "forced_pad_top", "forced_pad_bottom",
+              "forced_y_min_margin", "forced_y_max_margin",
+              "forced_fallback_y_pad_top", "forced_fallback_y_pad_bot"):
+        r[k] = max(1, int(round(r[k] * s)))
+    for k in ("forced_comp_min_area", "auto_forced_min_white_px", "auto_forced_extend_min_white_px"):
+        r[k] = max(1, int(round(r[k] * s * s)))
+    r["seed_near_dark_kernel"] = max(3, int(round(r["seed_near_dark_kernel"] * s)) | 1)
+    return r
+
+
+def get_robust_cfg(cfg):
+    r = _scaled_robust_defaults(cfg)
     if isinstance(cfg.get("robust_mask"), dict):
         for k, v in cfg["robust_mask"].items():
-            if not k.startswith("_"):
+            if not str(k).startswith("_"):
                 r[k] = v
     return r
 
@@ -119,8 +137,8 @@ class RobustMasker:
         self.c = cfg
         self.r = get_robust_cfg(cfg)
         self.base = base_masker
-        self.W = int(cfg.get("width", 1080))
-        self.H = int(cfg.get("height", 1920))
+        self.W = int(cfg["width"])
+        self.H = int(cfg["height"])
         self.by0 = int(cfg.get("band_y0", 0))
         self.by1 = int(cfg.get("band_y1", self.H))
         # 兼容旧工具：dilate_kernel / dilate_iters 在顶层；稳健块可覆盖
@@ -143,11 +161,12 @@ class RobustMasker:
         ymax = ry1 + int(r.get("forced_y_max_margin", 11))
         min_area = int(r.get("forced_comp_min_area", 15))
         boxes = []
+        max_h_comp = max(8, int(round(120 * self.H / 1920.0)))
         for i in range(1, n):
             x, y, w, h, area = [int(v) for v in stats[i]]
             ya = y + self.by0
             if area >= min_area and x >= int(0.04 * self.W) and x + w <= int(0.96 * self.W) \
-                    and ya + h >= ymin and ya <= ymax and h <= 120:
+                    and ya + h >= ymin and ya <= ymax and h <= max_h_comp:
                 boxes.append((x, x + w, ya, ya + h))
         m = np.zeros((self.H, self.W), dtype=np.uint8)
         if boxes:
@@ -202,12 +221,14 @@ def _loose_glyph_like_components(fr, cfg):
     mx = band.max(axis=2)
     wh = ((mn > int(cfg["white_thresh"])) & ((mx - mn) < int(cfg["sat_max"]))).astype(np.uint8)
     n, lab, stats, cent = cv2.connectedComponentsWithStats(wh, 8)
+    H = float(cfg.get("height") or 1920)
+    s = H / 1920.0
     comps = []
     for i in range(1, n):
         x, y, w, h, area = [int(v) for v in stats[i]]
         ya = y + by0
         bottom = ya + h
-        if area < max(40, 0.5 * float(cfg.get("primary_min_area", 250))):
+        if area < max(40.0, 0.5 * float(cfg.get("primary_min_area", 250))) * s * s:
             continue
         if w < int(cfg.get("primary_min_w", 6)) or w > int(cfg.get("primary_max_w", 142)):
             continue
@@ -268,9 +289,11 @@ def discover_missed_subtitle_candidates(cfg, base_masker, edl, source_dir, sourc
                 continue
             # 一行字幕：主字形至少 1 个；所有主字形在水平中心区域且成一个簇
             xs = [c["x"] for c in comps]
-            if max(xs) - min(xs) > 0.9 * float(cfg.get("width", 1080)):
+            if max(xs) - min(xs) > 0.9 * float(cfg["width"]):
                 continue
-            big = [c for c in comps if c["h"] >= 0.5 * float(cfg.get("primary_min_h", 33)) or c["area"] >= 250]
+            Hc = float(cfg.get("height") or 1920)
+            big = [c for c in comps if c["h"] >= 0.5 * float(cfg.get("primary_min_h", 33))
+                   or c["area"] >= 250.0 * (Hc / 1920.0) ** 2]
             if not big:
                 continue
             cand_frames[(ep, f)] = {"white_px": wh_total, "glyph_comps": len(comps),

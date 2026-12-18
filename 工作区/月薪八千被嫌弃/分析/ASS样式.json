@@ -1,0 +1,54 @@
+{
+  "_说明": "阶段5 审核片/看片版与阶段8 发布版字幕样式与时序（自月薪八千旧脚本常量迁出）",
+  "review": {
+    "font_name": "Microsoft YaHei",
+    "font_file": "字体/msyhbd.ttc",
+    "font_px": 72,
+    "ass_fs": 96,
+    "margin_v": 556,
+    "max_w": 940.0,
+    "keep_space": true,
+    "tts_lead_s": 0.25,
+    "ass_start_offset_s": 0.22,
+    "ass_tail_pad_s": 0.1,
+    "ass_end_safe_s": 0.02,
+    "fade_tail_s": 0.3,
+    "o_fade_s": 0.08
+  },
+  "release": {
+    "font_name": "Microsoft YaHei",
+    "font_file": "字体/msyhbd.ttc",
+    "font_px": 72,
+    "ass_fs": 96,
+    "margin_v": 480,
+    "max_w": 940.0,
+    "keep_space": true,
+    "tts_lead_s": 0.25,
+    "ass_start_offset_s": 0.22,
+    "ass_tail_pad_s": 0.1,
+    "ass_end_safe_s": 0.02,
+    "o_mode": "detect_runs",
+    "o_lines_file": "中间产物/O台词行.json",
+    "o_detect": {
+      "band_y0": 1320,
+      "band_y1": 1500,
+      "white_thresh": 185,
+      "sat_max": 60,
+      "diff_min": 22,
+      "min_px": 120,
+      "min_run_frames": 3
+    },
+    "n_round_dp": 2
+  },
+  "bgm": {
+    "path": "BGM/TimeBack_剪映缓存_54b1a82e.mp3",
+    "start_offset_s": 12.0,
+    "target_rms_dbfs": -28.0,
+    "stop_o_ids": [
+      "O013"
+    ],
+    "fade_in_s": 0.5,
+    "fade_out_s": 0.3,
+    "stop_edge_fade_s": 0.5
+  }
+}

@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # IndexTTS-2.5 本地配音（零样本克隆；支持 <字|PINYIN> 强制读音，如 <饿|E4>）
-# 部署目录: D:\Code\downloads\index-tts  模型: checkpoints_25
+# 部署目录: 环境变量 INDEXTTS_HOME（默认 D:\Code\downloads\index-tts）  模型: checkpoints_25
 # 2026-12-18 接入全局 GPU 队列（tools\GPU队列.py）：多会话同时调用时阻塞排队，同一时刻只跑一个 GPU 任务
 # 用法:
 #   .venv\Scripts\python.exe tools\工具_IndexTTS配音.py --prompt ref.wav --text "一伙枪手闯进家门" --out out.wav
@@ -16,7 +16,7 @@ if _HERE not in sys.path:
     sys.path.insert(0, _HERE)
 from GPU队列 import gpu_slot  # noqa: E402
 
-ROOT = r"D:\Code\downloads\index-tts"
+ROOT = os.environ.get("INDEXTTS_HOME", r"D:\Code\downloads\index-tts")
 sys.path.insert(0, ROOT)
 os.environ.setdefault("USE_MODELSCOPE", "true")
 

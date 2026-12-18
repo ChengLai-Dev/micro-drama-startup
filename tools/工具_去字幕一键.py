@@ -49,6 +49,8 @@ import numpy as np
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
+if HERE not in sys.path:
+    sys.path.insert(0, HERE)
 
 
 def _load_mod(name, path):
@@ -62,9 +64,16 @@ def _load_mod(name, path):
 rm_mod = _load_mod("subtitlerobust", os.path.join(HERE, "去字幕_稳健掩码.py"))
 qa_mod = _load_mod("subtitleqa", os.path.join(HERE, "去字幕_独立验收.py"))
 _st = _load_mod("sttn_tool_main", os.path.join(HERE, "去字幕_STTN_通用.py"))
+import 剧配置 as jc  # noqa: E402
+from GPU队列 import gpu_slot  # noqa: E402
 TEMPLATE_PATH = os.path.join(HERE, "去字幕_STTN_通用_配置模板.json")
 CALIB_TOOL = os.path.join(HERE, "字幕带标定.py")
 MASTER_PREFIX = "发布版_去字幕_视频_V"
+
+
+def src_path(ctx, cfg, ep):
+    """按配置里的源命名模板定位真实文件（保留补零宽度；找不到就报错，不静默跳过该集）。"""
+    return jc.resolve_source_path(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4"), ep)
 MASTER_RE = re.compile(r"^发布版_去字幕_视频_V(\d+)\.mp4$")
 
 
@@ -83,22 +92,22 @@ def resolve_dir(p, base=None):
 
 
 def load_base_cfg():
+    """算法默认 + 通用模板（模板不含任何剧的像素标定；标定值只来自该剧 分析\\去字幕配置.json）。"""
     cfg = dict(_st.DEFAULT_CFG)
     if os.path.exists(TEMPLATE_PATH):
         try:
             tpl = json.load(open(TEMPLATE_PATH, encoding="utf-8"))
             for k, v in tpl.items():
-                if not k.startswith("_"):
+                if str(k).startswith("_"):
+                    continue
+                if isinstance(v, dict) and isinstance(cfg.get(k), dict):
+                    merged = dict(cfg[k])
+                    merged.update(v)
+                    cfg[k] = merged
+                else:
                     cfg[k] = v
         except Exception as ex:
-            print("[warn] 模板读取失败，用内置 DEFAULT_CFG:", ex)
-    # 新块默认
-    for blk, default in (("robust_mask", rm_mod.ROBUST_DEFAULTS), ("qa", qa_mod.QA_DEFAULTS),
-                         ("hard_sample", {"count": 16, "band_pad": 16, "max_per_seg": 2, "extra_samples": ""})):
-        base = dict(default)
-        if isinstance(cfg.get(blk), dict):
-            base.update({k: v for k, v in cfg[blk].items() if not k.startswith("_")})
-        cfg[blk] = base
+            raise SystemExit("[去字幕] 通用模板读取失败 %s: %s" % (TEMPLATE_PATH, ex))
     return cfg
 
 
@@ -112,29 +121,68 @@ def load_cfg(drama_dir, config_path=None):
         except Exception as ex:
             raise SystemExit("配置 JSON 解析失败 %s: %s" % (cpath, ex))
     for k, v in drama_cfg.items():
-        if k.startswith("_"):
+        if str(k).startswith("_"):
             continue
         if isinstance(v, dict) and isinstance(cfg.get(k), dict):
-            cfg[k].update(v)
+            merged = dict(cfg[k])
+            merged.update(v)
+            cfg[k] = merged
         else:
             cfg[k] = v
     return cfg, cpath, bool(drama_cfg)
 
 
-REQUIRED_CFG_KEYS = ["width", "height", "fps", "band_y0", "band_y1", "white_thresh", "sat_max",
-                     "primary_min_area", "primary_min_w", "primary_max_w", "primary_min_h", "primary_max_h",
-                     "primary_max_fill", "glyph_bottom_min", "glyph_bottom_max", "glyph_center_y_min",
-                     "glyph_center_y_max", "glyph_top_split_y", "glyph_top_min_h", "cluster_gap", "min_primary",
-                     "center_x", "line_x_pad_left", "line_x_pad_right", "row_y0", "row_y1", "low_white_thresh",
-                     "low_sat_max", "dark_thresh", "near_dark_kernel", "window_y0", "window_h", "dilate_kernel", "dilate_iters"]
+# 兼容旧名：现在检查的是「该剧标定配置」里的字幕带/几何键（模板不再提供）
+REQUIRED_CFG_KEYS = list(_st.REQUIRED_CALIB_KEYS)
 
 
 def missing_cfg_keys(cfg):
-    return [k for k in REQUIRED_CFG_KEYS if cfg.get(k) in (None, "")]
+    return _st.missing_calib_keys(cfg)
+
+
+def calibration_issues(cfg, cfg_path, profile):
+    """返回该剧是否已完成可用标定的问题清单（空=已标定且规格与源一致）。"""
+    issues = []
+    if not cfg_path or not os.path.isfile(cfg_path):
+        issues.append("缺该剧标定配置 %s" % cfg_path)
+    miss = missing_cfg_keys(cfg)
+    if miss:
+        issues.append("配置缺标定键 %s" % ", ".join(miss[:8]))
+    prof = profile or {}
+    if prof.get("width") and cfg.get("width") and cfg.get("height"):
+        if int(cfg["width"]) != int(prof["width"]) or int(cfg["height"]) != int(prof["height"]):
+            issues.append("分辨率不符 cfg=%sx%s 源=%sx%s" % (
+                cfg.get("width"), cfg.get("height"), prof.get("width"), prof.get("height")))
+    if prof.get("fps") and cfg.get("fps"):
+        if abs(float(cfg["fps"]) - float(prof["fps"])) > 0.02:
+            issues.append("fps 不符 cfg=%s 源=%s" % (cfg.get("fps"), prof.get("fps")))
+    return issues
+
+
+def require_calibrated(ctx):
+    issues = calibration_issues(ctx.get("cfg") or {}, ctx.get("config_path"), ctx.get("profile"))
+    if issues:
+        raise SystemExit(
+            "[去字幕] 当前剧尚未完成可用标定（%s）。\n"
+            "  先跑：python tools\\工具_去字幕一键.py --drama-dir 工作区\\<剧名> --step calibrate（或 --recalibrate）\n"
+            "  说明：通用模板不再携带任何剧的像素标定值，不会自动套用别剧参数。"
+            % "；".join(issues))
+
+
+def detect_fps(edl_path, source_dir, pattern):
+    """兼容旧调用：EDL > 原片探测；拿不到帧率明确报错（不再默认 25）。"""
+    edl = None
+    if edl_path and os.path.exists(edl_path):
+        try:
+            edl = json.load(open(edl_path, encoding="utf-8"))
+        except Exception:
+            edl = None
+    src = _st._first_source(source_dir, pattern) if source_dir and os.path.isdir(source_dir) else None
+    return jc.resolve_fps(edl=edl, video_path=src), ("EDL" if edl and edl.get("fps") else "原片探测")
 
 
 def first_source_info(source_dir, pattern):
-    files = sorted(glob.glob(os.path.join(source_dir, pattern.replace("{ep}", "*"))))
+    files = sorted(glob.glob(os.path.join(source_dir, jc.pattern_glob(pattern))))
     if not files:
         return None, None, None, None
     cap = cv2.VideoCapture(files[0])
@@ -145,74 +193,66 @@ def first_source_info(source_dir, pattern):
     return files[0], w, h, fps
 
 
-def detect_fps(edl_path, source_dir, pattern):
-    fps = None
-    src = "默认25"
-    if edl_path and os.path.exists(edl_path):
-        try:
-            e = json.load(open(edl_path, encoding="utf-8"))
-            if e.get("fps"):
-                fps = float(e["fps"]); src = "EDL:%s" % edl_path
-        except Exception:
-            pass
-    if fps is None:
-        _, _, _, f = first_source_info(source_dir, pattern)
-        if f and f > 1:
-            fps = float(f); src = "原片cv2"
-    if fps is None:
-        fps = 25.0
-    fps = int(round(fps)) if abs(fps - round(fps)) < 0.01 else fps
-    return fps, src
-
-
 # ------------------------------ steps ------------------------------
 def step_calibrate(ctx, args):
     drama = ctx["drama_dir"]
     cfg_path = ctx["config_path"]
-    need = (not os.path.exists(cfg_path))
-    cfg = None
-    if not need:
-        cfg, _, _ = load_cfg(drama, cfg_path)
-        miss = missing_cfg_keys(cfg)
-        if miss:
-            print("[calibrate] 现有配置缺关键参数 %s → 重新标定" % miss[:8], flush=True)
-            need = True
+    prof = ctx.get("profile") or {}
+    cfg, _, _ = load_cfg(drama, cfg_path)
+    issues = calibration_issues(cfg, cfg_path, prof)
+    need = bool(getattr(args, "recalibrate", False)) or bool(issues)
     if need:
+        if issues:
+            print("[calibrate] 需（重新）标定：%s" % "；".join(issues), flush=True)
+        old_blocks = {}
+        if os.path.isfile(cfg_path):
+            try:
+                old = json.load(open(cfg_path, encoding="utf-8"))
+                for blk in ("robust_mask", "qa", "hard_sample"):
+                    if isinstance(old.get(blk), dict):
+                        old_blocks[blk] = old[blk]
+            except Exception:
+                pass
         src_dir = ctx["source_dir"]
-        pattern = (json.load(open(cfg_path, encoding="utf-8")).get("source_pattern")
-                   if os.path.exists(cfg_path) else None) or "第{ep}集.mp4"
-        f0, w, h, f = first_source_info(src_dir, pattern)
-        if not f0:
-            raise SystemExit("[calibrate] 原片目录找不到匹配 %s 的视频: %s" % (pattern, src_dir))
+        pattern = prof.get("source_pattern") or "第{ep}集.mp4"
+        w, h, fps = prof.get("width"), prof.get("height"), prof.get("fps")
+        if not (w and h and fps):
+            first = _st._first_source(src_dir, pattern)
+            if not first:
+                raise SystemExit("[calibrate] 原片目录找不到匹配 %s 的视频: %s" % (pattern, src_dir))
+            pr = jc.probe_video(first)
+            w, h, fps = pr["width"], pr["height"], pr["fps"]
         out_dir = os.path.join(drama, "分析")
         os.makedirs(out_dir, exist_ok=True)
         cmd = [sys.executable, CALIB_TOOL, "--source", src_dir, "--pattern", pattern,
-               "--out-dir", out_dir, "--out-config", cfg_path, "--template", TEMPLATE_PATH]
-        if w and h:
-            cmd += ["--width", str(w), "--height", str(h)]
+               "--out-dir", out_dir, "--out-config", cfg_path, "--template", TEMPLATE_PATH,
+               "--width", str(w), "--height", str(h), "--fps", str(fps)]
         print("[calibrate] 自动标定：", " ".join(cmd), flush=True)
         r = subprocess.run(cmd, cwd=drama)
         if r.returncode != 0:
             raise SystemExit("[calibrate] 字幕带标定失败 rc=%d（详见上方输出；可调白芯阈值/region-frac 后重试）" % r.returncode)
-        # 补 fps / 新配置块（字幕带标定不写 fps）
         newcfg = json.load(open(cfg_path, encoding="utf-8"))
-        fps, fps_src = detect_fps(ctx["edl_path"], src_dir, pattern)
-        newcfg["fps"] = fps
-        if w and h:
-            newcfg["width"], newcfg["height"] = int(w), int(h)
-        # 确保新块存在（template 已带；若用户旧模板无则补默认）
-        base = load_base_cfg()
-        for blk in ("robust_mask", "qa", "hard_sample"):
-            blk_cur = dict(base[blk])
-            if isinstance(newcfg.get(blk), dict):
-                blk_cur.update(newcfg[blk])
-            newcfg[blk] = blk_cur
+        newcfg["width"], newcfg["height"] = int(w), int(h)
+        newcfg["fps"] = round(float(fps), 4)
+        newcfg["source_pattern"] = pattern
+        newcfg["_calibrated"] = True
+        newcfg["_calibrated_at"] = time.strftime("%Y-%m-%d %H:%M:%S")
+        for blk, ob in old_blocks.items():
+            cur = newcfg.get(blk) if isinstance(newcfg.get(blk), dict) else {}
+            merged = dict(cur)
+            merged.update({k: v for k, v in ob.items() if not str(k).startswith("_")})
+            newcfg[blk] = merged
         with open(cfg_path, "w", encoding="utf-8") as f:
             json.dump(newcfg, f, ensure_ascii=False, indent=2)
-        print("[calibrate] 配置已写出（fps=%s 来自 %s）：%s" % (fps, fps_src, cfg_path), flush=True)
         cfg, _, _ = load_cfg(drama, cfg_path)
+        _st.validate_calibrated(cfg, cfg_path)
+        post_issues = calibration_issues(cfg, cfg_path, prof)
+        if post_issues:
+            raise SystemExit("[calibrate] 标定后仍存在问题：%s（检查 字幕带标定.py 产出与源规格）" % "；".join(post_issues))
+        print("[calibrate] 配置已写出（fps=%s，源 %sx%s，pattern=%s）：%s" % (fps, w, h, pattern, cfg_path), flush=True)
     else:
-        print("[calibrate] 复用已有配置（不修改）：%s" % cfg_path, flush=True)
+        print("[calibrate] 复用已有标定配置（不修改）：%s" % cfg_path, flush=True)
+    ctx["cfg"] = cfg
     # 打印摘要（复用路径只打印）
     calib_json = os.path.join(drama, "分析", "字幕带标定.json")
     measured = None
@@ -279,7 +319,8 @@ def select_hard_samples(ctx, cfg, args):
             scan_iter.append((s["id"], int(s["source"]["ep"]), int(s["source"]["start_frame"]), int(s["source"]["end_frame_excl"])))
     else:
         scan_iter = []
-        files = sorted(glob.glob(os.path.join(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4").replace("{ep}", "*"))))
+        files = sorted(glob.glob(os.path.join(ctx["source_dir"],
+                                               jc.pattern_glob(cfg.get("source_pattern", "第{ep}集.mp4")))))
         for fp in files:
             m = re.search(r"第(\d+)集|ep(\d+)", os.path.basename(fp))
             if not m:
@@ -290,7 +331,7 @@ def select_hard_samples(ctx, cfg, args):
             cap.release()
             scan_iter.append((None, ep, 0, tot))
     for sid, ep, sf0, sf1 in scan_iter:
-        path = os.path.join(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep))
+        path = src_path(ctx, cfg, ep)
         if ep not in caps:
             caps[ep] = cv2.VideoCapture(path)
         cs = caps[ep]
@@ -367,8 +408,7 @@ def next_sample_dir(drama, explicit=None, force=False):
 
 def step_sample(ctx, args):
     cfg = ctx["cfg"]
-    if missing_cfg_keys(cfg):
-        raise SystemExit("[sample] 配置缺关键参数，请先 --step calibrate")
+    require_calibrated(ctx)
     # 强制段临时追加（命令行）
     for tok in getattr(args, "forced_rect", None) or []:
         m = re.match(r"^(\d+):(\d+)-(\d+)(?::(.*))?$", tok.strip())
@@ -420,7 +460,7 @@ def step_sample(ctx, args):
     caps = {}
     for s in samples:
         ep, f = int(s["ep"]), int(s["src_frame"])
-        path = os.path.join(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep))
+        path = src_path(ctx, cfg, ep)
         if ep not in caps:
             caps[ep] = cv2.VideoCapture(path)
         cs = caps[ep]
@@ -524,8 +564,7 @@ def probe_video(path):
 
 def step_run(ctx, args):
     cfg = ctx["cfg"]
-    if missing_cfg_keys(cfg):
-        raise SystemExit("[run] 配置缺关键参数，请先 --step calibrate")
+    require_calibrated(ctx)
     edl = ctx["edl"]
     if not edl:
         raise SystemExit("[run] 需要 EDL（--edl 或 中间产物\\EDL_决策.json）")
@@ -574,7 +613,7 @@ def step_run(ctx, args):
     _st.check_nvenc(cfg, probe_tmp)
     robust = rm_mod.RobustMasker(cfg, _st.SubtitleMasker(cfg))
     inp = _st.STTNInpainter(cfg)
-    W, H, FPS = int(cfg["width"]), int(cfg["height"]), cfg.get("fps", 24)
+    W, H, FPS = int(cfg["width"]), int(cfg["height"]), float(cfg["fps"])
     cmd = ["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", "%dx%d" % (W, H),
            "-r", str(FPS), "-i", "-", "-an",
            "-c:v", "h264_nvenc", "-preset", str(cfg.get("nvenc_preset", "p4")), "-cq", str(cfg.get("nvenc_cq", 19)),
@@ -620,8 +659,7 @@ def step_run(ctx, args):
 
 def step_qa(ctx, args):
     cfg = ctx["cfg"]
-    if missing_cfg_keys(cfg):
-        raise SystemExit("[qa] 配置缺关键参数，请先 --step calibrate")
+    require_calibrated(ctx)
     edl = ctx["edl"]
     if not edl:
         raise SystemExit("[qa] 需要 EDL 做映射与抽检拼页")
@@ -640,7 +678,8 @@ def step_qa(ctx, args):
             print("[qa] %s %d/%d" % (stage, done, total), flush=True)
             last[0], last[1] = stage, done
     rep = qa_mod.run_qa(clean, edl, ctx["source_dir"], cfg, out_dir,
-                        force_ocr=getattr(args, "force_ocr", False), progress=prog)
+                        force_ocr=getattr(args, "force_ocr", False), progress=prog,
+                        fps=cfg.get("fps"))
     print("[qa] 结论：%s | 残字问题帧 %d | OCR 命中 %d（%s）| 待核 %d" % (
         "PASS" if rep["passed"] else "FAIL/需处理", rep["residual"]["problem_frame_count"],
         rep["ocr"]["hit_count"], rep["ocr"]["class_counts"], rep["ocr"]["pending_count"]), flush=True)
@@ -653,8 +692,7 @@ def step_qa(ctx, args):
 
 def step_patch(ctx, args):
     cfg = ctx["cfg"]
-    if missing_cfg_keys(cfg):
-        raise SystemExit("[patch] 配置缺关键参数，请先 --step calibrate")
+    require_calibrated(ctx)
     edl = ctx["edl"]
     if not edl:
         raise SystemExit("[patch] 需要 EDL")
@@ -691,11 +729,11 @@ def step_patch(ctx, args):
         print("[patch] --dry-run：仅列清单，不写母带、不跑 STTN", flush=True)
         return 0
     _st.require_cuda()
+    H, W, FPS = int(cfg["height"]), int(cfg["width"]), float(cfg["fps"])
     det = qa_mod.IndependentResidualDetector(cfg)
-    fmap = qa_mod.build_frame_map(edl)
+    fmap = qa_mod.build_frame_map(edl, fps=FPS)
     clean_cap = cv2.VideoCapture(clean)
     total = int(edl["total_frames"])
-    H, W, FPS = int(cfg["height"]), int(cfg["width"]), cfg.get("fps", 24)
     # 预读 clean 全片帧索引（逐帧流式处理：按块重读更省内存，这里用 set 找位置重读）
     masks_by_out = {}
     block_ranges = []
@@ -742,7 +780,7 @@ def step_patch(ctx, args):
                 continue
             ep, sf = meta_f["ep"], meta_f["src_frame"]
             if ep not in sources:
-                sources[ep] = cv2.VideoCapture(os.path.join(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep)))
+                sources[ep] = cv2.VideoCapture(src_path(ctx, cfg, ep))
             cs = sources[ep]
             cs.set(cv2.CAP_PROP_POS_FRAMES, sf)
             ok2, src = cs.read()
@@ -837,6 +875,7 @@ def _overlaps(a, b, ranges):
 
 def step_suggest(ctx, args):
     cfg = ctx["cfg"]
+    require_calibrated(ctx)
     edl = ctx["edl"]
     drama = ctx["drama_dir"]
     if not edl:
@@ -874,7 +913,7 @@ def step_suggest(ctx, args):
         ep = int(s["source"]["ep"])
         sf0 = int(s["source"]["start_frame"])
         nfr = int(s["frames"])
-        path = os.path.join(ctx["source_dir"], cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep))
+        path = src_path(ctx, cfg, ep)
         if ep not in caps:
             caps[ep] = cv2.VideoCapture(path)
         cs = caps[ep]
@@ -1005,22 +1044,27 @@ def make_context(args):
     shot_path = resolve_dir(args.shot_table) if args.shot_table else os.path.join(drama, "索引", "镜头表.json")
     config_path = resolve_dir(args.config) if args.config else os.path.join(drama, "分析", "去字幕配置.json")
     cfg, config_path, cfg_exists = load_cfg(drama, config_path)
+    profile = jc.load_profile(drama)
     edl = None
     if os.path.exists(edl_path):
         edl = json.load(open(edl_path, encoding="utf-8"))
     shot_tables = json.load(open(shot_path, encoding="utf-8")) if os.path.exists(shot_path) else None
     return {"drama_dir": drama, "source_dir": source_dir, "edl_path": edl_path, "edl": edl,
             "shot_table_path": shot_path, "shot_tables": shot_tables,
-            "config_path": config_path, "cfg": cfg, "cfg_exists": cfg_exists}
+            "config_path": config_path, "cfg": cfg, "cfg_exists": cfg_exists,
+            "profile": profile}
 
 
 def selftest():
-    """纯 CPU 逻辑自检：版本化命名 / 配置合并 / 风险排序 / 候选镜头 / 强制段解析等。"""
+    """纯 CPU 逻辑自检：模板不含像素标定 / 标定状态判定 / 版本化 / 切块 / 重叠 / 强制段解析。"""
     import tempfile
-    # 1) 模板配置合并：含旧字段 + 新块
+    # 1) 通用模板只含算法默认，不含任何剧的像素标定；缺失标定时 missing_cfg_keys 必须报出来
     cfg = load_base_cfg()
-    assert cfg["fps"] in (24, 25) and "robust_mask" in cfg and "qa" in cfg and "hard_sample" in cfg
-    assert cfg["robust_mask"]["seed_dark_thresh"] == 135 and cfg["qa"]["ocr_interval"] == 2
+    for k in ("width", "height", "fps", "band_y0", "band_y1", "row_y0", "row_y1", "window_y0", "window_h"):
+        assert k not in cfg, "模板不应再含标定键: %s" % k
+    assert "robust_mask" in cfg and "qa" in cfg and "hard_sample" in cfg
+    miss = missing_cfg_keys(cfg)
+    assert len(miss) >= 20, len(miss)
     # 2) 母带版本化命名（hello temp dir）
     with tempfile.TemporaryDirectory() as td:
         mdir = os.path.join(td, "中间产物"); os.makedirs(mdir)
@@ -1057,19 +1101,27 @@ def selftest():
     white = np.full((1920, 1080, 3), 245, dtype=np.uint8)
     s_d, _ = _risk_score(dark, cfg2); s_w, _ = _risk_score(white, cfg2)
     assert s_w > s_d + 0.5, (s_w, s_d)
-    # 6) calibrate 复用已有配置只打印不改文件（在临时目录模拟）
+    # 6) 标定状态判定：完整标定+规格一致才算 calibrated；缺配置/缺键/fps不符都报问题；已标定时 calibrate 只读复用
     with tempfile.TemporaryDirectory() as td:
         os.makedirs(os.path.join(td, "分析"))
         cpath = os.path.join(td, "分析", "去字幕配置.json")
-        json.dump({"fps": 24, "band_y0": 1233, "band_y1": 1337, "row_y0": 1239, "row_y1": 1334,
-                   "width": 1080, "height": 1920}, open(cpath, "w", encoding="utf-8"))
+        prof = {"width": 1080, "height": 1920, "fps": 24}
+        assert calibration_issues(load_base_cfg(), cpath, prof), "缺配置应报未标定"
+        synth = dict(load_base_cfg())
+        for k in REQUIRED_CFG_KEYS:
+            synth[k] = 1
+        synth.update({"width": 1080, "height": 1920, "fps": 24})
+        json.dump(synth, open(cpath, "w", encoding="utf-8"))
+        c2, _, _ = load_cfg(td, cpath)
+        assert not calibration_issues(c2, cpath, prof), calibration_issues(c2, cpath, prof)
+        assert calibration_issues(c2, cpath, {"width": 1080, "height": 1920, "fps": 25}), "fps 不符应报问题"
         before = open(cpath, "rb").read()
         ctx = {"drama_dir": td, "config_path": cpath, "source_dir": os.path.join(td, "原片"),
-               "edl_path": os.path.join(td, "none.json")}
+               "edl_path": os.path.join(td, "none.json"), "profile": prof, "cfg": c2}
         class A:
             pass
         rc = step_calibrate(ctx, A())
-        assert rc == 0 and open(cpath, "rb").read() == before, "复用配置不应改写文件"
+        assert rc == 0 and open(cpath, "rb").read() == before, "已标定复用不应改写文件"
     # 7) --forced-rect 解析
     tok = "5:7-11:爸"
     m = re.match(r"^(\d+):(\d+)-(\d+)(?::(.*))?$", tok)
@@ -1096,6 +1148,7 @@ def main():
     ap.add_argument("--dry-run", action="store_true", help="patch：只列残字段清单不写文件")
     ap.add_argument("--force", action="store_true", help="允许覆盖显式指定的 --out / sample 目录")
     ap.add_argument("--force-ocr", action="store_true", help="qa：忽略 OCR 缓存重跑 RapidOCR")
+    ap.add_argument("--recalibrate", action="store_true", help="calibrate：忽略已有标定重新标定（保留 forced_rects 等手填块）")
     ap.add_argument("--selftest", action="store_true", help="纯 CPU 逻辑自检（不依赖 GPU）")
     args = ap.parse_args()
     if args.selftest:
@@ -1103,6 +1156,10 @@ def main():
     ctx = make_context(args)
     fn = {"calibrate": step_calibrate, "sample": step_sample, "run": step_run, "qa": step_qa,
           "patch": step_patch, "suggest": step_suggest, "all": step_all}[args.step]
+    # GPU 步（sample/run/qa/patch/all）必须排全局 GPU 队列：内部 OCR/验收的 gpu_slot 会按 token 嵌套放行
+    if args.step in ("sample", "run", "qa", "patch", "all"):
+        with gpu_slot("去字幕一键 %s" % args.step, "drama=%s" % ctx.get("drama_dir", "")):
+            return fn(ctx, args)
     return fn(ctx, args)
 
 

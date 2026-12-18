@@ -32,6 +32,7 @@ ROOT = os.path.dirname(HERE)
 if HERE not in sys.path:
     sys.path.insert(0, HERE)
 from GPU队列 import gpu_slot  # noqa: E402
+from 剧配置 import resolve_source_path  # noqa: E402
 
 QA_DEFAULTS = {
     "ocr_interval": 2,
@@ -70,13 +71,42 @@ def deep_update(base, override):
     return out
 
 
-def get_qa_cfg(cfg):
+def _scaled_qa_defaults(cfg):
+    """QA 默认像素参数按 cfg.height/1920 缩放；显式写在 qa 块里的值不缩放。"""
     q = dict(QA_DEFAULTS)
+    H = float(cfg.get("height") or 0)
+    if H <= 0:
+        return q
+    s = H / 1920.0
+    for k in ("ocr_band_pad_top", "ocr_band_pad_bottom", "residual_band_pad_top",
+              "residual_band_pad_bottom", "contact_band_pad_top", "contact_band_pad_bottom"):
+        q[k] = max(1, int(round(q[k] * s)))
+    for k in ("residual_min_px", "residual_comp_min_px"):
+        q[k] = max(1, int(round(q[k] * s * s)))
+    return q
+
+
+def get_qa_cfg(cfg):
+    q = _scaled_qa_defaults(cfg)
     if isinstance(cfg.get("qa"), dict):
         for k, v in cfg["qa"].items():
-            if not k.startswith("_"):
+            if not str(k).startswith("_"):
                 q[k] = v
     return q
+
+
+def _resolve_fps(explicit=None, edl=None, cfg=None, video_path=None):
+    """fps 解析：显式 > EDL.fps > cfg.fps > 视频探测；拿不到明确报错（不默认 24）。"""
+    for v in (explicit, (edl or {}).get("fps"), (cfg or {}).get("fps")):
+        if v:
+            return float(v)
+    if video_path and os.path.exists(video_path):
+        cap = cv2.VideoCapture(video_path)
+        f = float(cap.get(cv2.CAP_PROP_FPS) or 0.0)
+        cap.release()
+        if f > 0:
+            return f
+    raise SystemExit("[qa] 无法确定 fps：edl/cfg/视频均未提供有效帧率")
 
 
 def imwrite_u(path, img, quality=94):
@@ -215,7 +245,8 @@ class IndependentResidualDetector:
                 "resid_mask_crop": rmask, "Y0": Y0, "Y1": Y1}
 
 
-def build_frame_map(edl):
+def build_frame_map(edl, fps=None):
+    fps = _resolve_fps(explicit=fps, edl=edl)
     fmap = {}
     for s in edl["segments"]:
         ep = int(s["source"]["ep"])
@@ -223,13 +254,14 @@ def build_frame_map(edl):
         out0 = int(s["out_start_frame"])
         for k in range(int(s["frames"])):
             fmap[out0 + k] = {"seg_id": s["id"], "type": s["type"], "ep": ep, "src_frame": sf0 + k,
-                              "out_frame": out0 + k, "time_s": round((out0 + k) / 24.0, 2)}
+                              "out_frame": out0 + k, "time_s": round((out0 + k) / fps, 2)}
     return fmap
 
 
-def residual_scan(clean_path, edl, source_dir, cfg, progress=None):
+def residual_scan(clean_path, edl, source_dir, cfg, progress=None, fps=None):
+    fps = _resolve_fps(explicit=fps, edl=edl, cfg=cfg)
     det = IndependentResidualDetector(cfg)
-    fmap = build_frame_map(edl)
+    fmap = build_frame_map(edl, fps=fps)
     q = get_qa_cfg(cfg)
     total = int(edl["total_frames"])
     capm = cv2.VideoCapture(clean_path)
@@ -246,7 +278,7 @@ def residual_scan(clean_path, edl, source_dir, cfg, progress=None):
         sf0 = int(s["source"]["start_frame"])
         out0 = int(s["out_start_frame"])
         nfr = int(s["frames"])
-        src_path = os.path.join(source_dir, cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep))
+        src_path = resolve_source_path(source_dir, cfg.get("source_pattern", "第{ep}集.mp4"), ep)
         if ep not in caps:
             caps[ep] = cv2.VideoCapture(src_path)
         cs = caps[ep]
@@ -264,7 +296,7 @@ def residual_scan(clean_path, edl, source_dir, cfg, progress=None):
                 active_by_seg[s["id"]].append(out_f)
                 if r["resid_px"] >= int(q["residual_min_px"]):
                     meta = fmap.get(out_f, {})
-                    problems.append({"out_frame": out_f, "time_s": round(out_f / 24.0, 2),
+                    problems.append({"out_frame": out_f, "time_s": round(out_f / fps, 2),
                                      "seg_id": s["id"], "type": s["type"], "ep": ep, "src_frame": sf0 + k,
                                      "resid_px": int(r["resid_px"]), "stroke_px": int(r["stroke_px"]),
                                      "ratio": round(r["resid_px"] / max(1.0, float(r["stroke_px"])), 3),
@@ -277,7 +309,7 @@ def residual_scan(clean_path, edl, source_dir, cfg, progress=None):
         c.release()
     capm.release()
     return {"frames": n_frames, "checked_subtitle_frames": n_checked, "problems": problems,
-            "active_by_seg": active_by_seg, "seg_info": seg_info}
+            "active_by_seg": active_by_seg, "seg_info": seg_info, "fps": fps}
 
 
 # --------------------------------- OCR ---------------------------------
@@ -301,8 +333,9 @@ def _assert_rapidocr_cuda():
 
 
 def run_ocr_cuda(video_path, cfg, out_dir, force=False, progress=None):
-    """对 clean 母带每 ocr_interval 帧扫字幕带。带缓存（视频大小/mtime/间隔/带区 为 key）。"""
+    """对 clean 母带每 ocr_interval 帧扫字幕带。带缓存（视频大小/mtime/间隔/带区/fps 为 key）。"""
     q = get_qa_cfg(cfg)
+    fps = _resolve_fps(cfg=cfg, video_path=video_path)
     st_size = os.path.getsize(video_path)
     st_mtime = int(os.path.getmtime(video_path))
     y0 = int(cfg["band_y0"]) - int(q["ocr_band_pad_top"])
@@ -312,12 +345,18 @@ def run_ocr_cuda(video_path, cfg, out_dir, force=False, progress=None):
     key_src = "%s|%d|%d|%d|%d|%d|%.2f" % (os.path.basename(video_path), st_size, st_mtime, y0, y1, interval, float(q["ocr_score_thresh"]))
     cache_path = os.path.join(cache_dir, "ocr_%s.json" % hashlib.md5(key_src.encode("utf-8")).hexdigest()[:16])
     meta_key = {"video": os.path.basename(video_path), "size": st_size, "mtime": st_mtime,
-                "y0": y0, "y1": y1, "interval": interval, "score_thresh": float(q["ocr_score_thresh"])}
+                "y0": y0, "y1": y1, "interval": interval, "score_thresh": float(q["ocr_score_thresh"]),
+                "fps": round(fps, 4)}
     if q.get("ocr_cache", True) and os.path.exists(cache_path) and not force:
         try:
             cached = json.load(open(cache_path, encoding="utf-8"))
-            if cached.get("meta") == meta_key and cached.get("provider") == "CUDAExecutionProvider":
+            cm = cached.get("meta") or {}
+            compat = all(cm.get(k) == meta_key[k] for k in ("video", "size", "mtime", "y0", "y1", "interval", "score_thresh"))
+            if cm.get("fps") and abs(float(cm["fps"]) - fps) > 0.01:
+                compat = False
+            if compat and cached.get("provider") == "CUDAExecutionProvider":
                 print("[qa] OCR cache hit: %s (hits=%d)" % (cache_path, len(cached.get("hits", []))), flush=True)
+                cached["meta"] = dict(meta_key)
                 return cached
         except Exception:
             pass
@@ -342,7 +381,7 @@ def run_ocr_cuda(video_path, cfg, out_dir, force=False, progress=None):
                         if scf >= float(q["ocr_score_thresh"]) and cjk_len(txt) >= min_cjk:
                             xs = [float(p[0]) for p in box]
                             ys = [float(p[1]) + y0 for p in box]
-                            hits.append({"frame": idx, "t": round(idx / 24.0, 2), "txt": txt, "score": round(scf, 2),
+                            hits.append({"frame": idx, "t": round(idx / fps, 2), "txt": txt, "score": round(scf, 2),
                                          "bbox": [int(min(xs)), int(min(ys)), int(max(xs)), int(max(ys))]})
             idx += 1
             if progress and idx % 300 == 0:
@@ -373,7 +412,7 @@ def classify_ocr_hits(hits, cfg, residual, clean_path, source_dir, edl):
     Hrow = max(1, ry1 - ry0)
     center_x = float(cfg.get("center_x", W / 2.0))
     det = IndependentResidualDetector(cfg)
-    fmap = build_frame_map(edl)
+    fmap = build_frame_map(edl, fps=_resolve_fps(edl=edl, cfg=cfg))
     prob_by_frame = {}
     for p in residual["problems"]:
         prob_by_frame.setdefault(p["out_frame"], []).append(p)
@@ -397,7 +436,8 @@ def classify_ocr_hits(hits, cfg, residual, clean_path, source_dir, edl):
             cls, reason = "误检", "帧号不在 EDL 映射内"
             row.update({"class": cls, "reason": reason}); out_rows.append(row); continue
         if ep not in caps:
-            caps[ep] = cv2.VideoCapture(os.path.join(source_dir, cfg.get("source_pattern", "第{ep}集.mp4").format(ep=ep)))
+            caps[ep] = cv2.VideoCapture(resolve_source_path(
+                source_dir, cfg.get("source_pattern", "第{ep}集.mp4"), ep))
         cs = caps[ep]
         cs.set(cv2.CAP_PROP_POS_FRAMES, int(sf))
         ok, src = cs.read()
@@ -457,8 +497,9 @@ def classify_ocr_hits(hits, cfg, residual, clean_path, source_dir, edl):
 
 
 # -------------------------- contact sheets --------------------------
-def build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label=""):
+def build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label="", fps=None):
     q = get_qa_cfg(cfg)
+    fps = _resolve_fps(explicit=fps, cfg=cfg, video_path=clean_path)
     segs = residual["seg_info"]
     active = residual["active_by_seg"]
     W, H = int(cfg["width"]), int(cfg["height"])
@@ -485,7 +526,7 @@ def build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label=""):
                         chosen.append(x)
         chosen.sort()
         for of in chosen:
-            picks.append({"seg_id": sid, "type": info["type"], "out_frame": of, "time_s": round(of / 24.0, 2),
+            picks.append({"seg_id": sid, "type": info["type"], "out_frame": of, "time_s": round(of / fps, 2),
                           "ep": info["ep"], "src_frame": info["src_start"] + (of - info["out_start"])})
     # read clean frames
     cap = cv2.VideoCapture(clean_path)
@@ -531,10 +572,12 @@ def build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label=""):
     return manifest
 
 
-def run_qa(clean_path, edl, source_dir, cfg, out_dir, force_ocr=False, progress=None, clean_label=None):
+def run_qa(clean_path, edl, source_dir, cfg, out_dir, force_ocr=False, progress=None, clean_label=None,
+           fps=None):
     os.makedirs(out_dir, exist_ok=True)
     t0 = time.time()
-    residual = residual_scan(clean_path, edl, source_dir, cfg, progress=progress)
+    fps = _resolve_fps(explicit=fps, edl=edl, cfg=cfg, video_path=clean_path)
+    residual = residual_scan(clean_path, edl, source_dir, cfg, progress=progress, fps=fps)
     print("[qa] residual scan: frames=%d subtitle_checked=%d problems=%d elapsed=%.0fs" % (
         residual["frames"], residual["checked_subtitle_frames"], len(residual["problems"]), time.time() - t0), flush=True)
     ocr = run_ocr_cuda(clean_path, cfg, out_dir, force=force_ocr, progress=progress)
@@ -557,10 +600,11 @@ def run_qa(clean_path, edl, source_dir, cfg, out_dir, force_ocr=False, progress=
                            "out_start_frame": p["out_frame"], "out_end_frame": p["out_frame"],
                            "src_start_frame": p["src_frame"], "frames": 1, "resid_px_max": p["resid_px"]})
     clean_label = clean_label or os.path.splitext(os.path.basename(clean_path))[0]
-    manifest = build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label=clean_label)
+    manifest = build_contact_sheets(clean_path, cfg, residual, out_dir, clean_label=clean_label, fps=fps)
     passed = (len(probs) == 0 and len(pending) == 0)
     report = {
         "clean": clean_path, "edl_total_frames": int(edl["total_frames"]),
+        "fps": fps,
         "time": time.strftime("%Y-%m-%d %H:%M:%S"),
         "passed": passed,
         "residual": {"min_px": int(get_qa_cfg(cfg)["residual_min_px"]),
@@ -706,12 +750,17 @@ def selftest():
     cy2 = (1250 + 1315) / 2.0
     inside2 = (cfg["row_y0"] - 8 <= cy2 <= cfg["row_y1"] + 8) and (1315 - 1250) >= 0.42 * Hrow
     assert inside2, "行内字形命中应在字幕行几何内"
-    # 5) build_frame_map / 24fps time
-    edl = {"segments": [{"id": "N001", "type": "N", "out_start_frame": 0, "frames": 48,
-                         "source": {"ep": 13, "start_frame": 930, "end_frame_excl": 978}}]}
+    # 5) build_frame_map：24fps 与 25fps 时间轴
+    edl = {"fps": 24, "segments": [{"id": "N001", "type": "N", "out_start_frame": 0, "frames": 48,
+                                    "source": {"ep": 13, "start_frame": 930, "end_frame_excl": 978}}]}
     fm = build_frame_map(edl)
     assert fm[24]["ep"] == 13 and fm[24]["src_frame"] == 954 and abs(fm[24]["time_s"] - 1.0) < 1e-6
-    print("SELFTEST 去字幕_独立验收 PASS (residual 3 cases + OCR 规则几何 2 cases + frame_map)")
+    edl25 = {"fps": 25, "segments": [{"id": "N001", "type": "N", "out_start_frame": 0, "frames": 50,
+                                      "source": {"ep": 13, "start_frame": 930, "end_frame_excl": 980}}]}
+    fm25 = build_frame_map(edl25)
+    assert fm25[25]["ep"] == 13 and abs(fm25[25]["time_s"] - 1.0) < 1e-6, fm25[25]
+    assert _resolve_fps(edl=edl25) == 25.0 and _resolve_fps(edl={"fps": 30}) == 30.0
+    print("SELFTEST 去字幕_独立验收 PASS (residual 3 cases + OCR 规则几何 2 cases + frame_map 24/25fps)")
     return 0
 
 

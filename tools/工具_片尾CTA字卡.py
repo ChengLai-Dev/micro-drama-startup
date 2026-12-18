@@ -44,11 +44,20 @@ import numpy as np
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+if os.path.join(ROOT, "tools") not in sys.path:
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+from 剧配置 import load_account_config, account_path  # noqa: E402
+
 DESIGN_W, DESIGN_H = 1080, 1920
-DEFAULT_AVATAR = os.path.join(ROOT, "头像", "晚晚追剧日记_仓鼠MOSS-B站姿参考编辑_seed1002_circle.png")
 FONT_SERIF = r"C:\Windows\Fonts\NotoSerifSC-VF.ttf"
 FONT_SANS = r"C:\Windows\Fonts\NotoSansSC-VF.ttf"
-FONT_FALLBACK = r"C:\Windows\Fonts\msyhbd.ttc"
+FONT_FALLBACKS = [
+    r"C:\Windows\Fonts\msyhbd.ttc",
+    r"C:\Windows\Fonts\msyh.ttc",
+    r"C:\Windows\Fonts\simhei.ttf",
+    "/usr/share/fonts/opentype/noto/NotoSansCJK-Bold.ttc",
+    "/System/Library/Fonts/PingFang.ttc",
+]
 DEFAULT_DURATION = 6.0
 
 RED = (254, 44, 85)
@@ -127,9 +136,10 @@ def ease_out_back(x, s=1.45):
 def font_path(primary):
     if os.path.isfile(primary):
         return primary
-    if os.path.isfile(FONT_FALLBACK):
-        return FONT_FALLBACK
-    raise SystemExit("找不到可用字体（NotoSerifSC/NotoSansSC/msyhbd 均缺失）")
+    for p in FONT_FALLBACKS:
+        if os.path.isfile(p):
+            return p
+    raise SystemExit("找不到可用字体（NotoSerifSC/NotoSansSC/msyhbd/系统字体候选均缺失）")
 
 
 def load_font(path, size, weight=None):
@@ -737,17 +747,43 @@ def ensure_parent(path):
         os.makedirs(d, exist_ok=True)
 
 
+def fit_card_to_frame(frame_img, w, h):
+    """把 1080x1920 设计稿等比放进目标 w x h（contain；背景用自身 cover 模糊铺满），避免横屏/非 9:16 拉伸变形。"""
+    if frame_img.size == (w, h):
+        return frame_img
+    if (w, h) == (DESIGN_W, DESIGN_H):
+        return frame_img
+    # 背景：cover 裁切 + 模糊压暗，填满整幅
+    if w / float(h) >= DESIGN_W / float(DESIGN_H):
+        bw = w
+        bh = int(round(w * DESIGN_H / float(DESIGN_W)))
+    else:
+        bh = h
+        bw = int(round(h * DESIGN_W / float(DESIGN_H)))
+    bg = frame_img.resize((bw, bh), Image.LANCZOS)
+    left = (bw - w) // 2
+    top = (bh - h) // 2
+    bg = bg.crop((left, top, left + w, top + h)).filter(ImageFilter.GaussianBlur(24))
+    bg = Image.fromarray((np.asarray(bg, dtype=np.float32) * 0.65).astype(np.uint8), "RGB")
+    s = min(w / float(DESIGN_W), h / float(DESIGN_H))
+    rw, rh = max(1, int(round(DESIGN_W * s))), max(1, int(round(DESIGN_H * s)))
+    fg = frame_img.resize((rw, rh), Image.LANCZOS)
+    bg.paste(fg, ((w - rw) // 2, (h - rh) // 2))
+    return bg
+
+
 def main():
+    account = load_account_config(ROOT)
     ap = argparse.ArgumentParser(
         description="片尾关注动画 CTA 字卡（头像底红＋点击变✓，默认「关注我 / 看更多精彩短剧」，默认 6s 静音）")
     ap.add_argument("--input", required=True, help="正片视频（CTA 追加在其最后一句悬念之后）")
     ap.add_argument("--output", required=True, help="输出成片路径")
-    ap.add_argument("--avatar", default=DEFAULT_AVATAR, help="圆形头像图路径（默认账号仓鼠头像）")
-    ap.add_argument("--nickname", default="晚晚推剧", help="昵称，默认 晚晚推剧；传空串不显示")
-    ap.add_argument("--text-main", default="关注我", help="主文案大字，默认 关注我")
-    ap.add_argument("--text-sub", default="看更多精彩短剧", help="副文案小字，默认 看更多精彩短剧；传空串不显示")
-    ap.add_argument("--duration", type=float, default=DEFAULT_DURATION,
-                    help="片尾卡段时长秒，默认 6.0（规则21起底≥5s；>6 延长停留段，5–6 缩短停留段）")
+    ap.add_argument("--avatar", default=None, help="圆形头像图路径（默认取 账号配置.json avatar_circle）")
+    ap.add_argument("--nickname", default=None, help="昵称（默认取 账号配置.json nickname；传空串不显示）")
+    ap.add_argument("--text-main", default=None, help="主文案大字（默认取 账号配置.json cta_text_main 或 关注我）")
+    ap.add_argument("--text-sub", default=None, help="副文案小字（默认取 账号配置.json cta_text_sub；传空串不显示）")
+    ap.add_argument("--duration", type=float, default=None,
+                    help="片尾卡段时长秒（默认取 账号配置.json cta_duration_s 或 6.0；规则21起底≥5s；>6 延长停留段，5–6 缩短停留段）")
     ap.add_argument("--bg-source", default=None, help="背景取帧来源视频，默认用 input")
     ap.add_argument("--bg-time", type=float, default=None, help="背景取帧时间秒，默认 源时长-0.6s")
     ap.add_argument("--bg-image", default=None, help="直接给背景图（优先于 --bg-source）")
@@ -757,13 +793,24 @@ def main():
     ap.add_argument("--keep-frames", action="store_true", help="保留渲染帧目录（默认编码后清理）")
     ap.add_argument("--force", action="store_true", help="允许覆盖已存在输出（默认拒绝，母版版本化）")
     args = ap.parse_args()
-
+    if args.avatar is None:
+        args.avatar = account_path(account, "avatar_circle", ROOT) or account_path(account, "avatar", ROOT)
+        if not args.avatar:
+            raise SystemExit("缺少头像：请传 --avatar 或在 账号配置.json 配置 avatar_circle")
+    if args.nickname is None:
+        args.nickname = account.get("nickname", "")
+    if args.text_main is None:
+        args.text_main = account.get("cta_text_main") or "关注我"
+    if args.text_sub is None:
+        args.text_sub = account.get("cta_text_sub") if "cta_text_sub" in account else "看更多精彩短剧"
+    if args.duration is None:
+        args.duration = float(account.get("cta_duration_s", DEFAULT_DURATION))
     if not os.path.isfile(args.input):
         raise SystemExit("输入不存在: " + args.input)
     if os.path.exists(args.output) and not args.force:
         raise SystemExit("输出已存在，拒绝覆盖（母版版本化；确需覆盖加 --force）: " + args.output)
     if not args.avatar or not os.path.isfile(args.avatar):
-        raise SystemExit("头像不存在: " + args.avatar)
+        raise SystemExit("头像不存在: " + str(args.avatar))
     if args.duration < 5.0 - 1e-6:
         print("WARN: CTA 时长 %.2fs < 5s（规则21默认起码5秒；任务页另有规定从其规定）" % args.duration, flush=True)
     if not args.text_main.strip():
@@ -804,9 +851,7 @@ def main():
     print("渲染 %d 帧（%.2fs @ %.2ffps）..." % (card_frames, card_dur, fps), flush=True)
     for i in range(card_frames):
         t = i / fps
-        frame_img = scene.render(t, i)
-        if (frame_img.width, frame_img.height) != (w, h):
-            frame_img = frame_img.resize((w, h), Image.LANCZOS)
+        frame_img = fit_card_to_frame(scene.render(t, i), w, h)
         frame_img.save(os.path.join(frames_dir, "f_%04d.png" % i), compress_level=1)
         if i == poster_idx:
             frame_img.save(card_png)

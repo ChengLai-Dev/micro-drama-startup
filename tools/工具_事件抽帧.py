@@ -24,6 +24,11 @@ import sys
 
 from PIL import Image, ImageDraw, ImageFont
 
+TOOLS_DIR = os.path.dirname(os.path.abspath(__file__))
+if TOOLS_DIR not in sys.path:
+    sys.path.insert(0, TOOLS_DIR)
+from 剧配置 import discover_sources, probe_video  # noqa: E402
+
 COLS = 6
 ROWS = 5
 FONT_CANDIDATES = [
@@ -78,8 +83,8 @@ def add_event(events, frame, reason, total_frames):
         events[f].append(reason)
 
 
-def select_events(ep, drama_dir):
-    """从已有索引选事件帧，返回 (frames_asc, fps, total_frames, meta)。"""
+def select_events(ep, drama_dir, fps_hint=None):
+    """从已有索引选事件帧，返回 (events, fps, total_frames)。"""
     shot_path = os.path.join(drama_dir, "索引", "镜头表", "ep%02d.json" % ep)
     feat_path = os.path.join(drama_dir, "索引", "音画特征", "ep%02d.json" % ep)
     if not os.path.exists(shot_path):
@@ -88,7 +93,10 @@ def select_events(ep, drama_dir):
         raise FileNotFoundError("缺音画特征: %s" % feat_path)
     shot_data = load_json(shot_path)
     feat = load_json(feat_path)
-    fps = float(shot_data.get("fps") or 25.0)
+    fps = float(fps_hint or shot_data.get("fps") or 0.0)
+    if fps <= 0:
+        # 不从索引拿时按真实源探测，不静默默认 25
+        fps = float(probe_video(find_source(drama_dir, ep))["fps"])
     total_frames = int(shot_data.get("total_frames") or 0)
     if total_frames <= 0:
         total_frames = int(round(float(feat.get("duration", 0.0)) * fps))
@@ -202,17 +210,22 @@ def make_sheet(items, out_png, cell_w, cell_h, label_h=34, font_size=20):
 
 
 def find_source(drama_dir, ep):
+    try:
+        disc = discover_sources(drama_dir)
+        if ep in disc["sources"]:
+            return disc["sources"][ep]
+    except SystemExit:
+        pass
     src_dir = os.path.join(drama_dir, "原片")
-    p = os.path.join(src_dir, "第%d集.mp4" % ep)
-    if os.path.exists(p):
-        return p
-    for name in os.listdir(src_dir):
-        if re.match(r"第%d集\.(mp4|mov|mkv)$" % ep, name, re.I):
-            return os.path.join(src_dir, name)
+    if os.path.isdir(src_dir):
+        for name in sorted(os.listdir(src_dir)):
+            if re.match(r"^(第%d集|ep0*%d)\.(mp4|mov|mkv)$" % (ep, ep), name, re.I):
+                return os.path.join(src_dir, name)
     raise FileNotFoundError("缺原片: ep%02d in %s" % (ep, src_dir))
 
 
-def process_ep(drama_dir, ep, force=False, max_events=90, scale="540:960"):
+def process_ep(drama_dir, ep, force=False, max_events=90, scale="540:-2"):
+    src = find_source(drama_dir, ep)
     events, fps, total_frames = select_events(ep, drama_dir)
     events = trim_events(events, max_events)
     frames = sorted(events.keys())
@@ -228,7 +241,6 @@ def process_ep(drama_dir, ep, force=False, max_events=90, scale="540:960"):
             if f.startswith("ev_") and f.endswith(".jpg"):
                 os.remove(os.path.join(out_dir, f))
         if frames:
-            src = find_source(drama_dir, ep)
             expr = "+".join("eq(n\\,%d)" % f for f in frames)
             cmd = ["ffmpeg", "-v", "error", "-i", src,
                    "-vf", "select='%s',scale=%s" % (expr, scale), "-vsync", "0",
@@ -251,8 +263,13 @@ def process_ep(drama_dir, ep, force=False, max_events=90, scale="540:960"):
         ab = "+".join(ABBR.get(r, r) for r in events[fr])
         label = "f%d %.1fs %s" % (fr, fr / fps, ab)
         items.append((label, os.path.join(out_dir, "ev_%04d.jpg" % (i + 1))))
-    sw, sh = [int(float(x)) for x in scale.split(":")]
-    if sw > sh:
+    # 格子方向按源片真实宽高比决定（scale 可能是 540:-2 这类等比写法，不能拿来判横竖屏）
+    try:
+        pr = probe_video(src)
+        src_w, src_h = int(pr["width"]), int(pr["height"])
+    except Exception:
+        src_w = src_h = 0
+    if src_w and src_h and src_w > src_h:
         cell_w, cell_h, font_size = 480, 270, 18
     else:
         cell_w, cell_h, font_size = 270, 480, 19
@@ -266,7 +283,7 @@ def main():
     ap.add_argument("--ep", default="all", help="集号逗号列表或 all")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--max-events", type=int, default=90, help="每集事件帧上限（默认 90，约 3 页接触表）")
-    ap.add_argument("--scale", default="540:960", help="抽帧后缩放，默认 540:960（原比例时可用 540:-2）")
+    ap.add_argument("--scale", default="540:-2", help="抽帧后缩放，默认 540:-2（等比，横屏源不会被压成竖屏）")
     args = ap.parse_args()
 
     drama_dir = os.path.abspath(args.drama_dir)
@@ -274,13 +291,16 @@ def main():
         print("drama-dir not found: %s" % drama_dir)
         return 2
     if args.ep == "all":
-        src_dir = os.path.join(drama_dir, "原片")
-        eps = []
-        for name in os.listdir(src_dir):
-            m = re.match(r"第(\d+)集\.(mp4|mov|mkv)$", name, re.I)
-            if m:
-                eps.append(int(m.group(1)))
-        eps = sorted(set(eps))
+        try:
+            eps = discover_sources(drama_dir)["episodes"]
+        except SystemExit:
+            src_dir = os.path.join(drama_dir, "原片")
+            eps = []
+            for name in os.listdir(src_dir):
+                m = re.match(r"(?:第(\d+)集|ep0*(\d+))\.(?:mp4|mov|mkv)$", name, re.I)
+                if m:
+                    eps.append(int(m.group(1) or m.group(2)))
+            eps = sorted(set(eps))
     else:
         eps = [int(x) for x in args.ep.split(",") if x.strip()]
 

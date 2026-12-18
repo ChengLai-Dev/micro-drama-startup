@@ -86,10 +86,19 @@ def _normalize_shot_table(shot_table):
                 continue
             table[int(ep)] = {
                 "ep": int(ep),
+                "fps": (float(v.get("fps")) if v.get("fps") else None),
                 "total_frames": int(v.get("total_frames", 0)),
                 "shots": _enrich_shots(v),
             }
     return table
+
+
+def _table_fps(table):
+    vals = [m.get("fps") for m in table.values() if m.get("fps")]
+    if not vals:
+        return None
+    vals.sort()
+    return vals[len(vals) // 2]
 
 
 def _shot_overlap(shots, S, E):
@@ -207,8 +216,11 @@ def _allow_matches(allow, item):
 # EDL + 镜头表 纯逻辑分析
 # ----------------------------------------------------------------------------
 def build_runs(edl, shot_table, fps=None):
-    fps = float(fps or edl.get("fps") or FPS_DEFAULT)
     table = _normalize_shot_table(shot_table)
+    fps = fps or edl.get("fps") or _table_fps(table)
+    if not fps:
+        raise SystemExit("[连切短镜] 无法确定 fps：EDL 与镜头表都没有 fps，请用 --fps 显式指定")
+    fps = float(fps)
     runs = []
     seg_rows = []
     errors = []
@@ -327,7 +339,11 @@ def build_runs(edl, shot_table, fps=None):
 def analyze_edl(edl, shot_table, fps=None, min_frag=MIN_FRAG, min_gap=MIN_GAP, min_run_warn=MIN_RUN_WARN,
                 allow_entries=None, allow_file=None, strict_warn=False, strict_n_single_shot=False):
     """纯逻辑分析 EDL+镜头表（不触碰视频）。返回 dict。"""
-    fps = float(fps or edl.get("fps") or FPS_DEFAULT)
+    table = _normalize_shot_table(shot_table)
+    fps = fps or edl.get("fps") or _table_fps(table)
+    if not fps:
+        raise SystemExit("[连切短镜] 无法确定 fps：EDL 与镜头表都没有 fps，请用 --fps 显式指定")
+    fps = float(fps)
     runs, seg_rows, errors, table = build_runs(edl, shot_table, fps=fps)
     valid_allow, invalid_allow = _normalize_allow_entries(edl, allow_file)
     if allow_entries:
@@ -717,9 +733,54 @@ def _fmt_cand(c):
 # ----------------------------------------------------------------------------
 # 视频独立复核（OpenCV 流式帧差）
 # ----------------------------------------------------------------------------
+def _probe_video_fps(path):
+    """ffprobe 探测视频 fps（帮助与文档承诺的「视频探测」兜底）。失败返回 None。"""
+    try:
+        import subprocess
+        r = subprocess.run(["ffprobe", "-v", "error", "-select_streams", "v:0", "-show_entries",
+                            "stream=r_frame_rate,avg_frame_rate", "-of", "json", path],
+                           capture_output=True, text=True, encoding="utf-8", errors="ignore")
+        if r.returncode != 0:
+            return None
+        st = (json.loads(r.stdout or "{}").get("streams") or [{}])[0]
+        for key in ("r_frame_rate", "avg_frame_rate"):
+            v = st.get(key)
+            if v and "/" in str(v):
+                a, b = str(v).split("/", 1)
+                try:
+                    f = float(a) / float(b)
+                except (ValueError, ZeroDivisionError):
+                    continue
+                if f > 0:
+                    return f
+    except Exception:
+        return None
+    return None
+
+
+def _aspect_resize(path, base_area=108 * 192):
+    """按源宽高比给等面积缩放尺寸（默认与 108x192 同像素量），避免把横屏源压成竖屏。"""
+    w = h = 0
+    try:
+        import cv2
+        cap = cv2.VideoCapture(path)
+        w = int(cap.get(cv2.CAP_PROP_FRAME_WIDTH) or 0)
+        h = int(cap.get(cv2.CAP_PROP_FRAME_HEIGHT) or 0)
+        cap.release()
+    except Exception:
+        pass
+    if w <= 0 or h <= 0:
+        return 108, 192
+    scale = math.sqrt(float(base_area) / float(w * h))
+    return max(16, int(round(w * scale))), max(16, int(round(h * scale)))
+
+
 def evaluate_video_cuts(predicted_cuts, detected_rows, transition_mad, min_gap=12,
-                        stable_mad=6.0, strong_mad=35.0, strong_pct=45.0, cut_tol=0):
+                        stable_mad=6.0, strong_mad=35.0, strong_pct=45.0, cut_tol=0, fps=None):
     """纯逻辑：对账 EDL 预测切点 vs 视频检出候选切点。detected_rows: [{frame,mad,changed_pct}]"""
+    if not fps:
+        raise SystemExit("[连切短镜] evaluate_video_cuts 需要显式 fps（不再静默默认 24）")
+    fps = float(fps)
     pred = sorted(set(int(x) for x in predicted_cuts))
     det = sorted(detected_rows, key=lambda x: x["frame"])
     matched, missing = [], []
@@ -750,7 +811,7 @@ def evaluate_video_cuts(predicted_cuts, detected_rows, transition_mad, min_gap=1
         if i not in used_det:
             unexpected.append({
                 "frame": d["frame"],
-                "time_s": round(d["frame"] / FPS_DEFAULT, 2),
+                "time_s": round(d["frame"] / fps, 3),
                 "mad": d["mad"],
                 "changed_pct": d["changed_pct"],
                 "classification": "video_extra_peak_inside_run（多为源片内动作/软切；默认 WARN，需时看图复核）",
@@ -818,12 +879,15 @@ def evaluate_video_cuts(predicted_cuts, detected_rows, transition_mad, min_gap=1
     }
 
 
-def analyze_video(video_path, predicted_cuts, fps=FPS_DEFAULT, min_gap=MIN_GAP,
+def analyze_video(video_path, predicted_cuts, fps=None, min_gap=MIN_GAP,
                   resize_w=108, resize_h=192, vid_mad=25.0, vid_pct=25.0,
                   strong_mad=35.0, strong_pct=45.0, stable_mad=6.0,
                   crop_bottom_frac=0.0, cut_tol=0, max_frames=0):
     import cv2
     import numpy as np
+    if not fps:
+        raise SystemExit("[连切短镜] analyze_video 需要显式 fps（不再静默默认 24）")
+    fps = float(fps)
     cap = cv2.VideoCapture(video_path)
     if not cap.isOpened():
         raise RuntimeError("open video fail: %s" % video_path)
@@ -859,7 +923,7 @@ def analyze_video(video_path, predicted_cuts, fps=FPS_DEFAULT, min_gap=MIN_GAP,
     cap.release()
     ev = evaluate_video_cuts(predicted_cuts, detected_rows, transition_mad, min_gap=min_gap,
                              stable_mad=stable_mad, strong_mad=strong_mad, strong_pct=strong_pct,
-                             cut_tol=cut_tol)
+                             cut_tol=cut_tol, fps=fps)
     ev.update({
         "video": video_path,
         "decoded_frames": n,
@@ -1001,10 +1065,16 @@ def save_tile_for_frame(video_path, frame, seg_txt, ep, out_dir, tag="video", pa
 def run_check(edl_path, shot_table_path, video_path=None, out_path=None, tiles_dir=None,
               min_frag=MIN_FRAG, min_gap=MIN_GAP, min_run_warn=MIN_RUN_WARN,
               allow_file=None, no_video=False, strict_warn=False, strict_n_single_shot=False,
-              tiles_for_warn=False, video_kwargs=None):
+              tiles_for_warn=False, video_kwargs=None, fps=None):
     edl = _load_json(edl_path)
     shot_table = _load_json(shot_table_path)
-    rep = analyze_edl(edl, shot_table, fps=edl.get("fps"), min_frag=min_frag, min_gap=min_gap,
+    if not fps:
+        fps = edl.get("fps") or _table_fps(_normalize_shot_table(shot_table))
+    if not fps and video_path and not no_video and os.path.exists(video_path):
+        fps = _probe_video_fps(video_path)
+        if fps:
+            print("[连切短镜] EDL 与镜头表都没有 fps，按视频探测 fps=%.3f" % fps, file=sys.stderr)
+    rep = analyze_edl(edl, shot_table, fps=fps, min_frag=min_frag, min_gap=min_gap,
                       min_run_warn=min_run_warn, allow_file=allow_file, strict_warn=strict_warn,
                       strict_n_single_shot=strict_n_single_shot)
     rep["inputs"] = {
@@ -1032,7 +1102,8 @@ def run_check(edl_path, shot_table_path, video_path=None, out_path=None, tiles_d
         if not os.path.exists(video_path):
             raise RuntimeError("video not found: %s" % video_path)
         pred_cuts = [r["out_start_frame"] for r in rep["runs"][1:]]
-        kw = dict(resize_w=108, resize_h=192, vid_mad=25.0, vid_pct=25.0,
+        rw, rh = _aspect_resize(video_path)
+        kw = dict(resize_w=rw, resize_h=rh, vid_mad=25.0, vid_pct=25.0,
                   strong_mad=35.0, strong_pct=45.0, stable_mad=6.0,
                   crop_bottom_frac=0.0, cut_tol=0)
         if video_kwargs:
@@ -1400,24 +1471,34 @@ def selftest(verbose=True):
            any("f100" in s for s in rep6["fail_items"][0]["suggestions"]),
            str(rep6["fail_items"][0]["suggestions"]))
 
+    # 3) selftest：EDL 无 fps 时取镜头表 fps；视频候选 time 用解析出的 fps
+    edl_no_fps = {"version": "selftest", "total_frames": 30,
+                  "segments": [mkseg("N001", "N", 0, 1, 0, 30)]}
+    tbl25 = {"ep01": {"ep": 1, "fps": 25.0, "total_frames": 220, "shots": shots}}
+    rep25 = analyze_edl(edl_no_fps, tbl25)
+    expect("L fps from shot table 25", abs(rep25["params"]["fps"] - 25.0) < 1e-6, rep25["params"]["fps"])
+    det25 = [{"frame": 50, "mad": 60.0, "changed_pct": 70.0}]
+    ev25 = evaluate_video_cuts([], det25, {}, fps=25.0)
+    expect("M unexpected candidate time uses fps=25", abs(ev25["unexpected_candidates"][0]["time_s"] - 2.0) < 1e-6,
+           ev25["unexpected_candidates"])
     # 10 视频切点对账纯逻辑
     det = [{"frame": 100, "mad": 80.0, "changed_pct": 80.0},
            {"frame": 101, "mad": 70.0, "changed_pct": 75.0}]
-    ev = evaluate_video_cuts([100, 101], det, {100: 80.0, 101: 70.0}, min_gap=12)
+    ev = evaluate_video_cuts([100, 101], det, {100: 80.0, 101: 70.0}, min_gap=12, fps=24.0)
     expect("J declared flash pair detected",
            len(ev["declared_flash_pairs"]) == 1 and ev["declared_flash_pairs"][0]["video_both_detected"])
     # 未声明强稳定闪切：两峰 500/505，中间过渡低
     det2 = [{"frame": 500, "mad": 55.0, "changed_pct": 65.0},
             {"frame": 505, "mad": 52.0, "changed_pct": 61.0}]
     tm = {500: 55.0, 501: 1.0, 502: 0.5, 503: 2.0, 504: 1.0, 505: 52.0}
-    ev2 = evaluate_video_cuts([100], det2, tm, min_gap=12)
+    ev2 = evaluate_video_cuts([100], det2, tm, min_gap=12, fps=24.0)
     expect("K undeclared stable flash pair fails",
            len(ev2["undeclared_flash_pairs"]) == 1, str(ev2))
     # 运动连拍：中间过渡帧高 → 不算闪切
     det3 = [{"frame": 500, "mad": 55.0, "changed_pct": 65.0},
             {"frame": 502, "mad": 52.0, "changed_pct": 61.0}]
     tm3 = {500: 55.0, 501: 40.0, 502: 52.0}
-    ev3 = evaluate_video_cuts([100], det3, tm3, min_gap=12)
+    ev3 = evaluate_video_cuts([100], det3, tm3, min_gap=12, fps=24.0)
     expect("K motion burst not flash", len(ev3["undeclared_flash_pairs"]) == 0, str(ev3))
 
     ok = all(x[1] for x in results)
@@ -1440,6 +1521,7 @@ def main(argv=None):
     ap.add_argument("--min-frag", type=int, default=MIN_FRAG)
     ap.add_argument("--min-gap", type=int, default=MIN_GAP)
     ap.add_argument("--min-run-warn", type=int, default=MIN_RUN_WARN)
+    ap.add_argument("--fps", type=float, default=None, help="帧率（默认 EDL.fps > 镜头表 fps > 视频探测）")
     ap.add_argument("--no-video", action="store_true", help="不执行视频复核（只做 EDL+镜头表硬门）")
     ap.add_argument("--strict-warn", action="store_true", help="WARN 也判 FAIL（exit≠0）")
     ap.add_argument("--strict-n-single-shot", action="store_true", help="任意 N 段跨源镜都 FAIL")
@@ -1465,7 +1547,7 @@ def main(argv=None):
             tiles_dir=args.tiles_dir, min_frag=args.min_frag, min_gap=args.min_gap,
             min_run_warn=args.min_run_warn, allow_file=args.allow_file, no_video=args.no_video,
             strict_warn=args.strict_warn, strict_n_single_shot=args.strict_n_single_shot,
-            tiles_for_warn=args.tiles_for_warn,
+            tiles_for_warn=args.tiles_for_warn, fps=args.fps,
             video_kwargs={"vid_mad": args.vid_mad, "vid_pct": args.vid_pct,
                           "strong_mad": args.vid_strong_mad, "strong_pct": args.vid_strong_pct,
                           "stable_mad": args.vid_stable_mad, "cut_tol": args.vid_cut_tol,

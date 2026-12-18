@@ -7,10 +7,16 @@ import copy
 import json
 import math
 import os
+import sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TMP = os.path.join(ROOT, "中间产物")
-FPS = 25
+_TOOLS = os.path.join(ROOT, "..", "..", "tools")
+if os.path.isdir(_TOOLS) and os.path.abspath(_TOOLS) not in sys.path:
+    sys.path.insert(0, os.path.abspath(_TOOLS))
+from 剧配置 import load_profile  # noqa: E402
+_PROFILE = load_profile(ROOT)
+FPS = float(_PROFILE["fps"])
 
 # V4 段序：N 编号 + 同 id O（V4 定稿表格顺序）
 ORDER = [
@@ -48,7 +54,7 @@ def main():
     tts = {s["id"]: s for s in json.load(open(os.path.join(ROOT, "解说配音", "tts_裁剪_V4.json"), encoding="utf-8"))["sentences"]}
     states = json.load(open(os.path.join(ROOT, "索引", "镜头字幕状态.json"), encoding="utf-8"))
     ep_tot = {}
-    for ep in range(1, 24):
+    for ep in _PROFILE["episodes"]:
         ep_tot[ep] = json.load(open(os.path.join(ROOT, "索引", "镜头表", "ep%02d.json" % ep), encoding="utf-8"))["total_frames"]
 
     segs = []

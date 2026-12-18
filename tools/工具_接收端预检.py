@@ -92,13 +92,22 @@ def _split_cells(inner):
 
 
 def parse_script(path):
-    """解析定稿表格：解说句（数字编号）与原声行（— / O1 / [O] 开头）。"""
+    """解析定稿表格：解说句（数字编号）与原声行（— / O1 / [O] 开头）。
+    也兼容创作端的编号列表格式：`NN 文本` / `[O ep04 82-84]「…」`（2026-12-19）。"""
     rows = []
     for line in _read(path).splitlines():
         m = ROW_RE.match(line)
-        if not m:
-            continue
-        cells = _split_cells(m.group(1))
+        if m:
+            cells = _split_cells(m.group(1))
+        else:
+            m2 = re.match(r"^\s*(\d{1,3})\s+(\S.*)$", line)
+            m3 = re.match(r"^\s*\[O\s+([^\]]+)\]\s*(.+)$", line)
+            if m2:
+                cells = [m2.group(1), m2.group(2)]
+            elif m3:
+                cells = ["—", "[O %s]%s" % (m3.group(1).strip(), m3.group(2).strip())]
+            else:
+                continue
         if len(cells) < 2:
             continue
         num, text = cells[0], cells[1]
@@ -124,18 +133,19 @@ def parse_script(path):
 def load_durations(drama_dir, ver):
     """优先用 TTS 裁剪实测时长；没有就按字数估算。"""
     if ver:
-        p = os.path.join(drama_dir, "解说配音", "tts_裁剪_%s.json" % ver)
-        if os.path.exists(p):
-            try:
-                d = json.loads(_read(p))
-            except (OSError, ValueError):
-                return {}, None
-            m = {}
-            for s in d.get("sentences", []):
-                if "num" in s and "trim_s" in s:
-                    m[int(s["num"])] = float(s["trim_s"])
-            if m:
-                return m, os.path.basename(p)
+        for name in ("tts_裁剪_%s.json" % ver, "tts_裁剪_TTS_%s.json" % ver):
+            p = os.path.join(drama_dir, "解说配音", name)
+            if os.path.exists(p):
+                try:
+                    d = json.loads(_read(p))
+                except (OSError, ValueError):
+                    return {}, None
+                m = {}
+                for s in d.get("sentences", []):
+                    if "num" in s and "trim_s" in s:
+                        m[int(s["num"])] = float(s["trim_s"])
+                if m:
+                    return m, os.path.basename(p)
     return {}, None
 
 

@@ -9,7 +9,7 @@
 - `中间产物\接触表\epNN_1fps_*.jpg`：1fps 逐秒接触表（全片底图；原片烧录字幕=台词原文的权威依据）
 - `中间产物\接触表\epNN_事件_*.jpg`：事件帧接触表（镜头切点/字幕亮落/亮度突变/响度突变与空隙段；**必须看**，重点找无台词动作回合）
 - 可选：`索引\镜头表\epNN.json`（只要找镜头起止时看；逐帧图不用看，硬规则 34）
-- 字幕/画面文字需 OCR 核对时：**只能调用** `python tools\工具_观片OCR.py --drama-dir 工作区\<剧名> --ep N --ranges a-b,c-d [--fps-sample 1] [--roi y0:y1]`（GPU 强制＋provider 断言＋全局 GPU 队列阻塞排队；结果自动缓存到 `观看笔记\_ocr\epNN.json`，同帧不重跑）。排队时 stderr 的 `[GPU队列] 排队中…` 属正常等待，**不要重试也不要另起并发**。**禁止自写 RapidOCR/onnxruntime 临时脚本（尤其 temp/ 下），禁止多集并发**；其他 GPU 命令须用 `python tools\工具_GPU队列.py run -- <原命令>` 包装。
+- 字幕/画面文字需 OCR 核对时：观片子 Agent **只读 OCR 缓存**，不自己跑 GPU——用 `python tools\工具_观片OCR.py --drama-dir <剧工作区> --ep N --ranges a-b --read-only`；缓存缺帧时工具会 exit≠0 并列出缺帧，此时**不要自己重跑、不要另起 OCR 脚本**，把缺帧集报给主 Agent，由主 Agent 在阶段 1 用 `--ep all` 批量补跑。
 
 输出格式（每集约 15–20 行，固定如下）：
 ```

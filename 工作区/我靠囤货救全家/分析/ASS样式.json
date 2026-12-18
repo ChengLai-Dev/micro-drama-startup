@@ -1,0 +1,43 @@
+{
+  "_说明": "阶段5 审核片/看片版与阶段8 发布版字幕样式与时序（2026-12-18 自囤货旧脚本常量迁出；换剧按该剧校准重写，勿照抄）",
+  "review": {
+    "font_name": "Microsoft YaHei",
+    "font_file": "字体/msyhbd.ttc",
+    "font_px": 75,
+    "ass_fs": 100,
+    "margin_v": 668,
+    "max_w": 952.0,
+    "keep_space": false,
+    "tts_lead_s": 0.05,
+    "ass_start_offset_s": 0.05,
+    "ass_tail_pad_s": 0.05,
+    "ass_end_safe_s": 0.02,
+    "fade_tail_s": 0.15,
+    "o_fade_s": 0.08
+  },
+  "release": {
+    "font_name": "Microsoft YaHei",
+    "font_file": "字体/msyhbd.ttc",
+    "font_px": 75,
+    "ass_fs": 100,
+    "margin_v": 589,
+    "max_w": 952.0,
+    "keep_space": false,
+    "tts_lead_s": 0.05,
+    "ass_start_offset_s": 0.05,
+    "ass_tail_pad_s": 0.05,
+    "ass_end_safe_s": 0.02,
+    "o_mode": "frame_ranges",
+    "o_subtitles_file": "中间产物/O字幕定位.json",
+    "n_round_dp": 3
+  },
+  "bgm": {
+    "path": "BGM/TimeBack_剪映缓存_54b1a82e.mp3",
+    "start_offset_s": 12.0,
+    "target_rms_dbfs": -28.0,
+    "stop_o_ids": [],
+    "fade_in_s": 0.5,
+    "fade_out_s": 0.3,
+    "stop_edge_fade_s": 0.5
+  }
+}

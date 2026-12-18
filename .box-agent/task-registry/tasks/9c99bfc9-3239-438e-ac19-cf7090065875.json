@@ -1,0 +1,725 @@
+{
+  "artifacts": [
+    {
+      "artifact_id": "artifact_406b6ee4820af4740a1cb073",
+      "current_revision_id": "revision_fd82e60d32c3da689927e1fa",
+      "filename": "阶段5_TTS生成.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "阶段5_TTS生成.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_1013d7d77163aaabec1699d4",
+          "produced_at": "2026-12-19T01:31:09+08:00",
+          "sha256": "2779f26cc4a4df3137ed7dc2ed486c137d07eec875893dafcae62dbec046410e",
+          "size": 12502,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_fe59526097b23d6d5206129d",
+          "produced_at": "2026-12-19T01:31:15+08:00",
+          "sha256": "baca37cf029ee5cb2a67a3409ce45658453b0fa1dda55308125a3e7bbba34f83",
+          "size": 12655,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2922b6dd491e4f19f453a6cc",
+          "produced_at": "2026-12-19T01:31:28+08:00",
+          "sha256": "54cba0910bd827f8a5dca0f716a2709597515aea48d84d06727d2d9300dd7120",
+          "size": 12731,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_64e1d98f791593c37ecefdfa",
+          "produced_at": "2026-12-19T01:31:34+08:00",
+          "sha256": "f844143028d7e8769a04da6f230b85ba6a6e1e29063c0a5d0ec40cba2358a1b9",
+          "size": 13476,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_bfc71d16171a6bfa10e28cb5",
+          "produced_at": "2026-12-19T01:31:54+08:00",
+          "sha256": "f4e76d3e66061bfe3999c21c0b685bbfb1c8affe95a2ba75b7b27297acde0345",
+          "size": 13471,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_21dd99f8362d6a28dce47036",
+          "produced_at": "2026-12-19T01:32:00+08:00",
+          "sha256": "72803f4ad6ce29c5c32b19ebe1a751f4a9b574d4eb3ad0c3f60fe6c2ff658e3c",
+          "size": 13387,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_fd82e60d32c3da689927e1fa",
+          "produced_at": "2026-12-19T01:32:06+08:00",
+          "sha256": "201ee2b4cfec656158cccbb80099180cd698a2970dfe49caeb779be5be29e0e3",
+          "size": 13305,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_f7e060c9a14ec2e6ae740a18",
+      "current_revision_id": "revision_8b3cecb4f23049f347ff360f",
+      "filename": "阶段5_TTS裁剪.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "阶段5_TTS裁剪.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_86e412c283d98721a6c3ad73",
+          "produced_at": "2026-12-19T01:32:30+08:00",
+          "sha256": "377345eff341bbd23c6b9b2b28d7cd314345041e498aa529d0c56aeeef9248a7",
+          "size": 8318,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_8b3cecb4f23049f347ff360f",
+          "produced_at": "2026-12-19T01:32:36+08:00",
+          "sha256": "deded6b6275bc8e6c15afb68d25968f8df34feb72261a7e475e79e685b5bb167",
+          "size": 9648,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_e06b23df172e668f125ab154",
+      "current_revision_id": "revision_dc0dfd50454a792a5d64a1ec",
+      "filename": "剧配置.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/剧配置.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_edbd6fff7994ad54352fa7a6",
+          "produced_at": "2026-12-19T01:33:28+08:00",
+          "sha256": "5c572bd83f409b313edda85d9c51c79a1737b5e6d10fd2123ebd65fc5a9277de",
+          "size": 22122,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_dc0dfd50454a792a5d64a1ec",
+          "produced_at": "2026-12-19T01:33:34+08:00",
+          "sha256": "30935af19363aaa8b5c5f3c963e8ef8ee257e6bfaebba47d747060c0299fb5c7",
+          "size": 22278,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_57c0c48f7edd27b0f25d8a7b",
+      "current_revision_id": "revision_5b53c21ac4bdbc46947378fb",
+      "filename": "阶段0_素材清单.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "阶段0_素材清单.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_5f61737d0a135d1299e316b9",
+          "produced_at": "2026-12-19T01:33:46+08:00",
+          "sha256": "45ec0f66a7b5df6991b32ef4be0c75ee02dd5e493b7ba8782714f7a41257abca",
+          "size": 3397,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_5b53c21ac4bdbc46947378fb",
+          "produced_at": "2026-12-19T01:33:52+08:00",
+          "sha256": "1ee7afd9a6fbabcce65d8021ba0041b9198d955ec2b8d638603338aa1ef3a8eb",
+          "size": 3479,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_8ea102abe53137cfaf2900ae",
+      "current_revision_id": "revision_2bbac0deec90bfd9beb76295",
+      "filename": "阶段5_合成.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "阶段5_合成.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_f0d3564bc2f32c22adeb184f",
+          "produced_at": "2026-12-19T01:34:10+08:00",
+          "sha256": "99fed84becd288778e012e5645ba0d419abfbe7e6248bc3906e821d14953e4d4",
+          "size": 14934,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2157f2b8fd3b068118ee1b57",
+          "produced_at": "2026-12-19T01:34:16+08:00",
+          "sha256": "e0c150784c252bd295aade1cd104c734022bae43ed3212221eee936574e4b919",
+          "size": 15021,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_5ffc749c5604c218e224d119",
+          "produced_at": "2026-12-19T01:34:31+08:00",
+          "sha256": "e19b01775278a45861b6fe72b04005c51630bb4c278bdfd172ecf53cf78d4ea3",
+          "size": 15627,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_98b9056d454e38cc855dd840",
+          "produced_at": "2026-12-19T01:34:43+08:00",
+          "sha256": "3a75473d2d5111374abdcb182b9cc5c140a85c07f51435ec21b8877dc64c098e",
+          "size": 15682,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2631d1e9372298b44ecc7f1e",
+          "produced_at": "2026-12-19T01:34:49+08:00",
+          "sha256": "ad0bce20e272bbda0c939803c90b87ae9fa1a046c25c3bba3cf81505a8e91a4f",
+          "size": 15720,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_02fafba500853869ddd04e34",
+          "produced_at": "2026-12-19T01:35:15+08:00",
+          "sha256": "b6e495b3ec3c7f62630645a5462152ab9135b44873f6bb3aed65ffe7c082f07a",
+          "size": 17420,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2bbac0deec90bfd9beb76295",
+          "produced_at": "2026-12-19T01:35:26+08:00",
+          "sha256": "a81d434008313728d0d71ae6958a000f35070c028ed249f40b2b0e2c5821b113",
+          "size": 17457,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_7cbc8a036abf057ad3bcf730",
+      "current_revision_id": "revision_d8c14afc4748380bbcbd531c",
+      "filename": "阶段8_发布版合成.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "阶段8_发布版合成.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_733b542a1002dff7532e9bd4",
+          "produced_at": "2026-12-19T01:36:20+08:00",
+          "sha256": "e1bb3e10ce4605f28f45a7e1adf8daa625972de70cc5e445346438b8197bbf91",
+          "size": 31408,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_e7804414567398267dd01a94",
+          "produced_at": "2026-12-19T01:36:26+08:00",
+          "sha256": "613f8f2d052d6f57702c3998b021188e558018d390aaf3ddb1fdb4c8d60c6cb1",
+          "size": 32713,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_664cf5009e3da98b7327dcb0",
+          "produced_at": "2026-12-19T01:36:44+08:00",
+          "sha256": "2c5a642935fc43dc0f6c2ab2b54f12635440326a077899b4f809d9db010c8f89",
+          "size": 32971,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2101840dfb9aae2d376aaebb",
+          "produced_at": "2026-12-19T01:36:50+08:00",
+          "sha256": "80d937c20b59f36ae84a283a414af5b21333a6c3b799194b5e7a92bd70bdc3fa",
+          "size": 33506,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_4bc1e68f7fea4ef25ee059e9",
+          "produced_at": "2026-12-19T01:37:02+08:00",
+          "sha256": "c2d99a6277af669adf2cd23e15b58a40996e15332ffe0eb2574ea7995dc6b007",
+          "size": 33530,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2f98841ebc2cbe924cc116f9",
+          "produced_at": "2026-12-19T01:37:08+08:00",
+          "sha256": "682a33f9956d96f29a36841919a27372549af549e33f82952cf1f8fe1a3e9cab",
+          "size": 34191,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_c3ef9451234fa87e43566d15",
+          "produced_at": "2026-12-19T01:37:24+08:00",
+          "sha256": "a882fc2a2bee9e164bd9e43b03c2ef4c03cc737a29ca979a5bb453e2f056b08c",
+          "size": 34318,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_cbe10eee193aeb307a940296",
+          "produced_at": "2026-12-19T01:37:30+08:00",
+          "sha256": "8e0837c2b55d76fd22b0e3e992905a6f0a73c0c05ef21ea57e418e13886a698e",
+          "size": 34584,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_a4b585be781a407f28936398",
+          "produced_at": "2026-12-19T01:37:45+08:00",
+          "sha256": "b0eeb435af0e8b6f53271fba5e8d488a0601ddb414223fc12009793ae43d1125",
+          "size": 34970,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_0aa0f454e52077ec7a870192",
+          "produced_at": "2026-12-19T01:37:51+08:00",
+          "sha256": "445f2794a89f9c4e2bcff1f7d169bc8fb52a0f49d8184134f2d384c019745ebd",
+          "size": 35243,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_e1b81893e185e102a80bfee7",
+          "produced_at": "2026-12-19T01:38:05+08:00",
+          "sha256": "4f5b797a48e641f7a947e932c78574dbcafcb8c7c58f753b8b76a887309261e4",
+          "size": 35263,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_3252cb1cc3d3de6edca91a53",
+          "produced_at": "2026-12-19T01:38:11+08:00",
+          "sha256": "9f228661966304856c46263db6b8b0925d6aada4a2c1ea64bc82d5bc17053f25",
+          "size": 35777,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_d8c14afc4748380bbcbd531c",
+          "produced_at": "2026-12-19T01:38:22+08:00",
+          "sha256": "39fa1b1940ff7389c25f2e0efbddca07e00a0254329d669f84ace1a22e5b7080",
+          "size": 35801,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_5222131b4a402941b2bba425",
+      "current_revision_id": "revision_22f6427d401ca0ef126d480b",
+      "filename": "步骤8_机检关卡.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "步骤8_机检关卡.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_d5a0fe73d201e71b16d6eebf",
+          "produced_at": "2026-12-19T01:39:22+08:00",
+          "sha256": "25504e71591e4e8532ea71702b988ea2dfa638d0ccd97b351d002630b72ae711",
+          "size": 46915,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2370df62cf298f91969cae55",
+          "produced_at": "2026-12-19T01:39:28+08:00",
+          "sha256": "d237076bcb8649a90131b8f262c37bef001e80bc40e7f5d11df310284555e84a",
+          "size": 47074,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_e6164f409143ce44a6ff204e",
+          "produced_at": "2026-12-19T01:39:58+08:00",
+          "sha256": "8172a3845fc675844d863183dcbaf139efddfb7f6ec10994d6c230e9d1c508c4",
+          "size": 48564,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2d0e2923185abf77d2259719",
+          "produced_at": "2026-12-19T01:40:21+08:00",
+          "sha256": "67ed9d18e98e5c87897a9fd36e799c69036cb0093ae34b9f3dcf420132b496cc",
+          "size": 50612,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_a45e7a4a25ac1427947ece4d",
+          "produced_at": "2026-12-19T01:40:27+08:00",
+          "sha256": "e0996cec158e44c954f9cb1608f468093ab21aa392dde4006ba9fc9f9e839f84",
+          "size": 50632,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2d86becdd52df627b4355e14",
+          "produced_at": "2026-12-19T01:40:39+08:00",
+          "sha256": "a8882fae44b4253bd9f23560ec4297c8934b19a6748e4ba488f19c7c970c01f1",
+          "size": 50604,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_84c644baa6fc6beb373cd8ea",
+          "produced_at": "2026-12-19T01:40:45+08:00",
+          "sha256": "fe1e8006a0954aba6fbdd08160b6147cd84ca481f67e00cc0b3bb1abc234c86f",
+          "size": 50576,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_52ccae670092e4c9d6802d4f",
+          "produced_at": "2026-12-19T01:40:51+08:00",
+          "sha256": "c4520add00753d738bc62274fb64defcdd1c45edd72638d6c25d290cb75f5f8d",
+          "size": 50548,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_54f7a05b7609183fa0e665bb",
+          "produced_at": "2026-12-19T01:40:57+08:00",
+          "sha256": "d3a5d7effada7b4254f45f1570cb69d1b8f27cd72ecc3f63031e608c63736a95",
+          "size": 50572,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_c4bf310d40af7a7f99974ade",
+          "produced_at": "2026-12-19T01:41:14+08:00",
+          "sha256": "58ebc3838e0c83be4c8cd13dbd0a4b1d67550b05dc747a9e662303500d5ac5cd",
+          "size": 50706,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_10aa714c4224c1a9240a9f60",
+          "produced_at": "2026-12-19T01:41:20+08:00",
+          "sha256": "f72ffeb3e1c9b8d33a28eb82d7ed041c63ece2ef623dcec3cffd079130e602a6",
+          "size": 51778,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2585506e4c531331f7fb13f9",
+          "produced_at": "2026-12-19T01:41:39+08:00",
+          "sha256": "47717c3af4cafdcea6d2d7668584e2ee094bfc2a4ff23b0acb41476502daf465",
+          "size": 52194,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_ed160f5590c3a1a1333dbdf1",
+          "produced_at": "2026-12-19T01:41:46+08:00",
+          "sha256": "f5e511a6754907de1377f8ce0c08245092fcf879398daa908bbed2691d98e9d7",
+          "size": 52381,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_eaa17fb33df5031480bd5b65",
+          "produced_at": "2026-12-19T01:41:52+08:00",
+          "sha256": "6ca1b719af8e36dfeb78063480c909ffd7de4ba3694c653144681c2d0954700a",
+          "size": 52610,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_22f6427d401ca0ef126d480b",
+          "produced_at": "2026-12-19T01:51:20+08:00",
+          "sha256": "c50a7f3a6cbe00bf890506e682486ef3066aed0a49307592712a390e471279d5",
+          "size": 52760,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_c406dc2d92585f12e1557d04",
+      "current_revision_id": "revision_41554799514bb20b22aabfb6",
+      "filename": "步骤9_发布版复检.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "步骤9_发布版复检.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_365cef86b6f23b16a09695e2",
+          "produced_at": "2026-12-19T01:42:38+08:00",
+          "sha256": "31afd1683a63a4862804d11a06f378c015c69cd2a7b1e0395ecf903443edc23f",
+          "size": 31784,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_82edb2db91918f2b99680b0c",
+          "produced_at": "2026-12-19T01:42:44+08:00",
+          "sha256": "ac9cd396d30bd83e917ae67265fa51822296ace84ba869503a70ef313dadd2ec",
+          "size": 33593,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_1ee4516bb356b3b13517c365",
+          "produced_at": "2026-12-19T01:42:55+08:00",
+          "sha256": "e5ac7534f0c8d93004bf7ae39dbb5f6b1e84d59f08e59c2710f85c0cd3443140",
+          "size": 33773,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_4fcfd78adfc6d986a046816e",
+          "produced_at": "2026-12-19T01:43:01+08:00",
+          "sha256": "64be6afb62d18e41701b0e1917159fe5873900f98166f78e79839f9a76d5bac6",
+          "size": 33944,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_438494574325ae27ea560d07",
+          "produced_at": "2026-12-19T01:43:23+08:00",
+          "sha256": "7e5e6f8147eb8269a9d28bd6b3b7c8e8f9e1735743d71311d1de544078d4ccad",
+          "size": 34352,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_8ee63180a98de465a6f1010d",
+          "produced_at": "2026-12-19T01:43:29+08:00",
+          "sha256": "f61ef8d0e69874b4e700e98a171851f7eacd1b2f74e11c24e03fc8b81833d367",
+          "size": 34610,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_f31269a293ee00d51aec21a6",
+          "produced_at": "2026-12-19T01:43:35+08:00",
+          "sha256": "9450e5d55338e65147bb10ef4542d01c407577d04d1ce781f3ee0c17c512d37b",
+          "size": 35483,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_c44fc7ae11936d300ea3b59e",
+          "produced_at": "2026-12-19T01:43:57+08:00",
+          "sha256": "b8ff19b6764ee49fe4d2003fb0b6784a48442362ba65d38cc11097a287ace780",
+          "size": 35504,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_077e6661838e44441825e527",
+          "produced_at": "2026-12-19T01:44:06+08:00",
+          "sha256": "ce999591a46290c0baf22e76308cddbed6e646f915b6c249a4081253a7d1d5f4",
+          "size": 35530,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_ec2cfc2ad0c5a72d4ad47c6d",
+          "produced_at": "2026-12-19T01:44:12+08:00",
+          "sha256": "e9a733ea6bfd35ee5de8a39e3b3e457b9c0cc277c7ffd66145d2afd3b58b7b4d",
+          "size": 35980,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_7f50302b371e4e73e5092a8f",
+          "produced_at": "2026-12-19T01:44:39+08:00",
+          "sha256": "4b55d5c1c72fd0ee1d93f29f95542b788744d162699ec23504c315a3d8da74a0",
+          "size": 36016,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_95bc1d00bd57364f7fb15697",
+          "produced_at": "2026-12-19T01:44:45+08:00",
+          "sha256": "c9119bfd300451d979ea39ee7ed27a357a5d2dcdeff0210114a62ea4960aff4c",
+          "size": 36048,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_41554799514bb20b22aabfb6",
+          "produced_at": "2026-12-19T01:51:14+08:00",
+          "sha256": "036111f553ce22a478041f637db68c2ddd24b07c93e6770891b5394141cc295c",
+          "size": 36023,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_d7c83b6efdd98b0ca9728b60",
+      "current_revision_id": "revision_bcf84930c46c9885a4a5dcdc",
+      "filename": "工具_连切与短镜检查.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_连切与短镜检查.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_b14370fafe5aecb88a7e8ce7",
+          "produced_at": "2026-12-19T01:45:48+08:00",
+          "sha256": "fd1e9ab22e78b4ddb325239b61b402b3c0e5735211165cff4d3a0c51d0412efe",
+          "size": 76891,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_a48c257f0b76d8727733c361",
+          "produced_at": "2026-12-19T01:45:54+08:00",
+          "sha256": "6654b2e45de1b420f1d9859614af21469321210e090d390c8f0a9e517e84e349",
+          "size": 77022,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_294a693e409b6eaf56458eac",
+          "produced_at": "2026-12-19T01:46:09+08:00",
+          "sha256": "075cc640fb81d5d8610c58141032e2de7c423fd1d57e7e820732b8b5cb7aeaa7",
+          "size": 77370,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_964be7a9c0345ecfc3dd58e5",
+          "produced_at": "2026-12-19T01:46:15+08:00",
+          "sha256": "4853a009c4566b4bf2359934a2e3c8de8e46cc9d16e5765ae0b3ffb329288bab",
+          "size": 77412,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_97300a78971aecde450880ee",
+          "produced_at": "2026-12-19T01:46:21+08:00",
+          "sha256": "7309be813085da67e4baf33bbdfa244e9dee051934651d88de0746b1f0217992",
+          "size": 77422,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_a54d8a6d67a2dedeb8b0630f",
+          "produced_at": "2026-12-19T01:46:28+08:00",
+          "sha256": "eba9ed18da53ebf8463a27d5c7c649c290aa34abcea957554e203e7f894438cc",
+          "size": 77432,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_bcf84930c46c9885a4a5dcdc",
+          "produced_at": "2026-12-19T01:46:34+08:00",
+          "sha256": "a28ce23d10fded987a1d84f59267559fef2c823bd79622d574d1b75601210f85",
+          "size": 77442,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_c6fa119f38f31ab455b6192f",
+      "current_revision_id": "revision_5a66a547d5532976eada3190",
+      "filename": "工具_事件抽帧.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_事件抽帧.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_a03bf5640a2129b2da6c4adf",
+          "produced_at": "2026-12-19T01:47:47+08:00",
+          "sha256": "ff1c453bf9947b857af14343a29072a8e955b154eb59eb779a68f722c1bd603a",
+          "size": 12436,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_5529b21d88651d3fb64c19af",
+          "produced_at": "2026-12-19T01:47:53+08:00",
+          "sha256": "fa6fe9827b4a06221eb55f3a12935845f3c86b258b297ed920e135b7bd5901f0",
+          "size": 12435,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_5a66a547d5532976eada3190",
+          "produced_at": "2026-12-19T01:47:59+08:00",
+          "sha256": "cf61fff7e3a07e18f5779b7c1c51b20a09c944dd039070a6da8f8a9db7396c96",
+          "size": 12447,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_e193e8f39cbf237b1744bba4",
+      "current_revision_id": "revision_e75f524d0cdc8350dda42b5c",
+      "filename": "GPU队列.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/GPU队列.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_e75f524d0cdc8350dda42b5c",
+          "produced_at": "2026-12-19T01:48:15+08:00",
+          "sha256": "7688f6c3cd621b54e802e349b2c7b27cdb2ce73de41e1848c358508628a9bb30",
+          "size": 16384,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_38f5c86c4d9f4128bc5731c2",
+      "current_revision_id": "revision_ec9b5187d13d000dc3f9ccf9",
+      "filename": "工具_去字幕一键.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/工具_去字幕一键.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_70da3ef6b2913202b1a03530",
+          "produced_at": "2026-12-19T01:48:40+08:00",
+          "sha256": "2417f20070591ab1b08b0bcc738258bbed5cc1e49f11b96b1359c0ef284303a8",
+          "size": 60306,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_c3ad4d935fa3766441c2db86",
+          "produced_at": "2026-12-19T01:48:46+08:00",
+          "sha256": "a44606a55aef3153254e86f9181dc94efacb5400d865945c7b0076b3a6a057e2",
+          "size": 60569,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_444f44a5e84fd9c3b2bdf320",
+          "produced_at": "2026-12-19T01:48:52+08:00",
+          "sha256": "fe3d5e3d967c0892f16b204c326fcbbaddac595c6dcab3d4db563b2404d5dd4a",
+          "size": 60297,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_ec9b5187d13d000dc3f9ccf9",
+          "produced_at": "2026-12-19T01:48:58+08:00",
+          "sha256": "f36c0c297c895c5a840786aef18331d324840f90e721280dcf4467e2d4705ba9",
+          "size": 60614,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_39fead28c533a521d9c3fdc4",
+      "current_revision_id": "revision_5cad16e357790b72bad94209",
+      "filename": "去字幕_STTN_通用.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/去字幕_STTN_通用.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_05b7f83ec1aa7d2df3016c43",
+          "produced_at": "2026-12-19T01:49:09+08:00",
+          "sha256": "98aa4bd1d930de4600b99d27366ca96685d800702ee1cb02309506ea6a1db3d9",
+          "size": 28451,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_226740d9f1a1be1f9e9467ce",
+          "produced_at": "2026-12-19T01:49:15+08:00",
+          "sha256": "4fc76502d5b440ba838e4c1ad67755a78835dc024b12e95d5844663df4507482",
+          "size": 28359,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_5cad16e357790b72bad94209",
+          "produced_at": "2026-12-19T01:49:21+08:00",
+          "sha256": "5ce01bfdbe91a33cd660c2243724623869bebdd2f636f11e0f73e8792912f27e",
+          "size": 28356,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    },
+    {
+      "artifact_id": "artifact_f22969c9cc309f54a874a665",
+      "current_revision_id": "revision_2408550b78a6eb396921ffec",
+      "filename": "去字幕_独立验收.py",
+      "kind": "code",
+      "mime": "text/x-python",
+      "rel_path": "tools/去字幕_独立验收.py",
+      "revisions": [
+        {
+          "artifact_revision_id": "revision_53f285c6c980098a49a43796",
+          "produced_at": "2026-12-19T01:50:16+08:00",
+          "sha256": "9f605398f42a7532e52999328d760c414723c0ecc40cd7f0782aff7b9b2e8b03",
+          "size": 39173,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_bbeddf53585c21b11a084b97",
+          "produced_at": "2026-12-19T01:50:22+08:00",
+          "sha256": "cd757c7a5fda8c3c107290e72a6b9c26e277b72c63e2964f4213d0f444d67a74",
+          "size": 39170,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        },
+        {
+          "artifact_revision_id": "revision_2408550b78a6eb396921ffec",
+          "produced_at": "2026-12-19T01:50:28+08:00",
+          "sha256": "c1caee10564d2f3f446621e6024b61ce18fa1717065f97e37d27628757040fd1",
+          "size": 39184,
+          "turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae"
+        }
+      ]
+    }
+  ],
+  "created_at": "2026-12-18T16:56:49.614468+00:00",
+  "current_turn_id": "01a28a33-06e0-729b-a280-b5754456e9ae",
+  "execution_status": "completed",
+  "schema_version": 3,
+  "session_id": "01a28a15-ba66-7e1f-965e-d0ac4e287cd4",
+  "task_id": "9c99bfc9-3239-438e-ac19-cf7090065875",
+  "updated_at": "2026-12-18T17:52:48.106463+00:00"
+}
