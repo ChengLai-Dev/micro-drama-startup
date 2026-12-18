@@ -98,7 +98,7 @@ def main():
     if "--ep" in args:
         eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
     else:
-        eps = list(range(1, 32))
+        eps = list(range(1, 31))
     os.makedirs(SUB_DIR, exist_ok=True)
     os.makedirs(WAV_TMP, exist_ok=True)
     pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")

@@ -733,15 +733,15 @@
     "gaps_gt_1.2s": [
       {
         "gap_start": 4.8,
-        "gap_end": 6.3,
-        "gap_len": 1.5,
-        "loudest_at": 8.5,
-        "loudest_rms_db": -6.2
+        "gap_end": 6.26,
+        "gap_len": 1.46,
+        "loudest_at": 6.25,
+        "loudest_rms_db": -6.5
       },
       {
         "gap_start": 48.8,
-        "gap_end": 50.82,
-        "gap_len": 2.02,
+        "gap_end": 50.8,
+        "gap_len": 2.0,
         "loudest_at": 50.85,
         "loudest_rms_db": -5.9
       },

@@ -57,7 +57,7 @@ def extract_1fps(ep, force=False):
         return out_dir
     os.makedirs(out_dir, exist_ok=True)
     src = os.path.join(SRC_DIR, "第%d集.mp4" % ep)
-    cmd = ["ffmpeg", "-v", "error", "-i", src, "-vf", "fps=1,scale=480:270",
+    cmd = ["ffmpeg", "-v", "error", "-i", src, "-vf", "fps=1,scale=360:640",
            "-q:v", "4", "-y", os.path.join(out_dir, "f%04d.jpg")]
     subprocess.run(cmd, check=True)
     open(done_flag, "w").close()
@@ -71,7 +71,7 @@ def build_1fps_sheet(ep):
     for i, f in enumerate(files):
         # ffmpeg fps=1 第 i 帧约对应第 i 秒（首帧对应 0~1s 内某帧）
         items.append(("%ds" % i, os.path.join(d, f)))
-    make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_1fps.jpg" % ep), 480, 270, font_size=20)
+    make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_1fps.jpg" % ep), 270, 480, font_size=22)
 
 
 def extract_shot_mids(ep, force=False):
@@ -90,7 +90,7 @@ def extract_shot_mids(ep, force=False):
     mids = [s["start_frame"] + max(0, (s["len_frames"] - 1) // 2) for s in table["shots"]]
     expr = "+".join("eq(n\\,%d)" % m for m in mids)
     cmd = ["ffmpeg", "-v", "error", "-i", src,
-           "-vf", "select='%s',scale=960:540" % expr, "-vsync", "0", "-q:v", "4",
+           "-vf", "select='%s',scale=540:960" % expr, "-vsync", "0", "-q:v", "4",
            "-y", os.path.join(out_dir, "shot%03d.jpg")]
     subprocess.run(cmd, check=True)
     open(done_flag, "w").close()
@@ -102,7 +102,7 @@ def build_shot_sheet(ep, out_dir, table):
     for i, s in enumerate(table["shots"]):
         p = os.path.join(out_dir, "shot%03d.jpg" % (i + 1))
         items.append(("#%d %.1fs %df" % (s["index"], s["start_s"], s["len_frames"]), p))
-    make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_镜头表.jpg" % ep), 480, 270, font_size=18)
+    make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_镜头表.jpg" % ep), 270, 480, font_size=20)
 
 
 def main():

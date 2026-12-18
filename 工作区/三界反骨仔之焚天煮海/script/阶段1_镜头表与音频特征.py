@@ -22,7 +22,7 @@ SHOT_DIR = os.path.join(IDX_DIR, "镜头表")
 FEAT_DIR = os.path.join(IDX_DIR, "音画特征")
 WAV_TMP = r"D:\Code\temp\yqbj_audio"
 THRESHOLD = 27
-FPS = 30.0
+FPS = 25.0
 SR = 16000
 WIN = 800  # 50ms
 
@@ -184,7 +184,7 @@ def audio_features(ep, force=False):
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, 32))
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, 31))
     os.makedirs(IDX_DIR, exist_ok=True)
     for ep in eps:
         sh = shot_table(ep, force)
@@ -196,7 +196,7 @@ def main():
     # 合并总表
     all_shots = {}
     all_gaps = {}
-    for ep in range(1, 32):
+    for ep in range(1, 31):
         p = os.path.join(SHOT_DIR, "ep%02d.json" % ep)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:

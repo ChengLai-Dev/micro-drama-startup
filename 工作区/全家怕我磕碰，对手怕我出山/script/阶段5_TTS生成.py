@@ -1,17 +1,10 @@
 # -*- coding: utf-8 -*-
-# 阶段5-TTS 逐句生成（本地 IndexTTS-2.5，零样本克隆参考音色）
-# 定稿表格写法（2026-12-18 用户定版）：
-#   / 或 ／        = 句内停顿（送读转逗号，IndexTTS 按逗号停顿；字幕不显示）
-#   空格           = 只作排版（送读直接删除，不产生停顿；字幕保留空格供排版/分条）
-#   <字|PINYIN>    = 强制读音，如 <种|ZHONG4>（字幕只显示原字，送读原样保留标音）
-#   其余标点       = 停顿（送读转逗号，字幕不显示）
-# 示例（连读、但字幕分两行）：`南半球50个海岛 全<种|ZHONG4>上了大白菜`
-#   → text=`南半球50个海岛 全种上了大白菜`，tts_text=`南半球50个海岛全<种|ZHONG4>上了大白菜`
-# 2026-12-17 用户定版：用本地 IndexTTS-2.5 替换 edge-tts；2026-12-18 语速口径修正：默认 duration_factor=0.90（校准区间 0.85–1.00；按裁剪后成品发声速度 6.8–7.2 字/秒校准，硬上限 7.2 超即 FAIL；含停顿整体只记录；禁止为压时长低于 0.85）
+# 阶段5-TTS 逐句生成（本地 IndexTTS-2.5，零样本克隆参考音色；字幕显示无标点，送读文本把空格/标点转逗号做停顿点，保留 <字|PINYIN> 标音）
+# 2026-12-17 用户定版：用本地 IndexTTS-2.5 替换 edge-tts；默认 duration_factor=0.85（成品整体目标 6.0–7.0 字/秒）
 # 用法: <index-tts>\.venv\Scripts\python.exe script\阶段5_TTS生成.py --ver V2 --ref-audio 解说配音\参考音色.wav
 # 输入: 解说词\解说词定稿_<ver>.md 第 3 节逐句表（跳过 [O] 行）
 # 输出:
-#   解说词\解说词句子_<ver>.json   [{id, text, tts_text, chars}]  text=字幕显示文本（无标点、保留排版空格），tts_text=送读文本（仅停顿标记转逗号、空格删除）
+#   解说词\解说词句子_<ver>.json   [{id, text, tts_text, chars}]  text=字幕显示文本，tts_text=去标点去空格送读文本
 #   解说配音\N01.wav               逐句 IndexTTS 原始输出缓存（manifest 按 tts_text+engine+ref+lang+duration_factor 判定失效）
 #   解说配音\N01_norm.wav          loudnorm I=-13:TP=-2:LRA=11（48k 立体声）
 #   解说配音\tts_实测_<ver>.json   [{id,text,tts_text,chars,wav,norm_wav,dur_s}]
@@ -43,27 +36,21 @@ ENGINE_ROOT = r"D:\Code\downloads\index-tts"
 MODEL_DIR = os.path.join(ENGINE_ROOT, "checkpoints_25")
 ENGINE = "IndexTTS-2.5"
 LOUDNORM = "loudnorm=I=-13:TP=-2:LRA=11"
-TTS_SPLIT_RE = re.compile(r"[，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+")
-PAUSE_MARK_RE = re.compile(r"[/／]")
-WS_RE = re.compile(r"\s+")
+TTS_SPLIT_RE = re.compile(r"[\s，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+")
 PRON_RE = re.compile(r"<([^|>\n]+)\|([^>\n]+)>")
 
 
 def make_tts_text(text):
-    """送读文本：/（或／）作为句内停顿转逗号；空格只作排版、直接删除不产生停顿；保留 <字|PINYIN> 标音。"""
-    t = PAUSE_MARK_RE.sub("，", text)
-    t = WS_RE.sub("", t)
-    t = TTS_SPLIT_RE.sub("，", t)
+    """送读文本：字幕里的空格/标点转成逗号作为停顿点（IndexTTS 按标点停顿），保留 <字|PINYIN> 标音。"""
+    t = TTS_SPLIT_RE.sub("，", text)
     t = re.sub(r"，+", "，", t).strip("，")
     return t
 
 
 def make_display_text(text):
-    """字幕显示文本：去掉 <字|PINYIN> 标音只留汉字；/（停顿符）转成排版空格；去掉标点；连续空白压成单个空格。"""
+    """字幕显示文本：去掉 <字|PINYIN> 标音只留汉字；去掉所有标点，保留空格供字幕分行。"""
     t = PRON_RE.sub(r"\1", text)
-    t = PAUSE_MARK_RE.sub(" ", t)
     t = re.sub(r"[，。！？、；：,.!?;:\"'“”‘’（）()《》〈〉【】\[\]…—\-~～]+", "", t)
-    t = WS_RE.sub(" ", t)
     return t.strip()
 
 
@@ -136,7 +123,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ver", default="V2")
     ap.add_argument("--ref-audio", default=None, help="参考音色 wav（本人录音或已授权声音）；默认 解说配音\\参考音色.wav")
-    ap.add_argument("--duration-factor", type=float, default=0.90, help=">1 变慢，<1 变快，0.5-2.0；默认 0.90（校准区间 0.85–1.00，按裁剪后发声速度 6.8–7.2 字/秒校准，硬上限 7.2，禁止为压时长低于 0.85）")
+    ap.add_argument("--duration-factor", type=float, default=0.85, help=">1 变慢，<1 变快，0.5-2.0；默认 0.85")
     ap.add_argument("--lang", default="ZH")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--engine-root", default=ENGINE_ROOT)

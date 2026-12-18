@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # 阶段1-C 抽帧与接触表（供看片/全局理解，不用于选切点）
-# 用法: python script\阶段1_抽帧与接触表.py [--ep 82,83,...] [--force]
+# 用法: python script\阶段1_抽帧与接触表.py [--ep 1,2,...] [--force]
 # 输出:
 #   中间产物\1fps\epNN\fNNNN.jpg         每集 1fps 帧（360x640）
 #   中间产物\接触表\epNN_1fps_KK.jpg      1fps 逐秒接触表（6列x5行，每帧 270x480，标注秒数）
@@ -8,7 +8,6 @@
 #   中间产物\接触表\epNN_镜头表_KK.jpg     镜头接触表（仅定位场景）
 import json
 import os
-import re
 import subprocess
 import sys
 
@@ -24,15 +23,6 @@ SHEET_DIR = os.path.join(MID_DIR, "接触表")
 FONT_PATH = r"C:\Windows\Fonts\msyh.ttc"
 COLS = 6
 ROWS = 5
-
-
-def discover_eps():
-    eps = []
-    for name in os.listdir(SRC_DIR):
-        m = re.match(r"^第(\d+)集\.mp4$", name, re.I)
-        if m:
-            eps.append(int(m.group(1)))
-    return sorted(set(eps))
 
 
 def make_sheet(items, out_png, cell_w, cell_h, label_h=34, font_size=24):
@@ -79,6 +69,7 @@ def build_1fps_sheet(ep):
     files = sorted(f for f in os.listdir(d) if f.startswith("f") and f.endswith(".jpg"))
     items = []
     for i, f in enumerate(files):
+        # ffmpeg fps=1 第 i 帧约对应第 i 秒（首帧对应 0~1s 内某帧）
         items.append(("%ds" % i, os.path.join(d, f)))
     make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_1fps.jpg" % ep), 270, 480, font_size=22)
 
@@ -114,13 +105,16 @@ def build_shot_sheet(ep, out_dir, table):
     make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_镜头表.jpg" % ep), 270, 480, font_size=20)
 
 
+def episode_numbers():
+    p = os.path.join(ROOT, "分析", "素材清单.json")
+    with open(p, encoding="utf-8") as f:
+        return [e["ep"] for e in json.load(f)["episodes"]]
+
+
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    if "--ep" in args:
-        eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
-    else:
-        eps = discover_eps()
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else episode_numbers()
     os.makedirs(SHEET_DIR, exist_ok=True)
     for ep in eps:
         extract_1fps(ep, force)

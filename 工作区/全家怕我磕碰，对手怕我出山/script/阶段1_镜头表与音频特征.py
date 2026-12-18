@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 # 阶段1-B 镜头表 + 音频特征（确定性程序）
-# 用法: python script\阶段1_镜头表与音频特征.py [--ep 82,83,...] [--force]
+# 用法: python script\阶段1_镜头表与音频特征.py [--ep 1,2,...] [--force]
 # 输入: 原片\第N集.mp4、字幕\epNN.json（ASR）
 # 输出:
 #   索引\镜头表\epNN.json    PySceneDetect ContentDetector(threshold=27) 源集镜头边界（帧号）
@@ -10,7 +10,6 @@
 import json
 import math
 import os
-import re
 import subprocess
 import sys
 import wave
@@ -21,7 +20,7 @@ SUB_DIR = os.path.join(ROOT, "字幕")
 IDX_DIR = os.path.join(ROOT, "索引")
 SHOT_DIR = os.path.join(IDX_DIR, "镜头表")
 FEAT_DIR = os.path.join(IDX_DIR, "音画特征")
-WAV_TMP = r"D:\Code\temp\qjpk_audio"
+WAV_TMP = r"D:\Code\temp\qpwp_audio"
 THRESHOLD = 27
 FPS = 25.0
 SR = 16000
@@ -30,15 +29,6 @@ WIN = 800  # 50ms
 
 def dbfs(x):
     return 20 * math.log10(x + 1e-9)
-
-
-def discover_eps():
-    eps = []
-    for name in os.listdir(SRC_DIR):
-        m = re.match(r"^第(\d+)集\.mp4$", name, re.I)
-        if m:
-            eps.append(int(m.group(1)))
-    return sorted(set(eps))
 
 
 def decode_wav(src, wav_path):
@@ -64,6 +54,7 @@ def shot_table(ep, force=False):
     sm.add_detector(ContentDetector(threshold=THRESHOLD))
     sm.detect_scenes(video, show_progress=False)
     sl = sm.get_scene_list()
+    # scene_list 若首镜不始于 0 则补 0 起
     shots = []
     pos = 0
     for a, b in sl:
@@ -112,6 +103,7 @@ def audio_features(ep, force=False):
         pass
     total_samples = len(audio)
     duration = total_samples / SR
+    # 50ms 窗 RMS 序列
     nwin = int(math.ceil(total_samples / WIN))
     rms50 = []
     for i in range(nwin):
@@ -147,6 +139,7 @@ def audio_features(ep, force=False):
         })
         prev_end = max(prev_end, en)
 
+    # 台词空隙 >1.2s（按 ASR 段界，risky：ASR 可能漏行，仅作定位线索）
     gaps = []
     cursor = 0.0
     bounds = [(s["start"], s["end"]) for s in segs] + [(duration, duration)]
@@ -161,6 +154,7 @@ def audio_features(ep, force=False):
                     seg_rms = rms50[idx0:idx1]
                     v = max(seg_rms)
                     if best is None or v > best[1]:
+                        # 取该 0.5s 窗内最响 50ms 窗时刻
                         k = idx0 + seg_rms.index(v)
                         best = (round(k * 0.05, 2), v)
                 t += 0.5
@@ -187,13 +181,16 @@ def audio_features(ep, force=False):
     return data
 
 
+def episode_numbers():
+    p = os.path.join(ROOT, "分析", "素材清单.json")
+    with open(p, encoding="utf-8") as f:
+        return [e["ep"] for e in json.load(f)["episodes"]]
+
+
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    if "--ep" in args:
-        eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
-    else:
-        eps = discover_eps()
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else episode_numbers()
     os.makedirs(IDX_DIR, exist_ok=True)
     for ep in eps:
         sh = shot_table(ep, force)
@@ -202,9 +199,10 @@ def main():
             ep, sh["shot_count"], min(s["len_frames"] for s in sh["shots"]),
             len(sh["short_shots_lt8"]), len(ft["segments"]), len(ft["gaps_gt_1.2s"]), ft["duration"]),
             flush=True)
+    # 合并总表
     all_shots = {}
     all_gaps = {}
-    for ep in discover_eps():
+    for ep in eps:
         p = os.path.join(SHOT_DIR, "ep%02d.json" % ep)
         if os.path.exists(p):
             with open(p, encoding="utf-8") as f:

@@ -70,7 +70,7 @@ def main():
             fps, episodes[-1]["acodec"], bool(sub)), flush=True)
 
     out = {
-        "drama": "三界反骨仔之焚天煮海",
+        "drama": "月薪八千被嫌弃",
         "episode_count": len(episodes),
         "spec_summary": {
             "width": sorted(set(e["width"] for e in episodes)),

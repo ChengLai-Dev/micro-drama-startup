@@ -20,16 +20,8 @@ from GPU队列 import gpu_slot  # noqa: E402
 SRC_DIR = os.path.join(ROOT, "原片")
 SUB_DIR = os.path.join(ROOT, "字幕")
 MODEL_PATH = r"D:\Users\Administrator\AppData\Local\VideoCaptioner\AppData\models\faster-whisper-medium"
-WAV_TMP = r"D:\Code\temp\hh_audio"
+WAV_TMP = r"D:\Code\temp\hhtc_audio"
 PROGRESS = os.path.join(SUB_DIR, "_进度_asr.json")
-
-
-def list_episodes():
-    eps = []
-    for name in os.listdir(SRC_DIR):
-        if name.lower().endswith(".mp4") and name.startswith("第") and name.endswith("集.mp4"):
-            eps.append(int(name[1:name.index("集")]))
-    return sorted(eps)
 
 
 def decode_wav(src, wav_path):
@@ -102,10 +94,11 @@ def transcribe_ep(model, ep, pw):
 def main():
     args = sys.argv[1:]
     force = "--force" in args
+    eps = []
     if "--ep" in args:
         eps = [int(x) for x in args[args.index("--ep") + 1].split(",")]
     else:
-        eps = list_episodes()
+        eps = list(range(1, 29))
     os.makedirs(SUB_DIR, exist_ok=True)
     os.makedirs(WAV_TMP, exist_ok=True)
     pw = ProgressWriter(PROGRESS, "阶段1_ASR转写")

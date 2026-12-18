@@ -25,14 +25,6 @@ COLS = 6
 ROWS = 5
 
 
-def list_episodes():
-    eps = []
-    for name in os.listdir(SRC_DIR):
-        if name.lower().endswith(".mp4") and name.startswith("第") and name.endswith("集.mp4"):
-            eps.append(int(name[1:name.index("集")]))
-    return sorted(eps)
-
-
 def make_sheet(items, out_png, cell_w, cell_h, label_h=34, font_size=24):
     """items: list of (label, image_path)"""
     if not items:
@@ -77,6 +69,7 @@ def build_1fps_sheet(ep):
     files = sorted(f for f in os.listdir(d) if f.startswith("f") and f.endswith(".jpg"))
     items = []
     for i, f in enumerate(files):
+        # ffmpeg fps=1 第 i 帧约对应第 i 秒（首帧对应 0~1s 内某帧）
         items.append(("%ds" % i, os.path.join(d, f)))
     make_sheet(items, os.path.join(SHEET_DIR, "ep%02d_1fps.jpg" % ep), 270, 480, font_size=22)
 
@@ -115,7 +108,7 @@ def build_shot_sheet(ep, out_dir, table):
 def main():
     args = sys.argv[1:]
     force = "--force" in args
-    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list_episodes()
+    eps = [int(x) for x in args[args.index("--ep") + 1].split(",")] if "--ep" in args else list(range(1, 29))
     os.makedirs(SHEET_DIR, exist_ok=True)
     for ep in eps:
         extract_1fps(ep, force)
